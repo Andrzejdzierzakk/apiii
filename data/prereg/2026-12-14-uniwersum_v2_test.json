@@ -1,0 +1,10 @@
+{
+ "czynnik": "uniwersum_v2_test",
+ "definicja": "te same 22 czynniki z factor_tests_broad.py + dodatkowo rev_g/log_adv/dist200 sektorowo-neutralnie, przeliczone na poszerzonym uniwersum SEC EDGAR (SIC: dotychczasowe 5 + komputery/pamięci/peryferia/komunikacja/komponenty, patrz scripts/edgar_universe_v2.py, zestaw SIC ustalony przed pobraniem liczby spółek), ta sama metoda (Holm, bootstrap blokowy, robust()); werdykt DZIAŁA tylko jeśli przechodzi WSZYSTKIE te same progi",
+ "kierunek": 0,
+ "zrodlo": "to replikacja/rozszerzenie próby na większej, mniej skorelowanej próbie (kierunek czynnika zależny od czynnika, nie jeden kierunek — patrz FACTORS w factor_tests_broad.py; to pole formalne, każdy czynnik ma własny kierunek z literatury jak dotychczas)",
+ "zapisano": "2026-12-14T19:48:24",
+ "git_head": "ec4f81082791afc000c5539f2fd9ae1663cc8e67",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 34
+}

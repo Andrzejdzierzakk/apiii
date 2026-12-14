@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>P7</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001012370</cik>
+          <formerly-names>&lt;name&gt;TOLLEX INTERNATIONAL N V&lt;/name&gt;&lt;last_date&gt;Tue Feb 09 1999 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;TOOLEX ALPHA NV&lt;/name&gt;&lt;last_date&gt;Tue May 19 1998 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;TOOLLEX INTERNATIONAL N V&lt;/name&gt;&lt;last_date&gt;Wed Feb 14 2001 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>TOOLEX INTERNATIONAL N V</name>
+          <sic>3559</sic>
+          <state>P7</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001012370</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001012370&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001012370, &lt;strong&gt;State:&lt;/strong&gt; P7&lt;br /&gt;formerly: TOLLEX INTERNATIONAL N V (filings through Tue Feb 09 1999 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;TOOLEX ALPHA NV (filings through Tue May 19 1998 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;TOOLLEX INTERNATIONAL N V (filings through Wed Feb 14 2001 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>TOOLEX INTERNATIONAL N V</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>X0</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000868326</cik>
+          <formerly-names>&lt;name&gt;PLASMA &amp;amp; MATERIALS TECHNOLOGIES INC&lt;/name&gt;&lt;last_date&gt;Wed Feb 12 1997 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>TRIKON TECHNOLOGIES INC</name>
+          <sic>3559</sic>
+          <state>X0</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000868326</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000868326&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000868326, &lt;strong&gt;State:&lt;/strong&gt; X0&lt;br /&gt;formerly: PLASMA &amp;amp; MATERIALS TECHNOLOGIES INC (filings through Wed Feb 12 1997 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>TRIKON TECHNOLOGIES INC</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000732026</cik>
+          <formerly-names>&lt;name&gt;TRIO TECH INTERNATIONAL&lt;/name&gt;&lt;last_date&gt;Mon Sep 29 2014 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>TRIO-TECH INTERNATIONAL</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000732026</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000732026&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000732026, &lt;strong&gt;State:&lt;/strong&gt; CA&lt;br /&gt;formerly: TRIO TECH INTERNATIONAL (filings through Mon Sep 29 2014 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>TRIO-TECH INTERNATIONAL</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000909791</cik>
+          <formerly-names>&lt;name&gt;ULTRATECH STEPPER INC&lt;/name&gt;&lt;last_date&gt;Fri Jun 06 2003 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ULTRATECH INC</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000909791</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000909791&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000909791, &lt;strong&gt;State:&lt;/strong&gt; CA&lt;br /&gt;formerly: ULTRATECH STEPPER INC (filings through Fri Jun 06 2003 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ULTRATECH INC</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001547014</cik>
+          <name>US-LUJIA PHARMACEUTICAL INDUSTRY INTERNATIONAL, INC.</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001547014</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001547014&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001547014, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>US-LUJIA PHARMACEUTICAL INDUSTRY INTERNATIONAL, INC.</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001547013</cik>
+          <name>US-RUQUAN DAIRY PRODUCTION INT&apos;L, INC.</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001547013</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001547013&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001547013, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>US-RUQUAN DAIRY PRODUCTION INT&apos;L, INC.</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001546958</cik>
+          <name>US-TH ENERGY SCIENCE &amp; TECHNOLOGY INT&apos;L, INC.</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001546958</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001546958&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001546958, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>US-TH ENERGY SCIENCE &amp; TECHNOLOGY INT&apos;L, INC.</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001079023</cik>
+          <name>VARIAN SEMICONDUCTOR EQUIPMENT ASSOCIATES INC</name>
+          <sic>3559</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001079023</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001079023&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001079023, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>VARIAN SEMICONDUCTOR EQUIPMENT ASSOCIATES INC</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000103145</cik>
+          <name>VEECO INSTRUMENTS INC</name>
+          <sic>3559</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000103145</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000103145&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000103145, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>VEECO INSTRUMENTS INC</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001825079</cik>
+          <formerly-names>&lt;name&gt;JAWS Spitfire Acquisition Corp&lt;/name&gt;&lt;last_date&gt;Thu Sep 30 2021 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>Velo3D, Inc.</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001825079</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001825079&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001825079, &lt;strong&gt;State:&lt;/strong&gt; CA&lt;br /&gt;formerly: JAWS Spitfire Acquisition Corp (filings through Thu Sep 30 2021 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Velo3D, Inc.</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000776916</cik>
+          <name>VERTEQ INC</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000776916</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000776916&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000776916, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>VERTEQ INC</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NH</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000712036</cik>
+          <name>VITRONICS CORP</name>
+          <sic>3559</sic>
+          <state>NH</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000712036</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000712036&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000712036, &lt;strong&gt;State:&lt;/strong&gt; NH</summary>
+      <title>VITRONICS CORP</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MI</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000803957</cik>
+          <name>WAVEMAT INC</name>
+          <sic>3559</sic>
+          <state>MI</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000803957</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000803957&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000803957, &lt;strong&gt;State:&lt;/strong&gt; MI</summary>
+      <title>WAVEMAT INC</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001014653</cik>
+          <formerly-names>&lt;name&gt;PROFILE TECHNOLOGIES INC&lt;/name&gt;&lt;last_date&gt;Tue Nov 01 2011 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WAVETRUE, INC.</name>
+          <sic>3559</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001014653</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001014653&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001014653, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: PROFILE TECHNOLOGIES INC (filings through Tue Nov 01 2011 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WAVETRUE, INC.</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000105006</cik>
+          <formerly-names>&lt;name&gt;WATKINS JOHNSON CO&lt;/name&gt;&lt;last_date&gt;Thu Feb 03 2000 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WJ COMMUNICATIONS INC</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000105006</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000105006&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000105006, &lt;strong&gt;State:&lt;/strong&gt; CA&lt;br /&gt;formerly: WATKINS JOHNSON CO (filings through Thu Feb 03 2000 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WJ COMMUNICATIONS INC</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001043894</cik>
+          <formerly-names>&lt;name&gt;ENVIRO TECHNOLOGIES U.S., INC.&lt;/name&gt;&lt;last_date&gt;Tue Jan 17 2023 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;ENVIRO TECHNOLOGIES, INC.&lt;/name&gt;&lt;last_date&gt;Thu Nov 12 2020 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;ENVIRO VORAXIAL TECHNOLOGY INC&lt;/name&gt;&lt;last_date&gt;Thu Aug 17 2017 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WOLF ENERGY SERVICES INC.</name>
+          <sic>3559</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001043894</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001043894&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001043894, &lt;strong&gt;State:&lt;/strong&gt; TX&lt;br /&gt;formerly: ENVIRO TECHNOLOGIES U.S., INC. (filings through Tue Jan 17 2023 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;ENVIRO TECHNOLOGIES, INC. (filings through Thu Nov 12 2020 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;ENVIRO VORAXIAL TECHNOLOGY INC (filings through Thu Aug 17 2017 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WOLF ENERGY SERVICES INC.</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>L3</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001960081</cik>
+          <name>XJet Ltd.</name>
+          <sic>3559</sic>
+          <state>L3</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001960081</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001960081&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001960081, &lt;strong&gt;State:&lt;/strong&gt; L3</summary>
+      <title>XJet Ltd.</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001002176</cik>
+          <name>YIELDUP INTERNATIONAL CORP</name>
+          <sic>3559</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001002176</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001002176&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001002176, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>YIELDUP INTERNATIONAL CORP</title>
+      <updated>2026-12-14T14:48:33-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3559&amp;owner=include&amp;count=100</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3559&amp;owner=include&amp;count=100&amp;start=100&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3559&amp;owner=include&amp;count=100&amp;start=100" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3559&amp;owner=include&amp;count=100&amp;output=atom&amp;start=0" rel="prev" type="application/atom+xml" />
+    <title>Company Search Feed</title>
+    <updated>2026-12-14T14:48:33-05:00</updated>
+</feed>

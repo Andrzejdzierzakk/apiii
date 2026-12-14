@@ -1,0 +1,1685 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000030841</cik>
+          <formerly-names>&lt;name&gt;DYNATECH CORP&lt;/name&gt;&lt;last_date&gt;Tue Jul 18 2000 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ACTERNA CORP</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000030841</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000030841&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000030841, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: DYNATECH CORP (filings through Tue Jul 18 2000 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ACTERNA CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000884498</cik>
+          <name>ADE CORP</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000884498</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000884498&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000884498, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>ADE CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000902482</cik>
+          <name>ADEZA BIOMEDICAL CORP</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000902482</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000902482&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000902482, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>ADEZA BIOMEDICAL CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001040470</cik>
+          <name>AEHR TEST SYSTEMS</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001040470</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001040470&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001040470, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>AEHR TEST SYSTEMS</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000046129</cik>
+          <formerly-names>&lt;name&gt;ALLIED MOTION TECHNOLOGIES INC&lt;/name&gt;&lt;last_date&gt;Mon Aug 14 2023 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;HATHAWAY CORP&lt;/name&gt;&lt;last_date&gt;Thu Nov 14 2002 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ALLIENT INC</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000046129</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000046129&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000046129, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: ALLIED MOTION TECHNOLOGIES INC (filings through Mon Aug 14 2023 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;HATHAWAY CORP (filings through Thu Nov 14 2002 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ALLIENT INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000006284</cik>
+          <name>ANALOGIC CORP</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000006284</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000006284&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000006284, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>ANALOGIC CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000919048</cik>
+          <name>APPLIED DIGITAL ACCESS INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000919048</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000919048&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000919048, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>APPLIED DIGITAL ACCESS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001116467</cik>
+          <name>ARTEST CORP</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001116467</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001116467&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001116467, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>ARTEST CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000896645</cik>
+          <name>ASECO CORP</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000896645</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000896645&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000896645, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>ASECO CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>RI</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000717836</cik>
+          <name>ASTRO MED INC /OLD/</name>
+          <sic>3825</sic>
+          <state>RI</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000717836</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000717836&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000717836, &lt;strong&gt;State:&lt;/strong&gt; RI</summary>
+      <title>ASTRO MED INC /OLD/</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NJ</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000013191</cik>
+          <name>BOONTON ELECTRONICS CORP</name>
+          <sic>3825</sic>
+          <state>NJ</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000013191</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000013191&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000013191, &lt;strong&gt;State:&lt;/strong&gt; NJ</summary>
+      <title>BOONTON ELECTRONICS CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>OR</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000864559</cik>
+          <name>CASCADE MICROTECH INC</name>
+          <sic>3825</sic>
+          <state>OR</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000864559</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000864559&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000864559, &lt;strong&gt;State:&lt;/strong&gt; OR</summary>
+      <title>CASCADE MICROTECH INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>OK</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001080973</cik>
+          <name>CENTREX INC</name>
+          <sic>3825</sic>
+          <state>OK</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001080973</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001080973&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001080973, &lt;strong&gt;State:&lt;/strong&gt; OK</summary>
+      <title>CENTREX INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000021535</cik>
+          <name>COHU INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000021535</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000021535&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000021535, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>COHU INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001120155</cik>
+          <name>COMPUTER ACCESS TECHNOLOGY CORP</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001120155</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001120155&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001120155, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>COMPUTER ACCESS TECHNOLOGY CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000893162</cik>
+          <name>CREDENCE SYSTEMS CORP</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000893162</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000893162&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000893162, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>CREDENCE SYSTEMS CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>IL</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001183920</cik>
+          <name>DADE BEHRING HOLDINGS INC</name>
+          <sic>3825</sic>
+          <state>IL</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001183920</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001183920&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001183920, &lt;strong&gt;State:&lt;/strong&gt; IL</summary>
+      <title>DADE BEHRING HOLDINGS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>IL</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000942307</cik>
+          <formerly-names>&lt;name&gt;DADE INTERNATIONAL INC&lt;/name&gt;&lt;last_date&gt;Tue Mar 31 1998 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>DADE BEHRING INC</name>
+          <sic>3825</sic>
+          <state>IL</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000942307</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000942307&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000942307, &lt;strong&gt;State:&lt;/strong&gt; IL&lt;br /&gt;formerly: DADE INTERNATIONAL INC (filings through Tue Mar 31 1998 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>DADE BEHRING INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>WA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000351998</cik>
+          <name>DATA I/O CORP</name>
+          <sic>3825</sic>
+          <state>WA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000351998</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000351998&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000351998, &lt;strong&gt;State:&lt;/strong&gt; WA</summary>
+      <title>DATA I/O CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000027119</cik>
+          <name>DATUM INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000027119</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000027119&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000027119, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>DATUM INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000773720</cik>
+          <name>DSP TECHNOLOGY INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000773720</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000773720&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000773720, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>DSP TECHNOLOGY INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>IL</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001290096</cik>
+          <name>Eagle Test Systems, Inc.</name>
+          <sic>3825</sic>
+          <state>IL</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001290096</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001290096&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001290096, &lt;strong&gt;State:&lt;/strong&gt; IL</summary>
+      <title>Eagle Test Systems, Inc.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000026782</cik>
+          <name>EIP MICROWAVE INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000026782</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000026782&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000026782, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>EIP MICROWAVE INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000785819</cik>
+          <name>ELECTRIC &amp; GAS TECHNOLOGY INC</name>
+          <sic>3825</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000785819</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000785819&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000785819, &lt;strong&gt;State:&lt;/strong&gt; TX</summary>
+      <title>ELECTRIC &amp; GAS TECHNOLOGY INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>A8</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001116284</cik>
+          <formerly-names>&lt;name&gt;EXFO ELECTRO OPTICAL ENGINEERING INC&lt;/name&gt;&lt;last_date&gt;Tue Feb 16 2010 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>EXFO INC.</name>
+          <sic>3825</sic>
+          <state>A8</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001116284</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001116284&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001116284, &lt;strong&gt;State:&lt;/strong&gt; A8&lt;br /&gt;formerly: EXFO ELECTRO OPTICAL ENGINEERING INC (filings through Tue Feb 16 2010 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>EXFO INC.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MD</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000034047</cik>
+          <name>EXOTECH INC</name>
+          <sic>3825</sic>
+          <state>MD</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000034047</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000034047&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000034047, &lt;strong&gt;State:&lt;/strong&gt; MD</summary>
+      <title>EXOTECH INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>WA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000037743</cik>
+          <name>FLUKE CORP</name>
+          <sic>3825</sic>
+          <state>WA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000037743</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000037743&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000037743, &lt;strong&gt;State:&lt;/strong&gt; WA</summary>
+      <title>FLUKE CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000039020</cik>
+          <name>FREQUENCY ELECTRONICS INC</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000039020</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000039020&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000039020, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>FREQUENCY ELECTRONICS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000039910</cik>
+          <name>GAP INSTRUMENT CORP</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000039910</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000039910&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000039910, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>GAP INSTRUMENT CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000040972</cik>
+          <name>GENRAD INC</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000040972</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000040972&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000040972, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>GENRAD INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000719274</cik>
+          <formerly-names>&lt;name&gt;GIGA TRONICS INC&lt;/name&gt;&lt;last_date&gt;Wed Feb 14 2024 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>GRESHAM WORLDWIDE, INC.</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000719274</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000719274&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000719274, &lt;strong&gt;State:&lt;/strong&gt; CA&lt;br /&gt;formerly: GIGA TRONICS INC (filings through Wed Feb 14 2024 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>GRESHAM WORLDWIDE, INC.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>KS</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000785546</cik>
+          <name>IFR SYSTEMS INC</name>
+          <sic>3825</sic>
+          <state>KS</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000785546</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000785546&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000785546, &lt;strong&gt;State:&lt;/strong&gt; KS</summary>
+      <title>IFR SYSTEMS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MT</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001121602</cik>
+          <name>ILX LIGHTWAVE CORP</name>
+          <sic>3825</sic>
+          <state>MT</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001121602</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001121602&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001121602, &lt;strong&gt;State:&lt;/strong&gt; MT</summary>
+      <title>ILX LIGHTWAVE CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>OR</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000945441</cik>
+          <name>INTEGRATED MEASUREMENT SYSTEMS INC /OR/</name>
+          <sic>3825</sic>
+          <state>OR</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000945441</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000945441&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000945441, &lt;strong&gt;State:&lt;/strong&gt; OR</summary>
+      <title>INTEGRATED MEASUREMENT SYSTEMS INC /OR/</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>ME</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000762953</cik>
+          <name>INTELLIGENT CONTROLS INC</name>
+          <sic>3825</sic>
+          <state>ME</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000762953</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000762953&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000762953, &lt;strong&gt;State:&lt;/strong&gt; ME</summary>
+      <title>INTELLIGENT CONTROLS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000723501</cik>
+          <name>INTERCOM SYSTEMS INC</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000723501</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000723501&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000723501, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>INTERCOM SYSTEMS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NJ</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001036262</cik>
+          <name>INTEST CORP</name>
+          <sic>3825</sic>
+          <state>NJ</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001036262</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001036262&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001036262, &lt;strong&gt;State:&lt;/strong&gt; NJ</summary>
+      <title>INTEST CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>IL</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000888693</cik>
+          <formerly-names>&lt;name&gt;ILLINOIS SUPERCONDUCTOR CORPORATION&lt;/name&gt;&lt;last_date&gt;Mon Nov 25 2002 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ISCO INTERNATIONAL INC</name>
+          <sic>3825</sic>
+          <state>IL</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000888693</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000888693&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000888693, &lt;strong&gt;State:&lt;/strong&gt; IL&lt;br /&gt;formerly: ILLINOIS SUPERCONDUCTOR CORPORATION (filings through Mon Nov 25 2002 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ISCO INTERNATIONAL INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>WA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000780571</cik>
+          <formerly-names>&lt;name&gt;ITRON INC /WA/&lt;/name&gt;&lt;last_date&gt;Wed Jul 03 2019 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ITRON, INC.</name>
+          <sic>3825</sic>
+          <state>WA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000780571</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000780571&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000780571, &lt;strong&gt;State:&lt;/strong&gt; WA&lt;br /&gt;formerly: ITRON INC /WA/ (filings through Wed Jul 03 2019 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ITRON, INC.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001120295</cik>
+          <name>IXIA</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001120295</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001120295&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001120295, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>IXIA</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>OH</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000054991</cik>
+          <name>KEITHLEY INSTRUMENTS INC</name>
+          <sic>3825</sic>
+          <state>OH</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000054991</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000054991&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000054991, &lt;strong&gt;State:&lt;/strong&gt; OH</summary>
+      <title>KEITHLEY INSTRUMENTS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NC</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001613899</cik>
+          <formerly-names>&lt;name&gt;Koolbridge Solar, Inc.&lt;/name&gt;&lt;last_date&gt;Thu Jun 12 2025 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>Koolbridge Energy, Inc.</name>
+          <sic>3825</sic>
+          <state>NC</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001613899</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001613899&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001613899, &lt;strong&gt;State:&lt;/strong&gt; NC&lt;br /&gt;formerly: Koolbridge Solar, Inc. (filings through Thu Jun 12 2025 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Koolbridge Energy, Inc.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000812083</cik>
+          <name>LOGITEK INC /NY</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000812083</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000812083&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000812083, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>LOGITEK INC /NY</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MN</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000911149</cik>
+          <formerly-names>&lt;name&gt;MICRO COMPONENT TECHNOLOGY INC&lt;/name&gt;&lt;last_date&gt;Wed Dec 03 2008 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>MCT INC</name>
+          <sic>3825</sic>
+          <state>MN</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000911149</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000911149&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000911149, &lt;strong&gt;State:&lt;/strong&gt; MN&lt;br /&gt;formerly: MICRO COMPONENT TECHNOLOGY INC (filings through Wed Dec 03 2008 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>MCT INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000874788</cik>
+          <name>MICEL CORP</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000874788</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000874788&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000874788, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>MICEL CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>AZ</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000891920</cik>
+          <name>MICROTEST INC</name>
+          <sic>3825</sic>
+          <state>AZ</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000891920</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000891920&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000891920, &lt;strong&gt;State:&lt;/strong&gt; AZ</summary>
+      <title>MICROTEST INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001393044</cik>
+          <formerly-names>&lt;name&gt;GD Conference Center, Inc&lt;/name&gt;&lt;last_date&gt;Thu Aug 14 2008 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;Petrocorp Inc&lt;/name&gt;&lt;last_date&gt;Fri Mar 30 2012 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>Motomova Inc</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001393044</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001393044&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001393044, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: GD Conference Center, Inc (filings through Thu Aug 14 2008 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;Petrocorp Inc (filings through Fri Mar 30 2012 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Motomova Inc</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001167896</cik>
+          <name>NEXTEST SYSTEMS CORP</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001167896</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001167896&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001167896, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>NEXTEST SYSTEMS CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business" />
+            <address type="mailing" />
+          </addresses>
+          <cik>0001261686</cik>
+          <name>NPTEST HOLDING CORP</name>
+          <sic>3825</sic>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001261686</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001261686&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001261686</summary>
+      <title>NPTEST HOLDING CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001173451</cik>
+          <name>NPTEST  INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001173451</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001173451&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001173451, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>NPTEST  INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000706766</cik>
+          <name>OPTICAL SPECIALTIES INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000706766</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000706766&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000706766, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>OPTICAL SPECIALTIES INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>PA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001037115</cik>
+          <name>ORBIT FR INC</name>
+          <sic>3825</sic>
+          <state>PA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001037115</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001037115&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001037115, &lt;strong&gt;State:&lt;/strong&gt; PA</summary>
+      <title>ORBIT FR INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000948524</cik>
+          <name>PHOENIX LEASING INC/FA</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000948524</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000948524&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000948524, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>PHOENIX LEASING INC/FA</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001002663</cik>
+          <name>PHOTON DYNAMICS INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001002663</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001002663&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001002663, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>PHOTON DYNAMICS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000802142</cik>
+          <name>PROTECH INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000802142</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000802142&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000802142, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>PROTECH INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000799874</cik>
+          <name>QUADLOGIC CONTROLS CORP</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000799874</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000799874&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000799874, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>QUADLOGIC CONTROLS CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000914252</cik>
+          <name>QUICKTURN DESIGN SYSTEMS INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000914252</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000914252&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000914252, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>QUICKTURN DESIGN SYSTEMS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001994624</cik>
+          <name>ScanTech AI Systems Inc.</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001994624</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001994624&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001994624, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>ScanTech AI Systems Inc.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000901119</cik>
+          <name>SIGNAL TECHNOLOGY CORP</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000901119</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000901119&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000901119, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>SIGNAL TECHNOLOGY CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>WI</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001061011</cik>
+          <name>SNAP ON PACE CO</name>
+          <sic>3825</sic>
+          <state>WI</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001061011</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001061011&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001061011, &lt;strong&gt;State:&lt;/strong&gt; WI</summary>
+      <title>SNAP ON PACE CO</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>A1</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001270778</cik>
+          <formerly-names>&lt;name&gt;SONIC ENVIRONMENTAL SOLUTIONS INC/CAN&lt;/name&gt;&lt;last_date&gt;Fri Jun 22 2007 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>SONIC TECHNOLOGY SOLUTIONS INC.</name>
+          <sic>3825</sic>
+          <state>A1</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001270778</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001270778&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001270778, &lt;strong&gt;State:&lt;/strong&gt; A1&lt;br /&gt;formerly: SONIC ENVIRONMENTAL SOLUTIONS INC/CAN (filings through Fri Jun 22 2007 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>SONIC TECHNOLOGY SOLUTIONS INC.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000350615</cik>
+          <name>SYM TEK SYSTEMS INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000350615</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000350615&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000350615, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>SYM TEK SYSTEMS INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000929775</cik>
+          <name>TANISYS TECHNOLOGY INC</name>
+          <sic>3825</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000929775</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000929775&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000929775, &lt;strong&gt;State:&lt;/strong&gt; TX</summary>
+      <title>TANISYS TECHNOLOGY INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000770719</cik>
+          <name>TECHNOLOGY DEVELOPMENT CORP</name>
+          <sic>3825</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000770719</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000770719&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000770719, &lt;strong&gt;State:&lt;/strong&gt; TX</summary>
+      <title>TECHNOLOGY DEVELOPMENT CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>OR</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000096879</cik>
+          <name>TEKTRONIX INC</name>
+          <sic>3825</sic>
+          <state>OR</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000096879</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000096879&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000096879, &lt;strong&gt;State:&lt;/strong&gt; OR</summary>
+      <title>TEKTRONIX INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MD</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001066642</cik>
+          <name>TELECOMMUNICATIONS TECHNIQUES CO LLC</name>
+          <sic>3825</sic>
+          <state>MD</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001066642</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001066642&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001066642, &lt;strong&gt;State:&lt;/strong&gt; MD</summary>
+      <title>TELECOMMUNICATIONS TECHNIQUES CO LLC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000943580</cik>
+          <formerly-names>&lt;name&gt;LECROY CORP&lt;/name&gt;&lt;last_date&gt;Fri Aug 03 2012 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>Teledyne LeCroy, Inc.</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000943580</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000943580&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000943580, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: LECROY CORP (filings through Fri Aug 03 2012 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Teledyne LeCroy, Inc.</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000711808</cik>
+          <name>TENCOR INSTRUMENTS</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000711808</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000711808&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000711808, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>TENCOR INSTRUMENTS</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000097210</cik>
+          <formerly-names>&lt;name&gt;TERADYNE INC&lt;/name&gt;&lt;last_date&gt;Wed Oct 11 2006 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>TERADYNE, INC</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000097210</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000097210&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000097210, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: TERADYNE INC (filings through Wed Oct 11 2006 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>TERADYNE, INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>GA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000795551</cik>
+          <name>THERAGENICS CORP</name>
+          <sic>3825</sic>
+          <state>GA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000795551</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000795551&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000795551, &lt;strong&gt;State:&lt;/strong&gt; GA</summary>
+      <title>THERAGENICS CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000929807</cik>
+          <name>THERMOSPECTRA CORP</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000929807</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000929807&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000929807, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>THERMOSPECTRA CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000102138</cik>
+          <name>THERMO VOLTEK CORP</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000102138</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000102138&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000102138, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>THERMO VOLTEK CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000099302</cik>
+          <formerly-names>&lt;name&gt;TRANSMATION INC&lt;/name&gt;&lt;last_date&gt;Wed Aug 14 2002 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>TRANSCAT INC</name>
+          <sic>3825</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000099302</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000099302&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000099302, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: TRANSMATION INC (filings through Wed Aug 14 2002 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>TRANSCAT INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>AZ</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000894542</cik>
+          <formerly-names>&lt;name&gt;MACAW CAPITAL INC&lt;/name&gt;&lt;last_date&gt;Tue Aug 12 1997 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>UNIDYN CORP</name>
+          <sic>3825</sic>
+          <state>AZ</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000894542</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000894542&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000894542, &lt;strong&gt;State:&lt;/strong&gt; AZ&lt;br /&gt;formerly: MACAW CAPITAL INC (filings through Tue Aug 12 1997 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>UNIDYN CORP</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001967680</cik>
+          <name>Veralto Corp</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001967680</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001967680&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001967680, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>Veralto Corp</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NC</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000918381</cik>
+          <name>WANDEL &amp; GOLTERMANN TECHNOLOGIES INC</name>
+          <sic>3825</sic>
+          <state>NC</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000918381</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000918381&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000918381, &lt;strong&gt;State:&lt;/strong&gt; NC</summary>
+      <title>WANDEL &amp; GOLTERMANN TECHNOLOGIES INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000700839</cik>
+          <name>WAVETEK U S INC</name>
+          <sic>3825</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000700839</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000700839&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000700839, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>WAVETEK U S INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NC</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001043015</cik>
+          <formerly-names>&lt;name&gt;WAVETEK CORP&lt;/name&gt;&lt;last_date&gt;Mon Jun 15 1998 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WAVETEK WANDEL &amp; GOLTERMANN INC</name>
+          <sic>3825</sic>
+          <state>NC</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001043015</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001043015&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001043015, &lt;strong&gt;State:&lt;/strong&gt; NC&lt;br /&gt;formerly: WAVETEK CORP (filings through Mon Jun 15 1998 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WAVETEK WANDEL &amp; GOLTERMANN INC</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000357020</cik>
+          <formerly-names>&lt;name&gt;LTX CORP&lt;/name&gt;&lt;last_date&gt;Tue Aug 26 2008 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;LTX-CREDENCE CORP&lt;/name&gt;&lt;last_date&gt;Thu May 29 2014 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>Xcerra Corp</name>
+          <sic>3825</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000357020</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000357020&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000357020, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: LTX CORP (filings through Tue Aug 26 2008 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;LTX-CREDENCE CORP (filings through Thu May 29 2014 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Xcerra Corp</title>
+      <updated>2026-12-14T14:48:34-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3825&amp;owner=include&amp;count=100</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3825&amp;owner=include&amp;count=100&amp;start=0&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3825&amp;owner=include&amp;count=100&amp;start=0" rel="alternate" type="text/html" />
+    <title>Company Search Feed</title>
+    <updated>2026-12-14T14:48:34-05:00</updated>
+</feed>

@@ -1,0 +1,135 @@
+{
+ "2330.TW": {
+  "nazwa": "TSMC",
+  "kraj": "Tajwan",
+  "rola": "foundry",
+  "n_sesji": 3056,
+  "start": "2014-06-03"
+ },
+ "2454.TW": {
+  "nazwa": "MediaTek",
+  "kraj": "Tajwan",
+  "rola": "fabless",
+  "n_sesji": 3056,
+  "start": "2014-06-03"
+ },
+ "3711.TW": {
+  "nazwa": "ASE Technology",
+  "kraj": "Tajwan",
+  "rola": "OSAT",
+  "n_sesji": 3056,
+  "start": "2014-06-03"
+ },
+ "5347.TWO": {
+  "nazwa": "Vanguard Intl Semi",
+  "kraj": "Tajwan",
+  "rola": "foundry",
+  "n_sesji": 3056,
+  "start": "2014-06-03"
+ },
+ "005930.KS": {
+  "nazwa": "Samsung Electronics",
+  "kraj": "Korea",
+  "rola": "pamięci/foundry",
+  "n_sesji": 3071,
+  "start": "2014-06-02"
+ },
+ "000660.KS": {
+  "nazwa": "SK Hynix",
+  "kraj": "Korea",
+  "rola": "pamięci",
+  "n_sesji": 3071,
+  "start": "2014-06-02"
+ },
+ "8035.T": {
+  "nazwa": "Tokyo Electron",
+  "kraj": "Japonia",
+  "rola": "sprzęt",
+  "n_sesji": 3084,
+  "start": "2014-06-02"
+ },
+ "6723.T": {
+  "nazwa": "Renesas",
+  "kraj": "Japonia",
+  "rola": "fabless",
+  "n_sesji": 3084,
+  "start": "2014-06-02"
+ },
+ "6857.T": {
+  "nazwa": "Advantest",
+  "kraj": "Japonia",
+  "rola": "sprzęt testowy",
+  "n_sesji": 3084,
+  "start": "2014-06-02"
+ },
+ "3436.T": {
+  "nazwa": "SUMCO",
+  "kraj": "Japonia",
+  "rola": "wafery",
+  "n_sesji": 3084,
+  "start": "2014-06-02"
+ },
+ "4062.T": {
+  "nazwa": "Ibiden",
+  "kraj": "Japonia",
+  "rola": "substraty",
+  "n_sesji": 3084,
+  "start": "2014-06-02"
+ },
+ "6963.T": {
+  "nazwa": "Rohm",
+  "kraj": "Japonia",
+  "rola": "IDM",
+  "n_sesji": 3084,
+  "start": "2014-06-02"
+ },
+ "ASML.AS": {
+  "nazwa": "ASML",
+  "kraj": "Holandia",
+  "rola": "sprzęt",
+  "n_sesji": 3210,
+  "start": "2014-06-02"
+ },
+ "BESI.AS": {
+  "nazwa": "BE Semiconductor",
+  "kraj": "Holandia",
+  "rola": "sprzęt",
+  "n_sesji": 3210,
+  "start": "2014-06-02"
+ },
+ "IFX.DE": {
+  "nazwa": "Infineon",
+  "kraj": "Niemcy",
+  "rola": "IDM",
+  "n_sesji": 3187,
+  "start": "2014-06-02"
+ },
+ "AIXA.DE": {
+  "nazwa": "Aixtron",
+  "kraj": "Niemcy",
+  "rola": "sprzęt",
+  "n_sesji": 3187,
+  "start": "2014-06-02"
+ },
+ "SOI.PA": {
+  "nazwa": "Soitec",
+  "kraj": "Francja",
+  "rola": "materiały",
+  "n_sesji": 3211,
+  "start": "2014-06-02"
+ },
+ "0981.HK": {
+  "nazwa": "SMIC",
+  "kraj": "Chiny",
+  "rola": "foundry",
+  "n_sesji": 3090,
+  "start": "2014-06-03"
+ },
+ "1347.HK": {
+  "nazwa": "Hua Hong Semiconductor",
+  "kraj": "Chiny",
+  "rola": "foundry",
+  "n_sesji": 2998,
+  "start": "2014-10-15"
+ }
+}
