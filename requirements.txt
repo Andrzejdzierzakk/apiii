@@ -1,0 +1,9 @@
+pandas
+numpy
+yfinance
+requests
+pyyaml
+scipy
+scikit-learn
+PyPortfolioOpt
+edgartools

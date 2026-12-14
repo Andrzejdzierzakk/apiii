@@ -22,6 +22,10 @@ ROOT = Path(__file__).resolve().parent.parent
 TODAY = date.today()
 CACHE = ROOT / "data" / "cache" / TODAY.isoformat()
 CACHE.mkdir(parents=True, exist_ok=True)
+try:
+    import sec_edgar
+except ImportError:  # brak edgartools → stary parser
+    sec_edgar = None
 SEC_UA = {"User-Agent": "semi-screener research bot (contact: n/a)"}
 TAX_ROIC = 0.18  # [ZAŁOŻENIE] środek 15-21% z D3
 
@@ -330,6 +334,10 @@ def form4_purchases(tk, since_days=1100):
     def fetch_all(ids):
         res = []
         for i in ids:
+            ed = sec_edgar.form4_purchases(sub["accessionNumber"][i], CACHE) if sec_edgar else None
+            if ed is not None:  # edgartools; przy błędzie fallback na ręczny parser XML poniżej
+                res.extend(ed)
+                continue
             acc = sub["accessionNumber"][i].replace("-", "")
             doc = sub["primaryDocument"][i].split("/")[-1]
             try:

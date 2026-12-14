@@ -27,6 +27,11 @@ ROOT = Path(__file__).resolve().parent.parent
 TODAY = date.today()
 CACHE = ROOT / "data" / "cache" / TODAY.isoformat()
 CACHE.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    import sec_edgar  # edgartools; brak → stare parsery
+except ImportError:
+    sec_edgar = None
 UA = {"User-Agent": "semi-screener research bot (contact: n/a)"}
 RISK = ["export", "tariff", "delay", "weakness", "inventory", "lawsuit", "impairment", "customer concentration",
         "china", "restriction", "license", "sanction", "material weakness", "investigation"]
@@ -224,7 +229,9 @@ def lazy_block(t):
     latest = rep[0]
     same = [f for f in rep[1:] if f[0] == latest[0]]
     prev = same[0] if same else rep[1]
-    a, b = doc_text(cik, latest[2], latest[3]), doc_text(cik, prev[2], prev[3])
+    ra, rb = (sec_edgar.risk_factors(latest[2], CACHE), sec_edgar.risk_factors(prev[2], CACHE)) if sec_edgar else (None, None)
+    zrodlo = "Item 1A (edgartools)" if ra and rb else "pełny dokument (regex HTML)"
+    a, b = (ra, rb) if ra and rb else (doc_text(cik, latest[2], latest[3]), doc_text(cik, prev[2], prev[3]))
     sim = cosine(tf(a), tf(b))
     sa = set(s.strip() for s in re.split(r"(?<=[.;])\s+", a) if 60 < len(s) < 700)
     sb = set(s.strip() for s in re.split(r"(?<=[.;])\s+", b) if 60 < len(s) < 700)
@@ -238,7 +245,7 @@ def lazy_block(t):
     scored.sort(key=lambda x: (-x[0], len(x[2])))
     da, db = risk_density(a), risk_density(b)
     delta = {w: round(da[w] - db[w], 2) for w in RISK if abs(da[w] - db[w]) >= 0.3}
-    return {"najnowszy": f"{latest[0]} {latest[1]}", "porownanie_z": f"{prev[0]} {prev[1]}", "cosinus": round(sim, 4),
+    return {"tekst": zrodlo, "najnowszy": f"{latest[0]} {latest[1]}", "porownanie_z": f"{prev[0]} {prev[1]}", "cosinus": round(sim, 4),
             "udzial_nowych_zdan": round(len(new) / max(len(sa), 1), 3), "nowe_zdania_z_ryzykiem": len(scored),
             "zmiana_gestosci_slow_ryzyka_na_10k": delta, "top3_nowe_ryzyka": [{"slowa": h, "zdanie": s[:400]} for _, h, s in scored[:3]]}
 
@@ -252,6 +259,10 @@ def form144_block(t):
     rows = []
     for f, d, acc in zip(sub["form"], sub["filingDate"], sub["accessionNumber"]):
         if f == "144" and d >= (TODAY - timedelta(days=90)).isoformat():
+            ed = sec_edgar.form144(acc, CACHE) if sec_edgar else None
+            if ed is not None:
+                rows.append({"data": d, **ed})
+                continue
             try:
                 x = sec(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/primary_doc.xml")
             except Exception:  # noqa: BLE001
