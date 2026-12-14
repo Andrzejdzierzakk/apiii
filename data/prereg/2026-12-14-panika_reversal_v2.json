@@ -1,0 +1,10 @@
+{
+ "czynnik": "panika_reversal_v2",
+ "definicja": "kontynuacja próby 'panika_reversal' (32. próba): zamiast siatki co 20 sesji, wejście w PIERWSZY dzień każdego epizodu VIX>=25 (przerwa >10 sesji dzieli epizody, 23 epizody 2016-2024, zamiast 17 dat z siatki); sygnał = -ret20 (bez rezydualizacji na becie, żeby objąć rynki zagraniczne bez wspólnego benchmarku); cel = fwd60 minus przekrojowa średnia tego dnia; uniwersum = US EDGAR panel (135) + ~15 globalnych pure-play (TW/KS/T/DE/AS/PA/HK) wybranych PRZED sprawdzeniem cen wg kryterium 'znana firma foundry/sprzęt/pamięci/EDA z indeksów branżowych'; bootstrap blokami PO EPIZODACH (23 klastry); test osobno: (a) tylko US z nowym próbkowaniem epizodowym [kontrola, czy zysk z więcej epizodów], (b) US+globalne [kontrola, czy zysk z szerszego przekroju]",
+ "kierunek": 1,
+ "zrodlo": "Nagel 2012, Blitz-Huij-Lansdorp-Verbeek 2013 (residual/cross-sectional reversal po skoku zmienności); JAWNIE oznaczone jako KONTYNUACJA obiecującej próby nr 23/32 (nie świeża, niezależna próba) -> liczy się jako kolejna próba w Holmie, traktować werdykt ostrożniej",
+ "zapisano": "2026-12-14T19:46:25",
+ "git_head": "929ec4ad9e7743c3caf638b44c481db1d5b371a3",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 33
+}
