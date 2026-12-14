@@ -1,0 +1,10 @@
+{
+ "czynnik": "ey",
+ "definicja": "EBIT/EV: zysk operacyjny z ostatniego 10-K / (kapitalizacja + dług − gotówka); kapitalizacja = EntityPublicFloat × (cena_d / cena w dniu float); górny kwintyl minus średnia, y60, uniwersum EDGAR",
+ "kierunek": 1,
+ "zrodlo": "Greenblatt 2005; Loughran-Wellman 2011 (EV/EBITDA); Tier-1 wg Hou-Xue-Zhang/JKP",
+ "zapisano": "2026-12-14T19:14:11",
+ "git_head": "02f843b42f0086217761b9ce8dc045a37823c373",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 27
+}

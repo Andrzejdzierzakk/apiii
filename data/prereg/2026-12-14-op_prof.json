@@ -1,0 +1,10 @@
+{
+ "czynnik": "op_prof",
+ "definicja": "zysk operacyjny / kapitał własny (ostatni 10-K, kapitał > 0)",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 2015 RMW; Novy-Marx 2013; Tier-1 profitability",
+ "zapisano": "2026-12-14T19:14:11",
+ "git_head": "02f843b42f0086217761b9ce8dc045a37823c373",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 29
+}

@@ -1,0 +1,10 @@
+{
+ "czynnik": "insider_klaster",
+ "definicja": "zdarzenie: ≥2 różnych insiderów kupuje na rynku (Form 4 kod P, OpenInsider) w 30 dniach, łącznie ≥ 100 tys. USD; wejście sesja po dacie zgłoszenia drugiego zakupu; zwrot 60 sesji minus średnia uniwersum tego dnia; test średniej nadwyżki zdarzeń (bootstrap po kwartałach)",
+ "kierunek": 1,
+ "zrodlo": "Jeng-Metrick-Zeckhauser 2003; Cohen-Malloy-Pomorski 2012; Lakonishok-Lee 2001",
+ "zapisano": "2026-12-14T19:14:11",
+ "git_head": "02f843b42f0086217761b9ce8dc045a37823c373",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 30
+}

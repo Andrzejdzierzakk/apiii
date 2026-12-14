@@ -1,0 +1,10 @@
+{
+ "czynnik": "panika_reversal",
+ "definicja": "ret20 rezydualny (ret20 − beta·ret20 SMH) tylko w datach z VIX ≥ 25 (FRED VIXCLS); kierunek −1 (najwięksi przegrani wygrywają); dolny kwintyl minus średnia",
+ "kierunek": -1,
+ "zrodlo": "Nagel 2012; Blitz-Huij-Lansdorp-Verbeek 2013 (residual reversal); Drechsler-Moreira-Savov",
+ "zapisano": "2026-12-14T19:14:11",
+ "git_head": "02f843b42f0086217761b9ce8dc045a37823c373",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 31
+}
