@@ -1,0 +1,51 @@
+{
+ "dev_fwd1": {
+  "spread_tercyl": -0.0228,
+  "IC": -0.142,
+  "n": 127,
+  "p_block": 0.1025,
+  "CI90": [
+   -0.0473,
+   0.0002
+  ],
+  "sr_wysoki": 0.0075,
+  "sr_niski": 0.0303
+ },
+ "dev_fwd3": {
+  "spread_tercyl": -0.0286,
+  "IC": -0.075,
+  "n": 127,
+  "p_block": 0.368,
+  "CI90": [
+   -0.0794,
+   0.0237
+  ],
+  "sr_wysoki": 0.0526,
+  "sr_niski": 0.0811
+ },
+ "holdout_fwd1": {
+  "spread_tercyl": -0.0718,
+  "IC": -0.412,
+  "n": 21,
+  "p_block": 0.1199,
+  "CI90": [
+   -0.1351,
+   0.0036
+  ],
+  "sr_wysoki": -0.0031,
+  "sr_niski": 0.0687
+ },
+ "holdout_fwd3": {
+  "spread_tercyl": -0.0018,
+  "IC": -0.114,
+  "n": 21,
+  "p_block": 0.9882,
+  "CI90": [
+   -0.2269,
+   0.2479
+  ],
+  "sr_wysoki": 0.1143,
+  "sr_niski": 0.1161
+ },
+ "uwaga_metodologiczna": "IPG3344S z FRED to szereg PO rewizjach (ALFRED/vintage zablokowany w tej sieci) -> optymistyczne [ZAŁOŻENIE], realny look-ahead nieznanej wielkości."
+}
