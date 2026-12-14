@@ -96,7 +96,7 @@ def oi(t):
         f.write_text(requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60).text)
     ts = [x for x in pd.read_html(io.StringIO(f.read_text())) if any("Trade" in str(k) for k in x.columns)]
     if not ts:
-        return pd.DataFrame()
+        return pd.DataFrame(columns=["filed", "who", "val"])
     x = ts[0]
     x.columns = [str(k).replace("\xa0", " ") for k in x.columns]
     x = x[x["Trade Type"].astype(str).str.startswith("P")]
@@ -106,7 +106,7 @@ def oi(t):
 
 ev = []
 for t in df["t"].unique():
-    x = oi(t).sort_values("filed") if t in c.columns else pd.DataFrame()
+    x = oi(t).sort_values("filed") if t in c.columns else pd.DataFrame(columns=["filed", "who", "val"])
     last_ev = None
     for i, r in x.iterrows():
         w = x[(x.filed <= r.filed) & (x.filed > r.filed - pd.Timedelta(days=30))]
