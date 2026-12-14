@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:ns2="http://www.sec.gov/edgar/common">
+    <headerData>
+        <submissionType>144</submissionType>
+        <filerInfo>
+            <filer>
+                <filerCredentials>
+                    <cik>0001622864</cik>
+                    <ccc>XXXXXXXX</ccc>
+                </filerCredentials>
+            </filer>
+            <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+        </filerInfo>
+    </headerData>
+    <formData>
+        <issuerInfo>
+            <issuerCik>0000002488</issuerCik>
+            <issuerName>ADVANCED MICRO DEVICES, INC.</issuerName>
+            <secFileNumber>001-07882</secFileNumber>
+            <issuerAddress>
+                <ns2:street1>2485 Augustine Drive</ns2:street1>
+                <ns2:city>Santa Clara</ns2:city>
+                <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                <ns2:zipCode>95054</ns2:zipCode>
+            </issuerAddress>
+            <issuerContactPhone>(408) 749-4000</issuerContactPhone>
+            <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>FORREST E NORROD</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+            <relationshipsToIssuer>
+                <relationshipToIssuer>Officer</relationshipToIssuer>
+            </relationshipsToIssuer>
+        </issuerInfo>
+        <securitiesInformation>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <brokerOrMarketmakerDetails>
+                <name>Morgan Stanley Smith Barney LLC Executive Financial Services</name>
+                <address>
+                    <ns2:street1>1 New York Plaza</ns2:street1>
+                    <ns2:street2>8th Floor</ns2:street2>
+                    <ns2:city>New York</ns2:city>
+                    <ns2:stateOrCountry>NY</ns2:stateOrCountry>
+                    <ns2:zipCode>10004</ns2:zipCode>
+                </address>
+            </brokerOrMarketmakerDetails>
+            <noOfUnitsSold>17261</noOfUnitsSold>
+            <aggregateMarketValue>8683128.62</aggregateMarketValue>
+            <noOfUnitsOutstanding>1632475042</noOfUnitsOutstanding>
+            <approxSaleDate>09/15/2026</approxSaleDate>
+            <securitiesExchangeName>NASDAQ</securitiesExchangeName>
+        </securitiesInformation>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>09/15/2026</acquiredDate>
+            <natureOfAcquisitionTransaction>Stock Option Exercise</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>ISSUER</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>7261</amountOfSecuritiesAcquired>
+            <paymentDate>09/15/2026</paymentDate>
+            <natureOfPayment>Cash</natureOfPayment>
+        </securitiesToBeSold>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>08/16/2023</acquiredDate>
+            <natureOfAcquisitionTransaction>Performance and Restricted Stock</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>ISSUER</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>10000</amountOfSecuritiesAcquired>
+            <paymentDate>08/16/2023</paymentDate>
+            <natureOfPayment>Not Applicable</natureOfPayment>
+        </securitiesToBeSold>
+        <nothingToReportFlagOnSecuritiesSoldInPast3Months>N</nothingToReportFlagOnSecuritiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>FORREST E NORROD</name>
+                <address>
+                    <ns2:street1>2485 Augustine Drive</ns2:street1>
+                    <ns2:city>Santa Clara</ns2:city>
+                    <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                    <ns2:zipCode>95054</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>08/24/2026</saleDate>
+            <amountOfSecuritiesSold>17261</amountOfSecuritiesSold>
+            <grossProceeds>7939129.73</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <remarks>The securities to be sold were acquired upon the vesting of restricted stock and Performance Shares during the period of 08/16/2023 through 8/15/2025</remarks>
+        <noticeSignature>
+            <noticeDate>09/15/2026</noticeDate>
+            <planAdoptionDates>
+                <planAdoptionDate>05/20/2026</planAdoptionDate>
+            </planAdoptionDates>
+            <signature>/s/ Forrest Eugene Norrod</signature>
+        </noticeSignature>
+    </formData>
+</edgarSubmission>

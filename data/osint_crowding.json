@@ -1,0 +1,27 @@
+{
+ "crowding": {
+  "AMAT": {"opis": "[CYTOWANE, snippet] Blue Whale Capital (13F Q3 2026, stan 30.09.2026): 776 812 akcji AMAT, ok. +30% vs czerwiec, ok. 397 mln USD, 12,4% portfela 13F (2. pozycja). Pojedynczy fundusz; brak agregatu instytucji i % akcji w rękach instytucji. Nie znaleziono AMAT na liście Goldman VIP Q3 2026.", "url": "https://www.tikr.com/blog/a-3-2-billion-fund-bought-these-3-stocks-last-quarter"},
+  "LRCX": {"opis": "[NIEZWERYFIKOWANE] Brak danych 13F Q3 2026 dla LRCX. Benzinga heat map (132 funduszy WhaleScore, snippet) wspomina, że AMAT/LRCX/AMD wspięły się w rankingu sektora tech, bez liczb. Nie wiem.", "url": "https://www.inkl.com/news/micron-nvidia-apple-among-q3-s-hot-list-as-hedge-funds-load-up-on-tech-all-over-again"},
+  "AMD": {"opis": "[CYTOWANE, snippet] Point72 w 13F Q3 2026: 13 285 akcji AMD vs 1 328 436 w Q2 (-99%). Dla porównania Trefis (18.11.2026): AMD ok. +135% YTD, strata tylko dla kupujących po końcu maja 2026. Brak danych o % instytucji.", "url": "https://fourweekmba.com/ai-q3-2026-13f-tracker-what-22-big-funds-did-with-ai-stocks/"},
+  "ASML": {"opis": "[NIEZWERYFIKOWANE] Brak pozycyjnych danych 13F Q3 2026 (ASML to ADR/zagraniczny emitent). Benzinga heat map wymienia ASML wśród ulubionych tech funduszy, bez liczb. Nie wiem.", "url": "https://www.inkl.com/news/micron-nvidia-apple-among-q3-s-hot-list-as-hedge-funds-load-up-on-tech-all-over-again"},
+  "sektor": {"opis": "[CYTOWANE, doniesienia wtórne (crypto/news), nie raport BofA] BofA FMS: 'long global semiconductors' najbardziej zatłoczony trade: szczyt 82% w lipcu 2026, 53% wrzesień, 45% październik, 39% listopad 2026; netto overweight tech spadł do 12% z 37%. Grudniowy FMS 2026 nie znaleziony (może jeszcze niepublikowany). Goldman Prime: półprzewodniki najbardziej net-sprzedawany subsektor w 4-tygodniowym oknie, ale ekspozycja netto HF w 98. percentylu 5 lat (artykuł bez jasnej daty roku, niepewne). Lista VIP Q3 2026: nie znaleziono.", "url": "https://cryptobriefing.com/bofa-survey-semiconductors-crowded-trade/"}
+ },
+ "kalendarz": {
+  "opex_grudzien": {"data": "2026-12-18 (piątek; triple witching, pełna sesja; CME single-stock futures też wygasają)", "url": "https://news.ifyouspent.com/en/news/quad-witching-december-2026-explained"},
+  "rebalancing": {"opis": "Nasdaq-100 annual reconstitution ogłoszona 11-12.12.2026: wchodzą Anthropic (Fast Entry, ogłoszone 03.12), General Motors, Hilton, Kimberly-Clark, Medline; 5 wyjść (wg Merlin Trader m.in. Alnylam, DexCom, CoreWeave; pełna lista niepotwierdzona). Żadna z AMAT/LRCX/AMD/ASML nie wymieniona w znalezionych snippetach [NIEZWERYFIKOWANE co do kompletności]. Ścieżka wag: sprzedaż z istniejących składników na rzecz nowych wejść. S&P quarterly rebalance: brak danych.", "data": "obowiązuje przed otwarciem 2026-12-21; wykonanie na zamknięciu 2026-12-18", "url": "https://www.merlintrader.com/nasdaq-100-reconstitution-december-2026/"},
+  "inne": [
+   {"data": "2026-12-24", "opis": "Wcześniejsze zamknięcie sesji USA 13:00 ET.", "url": "https://news.ifyouspent.com/en/news/quad-witching-december-2026-explained"},
+   {"data": "2026-12-08", "opis": "Nvidia zgłosiła opóźnienie 10-Q (4.12); IV opcji NVDA ~107-117% na strike 115-120 (Finviz via stockwirex, wysoce niepewne, zweryfikować).", "url": "https://stockwirex.com/education/nvidia-options-strategy-10-q-delay-december-2026/"},
+   {"data": "2026-12-31", "opis": "Ostatni dzień realizacji strat podatkowych w USA (wash-sale 30 dni).", "url": "https://www.nasdaq.com/articles/mark-these-tax-loss-selling-dates-your-calendar"}
+  ]
+ },
+ "tax_loss": {
+  "opis": "[CYTOWANE, komentarze Trefis - marketing, nie dane hard] NVDA ok. -15,9% YTD (2.12.2026), więc większość kupujących 2026 ma stratę; TSMC +19,6% YTD i AMD ok. +135% YTD (mid-XI) - presja tax-loss dotyczy głównie późnych kupujących. SMH ok. -24% w listopadzie 2026 (Motley Fool, snippet) zwiększa pulę strat. Efekt stycznia: Nasdaq-100 średnio +2% w styczniu po spadkowym grudniu (2001-I 2026, Motley Fool via Mitrade); brak cytowanych statystyk dla SOX. Brak danych agencji/banków o skali tax-loss selling w semis grudzień 2026 (nie wiem).",
+  "zrodla": ["https://www.trefis.com/stock/nvda/articles/630452/your-nvidia-loss-sell-for-the-write-off-or-wait/2026-12-02", "https://www.trefis.com/stock/amd/articles/626112/do-you-even-have-an-amd-tax-loss/2026-11-18", "https://www.mitrade.com/insights/news/live-news/article-8-2306398-20261210", "https://www.barchart.com/story/news/36927121/tax-loss-selling-just-created-a-major-buying-opportunity-in-these-2-tech-stocks"]
+ },
+ "etf_flows": {
+  "opis": "[CYTOWANE, snippet Unusual Whales] SOXX 23.11.2026: szacunkowo +1,85 mld USD w jeden dzień (największy od 11.11.2026), kolejny dzień +470,5 mln mimo spadku SOXX -8,3%; netto z 3 miesięcy -511,6 mln. Brak miesięcznych sum SMH/SOXX za XI-XII 2026 (nie wiem). Kontekst: rekordowe 46 mld USD wpływów do semis ETF YTD do połowy lipca.",
+  "url": "https://unusualwhales.com/news/soxx-semiconductor-etf-outsized-inflow-2026-11-25"
+ },
+ "missing": ["Goldman Hedge Fund VIP Q3 2026 (skład i wagi semis)", "BofA FMS grudzień 2026 (najpewniej niepublikowany lub nieindeksowany)", "13F Q3 2026 dla LRCX i ASML; zagregowany % instytucji dla wszystkich 4 spółek", "pełna lista usunięć Nasdaq-100 i wpływ na AMAT/LRCX/AMD/ASML", "S&P rebalancing grudzień 2026", "open interest SMH/NVDA na 18.12.2026 (OCC)", "miesięczne przepływy SMH/SOXX XI-XII 2026", "statystyki SOX w styczniu", "WebFetch nie użyty; wszystko ze snippetów WebSearch (wtórne)"]
+}

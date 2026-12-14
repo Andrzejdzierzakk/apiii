@@ -191,6 +191,26 @@
  "koszyk": [
   {
    "konto": "XTB_EUR",
+   "ticker": "LRCX",
+   "nazwa": "Lam Research",
+   "strata_pln": 2896,
+   "wartosc_pln": 6061,
+   "strata_pct": 32.3,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.4778897740204845,
+   "semi": true,
+   "mieszane_partie": false,
+   "udzial_linii": 1.0,
+   "strata_realizowana_pln": 2896,
+   "wartosc_zamykana_pln": 6061
+  },
+  {
+   "konto": "XTB_EUR",
    "ticker": "ASM",
    "nazwa": "ASM International",
    "strata_pln": 1799,
@@ -208,26 +228,6 @@
    "udzial_linii": 1.0,
    "strata_realizowana_pln": 1799,
    "wartosc_zamykana_pln": 7146
-  },
-  {
-   "konto": "XTB_EUR",
-   "ticker": "ASML",
-   "nazwa": "ASML",
-   "strata_pln": 1776,
-   "wartosc_pln": 8077,
-   "strata_pct": 18.0,
-   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
-   "wartosc_tag": "PRZETESTOWANE",
-   "spelnia_ctlh": true,
-   "rynek": "UE T+2",
-   "ostatnia_sesja": "2026-12-29",
-   "zalecana_z_buforem": "2026-12-28",
-   "efektywnosc": 0.2198403016524343,
-   "semi": true,
-   "mieszane_partie": false,
-   "udzial_linii": 1.0,
-   "strata_realizowana_pln": 1776,
-   "wartosc_zamykana_pln": 8077
   },
   {
    "konto": "XTB_PLN",
@@ -285,27 +285,27 @@
    "efektywnosc": 0.15899759215160822,
    "semi": true,
    "mieszane_partie": false,
-   "udzial_linii": 1.0,
-   "strata_realizowana_pln": 1981,
-   "wartosc_zamykana_pln": 12460
+   "udzial_linii": 0.539,
+   "strata_realizowana_pln": 1067,
+   "wartosc_zamykana_pln": 6711
   }
  ],
- "suma_strat_koszyka_pln": 10320,
- "tarcza_pln": 1961,
- "wplywy_z_koszyka_pln": 52921,
- "brakuje_do_celu_pln": 206,
+ "suma_strat_koszyka_pln": 10526,
+ "tarcza_pln": 2000,
+ "wplywy_z_koszyka_pln": 45156,
+ "brakuje_do_celu_pln": 0,
  "uzupelnienie_opcje": [
-  {
-   "ticker": "LRCX",
-   "konto": "XTB_EUR",
-   "strata_pln": 2896,
-   "powod": "cel rotacji (odkup = odroczenie)",
-   "ctlh": true
-  },
   {
    "ticker": "AMAT",
    "konto": "XTB_EUR",
    "strata_pln": 2306,
+   "powod": "cel rotacji (odkup = odroczenie)",
+   "ctlh": true
+  },
+  {
+   "ticker": "ASML",
+   "konto": "XTB_EUR",
+   "strata_pln": 1776,
    "powod": "cel rotacji (odkup = odroczenie)",
    "ctlh": true
   },
@@ -393,7 +393,7 @@
    "ticker": "ASML",
    "udzial_pct": 3.5,
    "zapas_pln": 26853,
-   "zapas_po_koszyku_pln": 34930,
+   "zapas_po_koszyku_pln": 26853,
    "zablokowana_1_slot": false,
    "zablokowana_2_sloty": true
   },
@@ -409,7 +409,7 @@
    "ticker": "LRCX",
    "udzial_pct": 2.6,
    "zapas_pln": 28869,
-   "zapas_po_koszyku_pln": 28869,
+   "zapas_po_koszyku_pln": 34930,
    "zablokowana_1_slot": false,
    "zablokowana_2_sloty": true
   },
@@ -433,7 +433,7 @@
    "ticker": "MU",
    "udzial_pct": 5.4,
    "zapas_pln": 22470,
-   "zapas_po_koszyku_pln": 34930,
+   "zapas_po_koszyku_pln": 29181,
    "zablokowana_1_slot": false,
    "zablokowana_2_sloty": true
   },
@@ -498,7 +498,7 @@
    "semi_usd": 2709,
    "poza_semi_usd": 4291
   },
-  "wariant_C_rotacja_koszyka_pln": 52921,
+  "wariant_C_rotacja_koszyka_pln": 45156,
   "rotacja_zmiana_udzialu_semi_pp": 0.0
  },
  "fx": {
@@ -532,7 +532,7 @@
    ],
    "cena": 309.87
   },
-  "LRCX": {
+  "ASML": {
    "waluta_ryzyka": "USD/PLN",
    "tabela_netto_pln_slot": [
     {
@@ -560,37 +560,7 @@
      "USDPLN +5%": -1555
     }
    ],
-   "cena": 182.15
-  },
-  "AMD": {
-   "waluta_ryzyka": "USD/PLN",
-   "tabela_netto_pln_slot": [
-    {
-     "zwrot_akcji": "+20%",
-     "USDPLN -5%": 1640,
-     "USDPLN +0%": 2343,
-     "USDPLN +5%": 3046
-    },
-    {
-     "zwrot_akcji": "+10%",
-     "USDPLN -5%": 527,
-     "USDPLN +0%": 1172,
-     "USDPLN +5%": 1816
-    },
-    {
-     "zwrot_akcji": "+0%",
-     "USDPLN -5%": -723,
-     "USDPLN +0%": 0,
-     "USDPLN +5%": 586
-    },
-    {
-     "zwrot_akcji": "-15%",
-     "USDPLN -5%": -2784,
-     "USDPLN +0%": -2170,
-     "USDPLN +5%": -1555
-    }
-   ],
-   "cena": 420.28
+   "cena": 1313.11
   }
  },
  "ostatnia_sesja_us": "2026-12-30",

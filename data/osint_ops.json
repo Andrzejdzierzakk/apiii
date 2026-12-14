@@ -1,0 +1,22 @@
+{
+"AMAT":{"odejscia":[],
+"opoznienia_problemy_klientow":[],
+"pozytywy":[{"opis":"Dickerson (UBS conf.): WFE 2027 >+30%, AMAT planuje wyzej; Q4 FY26 przychod 10,41 mld USD (+53% r/r), guidance Q1 FY27 11,1 mld +/-0,5 mld [snippet, bez WebFetch]","data":"2026-12-02","url":"https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/"}],
+"prawne":[{"opis":"Kara BIS/Commerce za implantery jonowe do Chin (SMIC przez koreanska spolke): 252,5 mln USD (10-Q: 253 mln zaplacone); ugoda luty 2026, poza oknem; DOJ/SEC zamknely sprawy bez dzialan; wymagane audyty compliance. W oknie brak nowych pozwow/kar.","data":"2026-02-12","url":"https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment"}],
+"sygnal":"POZYTYWNY","pewnosc":"srednia","uwagi":"Odejscia VP+ w oknie: nie znaleziono (nie wiem). Pinto/Edman (PV Tech) - data niepotwierdzona, prawdopodobnie poza oknem, pominieto."},
+"LRCX":{"odejscia":[],
+"opoznienia_problemy_klientow":[],
+"pozytywy":[{"opis":"Syndion etch: 4 nowe pozycje u wielu klientow (TSV) - raport z 26 listopada; zrodlo wtorne/agregator [NIEZWERYFIKOWANE]","data":"2026-11-26","url":"https://www.stockopedia.com/share-prices/lam-research-NSQ:LRCX/news/ai-boom-seen-lifting-chipmaking-equipment-sales-9-to-126-billion-in-2026-019e69fe-4606-7f1d-ba59-abb8edeaa375/"},{"opis":"Rozszerzone partnerstwo z UC Berkeley (neutralne/marginalne)","data":"2026-12-10","url":"https://finviz.com/news/432535/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce"}],
+"prawne":[],
+"sygnal":"NEUTRALNY","pewnosc":"niska","uwagi":"Brak odejsc VP+ w oknie (nie wiem). Odejscie dyrektorow z rady Cannon/Ahmed 2026-11-02 to rada nadzorcza, nie kadra. COO Lord emerytura 2026-03-06 - poza oknem."},
+"AMD":{"odejscia":[{"osoba":"Forrest Norrod","rola":"EVP/GM Data Center Solutions - zapowiedziana emerytura wrzesien 2027 (po przekazaniu obowiazkow)","data":"2026-12-08","url":"https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"},{"osoba":"David Wang","rola":"SVP Radeon/Graphics - zapowiedziana emerytura marzec 2027","data":"2026-12-08","url":"https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"}],
+"opoznienia_problemy_klientow":[{"opis":"Brak potwierdzonych opoznien w oknie. Wczesniej (luty 2026) SemiAnalysis twierdzil o slipie masowej produkcji MI455X do Q2 2027; AMD zaprzeczyl (2H 2026). Brak aktualizacji po czerwcu 2026 - nie wiem.","data":"2026-02","url":"https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-denies-report-of-mi455x-delays-as-nvidia-vr200-systems-are-rumored-to-arrive-early-company-says-helios-systems-on-target-for-2h-2026"}],
+"pozytywy":[{"opis":"Reorganizacja: Papermaster prezydentem i CTO; Wittich (ex-Ampere) SVP/GM Data Center GPU od 2 grudnia; Anush Elangovan awans na SVP (kontynuacja/planowane przekazanie)","data":"2026-12-08","url":"https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"},{"opis":"Wdrozenia Helios zapowiadane: OpenAI, Meta (do 6 GW), Anthropic, Microsoft Azure, Oracle (50k MI450) - ogloszenia lipiec 2026, poza oknem","data":"2026-07-23","url":"https://techwireasia.com/2026/07/amd-advancing-ai-2026-helios-openai-meta-anthropic/"}],
+"prawne":[],
+"sygnal":"NEUTRALNY","pewnosc":"niska","uwagi":"Odejscia to zapowiedziane emerytury w ramach planowanej sukcesji (wystepuje ryzyko wiedzy w DC/GPU), nie nagle odejscia. Brak nowych danych o Zen 6 i MI450 w oknie."},
+"ASML":{"odejscia":[],
+"opoznienia_problemy_klientow":[],
+"pozytywy":[{"opis":"Brak ogloszen w oknie. Tlo: EUV wyprzedane do 2027, zobowiazania na High-NA (Reuters, wrzesien); Intel Panther Lake pierwszy produkt wolumenowy z High-NA (lipiec) - poza oknem","data":"2026-09-14","url":"https://www.thestar.com.my/tech/tech-news/2026/09/14/analysis-asml-extends-chipmaking-dominance-as-customers-embrace-high-na"}],
+"prawne":[],
+"sygnal":"NEUTRALNY","pewnosc":"niska","uwagi":"Nie znaleziono nic w oknie 14.11-14.12 (nie wiem). Marco Pieters CTO od AGM 22.04.2026 - poza oknem."}
+}

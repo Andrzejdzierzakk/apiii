@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:ns2="http://www.sec.gov/edgar/common">
+    <headerData>
+        <submissionType>144</submissionType>
+        <filerInfo>
+            <filer>
+                <filerCredentials>
+                    <cik>0001418351</cik>
+                    <ccc>XXXXXXXX</ccc>
+                </filerCredentials>
+            </filer>
+            <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+        </filerInfo>
+    </headerData>
+    <formData>
+        <issuerInfo>
+            <issuerCik>0000002488</issuerCik>
+            <issuerName>ADVANCED MICRO DEVICES, INC.</issuerName>
+            <secFileNumber>001-07882</secFileNumber>
+            <issuerAddress>
+                <ns2:street1>2485 Augustine Drive</ns2:street1>
+                <ns2:city>Santa Clara</ns2:city>
+                <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                <ns2:zipCode>95054</ns2:zipCode>
+            </issuerAddress>
+            <issuerContactPhone>(408) 749-4000</issuerContactPhone>
+            <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>NORA DENZEL</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+            <relationshipsToIssuer>
+                <relationshipToIssuer>Director</relationshipToIssuer>
+            </relationshipsToIssuer>
+        </issuerInfo>
+        <securitiesInformation>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <brokerOrMarketmakerDetails>
+                <name>Morgan Stanley Smith Barney LLC Executive Financial Services</name>
+                <address>
+                    <ns2:street1>1 New York Plaza</ns2:street1>
+                    <ns2:street2>8th Floor</ns2:street2>
+                    <ns2:city>New York</ns2:city>
+                    <ns2:stateOrCountry>NY</ns2:stateOrCountry>
+                    <ns2:zipCode>10004</ns2:zipCode>
+                </address>
+            </brokerOrMarketmakerDetails>
+            <noOfUnitsSold>9000</noOfUnitsSold>
+            <aggregateMarketValue>5083880.40</aggregateMarketValue>
+            <noOfUnitsOutstanding>1640087251</noOfUnitsOutstanding>
+            <approxSaleDate>11/11/2026</approxSaleDate>
+            <securitiesExchangeName>NASDAQ</securitiesExchangeName>
+        </securitiesInformation>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>03/19/2015</acquiredDate>
+            <natureOfAcquisitionTransaction>Restricted Stock</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>Issuer</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>9000</amountOfSecuritiesAcquired>
+            <paymentDate>03/19/2015</paymentDate>
+            <natureOfPayment>Not Applicable</natureOfPayment>
+        </securitiesToBeSold>
+        <nothingToReportFlagOnSecuritiesSoldInPast3Months>Y</nothingToReportFlagOnSecuritiesSoldInPast3Months>
+        <remarks>Sales that were executed on November 11, 2026 are being reported on this Form 144 filed on November 12, 2026 given the EDGAR system was not accepting filings on November 11, 2026 in observance of the federal holiday.</remarks>
+        <noticeSignature>
+            <noticeDate>11/12/2026</noticeDate>
+            <planAdoptionDates/>
+            <signature>/s/ Nora Denzel</signature>
+        </noticeSignature>
+    </formData>
+</edgarSubmission>
