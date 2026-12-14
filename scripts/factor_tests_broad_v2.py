@@ -92,7 +92,7 @@ def main():
     for f, r in res.items():
         r["p_holm"] = ph.get(f)
         d, br, h = r["rozwoj_y60"], r.get("rozwoj_y60_res"), r["holdout_y60"]
-        rb = B.robust(dev, f, "y60_sek" if f.endswith("_sektor") else "y60") if d else {}
+        rb = B.robust(dev, f[:-7] if f.endswith("_sektor") else f, "y60_sek" if f.endswith("_sektor") else "y60") if d else {}
         r["robust"] = rb
         rob_ok = bool(rb and (rb.get("bez_top") or {}).get("p", 1) < 0.10 and (rb.get("bez_najlepszego_roku") or {}).get("p", 1) < 0.10)
         sign_ok = d and h and np.sign(d["spread"]) == np.sign(h["spread"]) and (br is None or np.sign(d["spread"]) == np.sign(br["spread"]))
