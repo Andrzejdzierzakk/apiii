@@ -31,7 +31,7 @@ KAT = {"TSM": "wyniki Q4 ok. 14–15.01 + przychody grudnia ok. 10.01", "KLAC": 
 FORM144_CEO = {"KLAC"}  # Form 144 ≤30 dni prawdopodobnie CEO
 NIEDOSTEPNE = {"8035.T": "brak TSE w DM BOŚ; XTB tylko TKY.DE (akcja vs CFD niezweryfikowana); lot 100 akcji > slot",
                "6146.T": "TSE: lot 100 akcji ≈ 26–27 tys. USD > slot; brak TSE w DM BOŚ [CYTOWANE: bossa.pl/oferta/rynek-zagraniczny]",
-               "ASM.AS": "zablokowana limitem 15% (obecnie 14,9% portfela)"}
+               }
 
 
 def qual():
@@ -102,7 +102,8 @@ def main():
     expo = {}
     for p in cfg["pozycje"]:
         expo[p["ticker"]] = expo.get(p["ticker"], 0) + to_pln(p["wartosc"], p["waluta_wartosci"])
-    L = 0.15 * V
+    L = cfg["podsumowanie"]["max_udzial_jednej_spolki_pct"] / 100 * V
+    CAP = cfg["podsumowanie"]["prog_koncentracji_ai_semi_pct"] / 100
 
     fx = J("finalists_extra.json")["fx"]
     ex = {**J("extended_extra.json")["spolki"], **J("finalists_extra.json")["spolki"]}
@@ -179,18 +180,18 @@ def main():
     freed_pln = sum(to_pln(v, c) for v, c in freed.values())
     # ---------- alokacja ----------
     slot_pln = 3500 * usd
-    cap65 = 0.65 * V
+    cap65 = CAP * V
     semi_after_harvest = semi - freed_pln  # gotówka z rotacji poza semi do czasu reinwestycji
     alloc = {
         "limit_15pct_pln": round(L),
-        "zablokowane_limitem": {t: round(expo.get(t, 0)) for t in expo if expo.get(t, 0) > 0.14 * V},
+        "zablokowane_limitem": {t: round(expo.get(t, 0)) for t in expo if expo.get(t, 0) > L - 0.01 * V},
         "luz_do_15pct_pln": {t: round(L - expo.get(t, 0)) for t in ("TSM", "AMAT", "CLS", "KLAC", "VRT", "CAMT", "NVDA", "AVGO", "ASM")},
         "semi_dzis_pct": round(semi / V, 4), "semi_luz_do_65pct_pln": round(cap65 - semi),
         "uwolnione_z_rotacji_pln": round(freed_pln), "uwolnione_waluty": freed,
         "slot_pln": round(slot_pln),
         "wariant_B_1slot_semi_pct": round((semi + slot_pln) / V, 4), "wariant_B_2sloty_semi_pct": round((semi + 2 * slot_pln) / V, 4),
         "wariant_B_po_10k_pln_1slot_pct": round((semi + slot_pln) / (V + 10000), 4),
-        "wariant_B_po_10k_pln_luz_65_pln": round(0.65 * (V + 10000) - semi),
+        "wariant_B_po_10k_pln_luz_65_pln": round(CAP * (V + 10000) - semi),
         "n_eff_rho08": {n: round(n / (1 + (n - 1) * 0.8), 2) for n in (1, 2, 3)},
     }
     # ---------- warianty A/B (kwoty PLN; konto/waluta źródła w opisie) ----------
@@ -203,11 +204,16 @@ def main():
                 "rezerwa_usd": 7000 - 3500 * slots, "semi_pct_po": round(semi_new / V, 4),
                 "semi_pct_po_10k": round(semi_new / (V + 10000), 4),
                 "udzialy_po": {t: round(v / V, 4) for t, v in ex_new.items()},
-                "lamie_15pct": [t for t, v in ex_new.items() if v > L], "lamie_65pct": semi_new / V > 0.65}
-    A = variant({"TSM": 7000, "AMAT": eur_free, "CAMT": 15000}, 0)
-    B1 = variant({"TSM": 7000, "AMAT": eur_free + slot_pln / 2, "CAMT": 15000 + slot_pln / 2}, 1)
-    B2 = variant({"TSM": 7000, "AMAT": eur_free + slot_pln, "CAMT": 15000 + slot_pln}, 2)
-    alloc["wariant_A"], alloc["wariant_B_1slot"], alloc["wariant_B_2sloty_test"] = A, B1, B2
+                "lamie_15pct": [t for t, v in ex_new.items() if v > L], "lamie_65pct": semi_new / V > CAP}
+    top3 = sorted(FIN, key=lambda t: (-rows[t]["asymetria_1_10"], -rows[t]["d4"]))[:3]
+    wts = {t: rows[t]["asymetria_1_10"] / sum(rows[x]["asymetria_1_10"] for x in top3) for t in top3}
+    A = variant({t: freed_pln * w for t, w in wts.items()}, 0)
+    B = variant({t: (freed_pln + 2 * slot_pln) * w for t, w in wts.items()}, 2)
+    B10 = {t: round((freed_pln + 2 * slot_pln + 10000) * w) for t, w in wts.items()}
+    alloc["top3_wagi_wg_asymetrii"] = {t: round(w, 4) for t, w in wts.items()}
+    alloc["wariant_A_rotacja"], alloc["wariant_B_rotacja_plus_7000usd"] = A, B
+    alloc["wariant_B_plus_10k_pln_kwoty"] = B10
+    alloc["wariant_B_plus_10k_semi_pct"] = round((semi - freed_pln + freed_pln + 2 * slot_pln + 10000) / (V + 10000), 4)
     alloc["rozbicie_rotacji"] = {"PLN (NVDA)": round(25238.58), "EUR (LRCX+AMAT)": round(1353.22 + 1485.83, 2), "USD (MU 30,2%)": freed["MU_USD"][0]}
     # ---------- scenariusze 60d ----------
     scen = {}
@@ -232,7 +238,7 @@ def main():
         print(f"{t:7} d4={r['d4']:5} asym={r['asymetria_1_10']:2} resid={r['residual_20d_vs_smh']} h5={str(r['h5'])[:14]:14} ema50={r['ema50']} s60={r['sigma_60d']} udz={r['udzial_portfela']}")
     print("OPT", optimal)
     print("TOP kombinacje", combos[:4])
-    for k in ("wariant_A", "wariant_B_1slot", "wariant_B_2sloty_test"):
+    for k in ("top3_wagi_wg_asymetrii", "wariant_A_rotacja", "wariant_B_rotacja_plus_7000usd", "wariant_B_plus_10k_pln_kwoty", "wariant_B_plus_10k_semi_pct"):
         print(k, alloc[k])
 
 

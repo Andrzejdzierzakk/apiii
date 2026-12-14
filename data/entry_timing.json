@@ -1,0 +1,657 @@
+{
+ "data": "2026-12-14",
+ "^SOX": {
+  "od": "1994-05-04",
+  "n_sygnalow": 27,
+  "reguly_do_t80": {
+   "natychmiast": {
+    "srednia": 0.0151,
+    "mediana": 0.0195,
+    "trafnosc_plus": 0.556
+   },
+   "czekaj_5s": {
+    "srednia": 0.0384,
+    "mediana": 0.0167,
+    "trafnosc_plus": 0.556
+   },
+   "czekaj_10s": {
+    "srednia": 0.0118,
+    "mediana": -0.0014,
+    "trafnosc_plus": 0.481
+   },
+   "czekaj_20s": {
+    "srednia": 0.0092,
+    "mediana": -0.0242,
+    "trafnosc_plus": 0.444
+   },
+   "pierwsze_zamkniecie_nad_EMA10": {
+    "srednia": -0.0069,
+    "mediana": -0.0444,
+    "trafnosc_plus": 0.444
+   },
+   "3_transze_t1_t10_t20": {
+    "srednia": 0.012,
+    "mediana": 0.0189,
+    "trafnosc_plus": 0.519
+   }
+  },
+  "sredni_dolek_po_sygnale_20s": -0.0946,
+  "mediana_dnia_dolka_40s": 23.0,
+  "sygnaly": [
+   {
+    "data": "1995-11-22",
+    "natychmiast": -0.13934727438238648,
+    "czekaj_5s": -0.17933273854912912,
+    "czekaj_10s": -0.13520143958806363,
+    "czekaj_20s": -0.08196480989044952,
+    "pierwsze_zamkniecie_nad_EMA10": -0.18888742837785033,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": -0.11883784128696655,
+    "min_po_sygnale_20s": -0.10823268478021608,
+    "dolek_dzien": 35
+   },
+   {
+    "data": "1996-03-06",
+    "natychmiast": 0.02211447173931491,
+    "czekaj_5s": -0.004558019459564799,
+    "czekaj_10s": -0.02922703818281913,
+    "czekaj_20s": -0.02423898068865482,
+    "pierwsze_zamkniecie_nad_EMA10": -0.04441276296426433,
+    "dni_do_EMA10": 7,
+    "3_transze_t1_t10_t20": -0.01045051571071968,
+    "min_po_sygnale_20s": 0.0,
+    "dolek_dzien": 1
+   },
+   {
+    "data": "1996-06-18",
+    "natychmiast": 0.0737718827867142,
+    "czekaj_5s": 0.10103152958912309,
+    "czekaj_10s": 0.0807784588028495,
+    "czekaj_20s": 0.25060200665240573,
+    "pierwsze_zamkniecie_nad_EMA10": 0.06401942558377649,
+    "dni_do_EMA10": 9,
+    "3_transze_t1_t10_t20": 0.13505078274732316,
+    "min_po_sygnale_20s": -0.16967523655827288,
+    "dolek_dzien": 25
+   },
+   {
+    "data": "1997-11-12",
+    "natychmiast": 0.019458209216154376,
+    "czekaj_5s": -0.013697269878470086,
+    "czekaj_10s": 0.00893842363078634,
+    "czekaj_20s": 0.12663304331782999,
+    "pierwsze_zamkniecie_nad_EMA10": -0.04610415745157348,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": 0.051676558721590236,
+    "min_po_sygnale_20s": -0.09512843133559779,
+    "dolek_dzien": 21
+   },
+   {
+    "data": "1998-05-22",
+    "natychmiast": -0.20106729330307405,
+    "czekaj_5s": -0.1456222098249983,
+    "czekaj_10s": -0.16056304069317429,
+    "czekaj_20s": -0.13070491681336938,
+    "pierwsze_zamkniecie_nad_EMA10": -0.1790398105350759,
+    "dni_do_EMA10": 11,
+    "3_transze_t1_t10_t20": -0.16411175026987257,
+    "min_po_sygnale_20s": -0.13191774622364894,
+    "dolek_dzien": 15
+   },
+   {
+    "data": "1998-08-27",
+    "natychmiast": 0.6796226881213665,
+    "czekaj_5s": 0.7797588956891044,
+    "czekaj_10s": 0.6752552114612342,
+    "czekaj_20s": 0.5592959301694032,
+    "pierwsze_zamkniecie_nad_EMA10": 0.6591748747565629,
+    "dni_do_EMA10": 7,
+    "3_transze_t1_t10_t20": 0.638057943250668,
+    "min_po_sygnale_20s": -0.08295015942393624,
+    "dolek_dzien": 29
+   },
+   {
+    "data": "2000-04-14",
+    "natychmiast": -0.04565889734785711,
+    "czekaj_5s": -0.030061225085538434,
+    "czekaj_10s": -0.17206160752580324,
+    "czekaj_20s": -0.044996892246639386,
+    "pierwsze_zamkniecie_nad_EMA10": -0.10964008132105763,
+    "dni_do_EMA10": 6,
+    "3_transze_t1_t10_t20": -0.08757246570676658,
+    "min_po_sygnale_20s": -0.09995246063096874,
+    "dolek_dzien": 26
+   },
+   {
+    "data": "2000-08-04",
+    "natychmiast": -0.39505242889916437,
+    "czekaj_5s": -0.3948557726169667,
+    "czekaj_10s": -0.49144356044141013,
+    "czekaj_20s": -0.49489305969190434,
+    "pierwsze_zamkniecie_nad_EMA10": -0.43815647267102387,
+    "dni_do_EMA10": 6,
+    "3_transze_t1_t10_t20": -0.46046301634415965,
+    "min_po_sygnale_20s": -0.01189724464479014,
+    "dolek_dzien": 40
+   },
+   {
+    "data": "2000-10-03",
+    "natychmiast": -0.17103094370722227,
+    "czekaj_5s": 0.01265373778874812,
+    "czekaj_10s": 0.10393612767229254,
+    "czekaj_20s": -0.035560715871772675,
+    "pierwsze_zamkniecie_nad_EMA10": -0.05705509069322434,
+    "dni_do_EMA10": 12,
+    "3_transze_t1_t10_t20": -0.03421851063556747,
+    "min_po_sygnale_20s": -0.24999419819640323,
+    "dolek_dzien": 40
+   },
+   {
+    "data": "2000-11-30",
+    "natychmiast": 0.07552716292765704,
+    "czekaj_5s": 0.016734563977452765,
+    "czekaj_10s": -0.022899825692861864,
+    "czekaj_20s": 0.004162303024513703,
+    "pierwsze_zamkniecie_nad_EMA10": -0.04675584337455985,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": 0.018929880086436295,
+    "min_po_sygnale_20s": -0.005479545284401421,
+    "dolek_dzien": 15
+   },
+   {
+    "data": "2001-02-22",
+    "natychmiast": -0.013397210642644763,
+    "czekaj_5s": 0.05156283818359819,
+    "czekaj_10s": -0.060882480806806805,
+    "czekaj_20s": -0.04182705257486219,
+    "pierwsze_zamkniecie_nad_EMA10": -0.01984198413060112,
+    "dni_do_EMA10": 7,
+    "3_transze_t1_t10_t20": -0.03870224800810459,
+    "min_po_sygnale_20s": -0.1103167435621547,
+    "dolek_dzien": 29
+   },
+   {
+    "data": "2001-06-19",
+    "natychmiast": -0.26727867063805855,
+    "czekaj_5s": -0.2933127159972526,
+    "czekaj_10s": -0.3297471710469211,
+    "czekaj_20s": -0.2383745489484823,
+    "pierwsze_zamkniecie_nad_EMA10": -0.2933127159972526,
+    "dni_do_EMA10": 5,
+    "3_transze_t1_t10_t20": -0.27846679687782067,
+    "min_po_sygnale_20s": -0.07275589061782162,
+    "dolek_dzien": 14
+   },
+   {
+    "data": "2001-09-17",
+    "natychmiast": 0.32033448971795275,
+    "czekaj_5s": 0.42934961886980516,
+    "czekaj_10s": 0.5850644949385237,
+    "czekaj_20s": 0.27193231826959274,
+    "pierwsze_zamkniecie_nad_EMA10": 0.41680226057097913,
+    "dni_do_EMA10": 13,
+    "3_transze_t1_t10_t20": 0.3924437676420231,
+    "min_po_sygnale_20s": -0.1850771307020993,
+    "dolek_dzien": 11
+   },
+   {
+    "data": "2002-05-03",
+    "natychmiast": -0.3302828523406215,
+    "czekaj_5s": -0.341171847598552,
+    "czekaj_10s": -0.41533667096997506,
+    "czekaj_20s": -0.2979817347082415,
+    "pierwsze_zamkniecie_nad_EMA10": -0.39337609128221596,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": -0.34786708600627936,
+    "min_po_sygnale_20s": -0.046011790902556804,
+    "dolek_dzien": 40
+   },
+   {
+    "data": "2002-07-02",
+    "natychmiast": -0.23322597709851345,
+    "czekaj_5s": -0.20099841539441266,
+    "czekaj_10s": -0.2699295435780029,
+    "czekaj_20s": -0.15845774290739267,
+    "pierwsze_zamkniecie_nad_EMA10": -0.29703669468894545,
+    "dni_do_EMA10": 2,
+    "3_transze_t1_t10_t20": -0.22053775452796967,
+    "min_po_sygnale_20s": -0.13270553767686022,
+    "dolek_dzien": 23
+   },
+   {
+    "data": "2002-09-16",
+    "natychmiast": 0.2558810040178834,
+    "czekaj_5s": 0.40141403572590617,
+    "czekaj_10s": 0.3893551772533015,
+    "czekaj_20s": 0.3461850309933461,
+    "pierwsze_zamkniecie_nad_EMA10": 0.34432615120963117,
+    "dni_do_EMA10": 19,
+    "3_transze_t1_t10_t20": 0.3304737374215103,
+    "min_po_sygnale_20s": -0.1878130228632311,
+    "dolek_dzien": 17
+   },
+   {
+    "data": "2002-12-20",
+    "natychmiast": 0.08803346924660782,
+    "czekaj_5s": 0.14849423028133124,
+    "czekaj_10s": -0.0013797337288807832,
+    "czekaj_20s": 0.13832466684516342,
+    "pierwsze_zamkniecie_nad_EMA10": 0.07907695267090742,
+    "dni_do_EMA10": 7,
+    "3_transze_t1_t10_t20": 0.07499280078763015,
+    "min_po_sygnale_20s": -0.05483300945552905,
+    "dolek_dzien": 32
+   },
+   {
+    "data": "2008-01-08",
+    "natychmiast": 0.1016972564971037,
+    "czekaj_5s": 0.13217426216024486,
+    "czekaj_10s": 0.13509898438747325,
+    "czekaj_20s": 0.15260442900747928,
+    "pierwsze_zamkniecie_nad_EMA10": 0.10743366956740563,
+    "dni_do_EMA10": 11,
+    "3_transze_t1_t10_t20": 0.12980022329735208,
+    "min_po_sygnale_20s": -0.04416708042169526,
+    "dolek_dzien": 40
+   },
+   {
+    "data": "2008-07-03",
+    "natychmiast": -0.4042988025098744,
+    "czekaj_5s": -0.38677014344933547,
+    "czekaj_10s": -0.4190330504320624,
+    "czekaj_20s": -0.37144793683896915,
+    "pierwsze_zamkniecie_nad_EMA10": -0.4096589234906488,
+    "dni_do_EMA10": 8,
+    "3_transze_t1_t10_t20": -0.3982599299269687,
+    "min_po_sygnale_20s": -0.07151665255160355,
+    "dolek_dzien": 16
+   },
+   {
+    "data": "2008-09-15",
+    "natychmiast": -0.2965608161776273,
+    "czekaj_5s": -0.30133111712134,
+    "czekaj_10s": -0.2522428618679422,
+    "czekaj_20s": -0.1755029957690687,
+    "pierwsze_zamkniecie_nad_EMA10": -0.32092399588268483,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": -0.24143555793821272,
+    "min_po_sygnale_20s": -0.22205710193630823,
+    "dolek_dzien": 29
+   },
+   {
+    "data": "2008-11-11",
+    "natychmiast": 0.025150675428730507,
+    "czekaj_5s": 0.07269789598270315,
+    "czekaj_10s": 0.10063094791567617,
+    "czekaj_20s": -0.013089148750427548,
+    "pierwsze_zamkniecie_nad_EMA10": 0.02255336088221327,
+    "dni_do_EMA10": 11,
+    "3_transze_t1_t10_t20": 0.037564158197993046,
+    "min_po_sygnale_20s": -0.1467701959360307,
+    "dolek_dzien": 7
+   },
+   {
+    "data": "2009-03-09",
+    "natychmiast": 0.29722104340698485,
+    "czekaj_5s": 0.25857826294627606,
+    "czekaj_10s": 0.14394642516701261,
+    "czekaj_20s": 0.08818960861351033,
+    "pierwsze_zamkniecie_nad_EMA10": 0.29722104340698485,
+    "dni_do_EMA10": 1,
+    "3_transze_t1_t10_t20": 0.1764523590625026,
+    "min_po_sygnale_20s": 0.0,
+    "dolek_dzien": 1
+   },
+   {
+    "data": "2011-08-19",
+    "natychmiast": 0.08387548959283686,
+    "czekaj_5s": 0.031089164461155505,
+    "czekaj_10s": 0.04413401826790242,
+    "czekaj_20s": -0.05552464045695393,
+    "pierwsze_zamkniecie_nad_EMA10": 0.03016561166321674,
+    "dni_do_EMA10": 2,
+    "3_transze_t1_t10_t20": 0.02416162246792845,
+    "min_po_sygnale_20s": 0.0,
+    "dolek_dzien": 30
+   },
+   {
+    "data": "2020-03-16",
+    "natychmiast": 0.45579448046269166,
+    "czekaj_5s": 0.5473429933675906,
+    "czekaj_10s": 0.3438856229234437,
+    "czekaj_20s": 0.2246544079018311,
+    "pierwsze_zamkniecie_nad_EMA10": 0.3920621195965559,
+    "dni_do_EMA10": 6,
+    "3_transze_t1_t10_t20": 0.34144483709598883,
+    "min_po_sygnale_20s": -0.09791664456054106,
+    "dolek_dzien": 2
+   },
+   {
+    "data": "2022-06-28",
+    "natychmiast": -0.12800409146576397,
+    "czekaj_5s": -0.0965836015025634,
+    "czekaj_10s": -0.12576439581932786,
+    "czekaj_20s": -0.22596359646062347,
+    "pierwsze_zamkniecie_nad_EMA10": -0.13533569583252336,
+    "dni_do_EMA10": 6,
+    "3_transze_t1_t10_t20": -0.1599106945819051,
+    "min_po_sygnale_20s": -0.04857623529594057,
+    "dolek_dzien": 3
+   },
+   {
+    "data": "2022-09-13",
+    "natychmiast": 0.017206218661165007,
+    "czekaj_5s": 0.038039022506891174,
+    "czekaj_10s": 0.09927276222077519,
+    "czekaj_20s": 0.18824069942175226,
+    "pierwsze_zamkniecie_nad_EMA10": 0.054393600438105594,
+    "dni_do_EMA10": 15,
+    "3_transze_t1_t10_t20": 0.10157322676789748,
+    "min_po_sygnale_20s": -0.1439392547686844,
+    "dolek_dzien": 23
+   },
+   {
+    "data": "2025-04-04",
+    "natychmiast": 0.5177255432367671,
+    "czekaj_5s": 0.40517679197657075,
+    "czekaj_10s": 0.49468405511958324,
+    "czekaj_20s": 0.2873480194995055,
+    "pierwsze_zamkniecie_nad_EMA10": 0.3256083071463147,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": 0.4332525392852853,
+    "min_po_sygnale_20s": -0.03572714421307854,
+    "dolek_dzien": 2
+   }
+  ],
+  "dzis": {
+   "sesja": "2026-12-11",
+   "od_szczytu_52t": -0.3736,
+   "zwrot_20s": -0.1274,
+   "ostatni_sygnal": "2026-11-05",
+   "sesji_od_ostatniego_sygnalu": 25,
+   "ema10": 9215.49,
+   "cena": 9167.84
+  },
+  "sezonowosc": {
+   "15-31.12": {
+    "srednia": 0.0107,
+    "mediana": 0.0139,
+    "trafnosc_plus": 0.688,
+    "n": 32
+   },
+   "2-31.01": {
+    "srednia": 0.0366,
+    "mediana": 0.0367,
+    "trafnosc_plus": 0.625,
+    "n": 32
+   },
+   "15.12-15.01": {
+    "srednia": 0.0432,
+    "mediana": 0.0332,
+    "trafnosc_plus": 0.719,
+    "n": 32
+   }
+  }
+ },
+ "SMH": {
+  "od": "2000-06-05",
+  "n_sygnalow": 16,
+  "reguly_do_t80": {
+   "natychmiast": {
+    "srednia": 0.0381,
+    "mediana": 0.0473,
+    "trafnosc_plus": 0.562
+   },
+   "czekaj_5s": {
+    "srednia": 0.0574,
+    "mediana": 0.055,
+    "trafnosc_plus": 0.625
+   },
+   "czekaj_10s": {
+    "srednia": 0.0493,
+    "mediana": 0.0711,
+    "trafnosc_plus": 0.625
+   },
+   "czekaj_20s": {
+    "srednia": 0.0392,
+    "mediana": 0.0989,
+    "trafnosc_plus": 0.562
+   },
+   "pierwsze_zamkniecie_nad_EMA10": {
+    "srednia": 0.0365,
+    "mediana": 0.0827,
+    "trafnosc_plus": 0.625
+   },
+   "3_transze_t1_t10_t20": {
+    "srednia": 0.0422,
+    "mediana": 0.0905,
+    "trafnosc_plus": 0.625
+   }
+  },
+  "sredni_dolek_po_sygnale_20s": -0.1098,
+  "mediana_dnia_dolka_40s": 15.5,
+  "sygnaly": [
+   {
+    "data": "2001-04-02",
+    "natychmiast": 0.2172873606833805,
+    "czekaj_5s": 0.25741785933676575,
+    "czekaj_10s": 0.04141083083634567,
+    "czekaj_20s": -0.1189603717928851,
+    "pierwsze_zamkniecie_nad_EMA10": 0.15289689135487672,
+    "dni_do_EMA10": 6,
+    "3_transze_t1_t10_t20": 0.04657927324228036,
+    "min_po_sygnale_20s": -0.0611703088865202,
+    "dolek_dzien": 2
+   },
+   {
+    "data": "2001-06-19",
+    "natychmiast": -0.21200451527308217,
+    "czekaj_5s": -0.23555247866463946,
+    "czekaj_10s": -0.2758117776786352,
+    "czekaj_20s": -0.19355570492791685,
+    "pierwsze_zamkniecie_nad_EMA10": -0.2566236876522323,
+    "dni_do_EMA10": 7,
+    "3_transze_t1_t10_t20": -0.2271239992932114,
+    "min_po_sygnale_20s": -0.05753116841848527,
+    "dolek_dzien": 14
+   },
+   {
+    "data": "2001-08-30",
+    "natychmiast": -0.044520728836166756,
+    "czekaj_5s": 0.052300646257769534,
+    "czekaj_10s": 0.3922154021922646,
+    "czekaj_20s": 0.29366292999850296,
+    "pierwsze_zamkniecie_nad_EMA10": 0.35436877677739376,
+    "dni_do_EMA10": 19,
+    "3_transze_t1_t10_t20": 0.21378586778486694,
+    "min_po_sygnale_20s": -0.3566210071420036,
+    "dolek_dzien": 18
+   },
+   {
+    "data": "2002-05-06",
+    "natychmiast": -0.34573165875629264,
+    "czekaj_5s": -0.4032219068746645,
+    "czekaj_10s": -0.43337186038935926,
+    "czekaj_20s": -0.3531745253605142,
+    "pierwsze_zamkniecie_nad_EMA10": -0.413669031809636,
+    "dni_do_EMA10": 2,
+    "3_transze_t1_t10_t20": -0.37742601483538873,
+    "min_po_sygnale_20s": -0.016590718461108933,
+    "dolek_dzien": 40
+   },
+   {
+    "data": "2002-07-03",
+    "natychmiast": -0.2503957762066419,
+    "czekaj_5s": -0.1953788453684695,
+    "czekaj_10s": -0.20134918321985096,
+    "czekaj_20s": -0.056197785552376534,
+    "pierwsze_zamkniecie_nad_EMA10": -0.2503957762066419,
+    "dni_do_EMA10": 1,
+    "3_transze_t1_t10_t20": -0.1693142483262898,
+    "min_po_sygnale_20s": -0.2057613212614925,
+    "dolek_dzien": 22
+   },
+   {
+    "data": "2002-09-16",
+    "natychmiast": 0.15370393035886964,
+    "czekaj_5s": 0.30130581040472726,
+    "czekaj_10s": 0.2952184323490714,
+    "czekaj_20s": 0.22156912896794623,
+    "pierwsze_zamkniecie_nad_EMA10": 0.223968618483384,
+    "dni_do_EMA10": 19,
+    "3_transze_t1_t10_t20": 0.22349716389196242,
+    "min_po_sygnale_20s": -0.1819442435455474,
+    "dolek_dzien": 17
+   },
+   {
+    "data": "2002-12-20",
+    "natychmiast": 0.11378015380326834,
+    "czekaj_5s": 0.18360942332172048,
+    "czekaj_10s": 0.04425142773164614,
+    "czekaj_20s": 0.17728290015867043,
+    "pierwsze_zamkniecie_nad_EMA10": 0.11424959262690693,
+    "dni_do_EMA10": 7,
+    "3_transze_t1_t10_t20": 0.11177149389786163,
+    "min_po_sygnale_20s": -0.06658226685894042,
+    "dolek_dzien": 32
+   },
+   {
+    "data": "2004-07-26",
+    "natychmiast": 0.05873069087967453,
+    "czekaj_5s": 0.011462759971059722,
+    "czekaj_10s": 0.09790430226823998,
+    "czekaj_20s": 0.09575142848187657,
+    "pierwsze_zamkniecie_nad_EMA10": 0.03296350695493455,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": 0.08412880720993036,
+    "min_po_sygnale_20s": -0.0912533265663098,
+    "dolek_dzien": 30
+   },
+   {
+    "data": "2008-01-11",
+    "natychmiast": 0.08470501093875815,
+    "czekaj_5s": 0.13328562601291538,
+    "czekaj_10s": 0.10362875286851003,
+    "czekaj_20s": 0.10209045083448753,
+    "pierwsze_zamkniecie_nad_EMA10": 0.0948425024243762,
+    "dni_do_EMA10": 8,
+    "3_transze_t1_t10_t20": 0.0968080715472519,
+    "min_po_sygnale_20s": -0.060013812676018796,
+    "dolek_dzien": 6
+   },
+   {
+    "data": "2008-09-09",
+    "natychmiast": -0.2862135205191574,
+    "czekaj_5s": -0.2834306543647699,
+    "czekaj_10s": -0.2603622023188107,
+    "czekaj_20s": -0.12267315584513883,
+    "pierwsze_zamkniecie_nad_EMA10": -0.30641506632085735,
+    "dni_do_EMA10": 8,
+    "3_transze_t1_t10_t20": -0.22308295956103563,
+    "min_po_sygnale_20s": -0.18640756949772663,
+    "dolek_dzien": 34
+   },
+   {
+    "data": "2008-11-10",
+    "natychmiast": -0.1111730437679076,
+    "czekaj_5s": -0.05014930789086014,
+    "czekaj_10s": -0.032826609309325794,
+    "czekaj_20s": -0.08720587238475552,
+    "pierwsze_zamkniecie_nad_EMA10": -0.15146672566924002,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": -0.07706850848732964,
+    "min_po_sygnale_20s": -0.17877079584670008,
+    "dolek_dzien": 8
+   },
+   {
+    "data": "2009-03-09",
+    "natychmiast": 0.2621813012522749,
+    "czekaj_5s": 0.2245356483858516,
+    "czekaj_10s": 0.12921627472690522,
+    "czekaj_20s": 0.11077064229019462,
+    "pierwsze_zamkniecie_nad_EMA10": 0.2621813012522749,
+    "dni_do_EMA10": 1,
+    "3_transze_t1_t10_t20": 0.16738940608979158,
+    "min_po_sygnale_20s": 0.0,
+    "dolek_dzien": 1
+   },
+   {
+    "data": "2020-03-16",
+    "natychmiast": 0.4569535405834355,
+    "czekaj_5s": 0.5322965161628572,
+    "czekaj_10s": 0.34393298286671437,
+    "czekaj_20s": 0.22614150237650854,
+    "pierwsze_zamkniecie_nad_EMA10": 0.38891294324914094,
+    "dni_do_EMA10": 6,
+    "3_transze_t1_t10_t20": 0.3423426752755528,
+    "min_po_sygnale_20s": -0.08318978443781766,
+    "dolek_dzien": 4
+   },
+   {
+    "data": "2022-06-29",
+    "natychmiast": -0.08530894476800455,
+    "czekaj_5s": -0.10201424449926333,
+    "czekaj_10s": -0.11050116065306592,
+    "czekaj_20s": -0.20769552104083067,
+    "pierwsze_zamkniecie_nad_EMA10": -0.10201424449926333,
+    "dni_do_EMA10": 5,
+    "3_transze_t1_t10_t20": -0.1345018754873004,
+    "min_po_sygnale_20s": -0.03799147529408531,
+    "dolek_dzien": 2
+   },
+   {
+    "data": "2022-09-13",
+    "natychmiast": 0.035787622024500365,
+    "czekaj_5s": 0.05763830251254243,
+    "czekaj_10s": 0.11748481055738935,
+    "czekaj_20s": 0.21255480456773546,
+    "pierwsze_zamkniecie_nad_EMA10": 0.07059693801597255,
+    "dni_do_EMA10": 15,
+    "3_transze_t1_t10_t20": 0.1219424123832084,
+    "min_po_sygnale_20s": -0.145780777806782,
+    "dolek_dzien": 23
+   },
+   {
+    "data": "2025-04-04",
+    "natychmiast": 0.5618172092127678,
+    "czekaj_5s": 0.43450398292960646,
+    "czekaj_10s": 0.5374540712123261,
+    "czekaj_20s": 0.3270529872896988,
+    "pierwsze_zamkniecie_nad_EMA10": 0.36972909147721933,
+    "dni_do_EMA10": 3,
+    "3_transze_t1_t10_t20": 0.47544142257159755,
+    "min_po_sygnale_20s": -0.02677123494352407,
+    "dolek_dzien": 2
+   }
+  ],
+  "dzis": {
+   "sesja": "2026-12-11",
+   "od_szczytu_52t": -0.3616,
+   "zwrot_20s": -0.1489,
+   "ostatni_sygnal": "2026-11-05",
+   "sesji_od_ostatniego_sygnalu": 25,
+   "ema10": 434.72,
+   "cena": 427.03
+  },
+  "sezonowosc": {
+   "15-31.12": {
+    "srednia": -0.0028,
+    "mediana": 0.0069,
+    "trafnosc_plus": 0.615,
+    "n": 26
+   },
+   "2-31.01": {
+    "srednia": 0.0197,
+    "mediana": 0.0095,
+    "trafnosc_plus": 0.577,
+    "n": 26
+   },
+   "15.12-15.01": {
+    "srednia": 0.0221,
+    "mediana": 0.027,
+    "trafnosc_plus": 0.731,
+    "n": 26
+   }
+  }
+ }
+}

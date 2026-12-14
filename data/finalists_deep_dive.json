@@ -589,19 +589,17 @@
    "flaga_rozwodnienia": null,
    "lazy_prices": {},
    "form144": {},
-   "d4": 51.9,
+   "d4": 63.0,
    "d4_punkty": {
     "jakosc": 2,
     "wycena": 0,
     "rewizje": 3,
     "ryzyko": 1,
     "dyslokacja": 3,
-    "wykonalnosc": 0
+    "wykonalnosc": 3
    },
-   "asymetria_1_10": 2,
-   "asymetria_korekty": [
-    "niewykonalna: zablokowana limitem 15% (obecnie 14,9% portfela) -3"
-   ],
+   "asymetria_1_10": 6,
+   "asymetria_korekty": [],
    "katalizator_okno": null,
    "sigma_60d": null,
    "ema50": null,
@@ -1747,23 +1745,21 @@
   }
  },
  "alokacja": {
-  "limit_15pct_pln": 34930,
-  "zablokowane_limitem": {
-   "ASM": 34761
-  },
+  "limit_15pct_pln": 232869,
+  "zablokowane_limitem": {},
   "luz_do_15pct_pln": {
-   "TSM": 8057,
-   "AMAT": 28324,
-   "CLS": 34930,
-   "KLAC": 34930,
-   "VRT": 34930,
-   "CAMT": 34930,
-   "NVDA": 9692,
-   "AVGO": 22786,
-   "ASM": 170
+   "TSM": 205995,
+   "AMAT": 226263,
+   "CLS": 232869,
+   "KLAC": 232869,
+   "VRT": 232869,
+   "CAMT": 232869,
+   "NVDA": 207630,
+   "AVGO": 220724,
+   "ASM": 198108
   },
   "semi_dzis_pct": 0.6019,
-  "semi_luz_do_65pct_pln": 11197,
+  "semi_luz_do_65pct_pln": 92701,
   "uwolnione_z_rotacji_pln": 41618,
   "uwolnione_waluty": {
    "NVDA_PLN(USD+EUR)": [
@@ -1787,69 +1783,61 @@
   "wariant_B_1slot_semi_pct": 0.664,
   "wariant_B_2sloty_semi_pct": 0.7261,
   "wariant_B_po_10k_pln_1slot_pct": 0.6367,
-  "wariant_B_po_10k_pln_luz_65_pln": 17697,
+  "wariant_B_po_10k_pln_luz_65_pln": 102701,
   "n_eff_rho08": {
    "1": 1.0,
    "2": 1.11,
    "3": 1.15
   },
-  "wariant_A": {
+  "top3_wagi_wg_asymetrii": {
+   "TSM": 0.3889,
+   "AMAT": 0.3333,
+   "CAMT": 0.2778
+  },
+  "wariant_A_rotacja": {
    "zakupy_pln": {
-    "TSM": 7000,
-    "AMAT": 12622,
-    "CAMT": 15000
+    "TSM": 16185,
+    "AMAT": 13873,
+    "CAMT": 11560
    },
    "sloty_7000usd": 0,
-   "gotowka_z_rotacji_niezainwestowana_pln": 6995,
+   "gotowka_z_rotacji_niezainwestowana_pln": 0,
    "rezerwa_usd": 7000,
-   "semi_pct_po": 0.5719,
-   "semi_pct_po_10k": 0.5483,
+   "semi_pct_po": 0.6019,
+   "semi_pct_po_10k": 0.5771,
    "udzialy_po": {
-    "TSM": 0.1455,
-    "AMAT": 0.0542,
-    "CAMT": 0.0644
+    "TSM": 0.1849,
+    "AMAT": 0.0596,
+    "CAMT": 0.0496
    },
    "lamie_15pct": [],
    "lamie_65pct": false
   },
-  "wariant_B_1slot": {
+  "wariant_B_rotacja_plus_7000usd": {
    "zakupy_pln": {
-    "TSM": 7000,
-    "AMAT": 19853,
-    "CAMT": 22231
-   },
-   "sloty_7000usd": 1,
-   "gotowka_z_rotacji_niezainwestowana_pln": 6995,
-   "rezerwa_usd": 3500,
-   "semi_pct_po": 0.634,
-   "semi_pct_po_10k": 0.6079,
-   "udzialy_po": {
-    "TSM": 0.1455,
-    "AMAT": 0.0853,
-    "CAMT": 0.0955
-   },
-   "lamie_15pct": [],
-   "lamie_65pct": false
-  },
-  "wariant_B_2sloty_test": {
-   "zakupy_pln": {
-    "TSM": 7000,
-    "AMAT": 27084,
-    "CAMT": 29462
+    "TSM": 27433,
+    "AMAT": 23514,
+    "CAMT": 19595
    },
    "sloty_7000usd": 2,
-   "gotowka_z_rotacji_niezainwestowana_pln": 6995,
+   "gotowka_z_rotacji_niezainwestowana_pln": 0,
    "rezerwa_usd": 0,
-   "semi_pct_po": 0.6961,
-   "semi_pct_po_10k": 0.6674,
+   "semi_pct_po": 0.7261,
+   "semi_pct_po_10k": 0.6962,
    "udzialy_po": {
-    "TSM": 0.1455,
-    "AMAT": 0.1163,
-    "CAMT": 0.1265
+    "TSM": 0.2332,
+    "AMAT": 0.101,
+    "CAMT": 0.0841
    },
    "lamie_15pct": [],
-   "lamie_65pct": true
+   "lamie_65pct": false
   },
+  "wariant_B_plus_10k_pln_kwoty": {
+   "TSM": 31321,
+   "AMAT": 26847,
+   "CAMT": 22372
+  },
+  "wariant_B_plus_10k_semi_pct": 0.7374,
   "rozbicie_rotacji": {
    "PLN (NVDA)": 25239,
    "EUR (LRCX+AMAT)": 2839.05,
