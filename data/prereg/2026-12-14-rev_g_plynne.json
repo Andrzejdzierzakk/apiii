@@ -1,0 +1,10 @@
+{
+ "czynnik": "rev_g_plynne",
+ "definicja": "rev_g (przychód r/r, ostatni kwartał po dacie złożenia) liczony tylko w górnych 40% log_adv na każdą datę; top kwintyl minus średnia tej podgrupy, y60",
+ "kierunek": 1,
+ "zrodlo": "hipoteza z rozbieżności: rev_g działał w wąskim uniwersum dużych spółek (IC 0.15, 2003–26), nie działa w szerokim; literatura: Jegadeesh-Livnat 2006 revenue surprises silniejsze w płynnych",
+ "zapisano": "2026-12-14T18:46:06",
+ "git_head": "799c837e278ba94d719d455c6c40676d52a8b09e",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 1
+}
