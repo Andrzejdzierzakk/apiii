@@ -1,0 +1,10 @@
+{
+ "czynnik": "dist200_sektor",
+ "definicja": "cena / średnia 200 sesji - 1, y60 minus średnia podgrupy SIC; górny kwintyl minus średnia",
+ "kierunek": 1,
+ "zrodlo": "trend-following / George-Hwang 2004 (52-week high), Moskowitz-Ooi-Pedersen 2012",
+ "zapisano": "2026-12-14T19:03:45",
+ "git_head": "9a326cb04d72139d504c6b356b3e720745901b80",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 26
+}

@@ -18,6 +18,6 @@ f.write_text(json.dumps({
     "zapisano": datetime.now().isoformat(timespec="seconds"),
     "git_head": subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip(),
     "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
-    "proba_nr": len(list(f.parent.glob("*.json"))) + 1,
+    "proba_nr": len([x for x in f.parent.glob("*.json") if "_wynik" not in x.name]) + 1 + 22,  # +22 czynników testu szerokiego
 }, indent=1, ensure_ascii=False))
 print("zapisano", f.name)
