@@ -169,23 +169,23 @@ def main():
         row["top3"] = list(srt["t"].head(3))
         row["top3_nadwyzka"] = round(srt["nadwyzka"].head(3).mean(), 4)
         row["dol3_nadwyzka"] = round(srt["nadwyzka"].tail(3).mean(), 4)
-        row["mediana_uniwersum"] = round(g["nadwyzka"].median(), 4)
+        row["srednia_uniwersum"] = round(g["nadwyzka"].mean(), 4)  # 14.12: wcześniej mediana
         row["top3_lepsze_od_SMH"] = int((srt["nadwyzka"].head(3) > 0).sum())
-        top.append(row["top3_nadwyzka"]); bot.append(row["dol3_nadwyzka"]); med.append(row["mediana_uniwersum"]); hit.append(row["top3_lepsze_od_SMH"])
+        top.append(row["top3_nadwyzka"]); bot.append(row["dol3_nadwyzka"]); med.append(row["srednia_uniwersum"]); hit.append(row["top3_lepsze_od_SMH"])
         out["zdarzenia"].append(row)
     n = len(top)
     tstat = lambda x: round(np.mean(x) / (np.std(x, ddof=1) / np.sqrt(len(x))), 2) if len(x) > 2 else None  # noqa: E731
     out["podsumowanie"] = {
         "n_zdarzen": n,
         "IC_srednie": {k: {"srednia": round(np.mean(v), 3), "t": tstat(v), "dodatnie": f"{sum(x > 0 for x in v)}/{len(v)}"} for k, v in ics.items() if v},
-        "top3_srednia_nadwyzka_60s": round(np.mean(top), 4), "dol3": round(np.mean(bot), 4), "mediana_uniwersum": round(np.mean(med), 4),
-        "top3_minus_mediana_t": tstat(np.array(top) - np.array(med)),
+        "top3_srednia_nadwyzka_60s": round(np.mean(top), 4), "dol3": round(np.mean(bot), 4), "srednia_uniwersum": round(np.mean(med), 4),
+        "top3_minus_srednia_t": tstat(np.array(top) - np.array(med)),
         "top3_trafnosc_vs_SMH": round(sum(hit) / (3 * n), 3),
-        "zdarzenia_top3_lepsze_od_mediany": f"{sum(a > b for a, b in zip(top, med))}/{n}"}
+        "zdarzenia_top3_lepsze_od_sredniej": f"{sum(a > b for a, b in zip(top, med))}/{n}"}
     (ROOT / "data" / "backtest_model.json").write_text(json.dumps(out, indent=1, ensure_ascii=False, default=str))
     print(json.dumps(out["podsumowanie"], ensure_ascii=False, indent=1))
     for r in out["zdarzenia"]:
-        print(r["data"], r["n"], r["top3"], r["top3_nadwyzka"], r["mediana_uniwersum"], r["dol3_nadwyzka"], r.get("IC_score"))
+        print(r["data"], r["n"], r["top3"], r["top3_nadwyzka"], r["srednia_uniwersum"], r["dol3_nadwyzka"], r.get("IC_score"))
 
 
 if __name__ == "__main__" and len(__import__("sys").argv) == 1:

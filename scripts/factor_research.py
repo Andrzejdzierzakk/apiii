@@ -153,16 +153,17 @@ def evaluate(df, scorer, y="y60", k=5):
             continue
         g = g.assign(sc=sc).dropna(subset=["sc"])
         top = g.nlargest(k, "sc")[y].mean()
-        rows.append({"data": d, "ic": spearmanr(g["sc"], g[y]).correlation, "topk": top, "med": g[y].median(),
+        rows.append({"data": d, "ic": spearmanr(g["sc"], g[y]).correlation, "topk": top, "med": g[y].mean(),  # średnia (14.12: mediana zawyżała spread przez skośność)
+
                      "botk": g.nsmallest(k, "sc")[y].mean()})
     r = pd.DataFrame(rows)
     if r.empty:
         return None
     sp = r["topk"] - r["med"]
     return {"n_dat": len(r), "IC_srednie": round(r["ic"].mean(), 3), "IC_t": round(tstat(r["ic"]), 2),
-            f"top{k}_minus_mediana": round(sp.mean(), 4), "spread_t": round(tstat(sp), 2),
+            f"top{k}_minus_srednia": round(sp.mean(), 4), "spread_t": round(tstat(sp), 2),
             f"top{k}_minus_bottom{k}": round((r["topk"] - r["botk"]).mean(), 4),
-            "trafnosc_top_gt_mediana": round((sp > 0).mean(), 3)}
+            "trafnosc_top_gt_srednia": round((sp > 0).mean(), 3)}
 
 
 def main():
@@ -397,7 +398,7 @@ def validate_v2(nboot=2000, seed=11):
             for name, sc in (("v2", score_v2(g, deep)), ("stary", old(g))):
                 gg = g.assign(sc=sc)
                 per.append({"data": d, "m": name, "ic": spearmanr(gg["sc"], gg[y]).correlation,
-                            "top5": gg.nlargest(5, "sc")[y].mean() - gg[y].median()})
+                            "top5": gg.nlargest(5, "sc")[y].mean() - gg[y].mean()})
         p = pd.DataFrame(per)
         dts = sorted(p["data"].unique())
         ep, last = {}, None
@@ -414,7 +415,7 @@ def validate_v2(nboot=2000, seed=11):
             boot = [e.iloc[rng.integers(0, len(e), len(e))].mean() for _ in range(nboot)]
             b = pd.DataFrame(boot)
             res[m] = {"IC": round(e["ic"].mean(), 3), "IC_CI90": [round(b["ic"].quantile(.05), 3), round(b["ic"].quantile(.95), 3)],
-                      "top5_minus_mediana": round(e["top5"].mean(), 4), "top5_CI90": [round(b["top5"].quantile(.05), 4), round(b["top5"].quantile(.95), 4)],
+                      "top5_minus_srednia": round(e["top5"].mean(), 4), "top5_CI90": [round(b["top5"].quantile(.05), 4), round(b["top5"].quantile(.95), 4)],
                       "epizody_top5_dodatnie": f"{int((e['top5'] > 0).sum())}/{len(e)}"}
         out[y] = res
     o = json.loads((ROOT / "data" / "factor_research.json").read_text())

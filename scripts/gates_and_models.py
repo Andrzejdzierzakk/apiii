@@ -7,10 +7,10 @@ MVE do Altmana = EntityPublicFloat z 10-K (bez problemu splitów) [ZAŁOŻENIE: 
 Brak danych: raportujemy osobno ('?') i w wariancie 'brak = NIE' (reguła z CLAUDE.md).
 
 Anty-przeuczenie:
-- PRE-REJESTRACJA (przed uruchomieniem): M0 losowy/równe wagi (punkt odniesienia = mediana), M1 rev_g, M2 v2 (wagi z
+- PRE-REJESTRACJA (przed uruchomieniem): M0 losowy/równe wagi (punkt odniesienia = średnia uniwersum), M1 rev_g, M2 v2 (wagi z
   poprzedniego raportu, bez zmian), M3 M1 tylko wśród przechodzących bramki, M4 M2 tylko wśród przechodzących bramki.
 - Rozwój: 2016-01..2024-12. HOLDOUT 2025-01..2026-09 liczony raz, na końcu, bez zmian modeli.
-- Walk-forward wyboru: co datę wybieramy model z najlepszym średnim spreadem top5−mediana w poprzednich 36 mies.
+- Walk-forward wyboru: co datę wybieramy model z najlepszym średnim spreadem top5−średnia w poprzednich 36 mies.
   (z odstępem 90 dni), stosujemy na dacie → mierzy realną skuteczność procesu wyboru.
 - Placebo: 2000 tasowań wyniku w obrębie daty → p-value spreadu top5.
 Wynik: data/gates_models.json.
@@ -185,7 +185,7 @@ def per_date(df, y, k=5):
             gg = g.assign(sc=sc).dropna(subset=["sc"])
             if len(gg) < 8:
                 continue
-            rows.append({"data": d, "m": name, "spread": gg.nlargest(k, "sc")[y].mean() - g[y].median(),
+            rows.append({"data": d, "m": name, "spread": gg.nlargest(k, "sc")[y].mean() - g[y].mean(),
                          "ic": spearmanr(gg["sc"], gg[y]).correlation})
     return pd.DataFrame(rows)
 
@@ -196,7 +196,7 @@ def summarize(p):
         q = g.set_index("data")["spread"]
         qq = q.groupby(q.index.to_period("Q")).mean()
         boot = [np.random.default_rng(k).choice(qq.values, len(qq)).mean() for k in range(2000)]
-        out[m] = {"top5_minus_mediana": round(q.mean(), 4), "CI90": [round(np.percentile(boot, 5), 4), round(np.percentile(boot, 95), 4)],
+        out[m] = {"top5_minus_srednia": round(q.mean(), 4), "CI90": [round(np.percentile(boot, 5), 4), round(np.percentile(boot, 95), 4)],
                   "IC": round(g["ic"].mean(), 3), "trafnosc": round((q > 0).mean(), 2), "n_dat": len(q)}
     return out
 
@@ -212,7 +212,7 @@ def placebo(df, y, name, n=500, k=5):
         gg = g.assign(sc=sc).dropna(subset=["sc"])
         if len(gg) < 8:
             continue
-        med = g[y].median()
+        med = g[y].mean()  # średnia uniwersum (14.12: wcześniej mediana)
         real.append(gg.nlargest(k, "sc")[y].mean() - med)
         vals = gg[y].values
         null += np.array([rng.choice(vals, k, replace=False).mean() - med for _ in range(n)])
@@ -233,7 +233,7 @@ def walk_forward(p):
         if len(row):
             chosen.append({"data": d, "model": best, "spread": float(row["spread"].iloc[0])})
     c = pd.DataFrame(chosen)
-    return {"top5_minus_mediana": round(c["spread"].mean(), 4), "trafnosc": round((c["spread"] > 0).mean(), 2), "n_dat": len(c),
+    return {"top5_minus_srednia": round(c["spread"].mean(), 4), "trafnosc": round((c["spread"] > 0).mean(), 2), "n_dat": len(c),
             "wybory": c["model"].value_counts().to_dict()}
 
 
