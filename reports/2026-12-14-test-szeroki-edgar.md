@@ -52,7 +52,7 @@ Wszystkie liczby w tabeli: [PRZETESTOWANE] (`data/factor_tests_broad.json`).
 
 ## 4. Co dalej, żeby model był wiarygodny
 1. **Ceny spółek wycofanych z obrotu** (największa luka): EDGAR ma 807 CIK w tych SIC, notowanych jest 145. Darmowo niedostępne: Stooq blokuje automaty, Yahoo zwraca 0 wierszy dla XLNX/CY/MXIM, brak klucza Alpha Vantage w środowisku [PRZETESTOWANE]. Opcje płatne: EODHD (plugin w katalogu), Norgate, CRSP [NIEZWERYFIKOWANE: pokrycie i cena].
-2. **Poprawić spread na średnią** w `factor_research.py` i `gates_and_models.py`, przeliczyć poziomy (IC się nie zmieni).
+2. ~~Poprawić spread na średnią~~ **zrobione**: `factor_research.py`, `gates_and_models.py`, `backtest_model.py` przeliczone. W wąskim uniwersum (41 spółek) rev_g spada z +2,7 do +1,3 pp (placebo p 0,01), modele z bramkami stają się ujemne, stary model matrycy: top3 −1,1 pp vs średnia (t −0,43) [PRZETESTOWANE]. Wąskie uniwersum nadal pokazuje rev_g dodatnio, szerokie — nie; rozbieżność = dobór spółek po fakcie, dopóki dane z wycofanymi spółkami nie pokażą inaczej.
 3. **Forward-log**: wpis v3 z 2026-12-11 rozliczy się 2027-03-11 — jedna obserwacja; sensowny werdykt po ≥ 6 wpisach.
 4. Każdy nowy pomysł tylko przez skill factor-lab (licznik prób: 23).
 

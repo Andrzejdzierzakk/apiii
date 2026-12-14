@@ -18,7 +18,7 @@
    ],
    "top3_nadwyzka": 0.1676,
    "dol3_nadwyzka": 0.2082,
-   "mediana_uniwersum": 0.0521,
+   "srednia_uniwersum": 0.066,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -37,7 +37,7 @@
    ],
    "top3_nadwyzka": -0.0389,
    "dol3_nadwyzka": -0.0684,
-   "mediana_uniwersum": -0.05,
+   "srednia_uniwersum": -0.0964,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -56,7 +56,7 @@
    ],
    "top3_nadwyzka": 0.2943,
    "dol3_nadwyzka": 0.0486,
-   "mediana_uniwersum": 0.0082,
+   "srednia_uniwersum": 0.046,
    "top3_lepsze_od_SMH": 3
   },
   {
@@ -75,7 +75,7 @@
    ],
    "top3_nadwyzka": -0.3018,
    "dol3_nadwyzka": -0.0047,
-   "mediana_uniwersum": -0.0247,
+   "srednia_uniwersum": -0.063,
    "top3_lepsze_od_SMH": 0
   },
   {
@@ -94,7 +94,7 @@
    ],
    "top3_nadwyzka": 0.1309,
    "dol3_nadwyzka": 0.1082,
-   "mediana_uniwersum": 0.008,
+   "srednia_uniwersum": -0.0014,
    "top3_lepsze_od_SMH": 3
   },
   {
@@ -113,7 +113,7 @@
    ],
    "top3_nadwyzka": 0.2553,
    "dol3_nadwyzka": 0.1072,
-   "mediana_uniwersum": 0.0348,
+   "srednia_uniwersum": 0.0503,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -132,7 +132,7 @@
    ],
    "top3_nadwyzka": 0.0443,
    "dol3_nadwyzka": -0.1304,
-   "mediana_uniwersum": 0.0389,
+   "srednia_uniwersum": 0.0239,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -151,7 +151,7 @@
    ],
    "top3_nadwyzka": -0.3006,
    "dol3_nadwyzka": -0.0849,
-   "mediana_uniwersum": -0.0622,
+   "srednia_uniwersum": -0.0726,
    "top3_lepsze_od_SMH": 0
   },
   {
@@ -170,7 +170,7 @@
    ],
    "top3_nadwyzka": -0.0248,
    "dol3_nadwyzka": 0.1714,
-   "mediana_uniwersum": 0.0216,
+   "srednia_uniwersum": 0.0156,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -189,7 +189,7 @@
    ],
    "top3_nadwyzka": 0.0719,
    "dol3_nadwyzka": 0.1635,
-   "mediana_uniwersum": 0.0301,
+   "srednia_uniwersum": 0.0193,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -208,7 +208,7 @@
    ],
    "top3_nadwyzka": -0.0835,
    "dol3_nadwyzka": 0.03,
-   "mediana_uniwersum": 0.0087,
+   "srednia_uniwersum": -0.0028,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -227,7 +227,7 @@
    ],
    "top3_nadwyzka": -0.2637,
    "dol3_nadwyzka": -0.0607,
-   "mediana_uniwersum": -0.021,
+   "srednia_uniwersum": -0.0291,
    "top3_lepsze_od_SMH": 0
   },
   {
@@ -246,7 +246,7 @@
    ],
    "top3_nadwyzka": -0.1135,
    "dol3_nadwyzka": -0.1067,
-   "mediana_uniwersum": -0.0042,
+   "srednia_uniwersum": -0.0055,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -265,7 +265,7 @@
    ],
    "top3_nadwyzka": -0.0829,
    "dol3_nadwyzka": 0.0701,
-   "mediana_uniwersum": -0.0401,
+   "srednia_uniwersum": -0.0328,
    "top3_lepsze_od_SMH": 0
   },
   {
@@ -284,7 +284,7 @@
    ],
    "top3_nadwyzka": -0.1028,
    "dol3_nadwyzka": -0.0789,
-   "mediana_uniwersum": -0.0483,
+   "srednia_uniwersum": -0.0601,
    "top3_lepsze_od_SMH": 0
   },
   {
@@ -303,7 +303,7 @@
    ],
    "top3_nadwyzka": -0.2914,
    "dol3_nadwyzka": 0.0718,
-   "mediana_uniwersum": -0.0597,
+   "srednia_uniwersum": -0.0742,
    "top3_lepsze_od_SMH": 0
   },
   {
@@ -322,7 +322,7 @@
    ],
    "top3_nadwyzka": 0.8807,
    "dol3_nadwyzka": -0.0785,
-   "mediana_uniwersum": 0.2276,
+   "srednia_uniwersum": 0.4735,
    "top3_lepsze_od_SMH": 3
   },
   {
@@ -341,7 +341,7 @@
    ],
    "top3_nadwyzka": -0.0061,
    "dol3_nadwyzka": -0.1093,
-   "mediana_uniwersum": -0.0602,
+   "srednia_uniwersum": -0.0627,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -361,7 +361,7 @@
    ],
    "top3_nadwyzka": 0.1164,
    "dol3_nadwyzka": -0.0012,
-   "mediana_uniwersum": 0.06,
+   "srednia_uniwersum": 0.02,
    "top3_lepsze_od_SMH": 3
   },
   {
@@ -382,7 +382,7 @@
    ],
    "top3_nadwyzka": -0.0297,
    "dol3_nadwyzka": 0.0472,
-   "mediana_uniwersum": 0.0426,
+   "srednia_uniwersum": 0.0722,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -403,7 +403,7 @@
    ],
    "top3_nadwyzka": -0.0841,
    "dol3_nadwyzka": -0.0215,
-   "mediana_uniwersum": -0.0446,
+   "srednia_uniwersum": -0.057,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -424,7 +424,7 @@
    ],
    "top3_nadwyzka": -0.0414,
    "dol3_nadwyzka": -0.0607,
-   "mediana_uniwersum": 0.0332,
+   "srednia_uniwersum": 0.0369,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -445,7 +445,7 @@
    ],
    "top3_nadwyzka": -0.023,
    "dol3_nadwyzka": -0.0548,
-   "mediana_uniwersum": -0.0056,
+   "srednia_uniwersum": -0.0069,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -466,7 +466,7 @@
    ],
    "top3_nadwyzka": 0.0167,
    "dol3_nadwyzka": 0.0854,
-   "mediana_uniwersum": 0.0129,
+   "srednia_uniwersum": 0.0075,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -487,7 +487,7 @@
    ],
    "top3_nadwyzka": 0.0192,
    "dol3_nadwyzka": 0.2449,
-   "mediana_uniwersum": 0.0203,
+   "srednia_uniwersum": 0.0497,
    "top3_lepsze_od_SMH": 3
   },
   {
@@ -508,7 +508,7 @@
    ],
    "top3_nadwyzka": -0.0256,
    "dol3_nadwyzka": 0.0279,
-   "mediana_uniwersum": 0.0166,
+   "srednia_uniwersum": 0.0299,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -529,7 +529,7 @@
    ],
    "top3_nadwyzka": 0.0064,
    "dol3_nadwyzka": -0.0238,
-   "mediana_uniwersum": -0.0166,
+   "srednia_uniwersum": 0.0119,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -550,7 +550,7 @@
    ],
    "top3_nadwyzka": -0.0361,
    "dol3_nadwyzka": 0.0556,
-   "mediana_uniwersum": 0.0361,
+   "srednia_uniwersum": 0.054,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -571,7 +571,7 @@
    ],
    "top3_nadwyzka": 0.0217,
    "dol3_nadwyzka": 0.0813,
-   "mediana_uniwersum": 0.0071,
+   "srednia_uniwersum": 0.0072,
    "top3_lepsze_od_SMH": 2
   },
   {
@@ -592,7 +592,7 @@
    ],
    "top3_nadwyzka": -0.0654,
    "dol3_nadwyzka": 0.0794,
-   "mediana_uniwersum": 0.0337,
+   "srednia_uniwersum": 0.0539,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -613,7 +613,7 @@
    ],
    "top3_nadwyzka": -0.0085,
    "dol3_nadwyzka": 0.0655,
-   "mediana_uniwersum": -0.0011,
+   "srednia_uniwersum": 0.0078,
    "top3_lepsze_od_SMH": 1
   },
   {
@@ -634,7 +634,7 @@
    ],
    "top3_nadwyzka": 0.0086,
    "dol3_nadwyzka": 0.1213,
-   "mediana_uniwersum": -0.0293,
+   "srednia_uniwersum": -0.0336,
    "top3_lepsze_od_SMH": 2
   }
  ],
@@ -685,53 +685,9 @@
   },
   "top3_srednia_nadwyzka_60s": 0.0034,
   "dol3": 0.0282,
-  "mediana_uniwersum": 0.007,
-  "top3_minus_mediana_t": -0.12,
+  "srednia_uniwersum": 0.014,
+  "top3_minus_srednia_t": -0.43,
   "top3_trafnosc_vs_SMH": 0.49,
-  "zdarzenia_top3_lepsze_od_mediany": "14/32"
- },
- "ranking_finalistow_wg_czynnikow_z_dodatnim_IC": {
-  "VRT": {
-   "sue": 2.88,
-   "mom_12_1": 0.136,
-   "rewizja_90d": 0.0867,
-   "ranking_dowodowy": 0.778,
-   "asymetria_modelu": 4
-  },
-  "TSM": {
-   "sue": null,
-   "mom_12_1": 0.333,
-   "rewizja_90d": 0.0754,
-   "ranking_dowodowy": 0.694,
-   "asymetria_modelu": 7
-  },
-  "AMAT": {
-   "sue": 2.6,
-   "mom_12_1": 0.436,
-   "rewizja_90d": 0.0568,
-   "ranking_dowodowy": 0.667,
-   "asymetria_modelu": 6
-  },
-  "CLS": {
-   "sue": 1.55,
-   "mom_12_1": -0.303,
-   "rewizja_90d": 0.1251,
-   "ranking_dowodowy": 0.583,
-   "asymetria_modelu": 5
-  },
-  "CAMT": {
-   "sue": 1.54,
-   "mom_12_1": -0.116,
-   "rewizja_90d": 0.0645,
-   "ranking_dowodowy": 0.389,
-   "asymetria_modelu": 5
-  },
-  "KLAC": {
-   "sue": 0.22,
-   "mom_12_1": 0.3,
-   "rewizja_90d": 0.0577,
-   "ranking_dowodowy": 0.389,
-   "asymetria_modelu": 5
-  }
+  "zdarzenia_top3_lepsze_od_sredniej": "13/32"
  }
 }

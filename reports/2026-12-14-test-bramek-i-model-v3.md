@@ -1,5 +1,7 @@
 # Test bramek H1–H4 i przebudowa modelu bez przeuczenia, 2016–2026 (2026-12-14)
 
+> **ERRATA 14.12.2026 (po teście szerokim):** spready modeli liczone vs *mediana* uniwersum były zawyżone przez skośność zwrotów. Po przeliczeniu vs średnia: M1 rev_g +2,7 → **+1,3 pp** (placebo p 0,01 bez zmian), M2 v2 +2,6 → +1,1 pp, M3/M4 (z bramkami) → ujemne; holdout M1 +7,5 → +3,1 pp; walk-forward +4,1 → +2,4 pp [PRZETESTOWANE, `data/gates_models.json`]. Testy bramek (przechodzi minus nie) nie były skażone. Ten raport dotyczy wąskiego uniwersum 41 spółek wybranych dziś; w szerokim uniwersum EDGAR rev_g nie działa — model v3 wycofany jako sygnał (`reports/2026-12-14-test-szeroki-edgar.md`).
+
 Skrypty: `scripts/gates_and_models.py` (panel, bramki, modele, placebo, walk-forward, holdout, ogon), `scripts/model_v3_today.py`. Dane: `data/gates_models.json`, `data/model_v3_today.json`.
 
 **Panel** [PRZETESTOWANE]:
