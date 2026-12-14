@@ -1,0 +1,1072 @@
+[
+ {
+  "cik": "1001902",
+  "nazwa": "INTEVAC INC",
+  "tickery": [],
+  "ost_raport": "2025-02-14",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1021604",
+  "nazwa": "ON TRACK INNOVATIONS LTD",
+  "tickery": [],
+  "ost_raport": "2022-05-23",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1036960",
+  "nazwa": "FAIRCHILD SEMICONDUCTOR INTERNATIONAL INC",
+  "tickery": [],
+  "ost_raport": "2016-08-10",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1043894",
+  "nazwa": "WOLF ENERGY SERVICES INC.",
+  "tickery": [],
+  "ost_raport": "2023-08-21",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1046995",
+  "nazwa": "EMAGIN CORP",
+  "tickery": [],
+  "ost_raport": "2023-08-10",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1057997",
+  "nazwa": "ARM HOLDINGS PLC",
+  "tickery": [],
+  "ost_raport": "2016-02-18",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1058057",
+  "nazwa": "MARVELL TECHNOLOGY GROUP LTD",
+  "tickery": [],
+  "ost_raport": "2021-03-16",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1073489",
+  "nazwa": "CARDXX INC",
+  "tickery": [],
+  "ost_raport": "2020-06-19",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1081078",
+  "nazwa": "API Technologies Corp.",
+  "tickery": [],
+  "ost_raport": "2016-04-13",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1088413",
+  "nazwa": "GREYSTONE LOGISTICS, INC.",
+  "tickery": [
+   "GLGI"
+  ],
+  "ost_raport": "2025-10-15",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1089496",
+  "nazwa": "AIXTRON SE",
+  "tickery": [],
+  "ost_raport": "2016-02-23",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1094739",
+  "nazwa": "FINISAR CORP",
+  "tickery": [],
+  "ost_raport": "2019-09-04",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1095348",
+  "nazwa": "O2MICRO INTERNATIONAL LTD",
+  "tickery": [],
+  "ost_raport": "2022-04-18",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1096325",
+  "nazwa": "INTERSIL CORP/DE",
+  "tickery": [],
+  "ost_raport": "2017-02-17",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1098462",
+  "nazwa": "METALINK LTD",
+  "tickery": [
+   "MTLK"
+  ],
+  "ost_raport": "2025-04-25",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1102934",
+  "nazwa": "CMC Materials, Inc.",
+  "tickery": [],
+  "ost_raport": "2022-05-05",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1108320",
+  "nazwa": "SMTC CORP",
+  "tickery": [],
+  "ost_raport": "2021-03-17",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1110647",
+  "nazwa": "OCLARO, INC.",
+  "tickery": [],
+  "ost_raport": "2018-11-08",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1111759",
+  "nazwa": "SILICONWARE PRECISION INDUSTRIES CO LTD",
+  "tickery": [],
+  "ost_raport": "2018-03-27",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1116284",
+  "nazwa": "EXFO INC.",
+  "tickery": [],
+  "ost_raport": "2020-11-25",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1120295",
+  "nazwa": "IXIA",
+  "tickery": [],
+  "ost_raport": "2017-03-01",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1122342",
+  "nazwa": "ALLIANCE FIBER OPTIC PRODUCTS INC",
+  "tickery": [],
+  "ost_raport": "2016-05-02",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1133478",
+  "nazwa": "CHIPMOS TECHNOLOGIES BERMUDA LTD",
+  "tickery": [],
+  "ost_raport": "2016-04-18",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1160958",
+  "nazwa": "INPHI Corp",
+  "tickery": [],
+  "ost_raport": "2021-02-25",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1172494",
+  "nazwa": "AU OPTRONICS CORP",
+  "tickery": [],
+  "ost_raport": "2020-03-27",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1175609",
+  "nazwa": "CAVIUM, INC.",
+  "tickery": [],
+  "ost_raport": "2018-05-02",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1191334",
+  "nazwa": "CHUN CAN CAPITAL GROUP",
+  "tickery": [],
+  "ost_raport": "2021-11-22",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1210618",
+  "nazwa": "SPI Energy Co., Ltd.",
+  "tickery": [],
+  "ost_raport": "2023-11-20",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1227025",
+  "nazwa": "NEOPHOTONICS CORP",
+  "tickery": [],
+  "ost_raport": "2022-07-26",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1261694",
+  "nazwa": "TESSERA TECHNOLOGIES INC",
+  "tickery": [],
+  "ost_raport": "2016-11-01",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1267482",
+  "nazwa": "SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORP",
+  "tickery": [],
+  "ost_raport": "2019-04-30",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1294924",
+  "nazwa": "InvenSense Inc",
+  "tickery": [],
+  "ost_raport": "2017-02-02",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1302028",
+  "nazwa": "Manitex International, Inc.",
+  "tickery": [],
+  "ost_raport": "2024-11-07",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1311241",
+  "nazwa": "INTERMOLECULAR INC",
+  "tickery": [],
+  "ost_raport": "2019-08-08",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1316016",
+  "nazwa": "AQUANTIA CORP",
+  "tickery": [],
+  "ost_raport": "2019-08-08",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1342068",
+  "nazwa": "Actions Semiconductor Co., Ltd.",
+  "tickery": [],
+  "ost_raport": "2016-04-28",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1353487",
+  "nazwa": "BBHC, INC.",
+  "tickery": [],
+  "ost_raport": "2019-11-19",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1356104",
+  "nazwa": "Mellanox Technologies, Ltd.",
+  "tickery": [],
+  "ost_raport": "2020-02-20",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1370702",
+  "nazwa": "ON Semiconductor Connectivity Solutions, Inc.",
+  "tickery": [],
+  "ost_raport": "2019-04-30",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1371541",
+  "nazwa": "Hanwha Q CELLS Co., Ltd.",
+  "tickery": [],
+  "ost_raport": "2018-04-27",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1382158",
+  "nazwa": "Trina Solar LTD",
+  "tickery": [],
+  "ost_raport": "2016-04-19",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1385598",
+  "nazwa": "JA Solar Holdings Co., Ltd.",
+  "tickery": [],
+  "ost_raport": "2018-04-30",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1394029",
+  "nazwa": "YINGLI GREEN ENERGY HOLDING CO LTD",
+  "tickery": [],
+  "ost_raport": "2019-04-30",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1395848",
+  "nazwa": "ADESTO TECHNOLOGIES Corp",
+  "tickery": [],
+  "ost_raport": "2020-06-22",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1396247",
+  "nazwa": "China Sunergy Co., Ltd.",
+  "tickery": [],
+  "ost_raport": "2017-01-18",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1410172",
+  "nazwa": "Rubicon Technology, Inc.",
+  "tickery": [],
+  "ost_raport": "2023-03-30",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1419793",
+  "nazwa": "ORIGINCLEAR, INC.",
+  "tickery": [],
+  "ost_raport": "2025-11-19",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1431959",
+  "nazwa": "META MATERIALS INC.",
+  "tickery": [],
+  "ost_raport": "2024-05-13",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1432150",
+  "nazwa": "GigPeak, Inc.",
+  "tickery": [],
+  "ost_raport": "2017-03-15",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1452176",
+  "nazwa": "SurePure, Inc.",
+  "tickery": [],
+  "ost_raport": "2017-09-28",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1464623",
+  "nazwa": "Natcore Technology Inc.",
+  "tickery": [],
+  "ost_raport": "2018-06-15",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1481028",
+  "nazwa": "SUNHYDROGEN, INC.",
+  "tickery": [
+   "HYSR"
+  ],
+  "ost_raport": "2025-11-10",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1494162",
+  "nazwa": "KinerjaPay Corp.",
+  "tickery": [],
+  "ost_raport": "2020-10-07",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1524872",
+  "nazwa": "Thunder Energies Corp",
+  "tickery": [],
+  "ost_raport": "2024-08-19",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1556898",
+  "nazwa": "Techpoint, Inc.",
+  "tickery": [],
+  "ost_raport": "2025-05-15",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1571636",
+  "nazwa": "NanoFlex Power Corp",
+  "tickery": [],
+  "ost_raport": "2020-03-16",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1579910",
+  "nazwa": "Resonant Inc",
+  "tickery": [],
+  "ost_raport": "2022-03-14",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1585854",
+  "nazwa": "SunEdison Semiconductor Ltd",
+  "tickery": [],
+  "ost_raport": "2016-11-03",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1604778",
+  "nazwa": "Qorvo, Inc.",
+  "tickery": [],
+  "ost_raport": "2025-11-03",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1631547",
+  "nazwa": "ROID GROUP, INC.",
+  "tickery": [],
+  "ost_raport": "2019-06-04",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1634447",
+  "nazwa": "ISUN, INC.",
+  "tickery": [],
+  "ost_raport": "2024-04-16",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1637913",
+  "nazwa": "Milacron Holdings Corp.",
+  "tickery": [],
+  "ost_raport": "2019-11-12",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1649338",
+  "nazwa": "Broadcom Pte. Ltd.",
+  "tickery": [],
+  "ost_raport": "2018-03-15",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1649345",
+  "nazwa": "Broadcom Cayman L.P.",
+  "tickery": [],
+  "ost_raport": "2018-03-15",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1651235",
+  "nazwa": "Acacia Communications, Inc.",
+  "tickery": [],
+  "ost_raport": "2021-03-01",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1690666",
+  "nazwa": "Xperi Corp",
+  "tickery": [],
+  "ost_raport": "2020-05-06",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1715768",
+  "nazwa": "Transphorm, Inc.",
+  "tickery": [],
+  "ost_raport": "2024-02-20",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1754820",
+  "nazwa": "Desktop Metal, Inc.",
+  "tickery": [],
+  "ost_raport": "2024-10-31",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1769116",
+  "nazwa": "VIA optronics AG",
+  "tickery": [],
+  "ost_raport": "2024-04-26",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1781405",
+  "nazwa": "Odyssey Semiconductor Technologies, Inc.",
+  "tickery": [],
+  "ost_raport": "2023-11-13",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1794717",
+  "nazwa": "SCVX Corp.",
+  "tickery": [],
+  "ost_raport": "2022-05-24",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1796898",
+  "nazwa": "Maxeon Solar Technologies, Ltd.",
+  "tickery": [],
+  "ost_raport": "2025-04-30",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1813658",
+  "nazwa": "Tempo Automation Holdings, Inc.",
+  "tickery": [],
+  "ost_raport": "2023-05-15",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1816696",
+  "nazwa": "Industrial Tech Acquisitions, Inc.",
+  "tickery": [],
+  "ost_raport": "2021-08-16",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1819974",
+  "nazwa": "SkyWater Technology, LLC",
+  "tickery": [],
+  "ost_raport": "2025-11-12",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1849294",
+  "nazwa": "Fortune Rise Acquisition Corp",
+  "tickery": [],
+  "ost_raport": "2024-11-14",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1852117",
+  "nazwa": "Rockley Photonics Holdings Ltd",
+  "tickery": [],
+  "ost_raport": "2023-05-15",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "1873723",
+  "nazwa": "Harden Technologies Inc.",
+  "tickery": [],
+  "ost_raport": "2024-05-15",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1938569",
+  "nazwa": "Palomino Laboratories Inc.",
+  "tickery": [
+   "PALX"
+  ],
+  "ost_raport": "2025-11-14",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1990950",
+  "nazwa": "Semilux International Ltd.",
+  "tickery": [
+   "SELXF"
+  ],
+  "ost_raport": "2025-11-10",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "1994624",
+  "nazwa": "ScanTech AI Systems Inc.",
+  "tickery": [
+   "STAI"
+  ],
+  "ost_raport": "2025-12-15",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "310568",
+  "nazwa": "MICROSEMI CORP",
+  "tickery": [],
+  "ost_raport": "2018-04-27",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "357020",
+  "nazwa": "Xcerra Corp",
+  "tickery": [],
+  "ost_raport": "2018-06-11",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "49728",
+  "nazwa": "IEC ELECTRONICS CORP",
+  "tickery": [],
+  "ost_raport": "2021-08-12",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "54681",
+  "nazwa": "KII Liquidating Inc.",
+  "tickery": [],
+  "ost_raport": "2016-11-21",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "57083",
+  "nazwa": "KYOCERA CORP",
+  "tickery": [
+   "KYOCF",
+   "KYOAY"
+  ],
+  "ost_raport": "2018-06-27",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "6284",
+  "nazwa": "ANALOGIC CORP",
+  "tickery": [],
+  "ost_raport": "2018-06-06",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "65759",
+  "nazwa": "MICROPAC INDUSTRIES INC",
+  "tickery": [],
+  "ost_raport": "2024-10-08",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "703361",
+  "nazwa": "Renesas Electronics America Inc.",
+  "tickery": [],
+  "ost_raport": "2019-02-06",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "711065",
+  "nazwa": "APPLIED MICRO CIRCUITS CORP",
+  "tickery": [],
+  "ost_raport": "2016-11-02",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "719274",
+  "nazwa": "GRESHAM WORLDWIDE, INC.",
+  "tickery": [],
+  "ost_raport": "2024-05-17",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "743316",
+  "nazwa": "MAXIM INTEGRATED PRODUCTS INC",
+  "tickery": [],
+  "ost_raport": "2021-08-20",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "743988",
+  "nazwa": "XILINX INC",
+  "tickery": [],
+  "ost_raport": "2022-01-27",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "753568",
+  "nazwa": "EXAR CORP",
+  "tickery": [],
+  "ost_raport": "2017-02-03",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "768411",
+  "nazwa": "CYBEROPTICS CORP",
+  "tickery": [],
+  "ost_raport": "2022-08-11",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "790715",
+  "nazwa": "SIGMA DESIGNS INC",
+  "tickery": [],
+  "ost_raport": "2018-06-14",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "791907",
+  "nazwa": "LINEAR TECHNOLOGY CORP /CA/",
+  "tickery": [],
+  "ost_raport": "2017-01-31",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "791915",
+  "nazwa": "CYPRESS SEMICONDUCTOR CORP /DE/",
+  "tickery": [],
+  "ost_raport": "2020-02-21",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "798371",
+  "nazwa": "GARB OIL & POWER CORP",
+  "tickery": [],
+  "ost_raport": "2016-07-29",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "808326",
+  "nazwa": "EMCORE CORP",
+  "tickery": [],
+  "ost_raport": "2025-02-14",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "830916",
+  "nazwa": "MULTI FINELINE ELECTRONIX INC",
+  "tickery": [],
+  "ost_raport": "2016-05-05",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "864559",
+  "nazwa": "CASCADE MICROTECH INC",
+  "tickery": [],
+  "ost_raport": "2016-05-04",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "867773",
+  "nazwa": "SUNPOWER CORP",
+  "tickery": [],
+  "ost_raport": "2023-12-18",
+  "form25": true,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "872448",
+  "nazwa": "ATMEL CORP",
+  "tickery": [],
+  "ost_raport": "2016-02-29",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "886328",
+  "nazwa": "E DIGITAL CORP",
+  "tickery": [],
+  "ost_raport": "2017-02-14",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "887226",
+  "nazwa": "PERCEPTRON INC/MI",
+  "tickery": [],
+  "ost_raport": "2020-11-16",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "887969",
+  "nazwa": "MRV COMMUNICATIONS INC",
+  "tickery": [],
+  "ost_raport": "2017-08-02",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "909791",
+  "nazwa": "ULTRATECH INC",
+  "tickery": [],
+  "ost_raport": "2017-04-28",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "915358",
+  "nazwa": "SIGMATRON INTERNATIONAL INC",
+  "tickery": [],
+  "ost_raport": "2025-08-27",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "915778",
+  "nazwa": "DSP GROUP INC /DE/",
+  "tickery": [],
+  "ost_raport": "2021-11-09",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "91668",
+  "nazwa": "SOLITRON DEVICES INC",
+  "tickery": [
+   "SODI"
+  ],
+  "ost_raport": "2025-10-10",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "92679",
+  "nazwa": "SPARTON CORP",
+  "tickery": [],
+  "ost_raport": "2019-02-06",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "928421",
+  "nazwa": "MATTSON TECHNOLOGY INC",
+  "tickery": [],
+  "ost_raport": "2016-05-06",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "93205",
+  "nazwa": "LIVING 3D HOLDINGS, INC.",
+  "tickery": [],
+  "ost_raport": "2019-11-14",
+  "form25": false,
+  "form15": false,
+  "s4_defm14a": false
+ },
+ {
+  "cik": "940332",
+  "nazwa": "ANADIGICS INC",
+  "tickery": [],
+  "ost_raport": "2016-03-14",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "945699",
+  "nazwa": "IXYS, LLC",
+  "tickery": [],
+  "ost_raport": "2017-11-03",
+  "form25": true,
+  "form15": true,
+  "s4_defm14a": true
+ },
+ {
+  "cik": "949982",
+  "nazwa": "AMERICAN COMMERCE SOLUTIONS Inc",
+  "tickery": [],
+  "ost_raport": "2016-06-15",
+  "form25": false,
+  "form15": true,
+  "s4_defm14a": false
+ }
+]
