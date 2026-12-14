@@ -1,0 +1,51 @@
+{
+ "baza": {
+  "spread": 0.0154,
+  "CI90": [
+   0.005,
+   0.0271
+  ],
+  "p": 0.0145,
+  "IC": 0.036,
+  "n_dat": 113,
+  "sr_n_spolek": 68
+ },
+ "bez_top_spolek": [
+  "NVDA",
+  "AMD",
+  "AVGO",
+  "MU",
+  "AMAT"
+ ],
+ "bez_top": {
+  "spread": -0.0013,
+  "CI90": [
+   -0.0084,
+   0.0082
+  ],
+  "p": 0.9775,
+  "IC": 0.002,
+  "n_dat": 113,
+  "sr_n_spolek": 63
+ },
+ "bez_roku": 2023,
+ "bez_najlepszego_roku": {
+  "spread": 0.0089,
+  "CI90": [
+   -0.0003,
+   0.0184
+  ],
+  "p": 0.113,
+  "IC": 0.024,
+  "n_dat": 101,
+  "sr_n_spolek": 66
+ },
+ "kwintyle_Q1_Q5": [
+  0.0016,
+  0.0021,
+  -0.0091,
+  -0.0117,
+  0.0164
+ ],
+ "monotoniczne": false
+}

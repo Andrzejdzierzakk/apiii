@@ -283,7 +283,10 @@ def main():
     for f, r in res.items():
         r["p_holm"] = ph.get(f)
         d, br, h = r["rozwoj_y60"], r["rozwoj_y60_res"], r["holdout_y60"]
-        ok = bool(d and br and h and r["p_holm"] is not None and r["p_holm"] < 0.10 and np.sign(d["spread"]) == np.sign(br["spread"]) == np.sign(h["spread"]))
+        rb = robust(dev, f, "y60") if f in df and d else {}
+        rob_ok = bool(rb and (rb.get("bez_top") or {}).get("p", 1) < 0.10 and (rb.get("bez_najlepszego_roku") or {}).get("p", 1) < 0.10)
+        r["robust"] = rb
+        ok = bool(d and br and h and r["p_holm"] is not None and r["p_holm"] < 0.10 and np.sign(d["spread"]) == np.sign(br["spread"]) == np.sign(h["spread"]) and rob_ok)
         r["werdykt"] = ("DZIAŁA (" + ("wyższe lepiej" if d["spread"] > 0 else "niższe lepiej") + ")") if ok else "NIE DZIAŁA / nieistotne"
     out = {"data": date.today().isoformat(), "n_obs": len(df), "n_spolek": int(df["t"].nunique()), "n_dat": int(df["data"].nunique()),
            "zakres": [str(df["data"].min().date()), str(df["data"].max().date())], "czynniki": res}

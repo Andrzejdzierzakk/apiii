@@ -1,0 +1,187 @@
+{
+ "n_trials_holm": 32,
+ "n_prob_w_dsr": 30,
+ "wariancja_SR_miedzy_probami": 0.0904,
+ "wyniki": {
+  "panika_reversal": {
+   "SR_obserwowany": 0.951,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.927,
+   "n_dat": 17
+  },
+  "log_adv": {
+   "SR_obserwowany": 0.498,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.2046,
+   "n_dat": 36
+  },
+  "log_adv_sektor": {
+   "SR_obserwowany": 0.455,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.1316,
+   "n_dat": 36
+  },
+  "op_prof": {
+   "SR_obserwowany": 0.424,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0123,
+   "n_dat": 113
+  },
+  "dist200": {
+   "SR_obserwowany": 0.363,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0549,
+   "n_dat": 36
+  },
+  "dist200_sektor": {
+   "SR_obserwowany": 0.335,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0396,
+   "n_dat": 36
+  },
+  "issuance": {
+   "SR_obserwowany": 0.233,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0062,
+   "n_dat": 36
+  },
+  "mom_6_1": {
+   "SR_obserwowany": 0.233,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0119,
+   "n_dat": 36
+  },
+  "rev_acc": {
+   "SR_obserwowany": 0.175,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0008,
+   "n_dat": 36
+  },
+  "asset_g": {
+   "SR_obserwowany": 0.146,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.001,
+   "n_dat": 36
+  },
+  "rd_int": {
+   "SR_obserwowany": 0.102,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0008,
+   "n_dat": 36
+  },
+  "gm_chg": {
+   "SR_obserwowany": 0.089,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0007,
+   "n_dat": 36
+  },
+  "rev_g_sektor": {
+   "SR_obserwowany": 0.078,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0005,
+   "n_dat": 36
+  },
+  "mom_12_1": {
+   "SR_obserwowany": 0.076,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0006,
+   "n_dat": 36
+  },
+  "rev_g": {
+   "SR_obserwowany": 0.072,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0004,
+   "n_dat": 36
+  },
+  "beta": {
+   "SR_obserwowany": 0.036,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0002,
+   "n_dat": 36
+  },
+  "dd52": {
+   "SR_obserwowany": 0.032,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0002,
+   "n_dat": 36
+  },
+  "idio_vol": {
+   "SR_obserwowany": -0.023,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0001,
+   "n_dat": 36
+  },
+  "accruals": {
+   "SR_obserwowany": -0.039,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "H1": {
+   "SR_obserwowany": -0.047,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "ret20": {
+   "SR_obserwowany": -0.048,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "gp_ta": {
+   "SR_obserwowany": -0.073,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "bm": {
+   "SR_obserwowany": -0.084,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 107
+  },
+  "rev_g_plynne": {
+   "SR_obserwowany": -0.111,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0017,
+   "n_dat": 16
+  },
+  "H2": {
+   "SR_obserwowany": -0.12,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "sue": {
+   "SR_obserwowany": -0.189,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "stres_ok": {
+   "SR_obserwowany": -0.197,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "H3": {
+   "SR_obserwowany": -0.2,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "H4": {
+   "SR_obserwowany": -0.206,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 36
+  },
+  "ey": {
+   "SR_obserwowany": -0.773,
+   "SR0_oczekiwany_przypadkiem": 0.631,
+   "DSR_percentyl": 0.0,
+   "n_dat": 106
+  }
+ }
+}
