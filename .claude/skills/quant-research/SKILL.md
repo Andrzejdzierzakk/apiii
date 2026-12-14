@@ -1,17 +1,11 @@
 ---
 name: quant-research
 description: >
-  Rigorous quantitative research on trading strategies: framing a falsifiable
-  hypothesis, honest simulation (costs, look-ahead, fill semantics), parameter
-  sweeps, reading the parameter surface, bounding a stable region and pooling it
-  instead of picking an argmax, correcting selection bias, walk-forward, Monte
-  Carlo, and a written verdict. Use this skill whenever the user mentions
-  backtesting, trading strategies, parameter optimization, Sharpe ratios,
-  overfitting, walk-forward, Monte Carlo, or asks whether a strategy "works",
-  even if they only ask for a single backtest or a quick number, because the
-  single-number answer is the failure mode this skill exists to prevent.
-  Runnable examples use ManifoldBT; the method is engine-agnostic and the gates
-  apply to any backtester.
+  Ocena wiarygodności backtestu lub czynnika: efektywna wielkość próby, deflated
+  Sharpe, PBO, walk-forward, reguły zakończenia analizy. Używaj przy ocenie, czy
+  wynik testu jest realny, a nie przy zwykłym uruchamianiu testu (od tego jest
+  factor-lab). Przykłady w SKILL.md używają silnika ManifoldBT; metoda jest
+  niezależna od silnika, a mapowanie powierzchni parametrów nas nie dotyczy.
 ---
 
 # Quantitative research
