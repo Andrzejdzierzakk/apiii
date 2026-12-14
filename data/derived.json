@@ -1,0 +1,1427 @@
+{
+ "rynek": {
+  "data_decyzji": "2026-12-11",
+  "vix_fred": {
+   "data": "2026-12-11",
+   "vix": 23.25
+  },
+  "vix_yahoo": {
+   "data": "2026-12-11",
+   "vix": 23.25
+  },
+  "vix_yahoo_w_dniu_fred": 23.25,
+  "vix_max_20s": 35.88999938964844,
+  "SMH": {
+   "cena": 427.0299987792969,
+   "cena_lokalna": 427.0299987792969,
+   "waluta_lokalna": "USD",
+   "data": "2026-12-11",
+   "c20": 501.7300109863281,
+   "chg20": -0.1488848794597355,
+   "ema50": 488.4728754740157,
+   "od_ema50": -0.1257856470230706,
+   "gap_ost": 0.008391983609412845,
+   "avg_dolar_vol_20": 4979509550.836182,
+   "ytd": 0.18576623160920414,
+   "od_szczytu_52t": -0.3616031814089449,
+   "chg60": -0.23827614573881817,
+   "max_ruch_dzienny_20s": 0.15027744709312563,
+   "zmiennosc_roczna_60s": 0.6457681946576879,
+   "zrodlo": "Yahoo/yfinance"
+  },
+  "SOXX": {
+   "cena": 133.75,
+   "cena_lokalna": 133.75,
+   "waluta_lokalna": "USD",
+   "data": "2026-12-11",
+   "c20": 154.99000549316406,
+   "chg20": -0.13704113001080487,
+   "ema50": 150.21221785511,
+   "od_ema50": -0.10959306832809657,
+   "gap_ost": 0.010020143165220707,
+   "avg_dolar_vol_20": 6082748504.188538,
+   "ytd": 0.3323925224382487,
+   "od_szczytu_52t": -0.387413941744837,
+   "chg60": -0.22702757948848462,
+   "max_ruch_dzienny_20s": 0.13630469600356365,
+   "zmiennosc_roczna_60s": 0.7010142718371045,
+   "zrodlo": "Yahoo/yfinance"
+  },
+  "SPY": {
+   "cena": 7066.169921875,
+   "cena_lokalna": 7066.169921875,
+   "waluta_lokalna": "USD",
+   "data": "2026-12-11",
+   "c20": 7592.39990234375,
+   "chg20": -0.06931009789227571,
+   "ema50": 7427.813571264632,
+   "od_ema50": -0.04868776604581093,
+   "gap_ost": -0.0015383149561285503,
+   "avg_dolar_vol_20": 38886228178626.234,
+   "ytd": 0.032235763914250315,
+   "od_szczytu_52t": -0.09627407292085655,
+   "chg60": -0.07483736871674529,
+   "max_ruch_dzienny_20s": 0.04728818180899608,
+   "zmiennosc_roczna_60s": 0.21126378447249297,
+   "zrodlo": "Yahoo/yfinance"
+  },
+  "SOX": {
+   "cena": 9167.83984375,
+   "cena_lokalna": 9167.83984375,
+   "waluta_lokalna": "USD",
+   "data": "2026-12-11",
+   "c20": 10506.669921875,
+   "chg20": -0.1274266811539917,
+   "ema50": 10202.12658763566,
+   "od_ema50": -0.10137952465117916,
+   "gap_ost": 0.009902255477969302,
+   "avg_dolar_vol_20": 0.0,
+   "ytd": 0.29432044808272306,
+   "od_szczytu_52t": -0.3735554889302002,
+   "chg60": -0.2096342461170253,
+   "max_ruch_dzienny_20s": 0.14026846152023675,
+   "zmiennosc_roczna_60s": 0.6860909863812982,
+   "zrodlo": "Yahoo/yfinance"
+  },
+  "usd_pln_nbp": {
+   "data": "2026-12-11",
+   "mid": 4.1325
+  },
+  "eur_pln_nbp": {
+   "data": "2026-12-11",
+   "mid": 4.4788
+  },
+  "usd_pln_yahoo": 4.161320209503174
+ },
+ "spolki": {
+  "NVDA": {
+   "price": {
+    "cena": 127.52999877929688,
+    "cena_lokalna": 127.52999877929688,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 166.19000244140625,
+    "chg20": -0.2326253270002795,
+    "ema50": 172.8697603957587,
+    "od_ema50": -0.2622769969291531,
+    "gap_ost": -0.0017520205561663005,
+    "avg_dolar_vol_20": 50179796390.47512,
+    "ytd": -0.31619303603594173,
+    "od_szczytu_52t": -0.4669369844043878,
+    "chg60": -0.4185738993866014,
+    "max_ruch_dzienny_20s": 0.3148251784973235,
+    "zmiennosc_roczna_60s": 0.8476984050972651,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.6892581229928632,
+    "gm_range_pp": 18.059802567178597,
+    "gm_ttm": 0.7467463667900016,
+    "roic_lata": [
+     1.011,
+     1.449,
+     0.964,
+     0.219
+    ],
+    "roic5": 0.9107551538241175,
+    "bilans_data": "2026-07-31",
+    "ttm_do": "2026-07-31",
+    "net_debt": -24118000000.0,
+    "nd_ebitda": -0.10665876536221437,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 12.172557056833169,
+    "beneish": -1.2673389340522072,
+    "dilution_3y_pa": -0.0048538260437490655,
+    "pe_ttm": 15.965796590212939,
+    "pe_hist_fy": [
+     38.7,
+     40.3,
+     50.9,
+     110.3
+    ],
+    "pe_percentile_5y": 0.0,
+    "fwd_pe_yahoo": 7.746603,
+    "short_pct_float": 0.014400001,
+    "short_zmiana_mm": 0.1937516020711174,
+    "eps_1y": {
+     "teraz": 16.64136,
+     "30d": 15.86091,
+     "90d": 15.61489
+    },
+    "rewizja_30d": 0.04920587784685737,
+    "rewizja_90d": 0.06573661421886401,
+    "wyniki_data": "2027-02-24",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "AVGO": {
+   "price": {
+    "cena": 350.79998779296875,
+    "cena_lokalna": 350.79998779296875,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 364.3599853515625,
+    "chg20": -0.0372159350745116,
+    "ema50": 334.8284502163123,
+    "od_ema50": 0.04770065855018646,
+    "gap_ost": 0.022810342986513854,
+    "avg_dolar_vol_20": 10525763713.065796,
+    "ytd": 0.013579837060295752,
+    "od_szczytu_52t": -0.2715493439009141,
+    "chg60": 0.010077742939877066,
+    "max_ruch_dzienny_20s": 0.1218519860900058,
+    "zmiennosc_roczna_60s": 0.6212710961900753,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.6656882841546838,
+    "gm_range_pp": 5.896198389676643,
+    "gm_ttm": 0.687702011133058,
+    "roic_lata": [
+     0.164,
+     0.098,
+     0.275,
+     0.235
+    ],
+    "roic5": 0.19302598462139273,
+    "bilans_data": "2026-07-31",
+    "ttm_do": "2026-07-31",
+    "net_debt": 35444000000.0,
+    "nd_ebitda": 0.6714277595711228,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 4.203938380528037,
+    "beneish": -2.0962577351969944,
+    "dilution_3y_pa": 0.04287252166717437,
+    "pe_ttm": 43.76634370112721,
+    "pe_hist_fy": [
+     75.8,
+     135.0,
+     24.7,
+     17.1
+    ],
+    "pe_percentile_5y": 50.0,
+    "fwd_pe_yahoo": 11.762629,
+    "short_pct_float": 0.0128999995,
+    "short_zmiana_mm": 0.1629885365674666,
+    "eps_1y": {
+     "teraz": 30.68667,
+     "30d": 30.36103,
+     "90d": 30.29366
+    },
+    "rewizja_30d": 0.010725591325458916,
+    "rewizja_90d": 0.012973341616694833,
+    "wyniki_data": "2027-03-03",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "AMD": {
+   "price": {
+    "cena": 420.2799987792969,
+    "cena_lokalna": 420.2799987792969,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 585.2999877929688,
+    "chg20": -0.2819408721259745,
+    "ema50": 487.11120200459965,
+    "od_ema50": -0.13719906861158926,
+    "gap_ost": 0.0024542887962704096,
+    "avg_dolar_vol_20": 16796728147.102356,
+    "ytd": 0.9624579360877907,
+    "od_szczytu_52t": -0.3528379017597302,
+    "chg60": -0.2289714027537425,
+    "max_ruch_dzienny_20s": 0.132463843229769,
+    "zmiennosc_roczna_60s": 0.9399992723704494,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.4747820760799575,
+    "gm_range_pp": 4.590378550821988,
+    "gm_ttm": 0.5371511576723303,
+    "roic_lata": [
+     0.054,
+     0.031,
+     0.006,
+     0.02
+    ],
+    "roic5": 0.027831078739268933,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -6860000000.0,
+    "nd_ebitda": -0.6062748563853292,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 5.247970452765594,
+    "beneish": -2.714590901645763,
+    "dilution_3y_pa": 0.003708315763015335,
+    "pe_ttm": 90.46583514871334,
+    "pe_hist_fy": [
+     80.5,
+     119.4,
+     278.9,
+     79.1
+    ],
+    "pe_percentile_5y": 50.0,
+    "fwd_pe_yahoo": 24.345755,
+    "short_pct_float": 0.0273,
+    "short_zmiana_mm": 0.167667622484599,
+    "eps_1y": {
+     "teraz": 17.6388,
+     "30d": 17.69068,
+     "90d": 15.57069
+    },
+    "rewizja_30d": -0.0029326176269086623,
+    "rewizja_90d": 0.13282070351410247,
+    "wyniki_data": "2027-02-02",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "MRVL": {
+   "price": {
+    "cena": 148.86000061035156,
+    "cena_lokalna": 148.86000061035156,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 164.4499969482422,
+    "chg20": -0.09480083081301183,
+    "ema50": 177.22988301906557,
+    "od_ema50": -0.16007392165158796,
+    "gap_ost": -0.0030309461111529545,
+    "avg_dolar_vol_20": 4217872347.637024,
+    "ytd": 0.7517062218167816,
+    "od_szczytu_52t": -0.5295641877953217,
+    "chg60": -0.3817079082624545,
+    "max_ruch_dzienny_20s": 0.18367686406674943,
+    "zmiennosc_roczna_60s": 0.9766418252419561,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.46108621960715707,
+    "gm_range_pp": 9.712453221546136,
+    "gm_ttm": 0.5221104091933589,
+    "roic_lata": [
+     0.067,
+     -0.018,
+     -0.02,
+     0.015
+    ],
+    "roic5": 0.01109570299175908,
+    "bilans_data": "2026-07-31",
+    "ttm_do": "2026-07-31",
+    "net_debt": 1353300000.0,
+    "nd_ebitda": 0.28272677892449755,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 4.022354188859597,
+    "beneish": -1.591121350635077,
+    "dilution_3y_pa": -0.0034539096835828342,
+    "pe_ttm": 50.66946536931266,
+    "pe_hist_fy": [
+     25.0
+    ],
+    "pe_percentile_5y": null,
+    "fwd_pe_yahoo": 18.308537,
+    "short_pct_float": 0.0479,
+    "short_zmiana_mm": 0.379199066298753,
+    "eps_1y": {
+     "teraz": 8.66345,
+     "30d": 7.3499,
+     "90d": 6.71985
+    },
+    "rewizja_30d": 0.1787167172342481,
+    "rewizja_90d": 0.28923264656205117,
+    "wyniki_data": "2027-03-04",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "QCOM": {
+   "price": {
+    "cena": 155.64999389648438,
+    "cena_lokalna": 155.64999389648438,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 177.13999938964844,
+    "chg20": -0.12131650427464025,
+    "ema50": 168.65086662007482,
+    "od_ema50": -0.07708749432564688,
+    "gap_ost": 0.008094206851774421,
+    "avg_dolar_vol_20": 1964395763.1145477,
+    "ytd": -0.09003220625850306,
+    "od_szczytu_52t": -0.3799299209335544,
+    "chg60": -0.17518950580882697,
+    "max_ruch_dzienny_20s": 0.10297453774845655,
+    "zmiennosc_roczna_60s": 0.6228881833284113,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.5511081163468341,
+    "gm_range_pp": 3.110778267469394,
+    "gm_ttm": 0.5310296846011132,
+    "roic_lata": [
+     0.188,
+     0.392,
+     0.299,
+     0.276
+    ],
+    "roic5": 0.2887493951171453,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": 7431000000.0,
+    "nd_ebitda": 0.6717591755559573,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 4.589541750745634,
+    "beneish": -2.1448154420247763,
+    "dilution_3y_pa": -0.014007530863559436,
+    "pe_ttm": 12.197050909736177,
+    "pe_hist_fy": [
+     14.4,
+     32.2,
+     18.7,
+     17.1
+    ],
+    "pe_percentile_5y": 0.0,
+    "fwd_pe_yahoo": 12.703173,
+    "short_pct_float": 0.0365,
+    "short_zmiana_mm": 0.20821250777470413,
+    "eps_1y": {
+     "teraz": 12.14303,
+     "30d": 12.84954,
+     "90d": 13.00622
+    },
+    "rewizja_30d": -0.054983291230658815,
+    "rewizja_90d": -0.06636747648432839,
+    "wyniki_data": "2027-02-03",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "ARM": {
+   "price": {
+    "cena": 156.9499969482422,
+    "cena_lokalna": 156.9499969482422,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 199.77999877929688,
+    "chg20": -0.21438583488215113,
+    "ema50": 197.86809370901054,
+    "od_ema50": -0.20679481968903723,
+    "gap_ost": 0.00460171068564641,
+    "avg_dolar_vol_20": 979950991.288681,
+    "ytd": 0.43582472284030405,
+    "od_szczytu_52t": -0.6428571428571428,
+    "chg60": -0.4075122666496779,
+    "max_ruch_dzienny_20s": 0.16077530690769004,
+    "zmiennosc_roczna_60s": 0.9836498153206418,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.9645021424488326,
+    "gm_range_pp": 2.3040280743048758,
+    "gm_ttm": 0.9743777452415813,
+    "roic_lata": [
+     0.145,
+     0.156,
+     0.037,
+     0.27
+    ],
+    "roic5": 0.15198413699863136,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -3121000000.0,
+    "nd_ebitda": -2.834695731153497,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 9.025887628609537,
+    "beneish": -2.5951703107779114,
+    "dilution_3y_pa": 0.012465418340079193,
+    "pe_ttm": 179.41933411818286,
+    "pe_hist_fy": [
+     178.1,
+     142.5,
+     424.9
+    ],
+    "pe_percentile_5y": null,
+    "fwd_pe_yahoo": 51.76735,
+    "short_pct_float": 0.1311,
+    "short_zmiana_mm": 0.22444211548006487,
+    "eps_1y": {
+     "teraz": 3.09429,
+     "30d": 3.07743,
+     "90d": 3.06376
+    },
+    "rewizja_30d": 0.005478597401078034,
+    "rewizja_90d": 0.009964879755594458,
+    "wyniki_data": "2027-02-03",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "TSM": {
+   "price": {
+    "cena": 330.9700012207031,
+    "cena_lokalna": 330.9700012207031,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 405.489990234375,
+    "chg20": -0.1837776290620614,
+    "ema50": 383.32381759394957,
+    "od_ema50": -0.1365785635285106,
+    "gap_ost": -0.003238198602738107,
+    "avg_dolar_vol_20": 6197631116.13205,
+    "ytd": 0.08911114306797407,
+    "od_szczytu_52t": -0.3187113842379281,
+    "chg60": -0.23076745756364392,
+    "max_ruch_dzienny_20s": 0.14084909746158591,
+    "zmiennosc_roczna_60s": 0.5979473456607861,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "TWD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.5748311349402002,
+    "gm_range_pp": 5.531764331780565,
+    "gm_ttm": 0.658461444472224,
+    "roic_lata": [
+     0.482,
+     0.386,
+     0.283,
+     0.417
+    ],
+    "roic5": 0.39209467648383745,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -3028664402000.0,
+    "nd_ebitda": -0.8086856381091333,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 8.442019534574444,
+    "beneish": -2.7003052054334233,
+    "dilution_3y_pa": 2.7561029066092146e-05,
+    "pe_ttm": 22.436376218133518,
+    "pe_hist_fy": [
+     29.0,
+     29.0,
+     19.4,
+     11.9
+    ],
+    "pe_percentile_5y": 50.0,
+    "fwd_pe_yahoo": 14.235783,
+    "short_pct_float": 0.0067000003,
+    "short_zmiana_mm": 0.0065565384359054235,
+    "eps_1y": {
+     "teraz": 23.41529,
+     "30d": 23.38529,
+     "90d": 21.77452
+    },
+    "rewizja_30d": 0.0012828577280845632,
+    "rewizja_90d": 0.07535275174837386,
+    "wyniki_data": "2027-01-14",
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "INTC": {
+   "price": {
+    "cena": 54.650001525878906,
+    "cena_lokalna": 54.650001525878906,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 61.20000076293945,
+    "chg20": -0.1070261299902956,
+    "ema50": 70.58584940435529,
+    "od_ema50": -0.22576547584186335,
+    "gap_ost": 0.007507536318381636,
+    "avg_dolar_vol_20": 6197902040.530434,
+    "ytd": 0.48102979040668803,
+    "od_szczytu_52t": -0.6122463418531665,
+    "chg60": -0.49770220594680437,
+    "max_ruch_dzienny_20s": 0.16341656138062288,
+    "zmiennosc_roczna_60s": 0.9912480791727429,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.37518710647006537,
+    "gm_range_pp": 9.943755084189315,
+    "gm_ttm": 0.3989681426567822,
+    "roic_lata": [
+     -0.0,
+     -0.03,
+     0.0,
+     0.017
+    ],
+    "roic5": -0.0034148421432040983,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -3871000000.0,
+    "nd_ebitda": -0.18926318877426296,
+    "altman_typ": "Z",
+    "altman_prog": 2.99,
+    "altman": 2.6076792466597203,
+    "beneish": -2.618222110607147,
+    "dilution_3y_pa": 0.06476640256983335,
+    "pe_ttm": null,
+    "pe_hist_fy": [
+     125.8,
+     13.6
+    ],
+    "pe_percentile_5y": null,
+    "fwd_pe_yahoo": 30.48556,
+    "short_pct_float": 0.0337,
+    "short_zmiana_mm": 0.1728572723540618,
+    "eps_1y": {
+     "teraz": 1.79134,
+     "30d": 1.79046,
+     "90d": 2.04479
+    },
+    "rewizja_30d": 0.0004914938060609497,
+    "rewizja_90d": -0.12394915859330291,
+    "wyniki_data": "2027-01-28",
+    "form4_P_3lata": 10,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "ASML": {
+   "price": {
+    "cena": 1313.1099853515625,
+    "cena_lokalna": 1313.1099853515625,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 1497.1199951171875,
+    "chg20": -0.12290932615005357,
+    "ema50": 1468.7669942354946,
+    "od_ema50": -0.10597801386798789,
+    "gap_ost": 0.016054417666633514,
+    "avg_dolar_vol_20": 2478345397.687378,
+    "ytd": 0.22736620055947476,
+    "od_szczytu_52t": -0.3399599766638941,
+    "chg60": -0.194247945938419,
+    "max_ruch_dzienny_20s": 0.09284331420587977,
+    "zmiennosc_roczna_60s": 0.5289832473442683,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "EUR",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]",
+     "Retained Earnings: z bilansu rocznego 2025-12-31"
+    ],
+    "gm5": 0.5148393702673897,
+    "gm_range_pp": 2.294010339023189,
+    "gm_ttm": 0.5433721357366335,
+    "roic_lata": [
+     0.868,
+     0.71,
+     0.67,
+     0.936
+    ],
+    "roic5": 0.7957436027792557,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -10772100000.0,
+    "nd_ebitda": -0.6632168056051521,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 4.681644190206074,
+    "beneish": -3.0595414493083926,
+    "dilution_3y_pa": -0.007808741471058145,
+    "pe_ttm": 34.9008348659213,
+    "pe_hist_fy": [
+     36.5,
+     34.6,
+     34.3,
+     36.0
+    ],
+    "pe_percentile_5y": 50.0,
+    "fwd_pe_yahoo": 20.676952,
+    "short_pct_float": 0.0055,
+    "short_zmiana_mm": 0.8565944091544455,
+    "eps_1y": {
+     "teraz": 57.1042,
+     "30d": 56.94492,
+     "90d": 51.72218
+    },
+    "rewizja_30d": 0.002797088836018924,
+    "rewizja_90d": 0.10405632554544297,
+    "wyniki_data": "2027-01-27",
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "AMAT": {
+   "price": {
+    "cena": 309.8699951171875,
+    "cena_lokalna": 309.8699951171875,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 380.95001220703125,
+    "chg20": -0.1865862050457543,
+    "ema50": 373.4931448555192,
+    "od_ema50": -0.1703462315565214,
+    "gap_ost": 0.014415624342481781,
+    "avg_dolar_vol_20": 2664169770.623474,
+    "ytd": 0.20576678817173355,
+    "od_szczytu_52t": -0.5714107951352869,
+    "chg60": -0.25761859212188787,
+    "max_ruch_dzienny_20s": 0.1461850759031844,
+    "zmiennosc_roczna_60s": 0.7926588504210668,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.4733638287640326,
+    "gm_range_pp": 2.1630251720346605,
+    "gm_ttm": 0.49398449914064274,
+    "roic_lata": [
+     0.368,
+     0.4,
+     0.405,
+     0.413
+    ],
+    "roic5": 0.396559681728731,
+    "bilans_data": "2026-07-31",
+    "ttm_do": "2026-07-31",
+    "net_debt": -1887000000.0,
+    "nd_ebitda": -0.1586247478143914,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 9.803720458807623,
+    "beneish": -2.64638308152668,
+    "dilution_3y_pa": -0.020562081409544963,
+    "pe_ttm": 26.536315505279216,
+    "pe_hist_fy": [
+     26.4,
+     20.7,
+     16.1,
+     11.4
+    ],
+    "pe_percentile_5y": 100.0,
+    "fwd_pe_yahoo": 12.442284,
+    "short_pct_float": 0.0277,
+    "short_zmiana_mm": 0.5175666649668138,
+    "eps_1y": {
+     "teraz": 24.93668,
+     "30d": 24.98457,
+     "90d": 23.59645
+    },
+    "rewizja_30d": -0.0019167830384914097,
+    "rewizja_90d": 0.05679795053917003,
+    "wyniki_data": "2027-02-11",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "LRCX": {
+   "price": {
+    "cena": 182.14999389648438,
+    "cena_lokalna": 182.14999389648438,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 233.77999877929688,
+    "chg20": -0.2208486831739378,
+    "ema50": 228.84151590736772,
+    "od_ema50": -0.2040343153022265,
+    "gap_ost": 0.010738200452813818,
+    "avg_dolar_vol_20": 2584697520.071335,
+    "ytd": 0.06408459919425602,
+    "od_szczytu_52t": -0.5796506137566652,
+    "chg60": -0.3236419162015921,
+    "max_ruch_dzienny_20s": 0.14454078472652454,
+    "zmiennosc_roczna_60s": 0.8327171364775976,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.47778234410871123,
+    "gm_range_pp": 5.847164516214754,
+    "gm_ttm": 0.510537170273885,
+    "roic_lata": [
+     0.633,
+     0.608,
+     0.458,
+     0.543
+    ],
+    "roic5": 0.5602649252724263,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -3701940000.0,
+    "nd_ebitda": -0.3576986904943076,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 10.939790016040897,
+    "beneish": -1.6759493823062108,
+    "dilution_3y_pa": -0.020860710027649443,
+    "pe_ttm": 26.97637147017954,
+    "pe_hist_fy": [
+     74.6,
+     23.0,
+     36.3,
+     19.0
+    ],
+    "pe_percentile_5y": 50.0,
+    "fwd_pe_yahoo": 14.984777,
+    "short_pct_float": 0.025799999,
+    "short_zmiana_mm": 0.17066977530772043,
+    "eps_1y": {
+     "teraz": 12.21254,
+     "30d": 12.26311,
+     "90d": 11.65184
+    },
+    "rewizja_30d": -0.004123750011212346,
+    "rewizja_90d": 0.048121155113698855,
+    "wyniki_data": "2027-01-27",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "KLAC": {
+   "price": {
+    "cena": 142.10000610351562,
+    "cena_lokalna": 142.10000610351562,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 157.3000030517578,
+    "chg20": -0.09663062080959273,
+    "ema50": 155.0922197010539,
+    "od_ema50": -0.08377089207041621,
+    "gap_ost": 0.0183486238532109,
+    "avg_dolar_vol_20": 1775306862.6216507,
+    "ytd": 0.16947034203870492,
+    "od_szczytu_52t": -0.5290178975571878,
+    "chg60": -0.1590720221544114,
+    "max_ruch_dzienny_20s": 0.14960197797776842,
+    "zmiennosc_roczna_60s": 0.762475736109126,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.6049736578685941,
+    "gm_range_pp": 1.4909005831449051,
+    "gm_ttm": 0.6146518684429223,
+    "roic_lata": [
+     0.611,
+     0.654,
+     0.525,
+     0.571
+    ],
+    "roic5": 0.5900317085768595,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": 1251453000.0,
+    "nd_ebitda": 0.184597132419601,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 6.400912807506056,
+    "beneish": -2.0681229860740022,
+    "dilution_3y_pa": -0.01497436149939213,
+    "pe_ttm": 35.219179409709845,
+    "pe_hist_fy": [
+     81.6,
+     29.1,
+     40.1,
+     19.6
+    ],
+    "pe_percentile_5y": 50.0,
+    "fwd_pe_yahoo": 20.100138,
+    "short_pct_float": 0.02,
+    "short_zmiana_mm": 0.2115452847859971,
+    "eps_1y": {
+     "teraz": 7.09214,
+     "30d": 7.09884,
+     "90d": 6.70539
+    },
+    "rewizja_30d": -0.0009438161727831629,
+    "rewizja_90d": 0.05767748035535569,
+    "wyniki_data": "2027-01-28",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "ASM": {
+   "price": {
+    "cena": 663.3663313394354,
+    "cena_lokalna": 616.4000244140625,
+    "waluta_lokalna": "EUR",
+    "data": "2026-12-11",
+    "c20": 694.5999755859375,
+    "chg20": -0.11258271511729978,
+    "ema50": 696.9223270468211,
+    "od_ema50": -0.11553985215822904,
+    "gap_ost": -0.026679861464672827,
+    "avg_dolar_vol_20": 145723243.21520868,
+    "ytd": 0.19088109251991492,
+    "od_szczytu_52t": -0.42873028321217566,
+    "chg60": -0.2425656996066765,
+    "max_ruch_dzienny_20s": 0.08286429334436218,
+    "zmiennosc_roczna_60s": 0.6070354465317812,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "EUR",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]",
+     "Retained Earnings: z bilansu rocznego 2025-12-31"
+    ],
+    "gm5": 0.4949691280681472,
+    "gm_range_pp": 4.392079732300824,
+    "gm_ttm": 0.5188676711519351,
+    "roic_lata": [
+     0.257,
+     0.232,
+     0.204,
+     0.22
+    ],
+    "roic5": 0.2283769146610508,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -1338700000.0,
+    "nd_ebitda": -0.9450091769024425,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 7.6497385973889624,
+    "beneish": -2.9071737076810393,
+    "dilution_3y_pa": -0.003014709390166792,
+    "pe_ttm": 30.141558495635316,
+    "pe_hist_fy": [
+     35.0,
+     40.0,
+     30.7,
+     29.9
+    ],
+    "pe_percentile_5y": 25.0,
+    "fwd_pe_yahoo": 17.766586,
+    "short_pct_float": null,
+    "short_zmiana_mm": null,
+    "eps_1y": {
+     "teraz": 34.62305,
+     "30d": 34.51238,
+     "90d": 30.68218
+    },
+    "rewizja_30d": 0.0032066754016963905,
+    "rewizja_90d": 0.12844165571025257,
+    "wyniki_data": "2027-02-23",
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "MU": {
+   "price": {
+    "cena": 756.75,
+    "cena_lokalna": 756.75,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 798.4400024414062,
+    "chg20": -0.052214320818007476,
+    "ema50": 790.1196794997178,
+    "od_ema50": -0.04223370252066949,
+    "gap_ost": 0.025374430125294944,
+    "avg_dolar_vol_20": 26365744715.30945,
+    "ytd": 1.651448758943641,
+    "od_szczytu_52t": -0.37642146786133746,
+    "chg60": -0.2258312020460358,
+    "max_ruch_dzienny_20s": 0.19039208858069423,
+    "zmiennosc_roczna_60s": 0.9598339219077415,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.33436887775949575,
+    "gm_range_pp": 89.82794953062545,
+    "gm_ttm": 0.8071598041865633,
+    "roic_lata": [
+     0.814,
+     0.137,
+     0.021,
+     -0.091
+    ],
+    "roic5": 0.22004473342072822,
+    "bilans_data": "2026-08-31",
+    "ttm_do": "2026-08-31",
+    "net_debt": -38255000000.0,
+    "nd_ebitda": -0.350064055636896,
+    "altman_typ": "Z",
+    "altman_prog": 2.99,
+    "altman": 13.181809716914177,
+    "beneish": -0.15186970468626274,
+    "dilution_3y_pa": 0.009919493242757538,
+    "pe_ttm": 10.07290011651308,
+    "pe_hist_fy": [
+     12.8,
+     15.6,
+     137.2
+    ],
+    "pe_percentile_5y": null,
+    "fwd_pe_yahoo": 3.951185,
+    "short_pct_float": 0.0216,
+    "short_zmiana_mm": 0.04373552892739219,
+    "eps_1y": {
+     "teraz": 203.1113,
+     "30d": 207.76048,
+     "90d": 172.47629
+    },
+    "rewizja_30d": -0.02237759558506991,
+    "rewizja_90d": 0.177618674427656,
+    "wyniki_data": "2026-12-17",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "000660.KS": {
+   "price": {
+    "cena": 878.6418157856094,
+    "cena_lokalna": 1165000.0,
+    "waluta_lokalna": "KRW",
+    "data": "2026-12-11",
+    "c20": 1216000.0,
+    "chg20": -0.04194078947368418,
+    "ema50": 1322047.5208937414,
+    "od_ema50": -0.11879113149243903,
+    "gap_ost": -0.06230283911671919,
+    "avg_dolar_vol_20": 3382039820.163462,
+    "ytd": 0.7895545314900154,
+    "od_szczytu_52t": -0.6008907159986296,
+    "chg60": -0.31349440188568056,
+    "max_ruch_dzienny_20s": 0.11441441441441436,
+    "zmiennosc_roczna_60s": 0.8309869797299825,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "KRW",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.3547338215944378,
+    "gm_range_pp": 62.04268275496146,
+    "gm_ttm": 0.8164490694561358,
+    "roic_lata": [
+     0.351,
+     0.226,
+     -0.082,
+     0.068
+    ],
+    "roic5": 0.14087728460065896,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": -96337190000000.0,
+    "nd_ebitda": -0.40972663954362215,
+    "altman_typ": "Z",
+    "altman_prog": 2.99,
+    "altman": 9.88325166851202,
+    "beneish": -2.2431506738752622,
+    "dilution_3y_pa": 0.006760206833417826,
+    "pe_ttm": 4.34889875098692,
+    "pe_hist_fy": [
+     10.6,
+     6.1,
+     23.1
+    ],
+    "pe_percentile_5y": null,
+    "fwd_pe_yahoo": 2.2341418,
+    "short_pct_float": null,
+    "short_zmiana_mm": null,
+    "eps_1y": {
+     "teraz": 533090.6,
+     "30d": 537848.2,
+     "90d": 469405.72
+    },
+    "rewizja_30d": -0.008845618522103416,
+    "rewizja_90d": 0.1356712909250446,
+    "wyniki_data": "2027-01-27",
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "TXN": {
+   "price": {
+    "cena": 275.8500061035156,
+    "cena_lokalna": 275.8500061035156,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 312.4800109863281,
+    "chg20": -0.11722351380874463,
+    "ema50": 284.7266469157568,
+    "od_ema50": -0.03117601007280346,
+    "gap_ost": 0.010934362267021935,
+    "avg_dolar_vol_20": 2207103829.9594116,
+    "ytd": 0.5900051724557978,
+    "od_szczytu_52t": -0.16982663080260363,
+    "chg60": 0.06860614569654166,
+    "max_ruch_dzienny_20s": 0.1124695206752162,
+    "zmiennosc_roczna_60s": 0.5759030318265668,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.6170557956112448,
+    "gm_range_pp": 11.734645469874582,
+    "gm_ttm": 0.6024270442068766,
+    "roic_lata": [
+     0.198,
+     0.191,
+     0.308,
+     0.598
+    ],
+    "roic5": 0.3237654304690236,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": 5413000000.0,
+    "nd_ebitda": 0.49079698975428415,
+    "altman_typ": "Z",
+    "altman_prog": 2.99,
+    "altman": 12.356050529187337,
+    "beneish": -2.6657113752126467,
+    "dilution_3y_pa": 0.00036778230605349904,
+    "pe_ttm": 35.45553630862155,
+    "pe_hist_fy": [
+     31.5,
+     35.6,
+     23.8,
+     17.1
+    ],
+    "pe_percentile_5y": 75.0,
+    "fwd_pe_yahoo": 23.28422,
+    "short_pct_float": 0.0297,
+    "short_zmiana_mm": 0.33108358200378496,
+    "eps_1y": {
+     "teraz": 11.59545,
+     "30d": 11.55494,
+     "90d": 10.1005
+    },
+    "rewizja_30d": 0.003505859831379521,
+    "rewizja_90d": 0.14800752437998121,
+    "wyniki_data": "2027-01-26",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "ADI": {
+   "price": {
+    "cena": 338.6099853515625,
+    "cena_lokalna": 338.6099853515625,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 409.2900085449219,
+    "chg20": -0.1726893442736016,
+    "ema50": 372.3469722686486,
+    "od_ema50": -0.09060631461975421,
+    "gap_ost": 0.0035682175665237015,
+    "avg_dolar_vol_20": 2000515596.2686157,
+    "ytd": 0.2485618366900042,
+    "od_szczytu_52t": -0.2398985880379838,
+    "chg60": -0.06628983579077052,
+    "max_ruch_dzienny_20s": 0.17372934070750823,
+    "zmiennosc_roczna_60s": 0.6729633830509291,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.6131541899831534,
+    "gm_range_pp": 6.930182451768452,
+    "gm_ttm": 0.6579962143085192,
+    "roic_lata": [
+     0.063,
+     0.042,
+     0.078,
+     0.07
+    ],
+    "roic5": 0.06347298236130358,
+    "bilans_data": "2026-07-31",
+    "ttm_do": "2026-07-31",
+    "net_debt": 6796649000.0,
+    "nd_ebitda": 0.9641483415352355,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 4.078647818442088,
+    "beneish": -2.766739216444401,
+    "dilution_3y_pa": -0.013024453647741852,
+    "pe_ttm": 39.680422317734894,
+    "pe_hist_fy": [
+     50.6,
+     67.7,
+     23.6,
+     26.4
+    ],
+    "pe_percentile_5y": 50.0,
+    "fwd_pe_yahoo": 17.135534,
+    "short_pct_float": 0.0255,
+    "short_zmiana_mm": 0.14109861035639026,
+    "eps_1y": {
+     "teraz": 19.82964,
+     "30d": 19.57756,
+     "90d": 19.17462
+    },
+    "rewizja_30d": 0.012875966157172014,
+    "rewizja_90d": 0.034160781282758235,
+    "wyniki_data": "2027-02-17",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "ON": {
+   "price": {
+    "cena": 63.77000045776367,
+    "cena_lokalna": 63.77000045776367,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 73.7300033569336,
+    "chg20": -0.13508751452177004,
+    "ema50": 69.91235128126779,
+    "od_ema50": -0.08785787791333932,
+    "gap_ost": 0.005999720408105258,
+    "avg_dolar_vol_20": 631185752.977848,
+    "ytd": 0.17765463824201855,
+    "od_szczytu_52t": -0.5238557160819192,
+    "chg60": -0.06632507161912282,
+    "max_ruch_dzienny_20s": 0.09746871261679768,
+    "zmiennosc_roczna_60s": 0.6710416829337948,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.4363117289556746,
+    "gm_range_pp": 15.87794759613158,
+    "gm_ttm": 0.3867675689254537,
+    "roic_lata": [
+     0.076,
+     0.17,
+     0.247,
+     0.349
+    ],
+    "roic5": 0.2105052463979168,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": 118200000.0,
+    "nd_ebitda": 0.055963259315373326,
+    "altman_typ": "Z",
+    "altman_prog": 2.99,
+    "altman": 4.481913977771185,
+    "beneish": -3.0471458073486533,
+    "dilution_3y_pa": -0.027934362909805777,
+    "pe_ttm": 36.0223650990689,
+    "pe_hist_fy": [
+     177.5,
+     17.0,
+     16.3,
+     14.2
+    ],
+    "pe_percentile_5y": 75.0,
+    "fwd_pe_yahoo": 13.618546,
+    "short_pct_float": 0.1029,
+    "short_zmiana_mm": 0.019053454053642227,
+    "eps_1y": {
+     "teraz": 4.73472,
+     "30d": 4.73561,
+     "90d": 4.5291
+    },
+    "rewizja_30d": -0.00018793777359205066,
+    "rewizja_90d": 0.04539974829436333,
+    "wyniki_data": "2027-02-08",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "NXPI": {
+   "price": {
+    "cena": 252.0,
+    "cena_lokalna": 252.0,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 267.2900085449219,
+    "chg20": -0.05720381628987148,
+    "ema50": 251.91342147965636,
+    "od_ema50": 0.0003436836347785466,
+    "gap_ost": 0.0109050607063097,
+    "avg_dolar_vol_20": 1352548840.1931763,
+    "ytd": 0.1609693302976034,
+    "od_szczytu_52t": -0.24249259077045804,
+    "chg60": 0.10550560813220167,
+    "max_ruch_dzienny_20s": 0.08879440963117391,
+    "zmiennosc_roczna_60s": 0.5296329702857592,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.5624860567618147,
+    "gm_range_pp": 2.1858194643370688,
+    "gm_ttm": 0.5655963969199477,
+    "roic_lata": [
+     0.128,
+     0.167,
+     0.191,
+     0.207
+    ],
+    "roic5": 0.17364578118100754,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": 7351000000.0,
+    "nd_ebitda": 1.3661029548411077,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 2.9328935486122876,
+    "beneish": -2.580001122106718,
+    "dilution_3y_pa": -0.008563338627652572,
+    "pe_ttm": 19.676999063197027,
+    "pe_hist_fy": [
+     27.2,
+     21.1,
+     21.1,
+     14.7
+    ],
+    "pe_percentile_5y": 25.0,
+    "fwd_pe_yahoo": 13.610263,
+    "short_pct_float": 0.032,
+    "short_zmiana_mm": 0.1634535615602477,
+    "eps_1y": {
+     "teraz": 18.356,
+     "30d": 18.34177,
+     "90d": 18.09511
+    },
+    "rewizja_30d": 0.0007758247977158739,
+    "rewizja_90d": 0.014417707325349305,
+    "wyniki_data": "2027-02-01",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  },
+  "MCHP": {
+   "price": {
+    "cena": 59.5,
+    "cena_lokalna": 59.5,
+    "waluta_lokalna": "USD",
+    "data": "2026-12-11",
+    "c20": 62.08000183105469,
+    "chg20": -0.04155930661980223,
+    "ema50": 66.22318563131945,
+    "od_ema50": -0.101523138266846,
+    "gap_ost": 0.01241257124130457,
+    "avg_dolar_vol_20": 926458672.6437187,
+    "ytd": -0.06622726208190988,
+    "od_szczytu_52t": -0.42188106239246603,
+    "chg60": -0.1598418489636272,
+    "max_ruch_dzienny_20s": 0.10425690362859319,
+    "zmiennosc_roczna_60s": 0.6723609254316031,
+    "zrodlo": "Yahoo/yfinance"
+   },
+   "fund": {
+    "waluta_sprawozdan": "USD",
+    "lata": 4,
+    "notatki": [
+     "tylko 4 lat sprawozdań (Yahoo) zamiast 5 [ZAŁOŻENIE]"
+    ],
+    "gm5": 0.6169021083211916,
+    "gm_range_pp": 11.452815761093616,
+    "gm_ttm": 0.6270121711817825,
+    "roic_lata": [
+     0.037,
+     0.026,
+     0.17,
+     0.2
+    ],
+    "roic5": 0.10812474830591642,
+    "bilans_data": "2026-09-30",
+    "ttm_do": "2026-09-30",
+    "net_debt": 5097800000.0,
+    "nd_ebitda": 2.7456239564819303,
+    "altman_typ": "Z''",
+    "altman_prog": 2.6,
+    "altman": 3.2154110504487052,
+    "beneish": -2.474048013787053,
+    "dilution_3y_pa": -0.00207030954573717,
+    "pe_ttm": 38.63655253549696,
+    "pe_hist_fy": [
+     152.3,
+     25.2,
+     20.4
+    ],
+    "pe_percentile_5y": null,
+    "fwd_pe_yahoo": 13.247633,
+    "short_pct_float": 0.0949,
+    "short_zmiana_mm": 0.05594283668724853,
+    "eps_1y": {
+     "teraz": 4.4574,
+     "30d": 4.59915,
+     "90d": 4.56515
+    },
+    "rewizja_30d": -0.03082091255992958,
+    "rewizja_90d": -0.023602729373624176,
+    "wyniki_data": "2027-02-04",
+    "form4_P_3lata": 0,
+    "insiderzy_oportunistyczni_30d": []
+   }
+  }
+ }
+}

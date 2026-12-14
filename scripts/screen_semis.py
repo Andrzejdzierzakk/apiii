@@ -301,7 +301,7 @@ def gates(fd, pm, avail, usd_pln):
     g["H6"] = gate(None if not pm else pm["chg20"] <= -0.15)
     h7 = None
     if pm and avail is not None and pm.get("waluta") == "USD":
-        h7 = bool(avail) and pm["avg_dolar_vol_20"] >= 50e6
+        h7 = None if pm.get("avg_dolar_vol_20") is None else (bool(avail) and pm["avg_dolar_vol_20"] >= 50e6)
     g["H7"] = gate(h7)
     return g
 
@@ -413,12 +413,18 @@ def eff_bets(n):
 
 # ---------- główny przebieg ----------
 def main():
+    # Workaround: bez klucza AV dane dostarcza build_overrides.py (Yahoo/FRED/NBP/SEC); odśwież raz dziennie
+    if not AV_KEY and "--no-build" not in sys.argv:
+        stale = not OVERRIDES.exists() or date.fromtimestamp(OVERRIDES.stat().st_mtime).isoformat() != TODAY
+        if stale:
+            import subprocess
+            subprocess.run([sys.executable, str(ROOT / "scripts" / "build_overrides.py")], check=False)
     cfg = yaml.safe_load((ROOT / "config" / "portfolio.yaml").read_text())
     ov = load_overrides()
     S = cfg["podsumowanie"]
     rate = {"usd": cfg["kursy_bazowe"]["usd_pln"], "eur": cfg["kursy_bazowe"]["eur_pln"], "zrodlo": "portfolio.yaml [ZAŁOŻENIE]"}
     if ov.get("usd_pln"):
-        rate.update(usd=ov["usd_pln"], zrodlo="overrides")
+        rate.update(usd=ov["usd_pln"], eur=ov.get("eur_pln", rate["eur"]), zrodlo=ov.get("fx_zrodlo", "overrides"))
     else:
         fx = cached("fx_usdpln", lambda: av("CURRENCY_EXCHANGE_RATE", from_currency="USD", to_currency="PLN"), lambda x: "Realtime Currency Exchange Rate" in x)
         if fx:
@@ -431,12 +437,11 @@ def main():
     prices, quotes, splits = {}, {}, {}
     bench = {}
     for sym in BENCH:
-        rows = daily(sym)
-        bench[sym] = price_metrics(rows, None)
+        bench[sym] = ov.get("bench", {}).get(sym) or price_metrics(daily(sym), None)
     for t in UNIVERSE:
         o = ov.get("prices", {}).get(t)
         if o:
-            prices[t] = {"waluta": "USD", "zrodlo": "overrides", **o}
+            prices[t] = {"waluta": "USD", "zrodlo": "overrides", "gap_ost": None, "avg_dolar_vol_20": None, **o}
             continue
         sym = ov.get("av_symbol", {}).get(t) or AV_SYMBOL.get(t, t)
         sp = get_splits(sym)
@@ -509,7 +514,7 @@ def main():
         if dec.startswith("kandydat") and regime[0] != "A":
             dec += " (silnik dyslokacji wstrzymany: reżim " + regime[0] + ")"
         rows_out.append({"ticker": t, "segment": seg, "cena": pm and round(pm["cena"], 2), "chg20_pct": pm and round(pm["chg20"] * 100, 1),
-                         "od_ema50_pct": pm and pm.get("od_ema50") is not None and round(pm["od_ema50"] * 100, 1), "gap_ost_pct": pm and round(pm["gap_ost"] * 100, 1),
+                         "od_ema50_pct": pm and pm.get("od_ema50") is not None and round(pm["od_ema50"] * 100, 1), "gap_ost_pct": pm and pm.get("gap_ost") is not None and round(pm["gap_ost"] * 100, 1),
                          "bramki": g, "fundamenty": fd, "punkty": parts, "wynik_D4": sc, "decyzja": dec, "w_portfelu": expo > 0,
                          "ekspozycja_pln": expo, "udzial_pct": round(expo / total * 100, 2), "zapas_do_15pct_pln": round(usd_cap),
                          "slot": slot, "belka_netto_slot": belka_scenarios(slot_usd * rate["usd"], 0 if qccy == "USD" else FX_XTB) if (slot and acct.startswith("XTB")) else None})

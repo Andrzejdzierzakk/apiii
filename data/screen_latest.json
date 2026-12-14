@@ -1,43 +1,58 @@
 {
  "data": "2026-12-14",
- "rezim": "nie wiem (brak 2 źródeł VIX) -> traktuj jak B",
+ "rezim": "B",
  "vix": {
-  "FRED_VIXCLS": null,
-  "CBOE": null
+  "FRED_VIXCLS": {
+   "data": "2026-12-11",
+   "vix": 23.25
+  },
+  "Yahoo_^VIX": {
+   "data": "2026-12-11",
+   "vix": 23.25
+  }
  },
  "sprzecznosci": [],
  "kursy": {
-  "usd": 4.1319,
-  "eur": 4.446,
-  "zrodlo": "portfolio.yaml [ZAŁOŻENIE]"
+  "usd": 4.1325,
+  "eur": 4.4788,
+  "zrodlo": "NBP tabela A [PRZETESTOWANE: api.nbp.pl]"
  },
  "benchmarki": {
-  "SMH": null,
-  "SOXX": null,
-  "SPY": null
+  "SMH": {
+   "cena": 427.0299987792969,
+   "chg20": -0.1488848794597355
+  },
+  "SOXX": {
+   "cena": 133.75,
+   "chg20": -0.13704113001080487
+  },
+  "SPY": {
+   "cena": 7066.169921875,
+   "chg20": -0.06931009789227571
+  }
  },
  "portfel": {
   "ekspozycja_pln": {
-   "AMZN": 8343,
+   "AMZN": 8344,
    "AVGO": 12145,
    "TSM": 26874,
-   "V": 8871,
-   "WDC": 2511,
-   "LRCX": 6016,
-   "AMAT": 6606,
-   "ASM": 34761,
-   "ASML": 8018,
-   "000660.KS": 8052,
-   "MU": 12458,
+   "V": 8872,
+   "WDC": 2512,
+   "LRCX": 6061,
+   "AMAT": 6655,
+   "ASM": 34813,
+   "ASML": 8077,
+   "000660.KS": 8111,
+   "MU": 12460,
    "GOOGL": 13874,
    "NVDA": 25239,
    "LLY": 22713,
    "UNH": 7260
   },
-  "akcje_pln": 203739,
-  "gotowka_pln": 29130,
-  "razem_policzone_pln": 232869,
-  "semi_policzone_pln": 140168,
+  "akcje_pln": 204009,
+  "gotowka_pln": 29136,
+  "razem_policzone_pln": 233145,
+  "semi_policzone_pln": 140435,
   "razem_yaml_pln": 232869,
   "semi_yaml_pln": 140168
  },
@@ -51,17 +66,17 @@
   "max_nowych_semi_do_progu_z_10k_pln": 17697,
   "warianty": {
    "1 slot": {
-    "kwota_pln": 14462,
+    "kwota_pln": 14464,
     "udzial_semi_po_pct": 66.4,
     "powyzej_progu": true
    },
    "2 sloty (7 000 USD)": {
-    "kwota_pln": 28923,
+    "kwota_pln": 28928,
     "udzial_semi_po_pct": 72.6,
     "powyzej_progu": true
    },
    "2 sloty + 10 000 PLN": {
-    "kwota_pln": 38923,
+    "kwota_pln": 38928,
     "udzial_semi_po_pct": 73.7,
     "powyzej_progu": true
    }
@@ -72,706 +87,1418 @@
   {
    "ticker": "NVDA",
    "segment": "Projektowanie, AI",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 127.53,
+   "chg20_pct": -23.3,
+   "od_ema50_pct": -26.2,
+   "gap_ost_pct": -0.2,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "nie",
+    "H5": "nie",
+    "H6": "tak",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.6892581229928632,
+    "gm_ttm": 0.7467463667900016,
+    "gm_range_pp": 18.059802567178597,
+    "roic5": 0.9107551538241175,
+    "nd_ebitda": -0.10665876536221437,
+    "altman": 12.172557056833169,
+    "beneish": -1.2673389340522072,
+    "net_debt": -24118000000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.25,
+    "wycena": 3.0,
+    "rewizje": 3.0,
     "ryzyko": 1.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 59.6,
+   "decyzja": "pomiń",
    "w_portfelu": true,
    "ekspozycja_pln": 25239,
    "udzial_pct": 10.84,
    "zapas_do_15pct_pln": 9691,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 27.4445,
+    "koszt_usd": 3500.0,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.0,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "AVGO",
    "segment": "Projektowanie, AI",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 350.8,
+   "chg20_pct": -3.7,
+   "od_ema50_pct": 4.8,
+   "gap_ost_pct": 2.3,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
+    "H5": "tak",
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.6656882841546838,
+    "gm_ttm": 0.687702011133058,
+    "gm_range_pp": 5.896198389676643,
+    "roic5": 0.19302598462139273,
+    "nd_ebitda": 0.6714277595711228,
+    "altman": 4.203938380528037,
+    "beneish": -2.0962577351969944,
+    "net_debt": 35444000000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.1,
+    "wycena": 1.5,
+    "rewizje": 2.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 45.5,
+   "decyzja": "watchlista",
    "w_portfelu": true,
    "ekspozycja_pln": 12145,
    "udzial_pct": 5.22,
    "zapas_do_15pct_pln": 22785,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 9.9771,
+    "koszt_usd": 3499.97,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.03,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "AMD",
    "segment": "Projektowanie, AI",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 420.28,
+   "chg20_pct": -28.2,
+   "od_ema50_pct": -13.7,
+   "gap_ost_pct": 0.2,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "nie",
+    "H3": "tak",
+    "H4": "tak",
+    "H5": "tak",
+    "H6": "tak",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.4747820760799575,
+    "gm_ttm": 0.5371511576723303,
+    "gm_range_pp": 4.590378550821988,
+    "roic5": 0.027831078739268933,
+    "nd_ebitda": -0.6062748563853292,
+    "altman": 5.247970452765594,
+    "beneish": -2.714590901645763,
+    "net_debt": -6860000000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.06,
+    "wycena": 1.5,
+    "rewizje": 3.0,
     "ryzyko": 1.0,
-    "dyslokacja": 0.0,
+    "dyslokacja": 1.42,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 55.8,
+   "decyzja": "pomiń",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 8.3277,
+    "koszt_usd": 3499.97,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.03,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "MRVL",
    "segment": "Projektowanie, AI",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 148.86,
+   "chg20_pct": -9.5,
+   "od_ema50_pct": -16.0,
+   "gap_ost_pct": -0.3,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "nie",
+    "H3": "tak",
+    "H4": "nie",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.46108621960715707,
+    "gm_ttm": 0.5221104091933589,
+    "gm_range_pp": 9.712453221546136,
+    "roic5": 0.01109570299175908,
+    "nd_ebitda": 0.28272677892449755,
+    "altman": 4.022354188859597,
+    "beneish": -1.591121350635077,
+    "net_debt": 1353300000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
+    "jakosc": 1.11,
     "wycena": 0.0,
-    "rewizje": 0.0,
+    "rewizje": 3.0,
     "ryzyko": 1.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 33.9,
+   "decyzja": "pomiń",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 23.512,
+    "koszt_usd": 3500.0,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.0,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "QCOM",
    "segment": "Projektowanie, AI",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 155.65,
+   "chg20_pct": -12.1,
+   "od_ema50_pct": -7.7,
+   "gap_ost_pct": 0.8,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
+    "H5": "tak",
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.5511081163468341,
+    "gm_ttm": 0.5310296846011132,
+    "gm_range_pp": 3.110778267469394,
+    "roic5": 0.2887493951171453,
+    "nd_ebitda": 0.6717591755559573,
+    "altman": 4.589541750745634,
+    "beneish": -2.1448154420247763,
+    "net_debt": 7431000000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
+    "jakosc": 2.66,
+    "wycena": 3.0,
     "rewizje": 0.0,
     "ryzyko": 1.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 41.7,
+   "decyzja": "watchlista",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 22.4863,
+    "koszt_usd": 3499.99,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.01,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "ARM",
    "segment": "Projektowanie, AI",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 156.95,
+   "chg20_pct": -21.4,
+   "od_ema50_pct": -20.7,
+   "gap_ost_pct": 0.5,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "tak",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.9645021424488326,
+    "gm_ttm": 0.9743777452415813,
+    "gm_range_pp": 2.3040280743048758,
+    "roic5": 0.15198413699863136,
+    "nd_ebitda": -2.834695731153497,
+    "altman": 9.025887628609537,
+    "beneish": -2.5951703107779114,
+    "net_debt": -3121000000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
+    "jakosc": 2.26,
     "wycena": 0.0,
-    "rewizje": 0.0,
+    "rewizje": 1.0,
     "ryzyko": 1.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 26.3,
+   "decyzja": "kandydat ilościowy, czeka na H5 (silnik dyslokacji wstrzymany: reżim B)",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 22.3,
+    "koszt_usd": 3499.98,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.02,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "TSM",
    "segment": "Foundry",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 330.97,
+   "chg20_pct": -18.4,
+   "od_ema50_pct": -13.7,
+   "gap_ost_pct": -0.3,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "tak",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.5748311349402002,
+    "gm_ttm": 0.658461444472224,
+    "gm_range_pp": 5.531764331780565,
+    "roic5": 0.39209467648383745,
+    "nd_ebitda": -0.8086856381091333,
+    "altman": 8.442019534574444,
+    "beneish": -2.7003052054334233,
+    "net_debt": -3028664402000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.92,
+    "wycena": 1.5,
+    "rewizje": 1.0,
     "ryzyko": 0.0,
     "dyslokacja": 0.0,
     "insiderzy": null,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 42.7,
+   "decyzja": "kandydat ilościowy, czeka na H5 (silnik dyslokacji wstrzymany: reżim B)",
    "w_portfelu": true,
    "ekspozycja_pln": 26874,
    "udzial_pct": 11.54,
    "zapas_do_15pct_pln": 8056,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 10.5749,
+    "koszt_usd": 3499.97,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.03,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "INTC",
    "segment": "Foundry",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 54.65,
+   "chg20_pct": -10.7,
+   "od_ema50_pct": -22.6,
+   "gap_ost_pct": 0.8,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "nie",
+    "H2": "nie",
+    "H3": "tak",
+    "H4": "nie",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.37518710647006537,
+    "gm_ttm": 0.3989681426567822,
+    "gm_range_pp": 9.943755084189315,
+    "roic5": -0.0034148421432040983,
+    "nd_ebitda": -0.18926318877426296,
+    "altman": 2.6076792466597203,
+    "beneish": -2.618222110607147,
+    "net_debt": -3871000000.0,
+    "altman_prog": 2.99
+   },
    "punkty": {
-    "jakosc": 0.0,
+    "jakosc": 0.76,
     "wycena": 0.0,
-    "rewizje": 0.0,
+    "rewizje": 1.0,
     "ryzyko": 1.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 18.8,
+   "decyzja": "pomiń",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 64.0439,
+    "koszt_usd": 3500.0,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.0,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "ASML",
    "segment": "Sprzęt",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 1313.11,
+   "chg20_pct": -12.3,
+   "od_ema50_pct": -10.6,
+   "gap_ost_pct": 1.6,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
+    "H5": "tak",
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.5148393702673897,
+    "gm_ttm": 0.5433721357366335,
+    "gm_range_pp": 2.294010339023189,
+    "roic5": 0.7957436027792557,
+    "nd_ebitda": -0.6632168056051521,
+    "altman": 4.681644190206074,
+    "beneish": -3.0595414493083926,
+    "net_debt": -10772100000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 3.0,
+    "wycena": 1.5,
+    "rewizje": 3.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": null,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 66.7,
+   "decyzja": "watchlista",
    "w_portfelu": true,
-   "ekspozycja_pln": 8018,
-   "udzial_pct": 3.44,
-   "zapas_do_15pct_pln": 26912,
-   "slot": null,
-   "belka_netto_slot": null
+   "ekspozycja_pln": 8077,
+   "udzial_pct": 3.47,
+   "zapas_do_15pct_pln": 26853,
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 2.6654,
+    "koszt_usd": 3499.96,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.04,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "AMAT",
    "segment": "Sprzęt",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 309.87,
+   "chg20_pct": -18.7,
+   "od_ema50_pct": -17.0,
+   "gap_ost_pct": 1.4,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
+    "H5": "tak",
+    "H6": "tak",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.4733638287640326,
+    "gm_ttm": 0.49398449914064274,
+    "gm_range_pp": 2.1630251720346605,
+    "roic5": 0.396559681728731,
+    "nd_ebitda": -0.1586247478143914,
+    "altman": 9.803720458807623,
+    "beneish": -2.64638308152668,
+    "net_debt": -1887000000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
+    "jakosc": 2.8,
     "wycena": 0.0,
-    "rewizje": 0.0,
+    "rewizje": 1.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 32.3,
+   "decyzja": "pomiń",
    "w_portfelu": true,
-   "ekspozycja_pln": 6606,
-   "udzial_pct": 2.84,
-   "zapas_do_15pct_pln": 28324,
-   "slot": null,
-   "belka_netto_slot": null
+   "ekspozycja_pln": 6655,
+   "udzial_pct": 2.86,
+   "zapas_do_15pct_pln": 28275,
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 11.295,
+    "koszt_usd": 3499.98,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.02,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "LRCX",
    "segment": "Sprzęt",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 182.15,
+   "chg20_pct": -22.1,
+   "od_ema50_pct": -20.4,
+   "gap_ost_pct": 1.1,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "nie",
+    "H5": "tak",
+    "H6": "tak",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.47778234410871123,
+    "gm_ttm": 0.510537170273885,
+    "gm_range_pp": 5.847164516214754,
+    "roic5": 0.5602649252724263,
+    "nd_ebitda": -0.3576986904943076,
+    "altman": 10.939790016040897,
+    "beneish": -1.6759493823062108,
+    "net_debt": -3701940000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.71,
+    "wycena": 1.5,
+    "rewizje": 1.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 41.9,
+   "decyzja": "pomiń",
    "w_portfelu": true,
-   "ekspozycja_pln": 6016,
-   "udzial_pct": 2.58,
-   "zapas_do_15pct_pln": 28914,
-   "slot": null,
-   "belka_netto_slot": null
+   "ekspozycja_pln": 6061,
+   "udzial_pct": 2.6,
+   "zapas_do_15pct_pln": 28869,
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 19.2149,
+    "koszt_usd": 3499.99,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.01,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "KLAC",
    "segment": "Sprzęt",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 142.1,
+   "chg20_pct": -9.7,
+   "od_ema50_pct": -8.4,
+   "gap_ost_pct": 1.8,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
+    "H6": "nie",
     "H7": "nie wiem"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.6049736578685941,
+    "gm_ttm": 0.6146518684429223,
+    "gm_range_pp": 1.4909005831449051,
+    "roic5": 0.5900317085768595,
+    "nd_ebitda": 0.184597132419601,
+    "altman": 6.400912807506056,
+    "beneish": -2.0681229860740022,
+    "net_debt": 1251453000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.91,
+    "wycena": 1.5,
+    "rewizje": 1.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
+   "wynik_D4": 42.9,
    "decyzja": "pomiń/nie wiem",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 24.6305,
+    "koszt_usd": 3499.99,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.01,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "ASM",
    "segment": "Sprzęt",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 663.37,
+   "chg20_pct": -11.3,
+   "od_ema50_pct": -11.6,
+   "gap_ost_pct": -2.7,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
-    "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
+    "H5": "tak",
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.4949691280681472,
+    "gm_ttm": 0.5188676711519351,
+    "gm_range_pp": 4.392079732300824,
+    "roic5": 0.2283769146610508,
+    "nd_ebitda": -0.9450091769024425,
+    "altman": 7.6497385973889624,
+    "beneish": -2.9071737076810393,
+    "net_debt": -1338700000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.8,
+    "wycena": 2.75,
+    "rewizje": 3.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": null,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 2.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 73.3,
+   "decyzja": "watchlista",
    "w_portfelu": true,
-   "ekspozycja_pln": 34761,
-   "udzial_pct": 14.93,
-   "zapas_do_15pct_pln": 169,
-   "slot": null,
-   "belka_netto_slot": null
+   "ekspozycja_pln": 34813,
+   "udzial_pct": 14.95,
+   "zapas_do_15pct_pln": 117,
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 5.2498,
+    "koszt_usd": 3499.95,
+    "prowizja_fx_usd": 17.41,
+    "niewykorzystane_usd": 0.05,
+    "ulamki": true,
+    "pkt": 2
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1640.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 820.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1591.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 302.0
+    },
+    "-20%": {
+     "netto_pln": -3037.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 577.0
+    }
+   }
   },
   {
    "ticker": "MU",
    "segment": "Pamięci",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 756.75,
+   "chg20_pct": -5.2,
+   "od_ema50_pct": -4.2,
+   "gap_ost_pct": 2.5,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "nie",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "nie",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.33436887775949575,
+    "gm_ttm": 0.8071598041865633,
+    "gm_range_pp": 89.82794953062545,
+    "roic5": 0.22004473342072822,
+    "nd_ebitda": -0.350064055636896,
+    "altman": 13.181809716914177,
+    "beneish": -0.15186970468626274,
+    "net_debt": -38255000000.0,
+    "altman_prog": 2.99
+   },
    "punkty": {
-    "jakosc": 0.0,
+    "jakosc": 1.28,
     "wycena": 0.0,
-    "rewizje": 0.0,
+    "rewizje": 3.0,
     "ryzyko": 0.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 31.4,
+   "decyzja": "pomiń",
    "w_portfelu": true,
-   "ekspozycja_pln": 12458,
+   "ekspozycja_pln": 12460,
    "udzial_pct": 5.35,
-   "zapas_do_15pct_pln": 22472,
-   "slot": null,
-   "belka_netto_slot": null
+   "zapas_do_15pct_pln": 22470,
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 4.625,
+    "koszt_usd": 3499.97,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.03,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "000660.KS",
    "segment": "Pamięci",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 878.64,
+   "chg20_pct": -4.2,
+   "od_ema50_pct": -11.9,
+   "gap_ost_pct": -6.2,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "nie",
+    "H2": "nie",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.3547338215944378,
+    "gm_ttm": 0.8164490694561358,
+    "gm_range_pp": 62.04268275496146,
+    "roic5": 0.14087728460065896,
+    "nd_ebitda": -0.40972663954362215,
+    "altman": 9.88325166851202,
+    "beneish": -2.2431506738752622,
+    "net_debt": -96337190000000.0,
+    "altman_prog": 2.99
+   },
    "punkty": {
-    "jakosc": 0.0,
+    "jakosc": 0.75,
     "wycena": 0.0,
-    "rewizje": 0.0,
+    "rewizje": 3.0,
     "ryzyko": 0.0,
     "dyslokacja": 0.0,
     "insiderzy": null,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 2.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 31.9,
+   "decyzja": "pomiń",
    "w_portfelu": true,
-   "ekspozycja_pln": 8052,
-   "udzial_pct": 3.46,
-   "zapas_do_15pct_pln": 26878,
-   "slot": null,
-   "belka_netto_slot": null
+   "ekspozycja_pln": 8111,
+   "udzial_pct": 3.48,
+   "zapas_do_15pct_pln": 26819,
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 3.9636,
+    "koszt_usd": 3500.0,
+    "prowizja_fx_usd": 17.41,
+    "niewykorzystane_usd": 0.0,
+    "ulamki": true,
+    "pkt": 2
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1640.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 820.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1591.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 302.0
+    },
+    "-20%": {
+     "netto_pln": -3037.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 577.0
+    }
+   }
   },
   {
    "ticker": "TXN",
    "segment": "Analogowe i mocy",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 275.85,
+   "chg20_pct": -11.7,
+   "od_ema50_pct": -3.1,
+   "gap_ost_pct": 1.1,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.6170557956112448,
+    "gm_ttm": 0.6024270442068766,
+    "gm_range_pp": 11.734645469874582,
+    "roic5": 0.3237654304690236,
+    "nd_ebitda": 0.49079698975428415,
+    "altman": 12.356050529187337,
+    "beneish": -2.6657113752126467,
+    "net_debt": 5413000000.0,
+    "altman_prog": 2.99
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 2.0,
+    "wycena": 0.25,
+    "rewizje": 3.0,
     "ryzyko": 3.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 46.7,
+   "decyzja": "watchlista",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 12.688,
+    "koszt_usd": 3499.98,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.02,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "ADI",
    "segment": "Analogowe i mocy",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 338.61,
+   "chg20_pct": -17.3,
+   "od_ema50_pct": -9.1,
+   "gap_ost_pct": 0.4,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "nie",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "tak",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.6131541899831534,
+    "gm_ttm": 0.6579962143085192,
+    "gm_range_pp": 6.930182451768452,
+    "roic5": 0.06347298236130358,
+    "nd_ebitda": 0.9641483415352355,
+    "altman": 4.078647818442088,
+    "beneish": -2.766739216444401,
+    "net_debt": 6796649000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 1.48,
+    "wycena": 1.5,
+    "rewizje": 2.0,
     "ryzyko": 3.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 45.7,
+   "decyzja": "pomiń",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 10.3363,
+    "koszt_usd": 3499.97,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.03,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "ON",
    "segment": "Analogowe i mocy",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 63.77,
+   "chg20_pct": -13.5,
+   "od_ema50_pct": -8.8,
+   "gap_ost_pct": 0.6,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "nie",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.4363117289556746,
+    "gm_ttm": 0.3867675689254537,
+    "gm_range_pp": 15.87794759613158,
+    "roic5": 0.2105052463979168,
+    "nd_ebitda": 0.055963259315373326,
+    "altman": 4.481913977771185,
+    "beneish": -3.0471458073486533,
+    "net_debt": 118200000.0,
+    "altman_prog": 2.99
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 1.45,
+    "wycena": 0.25,
+    "rewizje": 1.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 27.2,
+   "decyzja": "pomiń",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 54.8847,
+    "koszt_usd": 3500.0,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.0,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "NXPI",
    "segment": "Analogowe i mocy",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 252.0,
+   "chg20_pct": -5.7,
+   "od_ema50_pct": 0.0,
+   "gap_ost_pct": 1.1,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "tak",
+    "H3": "tak",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.5624860567618147,
+    "gm_ttm": 0.5655963969199477,
+    "gm_range_pp": 2.1858194643370688,
+    "roic5": 0.17364578118100754,
+    "nd_ebitda": 1.3661029548411077,
+    "altman": 2.9328935486122876,
+    "beneish": -2.580001122106718,
+    "net_debt": 7351000000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
-    "wycena": 0.0,
-    "rewizje": 0.0,
+    "jakosc": 1.74,
+    "wycena": 2.75,
+    "rewizje": 1.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 45.4,
+   "decyzja": "watchlista",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 13.8888,
+    "koszt_usd": 3499.98,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.02,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   },
   {
    "ticker": "MCHP",
    "segment": "Analogowe i mocy",
-   "cena": null,
-   "chg20_pct": null,
-   "od_ema50_pct": null,
-   "gap_ost_pct": null,
+   "cena": 59.5,
+   "chg20_pct": -4.2,
+   "od_ema50_pct": -10.2,
+   "gap_ost_pct": 1.2,
    "bramki": {
-    "H1": "nie wiem",
-    "H2": "nie wiem",
-    "H3": "nie wiem",
-    "H4": "nie wiem",
+    "H1": "tak",
+    "H2": "nie",
+    "H3": "nie",
+    "H4": "tak",
     "H5": "nie wiem",
-    "H6": "nie wiem",
-    "H7": "nie wiem"
+    "H6": "nie",
+    "H7": "tak"
    },
-   "fundamenty": null,
+   "fundamenty": {
+    "gm5": 0.6169021083211916,
+    "gm_ttm": 0.6270121711817825,
+    "gm_range_pp": 11.452815761093616,
+    "roic5": 0.10812474830591642,
+    "nd_ebitda": 2.7456239564819303,
+    "altman": 3.2154110504487052,
+    "beneish": -2.474048013787053,
+    "net_debt": 5097800000.0,
+    "altman_prog": 2.6
+   },
    "punkty": {
-    "jakosc": 0.0,
+    "jakosc": 0.75,
     "wycena": 0.0,
     "rewizje": 0.0,
     "ryzyko": 2.0,
     "dyslokacja": 0.0,
     "insiderzy": 0.0,
-    "wykonalnosc": 0.0
+    "wykonalnosc": 3.0
    },
-   "wynik_D4": null,
-   "decyzja": "pomiń/nie wiem",
+   "wynik_D4": 15.4,
+   "decyzja": "pomiń",
    "w_portfelu": false,
    "ekspozycja_pln": 0,
    "udzial_pct": 0.0,
    "zapas_do_15pct_pln": 34930,
-   "slot": null,
-   "belka_netto_slot": null
+   "slot": {
+    "konto": "XTB_USD",
+    "akcje": 58.8235,
+    "koszt_usd": 3500.0,
+    "prowizja_fx_usd": 0.0,
+    "niewykorzystane_usd": 0.0,
+    "ulamki": true,
+    "pkt": 3
+   },
+   "belka_netto_slot": {
+    "+15%": {
+     "netto_pln": 1757.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "+8%": {
+     "netto_pln": 937.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 0.0
+    },
+    "-10%": {
+     "netto_pln": -1446.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 275.0
+    },
+    "-20%": {
+     "netto_pln": -2893.0,
+     "tarcza_pln_jesli_sa_zyski_do_odliczenia": 550.0
+    }
+   }
   }
  ],
- "ranking_A_spoza_portfela": [],
- "ranking_B_z_zapasem_15pct": [],
+ "ranking_A_spoza_portfela": [
+  "AMD",
+  "TXN",
+  "ADI",
+  "NXPI",
+  "QCOM"
+ ],
+ "ranking_B_z_zapasem_15pct": [
+  "ASML",
+  "AMD",
+  "TXN",
+  "ADI",
+  "AVGO"
+ ],
  "koszyk_strat_xtb": {
   "cel_pln": 10526.0,
   "tarcza_belki_pln": 2000,
@@ -793,36 +1520,36 @@
    {
     "konto": "XTB_EUR",
     "ticker": "LRCX",
-    "strata_pln": 2875,
-    "wartosc_pln": 6016,
+    "strata_pln": 2896,
+    "wartosc_pln": 6061,
     "semi": true
    },
    {
     "konto": "XTB_EUR",
     "ticker": "AMAT",
-    "strata_pln": 2289,
-    "wartosc_pln": 6606,
+    "strata_pln": 2306,
+    "wartosc_pln": 6655,
     "semi": true
    },
    {
     "konto": "XTB_USD",
     "ticker": "MU",
     "strata_pln": 1981,
-    "wartosc_pln": 12458,
+    "wartosc_pln": 12460,
     "semi": true
    },
    {
     "konto": "XTB_EUR",
     "ticker": "ASM",
-    "strata_pln": 1786,
-    "wartosc_pln": 7094,
+    "strata_pln": 1799,
+    "wartosc_pln": 7146,
     "semi": true
    },
    {
     "konto": "XTB_EUR",
     "ticker": "ASML",
-    "strata_pln": 1763,
-    "wartosc_pln": 8018,
+    "strata_pln": 1776,
+    "wartosc_pln": 8077,
     "semi": true
    },
    {
@@ -835,8 +1562,8 @@
    {
     "konto": "XTB_EUR",
     "ticker": "000660.KS",
-    "strata_pln": 840,
-    "wartosc_pln": 8052,
+    "strata_pln": 846,
+    "wartosc_pln": 8111,
     "semi": true
    },
    {
@@ -872,29 +1599,26 @@
    {
     "konto": "XTB_EUR",
     "ticker": "LRCX",
-    "strata_pln": 2875,
-    "wartosc_pln": 6016,
+    "strata_pln": 2896,
+    "wartosc_pln": 6061,
     "semi": true
    },
    {
     "konto": "XTB_EUR",
     "ticker": "AMAT",
-    "strata_pln": 2289,
-    "wartosc_pln": 6606,
+    "strata_pln": 2306,
+    "wartosc_pln": 6655,
     "semi": true
    }
   ],
-  "suma_strat_koszyka_pln": 12185,
-  "wartosc_do_przekierowania_pln": 61358,
-  "z_czego_semi_pln": 61358,
+  "suma_strat_koszyka_pln": 12223,
+  "wartosc_do_przekierowania_pln": 61452,
+  "z_czego_semi_pln": 61452,
   "uwaga": "Odkup tego samego waloru = odroczenie, nie oszczędność [ZAŁOŻENIE z części B]. Kryterium partii >=10% poniżej kosztu: [NIEZWERYFIKOWANE] (brak danych per partia).",
   "semi_po_sprzedazy_koszyka_i_odkupie_innego_semi_pct": 60.19,
   "uwaga_koncentracja": "Rotacja semi->semi nie zmienia udziału semi; sprzedaż GOOGL i zakup semi zwiększa udział."
  },
  "wywolania_av": 0,
- "bledy": [
-  "vix_fred: ProxyError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded ",
-  "vix_cboe: ProxyError: HTTPSConnectionPool(host='cdn.cboe.com', port=443): Max retries exceeded with ur"
- ],
+ "bledy": [],
  "klucz_av": false
 }

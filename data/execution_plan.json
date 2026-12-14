@@ -1,0 +1,598 @@
+{
+ "ctlh_linie": [
+  {
+   "konto": "XTB_EUR",
+   "ticker": "LRCX",
+   "nazwa": "Lam Research",
+   "strata_pln": 2896,
+   "wartosc_pln": 6061,
+   "strata_pct": 32.3,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.4778897740204845,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "AMAT",
+   "nazwa": "Applied Materials",
+   "strata_pln": 2306,
+   "wartosc_pln": 6655,
+   "strata_pct": 25.7,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.3464460941022863,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "ASM",
+   "nazwa": "ASM International",
+   "strata_pln": 1799,
+   "wartosc_pln": 7146,
+   "strata_pct": 20.1,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.2517909409412546,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "ASML",
+   "nazwa": "ASML",
+   "strata_pln": 1776,
+   "wartosc_pln": 8077,
+   "strata_pct": 18.0,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.2198403016524343,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "000660.KS",
+   "nazwa": "SK Hynix",
+   "strata_pln": 846,
+   "wartosc_pln": 8111,
+   "strata_pct": 9.4,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": false,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.10429102314203834,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_USD",
+   "ticker": "MU",
+   "nazwa": "Micron",
+   "strata_pln": 1981,
+   "wartosc_pln": 12460,
+   "strata_pct": 13.7,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "USA T+1",
+   "ostatnia_sesja": "2026-12-30",
+   "zalecana_z_buforem": "2026-12-29",
+   "efektywnosc": 0.15899759215160822,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "GOOGL",
+   "nazwa": "Alphabet (2 partie)",
+   "strata_pln": 1122,
+   "wartosc_pln": 13874,
+   "strata_pct": 7.5,
+   "pct_tag": "PRZETESTOWANE",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": false,
+   "rynek": "USA T+1",
+   "ostatnia_sesja": "2026-12-30",
+   "zalecana_z_buforem": "2026-12-29",
+   "efektywnosc": 0.08085247168350687,
+   "semi": false,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "TSM",
+   "nazwa": "TSMC (5 partii)",
+   "strata_pln": 796,
+   "wartosc_pln": 22771,
+   "strata_pct": 3.6,
+   "pct_tag": "PRZETESTOWANE jako dolna granica (koszt partii stratnych <= koszt linii)",
+   "wartosc_tag": "NIEZWERYFIKOWANE: brak wartości partii stratnych",
+   "spelnia_ctlh": false,
+   "rynek": "USA T+1",
+   "ostatnia_sesja": "2026-12-30",
+   "zalecana_z_buforem": "2026-12-29",
+   "efektywnosc": 0.034944640501406166,
+   "semi": true,
+   "mieszane_partie": true
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "NVDA",
+   "nazwa": "Nvidia (linia EUR)",
+   "strata_pln": 831,
+   "wartosc_pln": 4169,
+   "strata_pct": 16.6,
+   "pct_tag": "PRZETESTOWANE",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.1994334522236161,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "NVDA",
+   "nazwa": "Nvidia (linia USD)",
+   "strata_pln": 3933,
+   "wartosc_pln": 21069,
+   "strata_pct": 15.7,
+   "pct_tag": "PRZETESTOWANE",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "USA T+1",
+   "ostatnia_sesja": "2026-12-30",
+   "zalecana_z_buforem": "2026-12-29",
+   "efektywnosc": 0.1866895560258516,
+   "semi": true,
+   "mieszane_partie": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "ASM",
+   "nazwa": "ASM International (5 partii: 1 zyskowna +2741.19 PLN, 4 stratne -3087.56 PLN)",
+   "strata_pln": 3088,
+   "wartosc_pln": 27667,
+   "strata_pct": 11.0,
+   "pct_tag": "PRZETESTOWANE jako dolna granica (koszt partii stratnych <= koszt linii)",
+   "wartosc_tag": "NIEZWERYFIKOWANE: brak wartości partii stratnych",
+   "spelnia_ctlh": "tak (warunkowo)",
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.11159765336834028,
+   "semi": true,
+   "mieszane_partie": true
+  }
+ ],
+ "koszyk": [
+  {
+   "konto": "XTB_EUR",
+   "ticker": "ASM",
+   "nazwa": "ASM International",
+   "strata_pln": 1799,
+   "wartosc_pln": 7146,
+   "strata_pct": 20.1,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.2517909409412546,
+   "semi": true,
+   "mieszane_partie": false,
+   "udzial_linii": 1.0,
+   "strata_realizowana_pln": 1799,
+   "wartosc_zamykana_pln": 7146
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "ASML",
+   "nazwa": "ASML",
+   "strata_pln": 1776,
+   "wartosc_pln": 8077,
+   "strata_pct": 18.0,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.2198403016524343,
+   "semi": true,
+   "mieszane_partie": false,
+   "udzial_linii": 1.0,
+   "strata_realizowana_pln": 1776,
+   "wartosc_zamykana_pln": 8077
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "NVDA",
+   "nazwa": "Nvidia (linia EUR)",
+   "strata_pln": 831,
+   "wartosc_pln": 4169,
+   "strata_pct": 16.6,
+   "pct_tag": "PRZETESTOWANE",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "UE T+2",
+   "ostatnia_sesja": "2026-12-29",
+   "zalecana_z_buforem": "2026-12-28",
+   "efektywnosc": 0.1994334522236161,
+   "semi": true,
+   "mieszane_partie": false,
+   "udzial_linii": 1.0,
+   "strata_realizowana_pln": 831,
+   "wartosc_zamykana_pln": 4169
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "NVDA",
+   "nazwa": "Nvidia (linia USD)",
+   "strata_pln": 3933,
+   "wartosc_pln": 21069,
+   "strata_pct": 15.7,
+   "pct_tag": "PRZETESTOWANE",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "USA T+1",
+   "ostatnia_sesja": "2026-12-30",
+   "zalecana_z_buforem": "2026-12-29",
+   "efektywnosc": 0.1866895560258516,
+   "semi": true,
+   "mieszane_partie": false,
+   "udzial_linii": 1.0,
+   "strata_realizowana_pln": 3933,
+   "wartosc_zamykana_pln": 21069
+  },
+  {
+   "konto": "XTB_USD",
+   "ticker": "MU",
+   "nazwa": "Micron",
+   "strata_pln": 1981,
+   "wartosc_pln": 12460,
+   "strata_pct": 13.7,
+   "pct_tag": "ZAŁOŻENIE: strata EUR/USD x bieżący kurs NBP, bez kursów historycznych",
+   "wartosc_tag": "PRZETESTOWANE",
+   "spelnia_ctlh": true,
+   "rynek": "USA T+1",
+   "ostatnia_sesja": "2026-12-30",
+   "zalecana_z_buforem": "2026-12-29",
+   "efektywnosc": 0.15899759215160822,
+   "semi": true,
+   "mieszane_partie": false,
+   "udzial_linii": 1.0,
+   "strata_realizowana_pln": 1981,
+   "wartosc_zamykana_pln": 12460
+  }
+ ],
+ "suma_strat_koszyka_pln": 10320,
+ "tarcza_pln": 1961,
+ "wplywy_z_koszyka_pln": 52921,
+ "brakuje_do_celu_pln": 206,
+ "uzupelnienie_opcje": [
+  {
+   "ticker": "LRCX",
+   "konto": "XTB_EUR",
+   "strata_pln": 2896,
+   "powod": "cel rotacji (odkup = odroczenie)",
+   "ctlh": true
+  },
+  {
+   "ticker": "AMAT",
+   "konto": "XTB_EUR",
+   "strata_pln": 2306,
+   "powod": "cel rotacji (odkup = odroczenie)",
+   "ctlh": true
+  },
+  {
+   "ticker": "TSM",
+   "konto": "XTB_PLN",
+   "strata_pln": 796,
+   "powod": "partie mieszane (FIFO)",
+   "ctlh": false
+  },
+  {
+   "ticker": "ASM",
+   "konto": "XTB_PLN",
+   "strata_pln": 3088,
+   "powod": "partie mieszane (FIFO)",
+   "ctlh": "tak (warunkowo)"
+  }
+ ],
+ "blokady_15pct": [
+  {
+   "ticker": "NVDA",
+   "udzial_pct": 10.8,
+   "zapas_pln": 9691,
+   "zapas_po_koszyku_pln": 34929,
+   "zablokowana_1_slot": true,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "AVGO",
+   "udzial_pct": 5.2,
+   "zapas_pln": 22785,
+   "zapas_po_koszyku_pln": 22785,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "AMD",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "MRVL",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "QCOM",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "ARM",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "TSM",
+   "udzial_pct": 11.5,
+   "zapas_pln": 8056,
+   "zapas_po_koszyku_pln": 8056,
+   "zablokowana_1_slot": true,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "INTC",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "ASML",
+   "udzial_pct": 3.5,
+   "zapas_pln": 26853,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "AMAT",
+   "udzial_pct": 2.9,
+   "zapas_pln": 28275,
+   "zapas_po_koszyku_pln": 28275,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "LRCX",
+   "udzial_pct": 2.6,
+   "zapas_pln": 28869,
+   "zapas_po_koszyku_pln": 28869,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "KLAC",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "ASM",
+   "udzial_pct": 14.9,
+   "zapas_pln": 117,
+   "zapas_po_koszyku_pln": 7263,
+   "zablokowana_1_slot": true,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "MU",
+   "udzial_pct": 5.4,
+   "zapas_pln": 22470,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "000660.KS",
+   "udzial_pct": 3.5,
+   "zapas_pln": 26819,
+   "zapas_po_koszyku_pln": 26819,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": true
+  },
+  {
+   "ticker": "TXN",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "ADI",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "ON",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "NXPI",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  },
+  {
+   "ticker": "MCHP",
+   "udzial_pct": 0.0,
+   "zapas_pln": 34930,
+   "zapas_po_koszyku_pln": 34930,
+   "zablokowana_1_slot": false,
+   "zablokowana_2_sloty": false
+  }
+ ],
+ "alokacja": {
+  "slot_usd": 3500.0,
+  "slot_pln": 14464,
+  "zapas_semi_do_65pct_pln": 11197,
+  "zapas_semi_do_65pct_usd": 2709,
+  "zapas_semi_z_10k_pln": 17697,
+  "dodatkowy_zapas_z_10k_pln": 6500,
+  "wariant_A_2_sloty_semi_udzial_pct": 72.6,
+  "wariant_B_semi_do_progu_reszta_poza_semi_usd": {
+   "semi_usd": 2709,
+   "poza_semi_usd": 4291
+  },
+  "wariant_C_rotacja_koszyka_pln": 52921,
+  "rotacja_zmiana_udzialu_semi_pp": 0.0
+ },
+ "fx": {
+  "AMAT": {
+   "waluta_ryzyka": "USD/PLN",
+   "tabela_netto_pln_slot": [
+    {
+     "zwrot_akcji": "+20%",
+     "USDPLN -5%": 1640,
+     "USDPLN +0%": 2343,
+     "USDPLN +5%": 3046
+    },
+    {
+     "zwrot_akcji": "+10%",
+     "USDPLN -5%": 527,
+     "USDPLN +0%": 1172,
+     "USDPLN +5%": 1816
+    },
+    {
+     "zwrot_akcji": "+0%",
+     "USDPLN -5%": -723,
+     "USDPLN +0%": 0,
+     "USDPLN +5%": 586
+    },
+    {
+     "zwrot_akcji": "-15%",
+     "USDPLN -5%": -2784,
+     "USDPLN +0%": -2170,
+     "USDPLN +5%": -1555
+    }
+   ],
+   "cena": 309.87
+  },
+  "LRCX": {
+   "waluta_ryzyka": "USD/PLN",
+   "tabela_netto_pln_slot": [
+    {
+     "zwrot_akcji": "+20%",
+     "USDPLN -5%": 1640,
+     "USDPLN +0%": 2343,
+     "USDPLN +5%": 3046
+    },
+    {
+     "zwrot_akcji": "+10%",
+     "USDPLN -5%": 527,
+     "USDPLN +0%": 1172,
+     "USDPLN +5%": 1816
+    },
+    {
+     "zwrot_akcji": "+0%",
+     "USDPLN -5%": -723,
+     "USDPLN +0%": 0,
+     "USDPLN +5%": 586
+    },
+    {
+     "zwrot_akcji": "-15%",
+     "USDPLN -5%": -2784,
+     "USDPLN +0%": -2170,
+     "USDPLN +5%": -1555
+    }
+   ],
+   "cena": 182.15
+  },
+  "AMD": {
+   "waluta_ryzyka": "USD/PLN",
+   "tabela_netto_pln_slot": [
+    {
+     "zwrot_akcji": "+20%",
+     "USDPLN -5%": 1640,
+     "USDPLN +0%": 2343,
+     "USDPLN +5%": 3046
+    },
+    {
+     "zwrot_akcji": "+10%",
+     "USDPLN -5%": 527,
+     "USDPLN +0%": 1172,
+     "USDPLN +5%": 1816
+    },
+    {
+     "zwrot_akcji": "+0%",
+     "USDPLN -5%": -723,
+     "USDPLN +0%": 0,
+     "USDPLN +5%": 586
+    },
+    {
+     "zwrot_akcji": "-15%",
+     "USDPLN -5%": -2784,
+     "USDPLN +0%": -2170,
+     "USDPLN +5%": -1555
+    }
+   ],
+   "cena": 420.28
+  }
+ },
+ "ostatnia_sesja_us": "2026-12-30",
+ "ostatnia_sesja_eu": "2026-12-29"
+}
