@@ -220,12 +220,11 @@ def build():
 
 
 def test_factor(df, f, y):
-    """Górny kwintyl (dla bramek: przechodzi) minus mediana; IC; bootstrap blokami kwartalnymi."""
+    """Górny kwintyl minus średnia uniwersum (poprawka 14.12: wcześniej mediana → dodatnie obciążenie przez skośność); bramki: przechodzi minus nie; IC; bootstrap blokami kwartalnymi."""
     rows = []
     for d, g in df.dropna(subset=[y, f]).groupby("data"):
         if len(g) < 25:
             continue
-        med = g[y].median()
         if f in ("H1", "H2", "H3", "H4", "stres_ok"):
             p, n = g[g[f] == 1][y], g[g[f] == 0][y]
             if len(p) < 5 or len(n) < 5:
@@ -233,7 +232,7 @@ def test_factor(df, f, y):
             spread, ic = p.mean() - n.mean(), np.nan
         else:
             top = g[g[f] >= g[f].quantile(0.8)][y]
-            spread, ic = top.mean() - med, spearmanr(g[f], g[y]).correlation
+            spread, ic = top.mean() - g[y].mean(), spearmanr(g[f], g[y]).correlation
         rows.append((d, spread, ic, len(g)))
     if len(rows) < 12:
         return None

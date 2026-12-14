@@ -4,7 +4,7 @@ description: Pogłębiona weryfikacja ryzyka i OSINT dla 3–5 finalistów ranki
 ---
 Finaliści = top 3–5 z `data/model_v3_today.json` po H5. Fokus: $ARGUMENTS
 
-Testy 2016–2026 pokazały BRAK przewagi dla: residual momentum, SUE, jakości marż, momentum, opcji/skew. Te wskaźniki można podać informacyjnie, ale NIE mogą zmieniać werdyktu. Działa tylko przychód r/r — więc OSINT ma go mierzyć szybciej i wyłapywać ryzyko.
+Testy 2016–2026 pokazały BRAK przewagi dla: residual momentum, SUE, jakości marż, momentum, opcji/skew. Te wskaźniki można podać informacyjnie, ale NIE mogą zmieniać werdyktu. Po teście szerokim (14.12.2026) żaden czynnik nie ma potwierdzonej przewagi — OSINT służy do wyłapywania ryzyka i weta, nie do potwierdzania wyboru.
 
 1. `python3 scripts/finalists_extra.py <tickery>` → rozwodnienie (SEC dei shares), rewizje EPS 90 d; `python3 scripts/quant_osint_confirm.py` tylko po Form 144 i Lazy Prices (wynik do osobnego pliku, nie nadpisuj `data/quant_confirm.json`).
 2. Równoległe subagenty (sonnet) ze źródeł pierwotnych: miesięczne przychody TSMC/dostawców (trend vs kwartał w modelu), CapEx hyperscalerów (ostatnie 10-Q), restrykcje BIS/Holandia, Form 144 zarządu, odejścia VP.

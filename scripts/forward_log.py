@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dziennik rankingów do rozliczenia na przyszłych danych (jedyny prawdziwy test modelu).
   save   : zapisuje bieżący ranking v3 (data/model_v3_today.json) + ceny zamknięcia do data/forward_log/<sesja>.json
-  settle : rozlicza wpisy starsze niż H sesji: top5/top10 vs mediana uniwersum vs SMH vs „nie robić nic” (0%).
+  settle : rozlicza wpisy starsze niż H sesji: top5/top10 vs średnia uniwersum (nie mediana: skośność) vs SMH vs „nie robić nic” (0%).
 Ceny: yfinance (Close, skorygowane auto_adjust). Wynik rozliczenia dopisywany do tego samego pliku."""
 import json
 import sys
@@ -49,8 +49,8 @@ def settle():
         uni = [r[t] for t in e["ranking"] if t in r]
         top = lambda k: float(np.mean([r[t] for t in e["ranking"][:k] if t in r]))  # noqa: E731
         e["rozliczenie"] = {"data_konca": str(p.index[e["horyzont_sesji"]].date()), "top5": top(5), "top10": top(10),
-                            "mediana_uniwersum": float(np.median(uni)), "SMH": r.get("SMH"), "nie_robic_nic": 0.0,
-                            "top5_minus_mediana": top(5) - float(np.median(uni)), "brak_ceny": [t for t in e["ranking"] if t not in r]}
+                            "srednia_uniwersum": float(np.mean(uni)), "mediana_uniwersum": float(np.median(uni)), "SMH": r.get("SMH"), "nie_robic_nic": 0.0,
+                            "top5_minus_srednia": top(5) - float(np.mean(uni)), "brak_ceny": [t for t in e["ranking"] if t not in r]}
         f.write_text(json.dumps(e, indent=1, ensure_ascii=False))
         print(f.name, {k: round(v, 4) if isinstance(v, float) else v for k, v in e["rozliczenie"].items()})
 

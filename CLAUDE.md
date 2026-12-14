@@ -6,11 +6,11 @@
 - Research jakościowy (H5, Form 4, rewizje) wykonuj subagentami WYŁĄCZNIE dla spółek, które przeszły twarde bramki ilościowe (lub top 5 watchlisty w reżimie B/C).
 - Rygor: styl polski, zero wstępów. Każdą liczbę/twierdzenie oznaczaj tagiem: `[PRZETESTOWANE]`, `[CYTOWANE]`, `[ZAŁOŻENIE]`, `[NIEZWERYFIKOWANE]`. Brak danej = „nie wiem” = bramka NIE PRZECHODZI. Ignoruj wadliwe endpointy Alpha Vantage (`REALTIME_BULK_QUOTES`, `COMPANY_OVERVIEW`, `TIME_SERIES_DAILY_ADJUSTED`). Nie pisz „kup” ani „sprzedaj”. Opcja „nie robić nic” jest zawsze w rankingu.
 
-## Model odbicia (v3, od 14.12.2026)
-- Ranking: przychód r/r (najnowszy kwartał; `scripts/model_v3_today.py`, raport `reports/2026-12-14-test-bramek-i-model-v3.md`). Wybieraj top 5–10, sygnał siedzi w ogonie.
-- Twardy filtr tylko stresu: Altman < 1,81 lub dług netto/EBITDA > 3. H1/H2/Beneish = flagi ryzyka, nie bramki (test 2016–26: odcinały zwycięzców). H5 bez zmian.
-- v2 (zmienność/spadek) tylko informacyjnie = zakład na odbicie sektora. Bez przewagi: residual 20 s, jakość marż, momentum, SUE, czekanie na EMA10.
-- Anty-przeuczenie: każdy nowy czynnik → pre-rejestracja, placebo, holdout, poprawka na liczbę prób. Rankingi zapisuj z datą i rozliczaj po 60 sesjach.
+## Model (stan po teście szerokim EDGAR, 14.12.2026)
+- BRAK potwierdzonego czynnika wyboru spółek. Szeroki test (135 notowanych spółek SIC 3674/3672/3559/3825/3827, 2016–2026, 22 czynniki + Holm; raport `reports/2026-12-14-test-szeroki-edgar.md`): rev_g, momentum, SUE, marże, zmienność, spadek, bramki H1–H4 i filtr stresu = NIE DZIAŁA. rev_g z v3 to artefakt wąskiego uniwersum i boomu 2025–26 (pre-rejestrowany test w płynnej podgrupie też negatywny).
+- log_adv (płynność/wielkość) przeszedł Holma, ale ze znakiem ODWROTNYM do pre-rejestracji i nie działa w przecenach → kandydat, nie sygnał; podejrzenie artefaktu przeżywalności (brak cen spółek przejętych/wycofanych).
+- Priorytet użytkownika: najpierw wiarygodność modelu, potem rankingi. Rankingi (v3 i inne) tylko informacyjnie i z tym zastrzeżeniem; v3 logowany w `data/forward_log/` jako test na przyszłych danych. H5 bez zmian (weto jakościowe, nietestowalne historycznie). H1/H2/Beneish/stres = flagi ryzyka.
+- Anty-przeuczenie: każdy nowy czynnik → skill factor-lab (`prereg.py` przed testem, placebo, Holm z licznikiem prób w `data/prereg/`, holdout 2025+). Spread = górny kwintyl minus ŚREDNIA (nie mediana — skośność zawyża wynik).
 
 ## Token Guard (Web Bash & Context)
 - `pip install` zawsze z `-q`.
