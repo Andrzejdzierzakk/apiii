@@ -1,0 +1,152 @@
+{
+ "pula_strat_xtb_pln": 21374,
+ "pula_strat_bez_linii_mieszanych_pln": 17491,
+ "straty": [
+  {
+   "konto": "XTB_PLN",
+   "ticker": "NVDA",
+   "strata": 3933,
+   "wartosc": 21069,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "ASM",
+   "strata": 3088,
+   "wartosc": 27667,
+   "mieszane": true
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "LRCX",
+   "strata": 2896,
+   "wartosc": 6061,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "AMAT",
+   "strata": 2306,
+   "wartosc": 6655,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_USD",
+   "ticker": "MU",
+   "strata": 1981,
+   "wartosc": 12460,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "ASM",
+   "strata": 1799,
+   "wartosc": 7146,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "ASML",
+   "strata": 1776,
+   "wartosc": 8077,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "GOOGL",
+   "strata": 1122,
+   "wartosc": 13874,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_EUR",
+   "ticker": "000660.KS",
+   "strata": 846,
+   "wartosc": 8111,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "NVDA",
+   "strata": 831,
+   "wartosc": 4169,
+   "mieszane": false
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "TSM",
+   "strata": 796,
+   "wartosc": 22771,
+   "mieszane": true
+  }
+ ],
+ "cel_2026_pln": 10526.0,
+ "tarcza_celu_pln": 2000,
+ "nadwyzka_strat_pln": 6965,
+ "tarcza_nadwyzki_pln": 1323,
+ "zyski_niezrealizowane_xtb_pln": 20824,
+ "belka_gdyby_realizowac_wszystkie_zyski_pln": 3956,
+ "zyski": [
+  {
+   "konto": "XTB_PLN",
+   "ticker": "LLY",
+   "zysk": 13130,
+   "wartosc": 22713,
+   "uwaga": ""
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "UNH",
+   "zysk": 2188,
+   "wartosc": 7260,
+   "uwaga": ""
+  },
+  {
+   "konto": "XTB_PLN",
+   "ticker": "AVGO",
+   "zysk": 1350,
+   "wartosc": 6347,
+   "uwaga": ""
+  }
+ ],
+ "step_up_2026": [
+  {
+   "ticker": "LLY",
+   "konto": "XTB_PLN",
+   "zysk_realizowany": 6965,
+   "udzial_linii": 0.53,
+   "wartosc_pln": 12047,
+   "belka_uniknieta_pln": 1323
+  }
+ ],
+ "koszyk_ctlh": {
+  "suma": 10526,
+  "tarcza": 2000
+ },
+ "odroczenie_ike_vs_xtb": [
+  {
+   "kapital": 28000.0,
+   "zwrot_roczny": 0.08,
+   "lata": 8,
+   "XTB_aktywnie_pln": 46270,
+   "IKE_zwrot_przed_60_pln": 47299,
+   "IKE_po_60_pln": 51826,
+   "przewaga_IKE_przed_60_pln": 1029,
+   "przewaga_IKE_po_60_pln": 5556
+  },
+  {
+   "kapital": 28000.0,
+   "zwrot_roczny": 0.12,
+   "lata": 8,
+   "XTB_aktywnie_pln": 58809,
+   "IKE_zwrot_przed_60_pln": 61475,
+   "IKE_po_60_pln": 69327,
+   "przewaga_IKE_przed_60_pln": 2666,
+   "przewaga_IKE_po_60_pln": 10518
+  }
+ ],
+ "ike_limit_2027": 30099,
+ "ikze_limit_2027": 12039.6,
+ "ikze_zwrot_pit_12pct": 1445,
+ "ikze_zwrot_pit_32pct": 3853
+}

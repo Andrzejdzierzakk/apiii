@@ -1,0 +1,29 @@
+{
+"8035.T": {
+"h5": "nie wiem",
+"h5_zrodlo": "[NIEZWERYFIKOWANE] brak wyników wyszukiwania dla okna 12.11-11.12.2026 (WebSearch 'Tokyo Electron 8035 December 2026')",
+"katalizatory": ["nie wiem: brak potwierdzonej daty wyników Q3 FY2027 (zwykle początek lutego 2027) [NIEZWERYFIKOWANE]"],
+"rewizje": "kierunek w górę: analitycy podnieśli EPS po wynikach półrocznych; konsensus przychodów 2027 ok. JPY 3,53 bln (23 analityków) vs JPY 3,35 bln w starszym źródle [CYTOWANE] (simplywall.st / webull.com, jesień 2026; daty niepełne)",
+"ryzyko": "nie wiem (z wyszukiwania: brak jawnej wzmianki; typowo eksport do Chin i cykliczność WFE) [NIEZWERYFIKOWANE]",
+"xtb_akcje": "nie wiem",
+"xtb_zrodlo": "[NIEZWERYFIKOWANE] brak potwierdzenia w wynikach; trading212.com dotyczy ADR TELWY, nie XTB"
+},
+"MPWR": {
+"h5": "nie wiem",
+"h5_zrodlo": "[NIEZWERYFIKOWANE] brak wyników dla okna 12.11-11.12.2026 (WebSearch MPWR December 2026)",
+"katalizatory": ["2027-01-28: wyniki Q4 (po sesji) [CYTOWANE] barchart.com 'earnings preview what to expect from Monolithic Power Systems report'"],
+"rewizje": "konsensus Strong Buy (14 kupuj/0 sprzedaj/1 trzymaj), cele $1575-2100, średnia $1812 [CYTOWANE] investing.com / barchart.com; brak źródłowych liczb 2027 i kierunku rewizji: nie wiem",
+"ryzyko": "ostrożność wokół laptopów i zapasów; wycena po silnym wzroście [CYTOWANE/NIEZWERYFIKOWANE] (artykuł w wynikach, bez daty)",
+"xtb_akcje": "nie wiem",
+"xtb_zrodlo": "[NIEZWERYFIKOWANE] xtb.com/int/cashstocks/mpwr-us: strona 'cashstocks' z 'zero commission' sugeruje akcje, ale ułamki niepotwierdzone"
+},
+"CLS": {
+"h5": "nie wiem",
+"h5_zrodlo": "[NIEZWERYFIKOWANE] brak wyników z grudnia 2026; najnowsze to wyniki Q3 (27.10.2026): obcięty FCF 2026 do $460 mln z $600 mln (fool.com 2026/10/27, finviz.com) - poza oknem",
+"katalizatory": ["nie wiem: data wyników Q4 (zwykle końcówka stycznia 2027) niepotwierdzona [NIEZWERYFIKOWANE]"],
+"rewizje": "w górę: guidance 2026 podniesiony do $21 mld przychodów i EPS $11,55; ramy 2027: $40 mld, EPS $21,50, marża 9%; cele Citi $436, Barclays 'konserwatywny guidance' [CYTOWANE] earningswhispers.com, cantechletter.com 2026/10, zacks.com",
+"ryzyko": "spalanie gotówki: FCF 2026 obcięty do $460 mln, ujemny przepływ w 2027, capex $1,5-2 mld; koncentracja na AI/hyperscalerach i wycena [CYTOWANE] finviz.com, earningswhispers.com",
+"xtb_akcje": "nie wiem",
+"xtb_zrodlo": "[NIEZWERYFIKOWANE] brak informacji w wynikach wyszukiwania"
+}
+}
