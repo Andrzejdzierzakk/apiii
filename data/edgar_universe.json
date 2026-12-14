@@ -1,0 +1,1036 @@
+{
+ "data": "2026-12-14",
+ "sic": {
+  "3674": "półprzewodniki",
+  "3672": "PCB",
+  "3559": "maszyny specjalne/sprzęt fab",
+  "3825": "przyrządy pomiarowe/testery",
+  "3827": "przyrządy optyczne/metrologia"
+ },
+ "n_cik_edgar": 807,
+ "n_notowane": 145,
+ "per_sic": {
+  "3674": 102,
+  "3672": 12,
+  "3559": 14,
+  "3825": 10,
+  "3827": 7
+ },
+ "spolki": [
+  {
+   "ticker": "NVDA",
+   "cik": 1045810,
+   "nazwa": "NVIDIA CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AVGO",
+   "cik": 1730168,
+   "nazwa": "Broadcom Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SKHY",
+   "cik": 2120882,
+   "nazwa": "SK hynix Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MU",
+   "cik": 723125,
+   "nazwa": "MICRON TECHNOLOGY INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AMD",
+   "cik": 2488,
+   "nazwa": "ADVANCED MICRO DEVICES INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ASML",
+   "cik": 937966,
+   "nazwa": "ASML HOLDING NV",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "INTC",
+   "cik": 50863,
+   "nazwa": "INTEL CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TXN",
+   "cik": 97476,
+   "nazwa": "TEXAS INSTRUMENTS INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AMAT",
+   "cik": 6951,
+   "nazwa": "APPLIED MATERIALS INC /DE",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "LRCX",
+   "cik": 707549,
+   "nazwa": "LAM RESEARCH CORP",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "KLAC",
+   "cik": 319201,
+   "nazwa": "KLA CORP",
+   "sic": "3827",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ADI",
+   "cik": 6281,
+   "nazwa": "ANALOG DEVICES INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ARM",
+   "cik": 1973239,
+   "nazwa": "ARM HOLDINGS PLC /UK",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MRVL",
+   "cik": 1835632,
+   "nazwa": "Marvell Technology, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ASX",
+   "cik": 1122411,
+   "nazwa": "ASE Technology Holding Co., Ltd.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "NXPI",
+   "cik": 1413447,
+   "nazwa": "NXP Semiconductors N.V.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MPWR",
+   "cik": 1280452,
+   "nazwa": "MONOLITHIC POWER SYSTEMS, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "COHR",
+   "cik": 820318,
+   "nazwa": "COHERENT CORP.",
+   "sic": "3827",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "STM",
+   "cik": 932787,
+   "nazwa": "STMicroelectronics N.V.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "TER",
+   "cik": 97210,
+   "nazwa": "TERADYNE, INC",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "UMC",
+   "cik": 1033767,
+   "nazwa": "UNITED MICROELECTRONICS CORP",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "MCHP",
+   "cik": 827054,
+   "nazwa": "MICROCHIP TECHNOLOGY INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ALAB",
+   "cik": 1736297,
+   "nazwa": "Astera Labs, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "VLTO",
+   "cik": 1967680,
+   "nazwa": "Veralto Corp",
+   "sic": "3825",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "FLEX",
+   "cik": 866374,
+   "nazwa": "FLEX LTD.",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ON",
+   "cik": 1097864,
+   "nazwa": "ON SEMICONDUCTOR CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "JBL",
+   "cik": 898293,
+   "nazwa": "JABIL INC",
+   "sic": "3672",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "CBRS",
+   "cik": 2021728,
+   "nazwa": "Cerebras Systems Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CLS",
+   "cik": 1030894,
+   "nazwa": "CELESTICA INC",
+   "sic": "3672",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "Q",
+   "cik": 2058873,
+   "nazwa": "Qnity Electronics, Inc.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "GFS",
+   "cik": 1709048,
+   "nazwa": "GLOBALFOUNDRIES Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "LSCC",
+   "cik": 855658,
+   "nazwa": "LATTICE SEMICONDUCTOR CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SWKS",
+   "cik": 4127,
+   "nazwa": "SKYWORKS SOLUTIONS, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CRDO",
+   "cik": 1807794,
+   "nazwa": "Credo Technology Group Holding Ltd",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MTSI",
+   "cik": 1493594,
+   "nazwa": "MACOM Technology Solutions Holdings, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "FSLR",
+   "cik": 1274494,
+   "nazwa": "FIRST SOLAR, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TSEM",
+   "cik": 928876,
+   "nazwa": "TOWER SEMICONDUCTOR LTD",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SITM",
+   "cik": 1451809,
+   "nazwa": "SITIME Corp",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NXT",
+   "cik": 1852131,
+   "nazwa": "Nextpower Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NVMI",
+   "cik": 1109345,
+   "nazwa": "NOVA LTD.",
+   "sic": "3827",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SMTC",
+   "cik": 88941,
+   "nazwa": "SEMTECH CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "RMBS",
+   "cik": 917273,
+   "nazwa": "RAMBUS INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SANM",
+   "cik": 897723,
+   "nazwa": "SANMINA CORP",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AMKR",
+   "cik": 1047127,
+   "nazwa": "AMKOR TECHNOLOGY, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "VIAV",
+   "cik": 912093,
+   "nazwa": "VIAVI SOLUTIONS INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SLAB",
+   "cik": 1038074,
+   "nazwa": "SILICON LABORATORIES INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TTMI",
+   "cik": 1116942,
+   "nazwa": "TTM TECHNOLOGIES INC",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "FORM",
+   "cik": 1039399,
+   "nazwa": "FORMFACTOR INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ALGM",
+   "cik": 866291,
+   "nazwa": "ALLEGRO MICROSYSTEMS, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CRUS",
+   "cik": 772406,
+   "nazwa": "CIRRUS LOGIC, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "PLXS",
+   "cik": 785786,
+   "nazwa": "PLEXUS CORP",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SIMO",
+   "cik": 1329394,
+   "nazwa": "Silicon Motion Technology CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SYNA",
+   "cik": 817720,
+   "nazwa": "SYNAPTICS Inc",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ITRI",
+   "cik": 780571,
+   "nazwa": "ITRON, INC.",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CAMT",
+   "cik": 1109138,
+   "nazwa": "CAMTEK LTD",
+   "sic": "3827",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MXL",
+   "cik": 1288469,
+   "nazwa": "MAXLINEAR, INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "DIOD",
+   "cik": 29002,
+   "nazwa": "DIODES INC /DEL/",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AAOI",
+   "cik": 1158114,
+   "nazwa": "APPLIED OPTOELECTRONICS, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ACLS",
+   "cik": 1113232,
+   "nazwa": "AXCELIS TECHNOLOGIES INC",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "OSIS",
+   "cik": 1039065,
+   "nazwa": "OSI SYSTEMS INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "KLIC",
+   "cik": 56978,
+   "nazwa": "KULICKE & SOFFA INDUSTRIES INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ACMR",
+   "cik": 1680062,
+   "nazwa": "ACM Research, Inc.",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ENPH",
+   "cik": 1463101,
+   "nazwa": "Enphase Energy, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "IPGP",
+   "cik": 1111928,
+   "nazwa": "IPG PHOTONICS CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "PENG",
+   "cik": 1616533,
+   "nazwa": "Penguin Solutions, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "VECO",
+   "cik": 103145,
+   "nazwa": "VEECO INSTRUMENTS INC",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "POWI",
+   "cik": 833640,
+   "nazwa": "POWER INTEGRATIONS INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "LASR",
+   "cik": 1124796,
+   "nazwa": "NLIGHT, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AXTI",
+   "cik": 1051627,
+   "nazwa": "AXT INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "BHE",
+   "cik": 863436,
+   "nazwa": "BENCHMARK ELECTRONICS INC",
+   "sic": "3672",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "AZTA",
+   "cik": 933974,
+   "nazwa": "Azenta, Inc.",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CRCT",
+   "cik": 1828962,
+   "nazwa": "Cricut, Inc.",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NVTS",
+   "cik": 1821769,
+   "nazwa": "Navitas Semiconductor Corp",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "COHU",
+   "cik": 21535,
+   "nazwa": "COHU INC",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NLST",
+   "cik": 1282631,
+   "nazwa": "NETLIST INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "UCTT",
+   "cik": 1275014,
+   "nazwa": "Ultra Clean Holdings, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CTS",
+   "cik": 26058,
+   "nazwa": "CTS CORP",
+   "sic": "3672",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "AEHR",
+   "cik": 1040470,
+   "nazwa": "AEHR TEST SYSTEMS",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "PLAB",
+   "cik": 810136,
+   "nazwa": "PHOTRONICS INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "IMOS",
+   "cik": 1123134,
+   "nazwa": "CHIPMOS TECHNOLOGIES INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AMBA",
+   "cik": 1280263,
+   "nazwa": "AMBARELLA INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ALNT",
+   "cik": 46129,
+   "nazwa": "ALLIENT INC",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SEDG",
+   "cik": 1419612,
+   "nazwa": "SOLAREDGE TECHNOLOGIES, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "HIMX",
+   "cik": 1342338,
+   "nazwa": "Himax Technologies, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SHLS",
+   "cik": 1831651,
+   "nazwa": "Shoals Technologies Group, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AMBQ",
+   "cik": 1500412,
+   "nazwa": "Ambiq Micro, Inc.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "WOLF",
+   "cik": 895419,
+   "nazwa": "WOLFSPEED, INC.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "TRNS",
+   "cik": 99302,
+   "nazwa": "TRANSCAT INC",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ICHR",
+   "cik": 1652535,
+   "nazwa": "ICHOR HOLDINGS, LTD.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AIP",
+   "cik": 1667011,
+   "nazwa": "Arteris, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "LAES",
+   "cik": 1951222,
+   "nazwa": "SEALSQ Corp",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NANO",
+   "cik": 2101833,
+   "nazwa": "Forge Nano Holdings, Inc.",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "AOSL",
+   "cik": 1387467,
+   "nazwa": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "POET",
+   "cik": 1437424,
+   "nazwa": "POET TECHNOLOGIES INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "FEIM",
+   "cik": 39020,
+   "nazwa": "FREQUENCY ELECTRONICS INC",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ARRY",
+   "cik": 1820721,
+   "nazwa": "Array Technologies, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "DQ",
+   "cik": 1477641,
+   "nazwa": "DAQO NEW ENERGY CORP.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "KOPN",
+   "cik": 771266,
+   "nazwa": "KOPIN CORP",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "KE",
+   "cik": 1606757,
+   "nazwa": "Kimball Electronics, Inc.",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "LPTH",
+   "cik": 889971,
+   "nazwa": "LIGHTPATH TECHNOLOGIES INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TE",
+   "cik": 1992243,
+   "nazwa": "T1 Energy Inc.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "INDI",
+   "cik": 1841925,
+   "nazwa": "indie Semiconductor, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NVEC",
+   "cik": 724910,
+   "nazwa": "NVE CORP /NEW/",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ERII",
+   "cik": 1421517,
+   "nazwa": "Energy Recovery, Inc.",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "JKS",
+   "cik": 1481513,
+   "nazwa": "Jinko Holdings Ltd",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "OPTX",
+   "cik": 1866816,
+   "nazwa": "SYNTEC OPTICS HOLDINGS, INC.",
+   "sic": "3827",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MRAM",
+   "cik": 1438423,
+   "nazwa": "EVERSPIN TECHNOLOGIES INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CSIQ",
+   "cik": 1375877,
+   "nazwa": "Canadian Solar Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NNDM",
+   "cik": 1643303,
+   "nazwa": "Nano Dimension Ltd.",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ASYS",
+   "cik": 720500,
+   "nazwa": "AMTECH SYSTEMS INC",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "QUIK",
+   "cik": 882508,
+   "nazwa": "QUICKLOGIC Corp",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "VLN",
+   "cik": 1863006,
+   "nazwa": "Valens Semiconductor Ltd.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "INTT",
+   "cik": 1036262,
+   "nazwa": "INTEST CORP",
+   "sic": "3825",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "GUER",
+   "cik": 1832487,
+   "nazwa": "Guerrilla RF, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TOYO",
+   "cik": 1985273,
+   "nazwa": "TOYO Co., Ltd",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "GCTS",
+   "cik": 1851961,
+   "nazwa": "GCT Semiconductor Holding, Inc.",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "GSIT",
+   "cik": 1126741,
+   "nazwa": "GSI TECHNOLOGY INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ALMU",
+   "cik": 1828805,
+   "nazwa": "Aeluma, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "VELO",
+   "cik": 1825079,
+   "nazwa": "Velo3D, Inc.",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MX",
+   "cik": 1325702,
+   "nazwa": "MAGNACHIP SEMICONDUCTOR Corp",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "ATOM",
+   "cik": 1420520,
+   "nazwa": "Atomera Inc",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SOTK",
+   "cik": 806172,
+   "nazwa": "SONO TEK CORP",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ICG",
+   "cik": 1895597,
+   "nazwa": "Intchains Group Ltd",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "OPXS",
+   "cik": 1397016,
+   "nazwa": "Optex Systems Holdings Inc",
+   "sic": "3827",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TRT",
+   "cik": 732026,
+   "nazwa": "TRIO-TECH INTERNATIONAL",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SPCB",
+   "cik": 1291855,
+   "nazwa": "SuperCom Ltd",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "ELTK",
+   "cik": 1024672,
+   "nazwa": "ELTEK LTD",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "IPWR",
+   "cik": 1507957,
+   "nazwa": "Ideal Power Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SQNS",
+   "cik": 1383395,
+   "nazwa": "SEQUANS COMMUNICATIONS",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "DAIO",
+   "cik": 351998,
+   "nazwa": "DATA I/O CORP",
+   "sic": "3825",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "CVV",
+   "cik": 766792,
+   "nazwa": "CVD EQUIPMENT CORP",
+   "sic": "3559",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TYGO",
+   "cik": 1855447,
+   "nazwa": "TIGO ENERGY, INC.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "NA",
+   "cik": 1872302,
+   "nazwa": "Nano Labs Ltd",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "BZAI",
+   "cik": 1871638,
+   "nazwa": "Blaize Holdings, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "FTCI",
+   "cik": 1828161,
+   "nazwa": "FTC Solar, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "LEDS",
+   "cik": 1333822,
+   "nazwa": "SemiLEDs Corp",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SNSC",
+   "cik": 2101240,
+   "nazwa": "SunScout Holding Ltd",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "KTCC",
+   "cik": 719733,
+   "nazwa": "KEY TRONIC CORP",
+   "sic": "3672",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SUNE",
+   "cik": 22701,
+   "nazwa": "SUNation Energy, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "PRSO",
+   "cik": 890394,
+   "nazwa": "Peraso Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MSAI",
+   "cik": 1863990,
+   "nazwa": "MultiSensor AI Holdings, Inc.",
+   "sic": "3827",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "MOBX",
+   "cik": 1855467,
+   "nazwa": "MOBIX LABS, INC",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "SMTK",
+   "cik": 1817760,
+   "nazwa": "SmartKem, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  },
+  {
+   "ticker": "TSM",
+   "cik": 1046179,
+   "nazwa": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "sic": "3674",
+   "gielda": "NYSE"
+  },
+  {
+   "ticker": "ASTI",
+   "cik": 1350102,
+   "nazwa": "Ascent Solar Technologies, Inc.",
+   "sic": "3674",
+   "gielda": "Nasdaq"
+  }
+ ]
+}
