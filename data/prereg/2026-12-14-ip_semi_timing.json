@@ -1,0 +1,10 @@
+{
+ "czynnik": "ip_semi_timing",
+ "definicja": "zmiana 3-miesięczna (momentum) przemysłowej produkcji półprzewodników USA (FRED IPG3344S, SA), z opóźnieniem publikacji 45 dni; sygnał miesięczny; cel: zwrot SMH do przodu 1 i 3 miesiące; test na szeregu czasowym (nie przekrój), dev 2001-2024, holdout 2025+; sektorowe timing, nie wybór spółki",
+ "kierunek": 1,
+ "zrodlo": "SEMI book-to-bill i WSTS billings jako wskaźniki wyprzedzające cyklu (Wikipedia/IHS 'Book It!'); IPG3344S jako proxy produkcji/zamówień, FRED, dostępne bez opóźnienia hosta",
+ "zapisano": "2026-12-14T19:30:09",
+ "git_head": "34caf9d595c2d0a5855be4fcc2fdf7facd7fa845",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 32
+}
