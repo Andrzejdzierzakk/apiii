@@ -1,0 +1,737 @@
+{
+ "data": "2026-12-14",
+ "uniwersum": 59,
+ "zdarzenia": [
+  {
+   "data": "2001-03-20",
+   "n": 28,
+   "IC_score": -0.3,
+   "IC_resid": -0.342,
+   "IC_dd": -0.181,
+   "IC_ret20": -0.345,
+   "IC_beta": -0.039,
+   "IC_mom_12_1": 0.041,
+   "top3": [
+    "WDC",
+    "CLS",
+    "COHR"
+   ],
+   "top3_nadwyzka": 0.1676,
+   "dol3_nadwyzka": 0.2082,
+   "mediana_uniwersum": 0.0521,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2001-05-30",
+   "n": 30,
+   "IC_score": -0.03,
+   "IC_resid": 0.268,
+   "IC_dd": -0.22,
+   "IC_ret20": 0.143,
+   "IC_beta": -0.168,
+   "IC_mom_12_1": 0.156,
+   "top3": [
+    "RMBS",
+    "TSM",
+    "MCHP"
+   ],
+   "top3_nadwyzka": -0.0389,
+   "dol3_nadwyzka": -0.0684,
+   "mediana_uniwersum": -0.05,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2001-08-29",
+   "n": 34,
+   "IC_score": 0.36,
+   "IC_resid": 0.38,
+   "IC_dd": 0.168,
+   "IC_ret20": 0.362,
+   "IC_beta": 0.073,
+   "IC_mom_12_1": -0.054,
+   "top3": [
+    "WDC",
+    "MRVL",
+    "RMBS"
+   ],
+   "top3_nadwyzka": 0.2943,
+   "dol3_nadwyzka": 0.0486,
+   "mediana_uniwersum": 0.0082,
+   "top3_lepsze_od_SMH": 3
+  },
+  {
+   "data": "2002-02-28",
+   "n": 34,
+   "IC_score": -0.185,
+   "IC_resid": -0.131,
+   "IC_dd": -0.279,
+   "IC_ret20": -0.066,
+   "IC_beta": 0.122,
+   "IC_mom_12_1": 0.35,
+   "top3": [
+    "CIEN",
+    "CLS",
+    "EQIX"
+   ],
+   "top3_nadwyzka": -0.3018,
+   "dol3_nadwyzka": -0.0047,
+   "mediana_uniwersum": -0.0247,
+   "top3_lepsze_od_SMH": 0
+  },
+  {
+   "data": "2002-04-29",
+   "n": 34,
+   "IC_score": 0.177,
+   "IC_resid": 0.335,
+   "IC_dd": 0.082,
+   "IC_ret20": 0.257,
+   "IC_beta": -0.205,
+   "IC_mom_12_1": -0.196,
+   "top3": [
+    "MU",
+    "CLS",
+    "EQIX"
+   ],
+   "top3_nadwyzka": 0.1309,
+   "dol3_nadwyzka": 0.1082,
+   "mediana_uniwersum": 0.008,
+   "top3_lepsze_od_SMH": 3
+  },
+  {
+   "data": "2002-06-26",
+   "n": 34,
+   "IC_score": 0.122,
+   "IC_resid": 0.178,
+   "IC_dd": 0.111,
+   "IC_ret20": 0.029,
+   "IC_beta": -0.118,
+   "IC_mom_12_1": 0.073,
+   "top3": [
+    "WDC",
+    "MRVL",
+    "NVMI"
+   ],
+   "top3_nadwyzka": 0.2553,
+   "dol3_nadwyzka": 0.1072,
+   "mediana_uniwersum": 0.0348,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2002-09-12",
+   "n": 34,
+   "IC_score": 0.052,
+   "IC_resid": 0.067,
+   "IC_dd": 0.282,
+   "IC_ret20": 0.087,
+   "IC_beta": 0.192,
+   "IC_mom_12_1": -0.085,
+   "top3": [
+    "AMD",
+    "AEIS",
+    "NVMI"
+   ],
+   "top3_nadwyzka": 0.0443,
+   "dol3_nadwyzka": -0.1304,
+   "mediana_uniwersum": 0.0389,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2002-12-19",
+   "n": 34,
+   "IC_score": -0.034,
+   "IC_resid": -0.001,
+   "IC_dd": -0.32,
+   "IC_ret20": 0.214,
+   "IC_beta": 0.283,
+   "IC_mom_12_1": 0.281,
+   "top3": [
+    "MU",
+    "MRVL",
+    "EQIX"
+   ],
+   "top3_nadwyzka": -0.3006,
+   "dol3_nadwyzka": -0.0849,
+   "mediana_uniwersum": -0.0622,
+   "top3_lepsze_od_SMH": 0
+  },
+  {
+   "data": "2004-04-30",
+   "n": 35,
+   "IC_score": -0.462,
+   "IC_resid": -0.308,
+   "IC_dd": -0.495,
+   "IC_ret20": -0.436,
+   "IC_beta": -0.468,
+   "IC_mom_12_1": -0.065,
+   "top3": [
+    "WDC",
+    "STX",
+    "AEIS"
+   ],
+   "top3_nadwyzka": -0.0248,
+   "dol3_nadwyzka": 0.1714,
+   "mediana_uniwersum": 0.0216,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2004-07-08",
+   "n": 35,
+   "IC_score": -0.218,
+   "IC_resid": -0.085,
+   "IC_dd": -0.323,
+   "IC_ret20": -0.325,
+   "IC_beta": -0.432,
+   "IC_mom_12_1": 0.02,
+   "top3": [
+    "LSCC",
+    "ON",
+    "WDC"
+   ],
+   "top3_nadwyzka": 0.0719,
+   "dol3_nadwyzka": 0.1635,
+   "mediana_uniwersum": 0.0301,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2006-06-12",
+   "n": 37,
+   "IC_score": -0.049,
+   "IC_resid": -0.1,
+   "IC_dd": -0.248,
+   "IC_ret20": -0.187,
+   "IC_beta": -0.107,
+   "IC_mom_12_1": -0.171,
+   "top3": [
+    "RMBS",
+    "INTC",
+    "AMD"
+   ],
+   "top3_nadwyzka": -0.0835,
+   "dol3_nadwyzka": 0.03,
+   "mediana_uniwersum": 0.0087,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2007-11-12",
+   "n": 37,
+   "IC_score": -0.189,
+   "IC_resid": -0.037,
+   "IC_dd": -0.273,
+   "IC_ret20": -0.138,
+   "IC_beta": -0.235,
+   "IC_mom_12_1": 0.092,
+   "top3": [
+    "CAMT",
+    "AMD",
+    "LSCC"
+   ],
+   "top3_nadwyzka": -0.2637,
+   "dol3_nadwyzka": -0.0607,
+   "mediana_uniwersum": -0.021,
+   "top3_lepsze_od_SMH": 0
+  },
+  {
+   "data": "2008-01-11",
+   "n": 37,
+   "IC_score": 0.118,
+   "IC_resid": 0.108,
+   "IC_dd": 0.178,
+   "IC_ret20": 0.06,
+   "IC_beta": 0.046,
+   "IC_mom_12_1": -0.207,
+   "top3": [
+    "MU",
+    "MRVL",
+    "CAMT"
+   ],
+   "top3_nadwyzka": -0.1135,
+   "dol3_nadwyzka": -0.1067,
+   "mediana_uniwersum": -0.0042,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2008-07-02",
+   "n": 38,
+   "IC_score": -0.243,
+   "IC_resid": -0.137,
+   "IC_dd": -0.281,
+   "IC_ret20": -0.229,
+   "IC_beta": -0.221,
+   "IC_mom_12_1": 0.141,
+   "top3": [
+    "MU",
+    "CAMT",
+    "TER"
+   ],
+   "top3_nadwyzka": -0.0829,
+   "dol3_nadwyzka": 0.0701,
+   "mediana_uniwersum": -0.0401,
+   "top3_lepsze_od_SMH": 0
+  },
+  {
+   "data": "2008-09-08",
+   "n": 38,
+   "IC_score": -0.083,
+   "IC_resid": 0.156,
+   "IC_dd": -0.224,
+   "IC_ret20": 0.104,
+   "IC_beta": -0.285,
+   "IC_mom_12_1": 0.254,
+   "top3": [
+    "ON",
+    "CIEN",
+    "LSCC"
+   ],
+   "top3_nadwyzka": -0.1028,
+   "dol3_nadwyzka": -0.0789,
+   "mediana_uniwersum": -0.0483,
+   "top3_lepsze_od_SMH": 0
+  },
+  {
+   "data": "2008-11-06",
+   "n": 38,
+   "IC_score": -0.404,
+   "IC_resid": -0.296,
+   "IC_dd": -0.387,
+   "IC_ret20": -0.293,
+   "IC_beta": 0.21,
+   "IC_mom_12_1": 0.352,
+   "top3": [
+    "STX",
+    "SMCI",
+    "ENTG"
+   ],
+   "top3_nadwyzka": -0.2914,
+   "dol3_nadwyzka": 0.0718,
+   "mediana_uniwersum": -0.0597,
+   "top3_lepsze_od_SMH": 0
+  },
+  {
+   "data": "2009-03-06",
+   "n": 38,
+   "IC_score": 0.647,
+   "IC_resid": 0.559,
+   "IC_dd": 0.834,
+   "IC_ret20": 0.596,
+   "IC_beta": 0.173,
+   "IC_mom_12_1": -0.527,
+   "top3": [
+    "STX",
+    "MU",
+    "TER"
+   ],
+   "top3_nadwyzka": 0.8807,
+   "dol3_nadwyzka": -0.0785,
+   "mediana_uniwersum": 0.2276,
+   "top3_lepsze_od_SMH": 3
+  },
+  {
+   "data": "2010-08-31",
+   "n": 39,
+   "IC_score": 0.21,
+   "IC_resid": -0.036,
+   "IC_dd": 0.281,
+   "IC_ret20": 0.081,
+   "IC_beta": 0.448,
+   "IC_mom_12_1": -0.04,
+   "top3": [
+    "INTC",
+    "TXN",
+    "MCHP"
+   ],
+   "top3_nadwyzka": -0.0061,
+   "dol3_nadwyzka": -0.1093,
+   "mediana_uniwersum": -0.0602,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2011-08-05",
+   "n": 40,
+   "IC_score": 0.059,
+   "IC_resid": -0.112,
+   "IC_dd": -0.264,
+   "IC_ret20": -0.247,
+   "IC_jakosc": 0.398,
+   "IC_beta": -0.334,
+   "IC_mom_12_1": -0.074,
+   "top3": [
+    "ADI",
+    "MCHP",
+    "CSCO"
+   ],
+   "top3_nadwyzka": 0.1164,
+   "dol3_nadwyzka": -0.0012,
+   "mediana_uniwersum": 0.06,
+   "top3_lepsze_od_SMH": 3
+  },
+  {
+   "data": "2011-11-25",
+   "n": 41,
+   "IC_score": 0.083,
+   "IC_resid": -0.075,
+   "IC_dd": 0.415,
+   "IC_ret20": 0.136,
+   "IC_jakosc": -0.481,
+   "IC_beta": 0.391,
+   "IC_sue": -0.291,
+   "IC_mom_12_1": -0.256,
+   "top3": [
+    "TXN",
+    "MCHP",
+    "ADI"
+   ],
+   "top3_nadwyzka": -0.0297,
+   "dol3_nadwyzka": 0.0472,
+   "mediana_uniwersum": 0.0426,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2015-08-25",
+   "n": 42,
+   "IC_score": 0.085,
+   "IC_resid": -0.219,
+   "IC_dd": -0.166,
+   "IC_ret20": -0.064,
+   "IC_jakosc": 0.272,
+   "IC_beta": 0.363,
+   "IC_sue": -0.081,
+   "IC_mom_12_1": 0.069,
+   "top3": [
+    "AMAT",
+    "ANET",
+    "CSCO"
+   ],
+   "top3_nadwyzka": -0.0841,
+   "dol3_nadwyzka": -0.0215,
+   "mediana_uniwersum": -0.0446,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2016-01-15",
+   "n": 42,
+   "IC_score": -0.025,
+   "IC_resid": 0.151,
+   "IC_dd": 0.083,
+   "IC_ret20": 0.114,
+   "IC_jakosc": -0.146,
+   "IC_beta": 0.093,
+   "IC_sue": 0.055,
+   "IC_mom_12_1": 0.136,
+   "top3": [
+    "ADI",
+    "ANET",
+    "TXN"
+   ],
+   "top3_nadwyzka": -0.0414,
+   "dol3_nadwyzka": -0.0607,
+   "mediana_uniwersum": 0.0332,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2018-10-24",
+   "n": 46,
+   "IC_score": 0.229,
+   "IC_resid": 0.029,
+   "IC_dd": 0.08,
+   "IC_ret20": 0.033,
+   "IC_jakosc": 0.16,
+   "IC_beta": 0.108,
+   "IC_sue": -0.099,
+   "IC_mom_12_1": -0.136,
+   "top3": [
+    "AEIS",
+    "NVDA",
+    "MCHP"
+   ],
+   "top3_nadwyzka": -0.023,
+   "dol3_nadwyzka": -0.0548,
+   "mediana_uniwersum": -0.0056,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2019-01-03",
+   "n": 46,
+   "IC_score": 0.206,
+   "IC_resid": 0.049,
+   "IC_dd": 0.395,
+   "IC_ret20": 0.392,
+   "IC_jakosc": -0.126,
+   "IC_beta": 0.388,
+   "IC_sue": 0.118,
+   "IC_mom_12_1": -0.149,
+   "top3": [
+    "NVDA",
+    "AEIS",
+    "CSCO"
+   ],
+   "top3_nadwyzka": 0.0167,
+   "dol3_nadwyzka": 0.0854,
+   "mediana_uniwersum": 0.0129,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2020-03-09",
+   "n": 48,
+   "IC_score": 0.101,
+   "IC_resid": -0.049,
+   "IC_dd": 0.045,
+   "IC_ret20": -0.011,
+   "IC_jakosc": 0.159,
+   "IC_beta": 0.08,
+   "IC_sue": 0.027,
+   "IC_mom_12_1": 0.024,
+   "top3": [
+    "ANET",
+    "INTC",
+    "CSCO"
+   ],
+   "top3_nadwyzka": 0.0192,
+   "dol3_nadwyzka": 0.2449,
+   "mediana_uniwersum": 0.0203,
+   "top3_lepsze_od_SMH": 3
+  },
+  {
+   "data": "2022-03-07",
+   "n": 49,
+   "IC_score": -0.111,
+   "IC_resid": 0.043,
+   "IC_dd": 0.142,
+   "IC_ret20": 0.09,
+   "IC_jakosc": -0.361,
+   "IC_beta": 0.083,
+   "IC_sue": -0.053,
+   "IC_mom_12_1": -0.212,
+   "top3": [
+    "ORCL",
+    "NVMI",
+    "NVDA"
+   ],
+   "top3_nadwyzka": -0.0256,
+   "dol3_nadwyzka": 0.0279,
+   "mediana_uniwersum": 0.0166,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2022-05-09",
+   "n": 49,
+   "IC_score": 0.062,
+   "IC_resid": -0.084,
+   "IC_dd": 0.387,
+   "IC_ret20": 0.192,
+   "IC_jakosc": -0.198,
+   "IC_beta": 0.466,
+   "IC_sue": 0.135,
+   "IC_mom_12_1": 0.319,
+   "top3": [
+    "NVDA",
+    "TER",
+    "ANET"
+   ],
+   "top3_nadwyzka": 0.0064,
+   "dol3_nadwyzka": -0.0238,
+   "mediana_uniwersum": -0.0166,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2022-07-08",
+   "n": 49,
+   "IC_score": -0.224,
+   "IC_resid": -0.06,
+   "IC_dd": -0.17,
+   "IC_ret20": -0.028,
+   "IC_jakosc": -0.238,
+   "IC_beta": 0.118,
+   "IC_sue": 0.139,
+   "IC_mom_12_1": 0.269,
+   "top3": [
+    "TER",
+    "NVDA",
+    "NVMI"
+   ],
+   "top3_nadwyzka": -0.0361,
+   "dol3_nadwyzka": 0.0556,
+   "mediana_uniwersum": 0.0361,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2022-09-06",
+   "n": 49,
+   "IC_score": -0.232,
+   "IC_resid": -0.291,
+   "IC_dd": -0.179,
+   "IC_ret20": -0.248,
+   "IC_jakosc": -0.148,
+   "IC_beta": 0.066,
+   "IC_sue": 0.358,
+   "IC_mom_12_1": 0.165,
+   "top3": [
+    "TER",
+    "NVDA",
+    "INTC"
+   ],
+   "top3_nadwyzka": 0.0217,
+   "dol3_nadwyzka": 0.0813,
+   "mediana_uniwersum": 0.0071,
+   "top3_lepsze_od_SMH": 2
+  },
+  {
+   "data": "2024-08-02",
+   "n": 53,
+   "IC_score": -0.366,
+   "IC_resid": -0.168,
+   "IC_dd": -0.126,
+   "IC_ret20": -0.238,
+   "IC_jakosc": -0.268,
+   "IC_beta": -0.108,
+   "IC_sue": 0.295,
+   "IC_mom_12_1": 0.274,
+   "top3": [
+    "LSCC",
+    "TER",
+    "NVMI"
+   ],
+   "top3_nadwyzka": -0.0654,
+   "dol3_nadwyzka": 0.0794,
+   "mediana_uniwersum": 0.0337,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2025-03-06",
+   "n": 54,
+   "IC_score": -0.114,
+   "IC_resid": 0.451,
+   "IC_dd": 0.148,
+   "IC_ret20": 0.466,
+   "IC_jakosc": -0.341,
+   "IC_beta": 0.295,
+   "IC_sue": 0.392,
+   "IC_mom_12_1": 0.452,
+   "top3": [
+    "MPWR",
+    "ANET",
+    "SNPS"
+   ],
+   "top3_nadwyzka": -0.0085,
+   "dol3_nadwyzka": 0.0655,
+   "mediana_uniwersum": -0.0011,
+   "top3_lepsze_od_SMH": 1
+  },
+  {
+   "data": "2026-07-28",
+   "n": 59,
+   "IC_score": 0.075,
+   "IC_resid": 0.041,
+   "IC_dd": 0.005,
+   "IC_ret20": -0.013,
+   "IC_jakosc": -0.065,
+   "IC_beta": -0.045,
+   "IC_sue": -0.048,
+   "IC_mom_12_1": -0.025,
+   "top3": [
+    "SNPS",
+    "TER",
+    "ARM"
+   ],
+   "top3_nadwyzka": 0.0086,
+   "dol3_nadwyzka": 0.1213,
+   "mediana_uniwersum": -0.0293,
+   "top3_lepsze_od_SMH": 2
+  }
+ ],
+ "n_obs": 1301,
+ "podsumowanie": {
+  "n_zdarzen": 32,
+  "IC_srednie": {
+   "score": {
+    "srednia": -0.021,
+    "t": -0.52,
+    "dodatnie": "15/32"
+   },
+   "resid": {
+    "srednia": 0.009,
+    "t": 0.23,
+    "dodatnie": "14/32"
+   },
+   "dd": {
+    "srednia": -0.016,
+    "t": -0.3,
+    "dodatnie": "16/32"
+   },
+   "ret20": {
+    "srednia": 0.015,
+    "t": 0.35,
+    "dodatnie": "17/32"
+   },
+   "jakosc": {
+    "srednia": -0.099,
+    "t": -1.44,
+    "dodatnie": "4/14"
+   },
+   "beta": {
+    "srednia": 0.039,
+    "t": 0.86,
+    "dodatnie": "19/32"
+   },
+   "sue": {
+    "srednia": 0.073,
+    "t": 1.34,
+    "dodatnie": "8/13"
+   },
+   "mom_12_1": {
+    "srednia": 0.04,
+    "t": 1.03,
+    "dodatnie": "18/32"
+   }
+  },
+  "top3_srednia_nadwyzka_60s": 0.0034,
+  "dol3": 0.0282,
+  "mediana_uniwersum": 0.007,
+  "top3_minus_mediana_t": -0.12,
+  "top3_trafnosc_vs_SMH": 0.49,
+  "zdarzenia_top3_lepsze_od_mediany": "14/32"
+ },
+ "ranking_finalistow_wg_czynnikow_z_dodatnim_IC": {
+  "VRT": {
+   "sue": 2.88,
+   "mom_12_1": 0.136,
+   "rewizja_90d": 0.0867,
+   "ranking_dowodowy": 0.778,
+   "asymetria_modelu": 4
+  },
+  "TSM": {
+   "sue": null,
+   "mom_12_1": 0.333,
+   "rewizja_90d": 0.0754,
+   "ranking_dowodowy": 0.694,
+   "asymetria_modelu": 7
+  },
+  "AMAT": {
+   "sue": 2.6,
+   "mom_12_1": 0.436,
+   "rewizja_90d": 0.0568,
+   "ranking_dowodowy": 0.667,
+   "asymetria_modelu": 6
+  },
+  "CLS": {
+   "sue": 1.55,
+   "mom_12_1": -0.303,
+   "rewizja_90d": 0.1251,
+   "ranking_dowodowy": 0.583,
+   "asymetria_modelu": 5
+  },
+  "CAMT": {
+   "sue": 1.54,
+   "mom_12_1": -0.116,
+   "rewizja_90d": 0.0645,
+   "ranking_dowodowy": 0.389,
+   "asymetria_modelu": 5
+  },
+  "KLAC": {
+   "sue": 0.22,
+   "mom_12_1": 0.3,
+   "rewizja_90d": 0.0577,
+   "ranking_dowodowy": 0.389,
+   "asymetria_modelu": 5
+  }
+ }
+}
