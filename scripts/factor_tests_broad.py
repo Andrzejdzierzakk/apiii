@@ -219,6 +219,20 @@ def build():
     return df
 
 
+def robust(df, f, y, k=5):
+    """Kontrole red-teamu: bez k spółek o największym wkładzie do spreadu górnego kwintyla, bez najlepszego roku,
+    monotoniczność kwintyli. Czynnik bez tych kontrol nie może dostać werdyktu DZIAŁA."""
+    d = df.dropna(subset=[f, y]).copy()
+    d["q"] = d.groupby("data")[f].transform(lambda s: pd.qcut(s.rank(method="first"), 5, labels=False))
+    d["ex"] = d[y] - d.groupby("data")[y].transform("mean")
+    top = d[d.q == 4].groupby("t")["ex"].sum().nlargest(k).index.tolist()
+    yr = d[d.q == 4].groupby(d.data.dt.year)["ex"].mean().idxmax()
+    qs = d.groupby("q")["ex"].mean().round(4).tolist()
+    return {"bez_top_spolek": top, "bez_top": test_factor(d[~d.t.isin(top)], f, y), "bez_roku": int(yr),
+            "bez_najlepszego_roku": test_factor(d[d.data.dt.year != yr], f, y), "kwintyle_Q1_Q5": qs,
+            "monotoniczne": all(b >= a for a, b in zip(qs, qs[1:])) or all(b <= a for a, b in zip(qs, qs[1:]))}
+
+
 def test_factor(df, f, y):
     """Górny kwintyl minus średnia uniwersum (poprawka 14.12: wcześniej mediana → dodatnie obciążenie przez skośność); bramki: przechodzi minus nie; IC; bootstrap blokami kwartalnymi."""
     rows = []
@@ -239,7 +253,8 @@ def test_factor(df, f, y):
     s = pd.DataFrame(rows, columns=["d", "sp", "ic", "n"]).set_index("d")
     q = s["sp"].groupby(s.index.to_period("Q")).mean().values
     rng = np.random.default_rng(1)
-    boot = np.array([rng.choice(q, len(q)).mean() for _ in range(4000)])
+    # bootstrap blokowy po 2 kwartały (red-team 14.12: AC1 kwartałów ≈ 0,28 → bloki 1-kwartałowe zaniżały p)
+    boot = np.array([np.concatenate([q[i:i + 2] for i in rng.integers(0, len(q) - 1, len(q) // 2)]).mean() for _ in range(4000)])
     p = 2 * min((boot <= 0).mean(), (boot >= 0).mean())
     return {"spread": round(float(s["sp"].mean()), 4), "CI90": [round(float(np.percentile(boot, 5)), 4), round(float(np.percentile(boot, 95)), 4)],
             "p": round(float(max(p, 1 / 4000)), 4), "IC": round(float(s["ic"].mean()), 3) if s["ic"].notna().any() else None,

@@ -6,12 +6,12 @@
 - Research jakościowy (H5, Form 4, rewizje) wykonuj subagentami WYŁĄCZNIE dla spółek, które przeszły twarde bramki ilościowe (lub top 5 watchlisty w reżimie B/C).
 - Rygor: styl polski, zero wstępów. Każdą liczbę/twierdzenie oznaczaj tagiem: `[PRZETESTOWANE]`, `[CYTOWANE]`, `[ZAŁOŻENIE]`, `[NIEZWERYFIKOWANE]`. Brak danej = „nie wiem” = bramka NIE PRZECHODZI. Ignoruj wadliwe endpointy Alpha Vantage (`REALTIME_BULK_QUOTES`, `COMPANY_OVERVIEW`, `TIME_SERIES_DAILY_ADJUSTED`). Nie pisz „kup” ani „sprzedaj”. Opcja „nie robić nic” jest zawsze w rankingu.
 
-## Model v4 (14.12.2026, po teście szerokim EDGAR i neutralizacji sektorowej)
-- Ranking: płynność/wielkość = log obrotu 20 sesji w USD (`scripts/model_v4_today.py` → `data/model_v4_today.json`); sygnał = górny kwintyl. Jedyny czynnik, który przeszedł: Holm 0,0625 przy 26 próbach (sektorowo neutralnie), po becie +1,2 pp, holdout +1,7 pp na 60 sesji. Raport `reports/2026-12-14-model-v4.md`.
-- Ograniczenia: efekt mały (~+1,5 pp/60 sesji), w przecenach SMH nieistotny (−0,7 pp) — a dziś reżim głęboki; brak 117 wycofanych spółek (efekt znika dopiero, gdyby miały średnio +4,5 pp/60 sesji nadwyżki). Górny kwintyl ≈ największe spółki ≈ SMH, więc przewaga nad samym SMH jest niepotwierdzona.
-- Wyrzucone (NIE DZIAŁA, także sektorowo): rev_g (v3), dist200, momentum, SUE, marże, zmienność/spadek (v2), stara matryca D4; bramki H1–H4 i stres = tylko flagi ryzyka. H5 = weto (nietestowalne historycznie).
-- Dziennik: `forward_log.py save data/model_v4_today.json` (v4) obok v3; rozliczenie po 60 sesjach (2027-03-11). Werdykt o przewadze po ≥ 6 wpisach.
-- Anty-przeuczenie: każdy nowy czynnik → skill factor-lab (`prereg.py` przed testem; licznik prób = 26 + nowe; Holm; holdout 2025+). Spread = górny kwintyl minus ŚREDNIA uniwersum.
+## Model (14.12.2026, po red-teamie v4): BRAK potwierdzonego czynnika wyboru spółek
+- v4 (płynność, log_adv) WYCOFANY jako sygnał: bez NVDA/AMD/AVGO/MU/AMAT spread −0,1 pp (p 0,98), bez 2023 p 0,11, kwintyle niemonotoniczne, kierunek z danych (pre-rejestracja zakładała odwrotny), bootstrap 2-kwartałowy p 0,0145 → Holm ×25 > 0,3 (`data/redteam_v4_kontrole.json`, raport `reports/2026-12-14-model-v4.md`). To zakład na kilka megacapów z 2023, nie czynnik.
+- Wyrzucone (NIE DZIAŁA): log_adv, rev_g (v3), dist200, momentum, SUE, marże, zmienność/spadek (v2), stara matryca D4. Bramki H1–H4 i stres = flagi ryzyka. H5 = weto (nietestowalne historycznie).
+- Rankingi `model_v3_today.py` / `model_v4_today.py` tylko informacyjnie; v4 ≈ koszyk największych spółek ≈ SMH. Uczciwy punkt odniesienia: „nie robić nic” i SMH. Oba modele w `data/forward_log/` (rozliczenie 2027-03-11).
+- Anty-przeuczenie (skill factor-lab): `prereg.py` przed testem (licznik prób 26+), Holm, holdout 2025+, spread vs ŚREDNIA, bootstrap blokami 2 kwartałów, `robust()` w `factor_tests_broad.py`: wynik musi przetrwać wyłączenie 5 spółek o największym wkładzie i najlepszego roku oraz mieć monotoniczne kwintyle.
+- Największa luka danych: ceny 117 spółek wycofanych 2016–2025 (EODHD/Norgate/Sharadar — użytkownik na razie nie kupuje).
 
 ## Token Guard (Web Bash & Context)
 - `pip install` zawsze z `-q`.
