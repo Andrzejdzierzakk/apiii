@@ -1,0 +1,225 @@
+{
+ "cel_strat_pln": 10526,
+ "belka_zbita_pln": 2000,
+ "kursy_nbp": {
+  "usd": [
+   "2026-12-14",
+   4.1458
+  ],
+  "eur": [
+   "2026-12-14",
+   4.4621
+  ]
+ },
+ "linie_stratne": [
+  {
+   "id": "LRCX|XTB_EUR|EUR",
+   "strata_pln": 2885.6,
+   "fifo_ryzyko": false,
+   "gaar_flaga": false
+  },
+  {
+   "id": "AMAT|XTB_EUR|EUR",
+   "strata_pln": 2296.91,
+   "fifo_ryzyko": false,
+   "gaar_flaga": false
+  },
+  {
+   "id": "ASM|XTB_EUR|EUR",
+   "strata_pln": 1792.6,
+   "fifo_ryzyko": false,
+   "gaar_flaga": false
+  },
+  {
+   "id": "ASML|XTB_EUR|EUR",
+   "strata_pln": 1769.04,
+   "fifo_ryzyko": false,
+   "gaar_flaga": false
+  },
+  {
+   "id": "000660.KS|XTB_EUR|EUR",
+   "strata_pln": 842.76,
+   "fifo_ryzyko": false,
+   "gaar_flaga": false
+  },
+  {
+   "id": "MU|XTB_USD|USD",
+   "strata_pln": 1987.5,
+   "fifo_ryzyko": false,
+   "gaar_flaga": true
+  },
+  {
+   "id": "GOOGL|XTB_PLN|USD",
+   "strata_pln": 1121.71,
+   "fifo_ryzyko": false,
+   "gaar_flaga": false
+  },
+  {
+   "id": "TSM|XTB_PLN|USD",
+   "strata_pln": 795.73,
+   "fifo_ryzyko": true,
+   "gaar_flaga": false
+  },
+  {
+   "id": "NVDA|XTB_PLN|EUR",
+   "strata_pln": 831.46,
+   "fifo_ryzyko": false,
+   "gaar_flaga": true
+  },
+  {
+   "id": "NVDA|XTB_PLN|USD",
+   "strata_pln": 3933.45,
+   "fifo_ryzyko": false,
+   "gaar_flaga": true
+  },
+  {
+   "id": "ASM|XTB_PLN|EUR",
+   "strata_pln": 3087.56,
+   "fifo_ryzyko": true,
+   "gaar_flaga": false
+  }
+ ],
+ "suma_dostepna_pln": 21344,
+ "top_kombinacje": [
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "AMAT|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "000660.KS|XTB_EUR|EUR",
+    "GOOGL|XTB_PLN|USD"
+   ],
+   "strata_pln": 10709,
+   "nadwyzka_pln": 183,
+   "flagi": []
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "GOOGL|XTB_PLN|USD",
+    "NVDA|XTB_PLN|EUR",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10541,
+   "nadwyzka_pln": 15,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "000660.KS|XTB_EUR|EUR",
+    "GOOGL|XTB_PLN|USD",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10553,
+   "nadwyzka_pln": 27,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "GOOGL|XTB_PLN|USD",
+    "NVDA|XTB_PLN|EUR",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10565,
+   "nadwyzka_pln": 39,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "MU|XTB_USD|USD",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10576,
+   "nadwyzka_pln": 50,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "000660.KS|XTB_EUR|EUR",
+    "GOOGL|XTB_PLN|USD",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10576,
+   "nadwyzka_pln": 50,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "AMAT|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "000660.KS|XTB_EUR|EUR",
+    "TSM|XTB_PLN|USD",
+    "ASM|XTB_PLN|EUR"
+   ],
+   "strata_pln": 10585,
+   "nadwyzka_pln": 59,
+   "flagi": [
+    "FIFO"
+   ]
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "MU|XTB_USD|USD",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10599,
+   "nadwyzka_pln": 73,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "ASM|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "MU|XTB_USD|USD",
+    "GOOGL|XTB_PLN|USD",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10604,
+   "nadwyzka_pln": 78,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "AMAT|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "000660.KS|XTB_EUR|EUR",
+    "MU|XTB_USD|USD",
+    "NVDA|XTB_PLN|EUR"
+   ],
+   "strata_pln": 10613,
+   "nadwyzka_pln": 87,
+   "flagi": [
+    "GAAR"
+   ]
+  }
+ ],
+ "uwaga": "nadwyżka nie przepada: strata przechodzi na 5 lat (maks. 50% rocznie); częściowe zamknięcie ostatniej linii zmniejsza nadwyżkę"
+}

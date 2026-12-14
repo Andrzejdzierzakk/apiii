@@ -1,11 +1,11 @@
 ---
 name: run-all
-description: Pełny skan rynku półprzewodników wg matrycy (skrypt Pythona + subagenci jakościowi + raport F + Red-Team). Użyj automatycznie, gdy użytkownik prosi o pełny skan, odświeżenie rankingu, znalezienie nowych okazji na podstawie matryca.txt lub aktualizację raportu. NIE używaj przy drobnych pytaniach o jedną spółkę lub samą teorię.
+description: Pełne odświeżenie rankingu półprzewodników wg modelu v3 (przychód r/r + filtr stresu) z H5 subagentami, zapisem do dziennika forward-log i Red-Teamem. Użyj automatycznie, gdy użytkownik prosi o pełny skan, odświeżenie rankingu lub nowe okazje. NIE używaj przy pytaniu o jedną spółkę lub teorię.
 ---
-1. Uruchom `python scripts/screen_semis.py`. Jeśli brakuje krytycznych danych dla jakiejś spółki, zastosuj Workaround-First (alternatywne źródło lub wyliczenie z surowych sprawozdań); dopiero gdy obejścia zawiodą, wypisz listę braków i nie zgaduj.
-2. Przeczytaj WYŁĄCZNIE `matryca.txt`, `config/portfolio.yaml` oraz `data/screen_summary.md` (i `data/screen_latest.json` tylko dla kandydatów przechodzących bramki ilościowe lub top 5 watchlisty w reżimie B/C).
-3. Dla tych spółek odpal równolegle subagentów (sonnet), którzy sprawdzą: H5 (8-K, komunikaty, newsy z 20 sesji), D4.3 (rewizje prognoz zysków po spadku) oraz D4.6 (zakupy insiderów kod P w EDGAR/OpenInsider, bez typu G; dla spółek spoza USA bez Form 4 ustaw N/A i przeskaluj wagi).
-4. Przelicz finalną punktację D4 (0–100) skryptem Pythona i wyłoń Ranking A (spółki spoza `config/portfolio.yaml`) oraz Ranking B (całe uniwersum z limitem 15% na spółkę).
-5. Zapisz pełny raport w formacie Części F do `reports/YYYY-MM-DD-okazje.md` (z opcją „nie robić nic”, sekcją F.6, slotami z 7 000 USD, wariantem +10 000 PLN za 2 tyg. oraz planem rotacji pod ~10 526 PLN straty na XTB).
-6. Odpal izolowanego subagenta (opus) z samym `reports/YYYY-MM-DD-okazje.md` i `config/portfolio.yaml` (max 200 słów Red-Teamu) i dopisz wynik na końcu raportu.
-7. Zacommituj `data/` i `reports/` na bieżący branch, a w czacie wypisz zwięzłe podsumowanie.
+1. Odśwież dane i ranking: `python3 scripts/factor_research.py --today` → `python3 scripts/model_v3_today.py` (wynik `data/model_v3_today.json`; wyjście do `/tmp/run.log`, w czacie `tail -n 25`). Stara matryca D4 (`screen_semis.py`) nie ma przewagi w backteście (IC −0,02) — nie używaj jej do rankingu.
+2. Weź top 10 v3 (bez spółek wykluczonych stresem: Altman < 1,81 lub DN/EBITDA > 3). H1/H2/Beneish pokazuj jako flagi ryzyka, nie bramki.
+3. Dla top 10 odpal równolegle agentów `h5-analyst` (po 3–4 spółki na agenta). H5 = WETO lub brak weta; to jedyna bramka jakościowa.
+4. Zapisz ranking do dziennika: `python3 scripts/forward_log.py save` (nie nadpisuje istniejących wpisów) i rozlicz stare: `python3 scripts/forward_log.py settle`.
+5. Jeśli ranking koliduje z koszykiem strat, uruchom skill `tax-rotation`.
+6. Raport `reports/YYYY-MM-DD-ranking-v3.md`: tabela top 10 (rev_g, flagi, H5), opcja „nie robić nic”, sloty z 7 000 USD, wariant +10 000 PLN, wyniki rozliczonych wpisów forward-log. Na końcu Red-Team (skill `red-team`, max 200 słów).
+7. Commit `data/`, `reports/` na bieżący branch; w czacie zwięzłe podsumowanie.

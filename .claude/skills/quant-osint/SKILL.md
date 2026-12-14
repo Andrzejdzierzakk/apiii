@@ -1,12 +1,12 @@
 ---
 name: quant-osint
-description: Pogłębiona weryfikacja ilościowa (Beta/Residual Momentum OLS, SUE, opcje/Skew, Lazy Prices SEC Diff) i OSINT ze źródeł pierwotnych (TSMC monthly revenue, CapEx, BIS, Form 144) dla 3–5 finalistów. Użyj automatycznie, gdy użytkownik prosi o pogłębienie analizy kandydatów, OSINT, dane opcyjne, raporty SEC lub dodatkowe potwierdzenie algorytmiczne.
+description: Pogłębiona weryfikacja ryzyka i OSINT dla 3–5 finalistów rankingu v3 - rozwodnienie, Form 144, miesięczne przychody (TSMC i dostawcy) jako najświeższy pomiar przychodu r/r, CapEx hyperscalerów, BIS. Użyj automatycznie, gdy użytkownik prosi o pogłębienie analizy kandydatów, OSINT lub dodatkowe potwierdzenie.
 ---
-Uruchom potwierdzenie Quant + OSINT wyłącznie dla top 3–5 finalistów z najnowszego raportu w `reports/`. Dodatkowy fokus: $ARGUMENTS
+Finaliści = top 3–5 z `data/model_v3_today.json` po H5. Fokus: $ARGUMENTS
 
-Zasada Workaround-First: przy błędzie API/biblioteki przełącz się na alternatywne źródło (`yfinance`, Stooq, SEC EDGAR JSON z nagłówkiem `User-Agent`, komunikaty IR) lub doinstaluj paczkę; brakujące dane oznacz `[NIEZWERYFIKOWANE]`.
+Testy 2016–2026 pokazały BRAK przewagi dla: residual momentum, SUE, jakości marż, momentum, opcji/skew. Te wskaźniki można podać informacyjnie, ale NIE mogą zmieniać werdyktu. Działa tylko przychód r/r — więc OSINT ma go mierzyć szybciej i wyłapywać ryzyko.
 
-1. Uruchom (lub zaktualizuj i uruchom) `scripts/quant_osint_confirm.py` dla finalistów (plus `SMH`, `SPY`): Residual Momentum i Beta (60/120d OLS), SUE (4–8 kw.), opcje (Put/Call OI, IV, Skew dla najbliższych wygasań) oraz Lazy Prices (diff 2 ostatnich 10-Q/10-K z EDGAR). Zapisz `data/quant_confirm_summary.md` (max 80 linii).
-2. Odpal równoległych subagentów (sonnet) do OSINT-u ze źródeł pierwotnych: miesięczne przychody TSMC, CapEx hyperscalerów, restrykcje eksportowe BIS/Holandia, Form 144, odejścia kluczowych inżynierów/VP oraz crowding/kalendarz grudniowy.
-3. Dopisz/zaktualizuj w najnowszym raporcie sekcję `## 9. Warstwa Quant + OSINT: Macierz Konwikcji` z tabelą (`Spółka | Residual 20d | Opcje/Skew | SEC Diff | OSINT | Werdykt: POTWIERDZA/NEUTRALNE/WETO`) i izolowanym Red-Teamem (subagent opus, max 150 słów).
-4. Zacommituj `scripts/`, `data/` i `reports/` na bieżący branch i wypisz zwięzłą Tabelę Konwikcji w czacie.
+1. `python3 scripts/finalists_extra.py <tickery>` → rozwodnienie (SEC dei shares), rewizje EPS 90 d; `python3 scripts/quant_osint_confirm.py` tylko po Form 144 i Lazy Prices (wynik do osobnego pliku, nie nadpisuj `data/quant_confirm.json`).
+2. Równoległe subagenty (sonnet) ze źródeł pierwotnych: miesięczne przychody TSMC/dostawców (trend vs kwartał w modelu), CapEx hyperscalerów (ostatnie 10-Q), restrykcje BIS/Holandia, Form 144 zarządu, odejścia VP.
+3. Tabela `Spółka | rev_g model | rev_g świeży (OSINT) | Rozwodnienie | Form 144 | Werdykt: POTWIERDZA / NEUTRALNE / WETO` + Red-Team (max 150 słów). Brak danej = NEUTRALNE z `[NIEZWERYFIKOWANE]`, nigdy POTWIERDZA.
+4. Commit `scripts/`, `data/`, `reports/`.
