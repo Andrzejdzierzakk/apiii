@@ -1,0 +1,373 @@
+{
+ "data": "2026-12-14",
+ "fx": {
+  "USDPLN=X": 4.1599,
+  "JPY=X": 161.745
+ },
+ "spolki": {
+  "ARM": {
+   "cena": 156.95,
+   "data": "2026-12-11",
+   "szczyt_52t": 439.46,
+   "od_szczytu": -0.6429,
+   "chg_20s": -0.2144,
+   "waluta": "USD",
+   "fwd_pe": 49.8,
+   "eps_0y": {
+    "teraz": 2.26,
+    "90d_temu": 2.23,
+    "rewizja_90d": 0.0153
+   },
+   "eps_+1y": {
+    "teraz": 3.09,
+    "90d_temu": 3.06,
+    "rewizja_90d": 0.01
+   },
+   "xbrl": {
+    "akcje_rr": 0.0071,
+    "akcje_okno": "2025-03-31->2026-03-31",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2026-03-31",
+     "wartosc": 1052000000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": 0.0071,
+   "flaga_rozwodnienia": true
+  },
+  "ASML": {
+   "cena": 1313.11,
+   "data": "2026-12-11",
+   "szczyt_52t": 1984.25,
+   "od_szczytu": -0.3382,
+   "chg_20s": -0.1229,
+   "waluta": "USD",
+   "fwd_pe": 20.1,
+   "eps_0y": {
+    "teraz": 41.46,
+    "90d_temu": 38.19,
+    "rewizja_90d": 0.0856
+   },
+   "eps_+1y": {
+    "teraz": 57.1,
+    "90d_temu": 51.72,
+    "rewizja_90d": 0.1041
+   },
+   "xbrl": {
+    "akcje_rr": -0.02,
+    "akcje_okno": "2024-12-31->2025-12-31",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-12-31",
+     "wartosc": 202300000,
+     "waluta": "EUR"
+    }
+   },
+   "akcje_rozwodnione_rr": -0.02,
+   "flaga_rozwodnienia": false
+  },
+  "RMBS": {
+   "cena": 82.71,
+   "data": "2026-12-11",
+   "szczyt_52t": 170.66,
+   "od_szczytu": -0.5154,
+   "chg_20s": -0.0266,
+   "waluta": "USD",
+   "fwd_pe": 20.9,
+   "eps_0y": {
+    "teraz": 3.11,
+    "90d_temu": 3.03,
+    "rewizja_90d": 0.0241
+   },
+   "eps_+1y": {
+    "teraz": 3.9,
+    "90d_temu": 3.72,
+    "rewizja_90d": 0.0474
+   },
+   "xbrl": {
+    "akcje_rr": -0.0051,
+    "akcje_okno": "2025-09-30->2026-09-30",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-12-31",
+     "wartosc": 54267000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": -0.0051,
+   "flaga_rozwodnienia": false
+  },
+  "CDNS": {
+   "cena": 300.29,
+   "data": "2026-12-11",
+   "szczyt_52t": 416.39,
+   "od_szczytu": -0.2788,
+   "chg_20s": -0.0991,
+   "waluta": "USD",
+   "fwd_pe": 31.1,
+   "eps_0y": {
+    "teraz": 4.86,
+    "90d_temu": 4.81,
+    "rewizja_90d": 0.0107
+   },
+   "eps_+1y": {
+    "teraz": 9.86,
+    "90d_temu": 9.54,
+    "rewizja_90d": 0.033
+   },
+   "xbrl": {
+    "akcje_rr": 0.008,
+    "akcje_okno": "2025-09-30->2026-09-30",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-12-31",
+     "wartosc": 455175000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": 0.008,
+   "flaga_rozwodnienia": true
+  },
+  "QCOM": {
+   "cena": 155.65,
+   "data": "2026-12-11",
+   "szczyt_52t": 247.37,
+   "od_szczytu": -0.3708,
+   "chg_20s": -0.1164,
+   "waluta": "USD",
+   "fwd_pe": 12.3,
+   "eps_0y": {
+    "teraz": 9.62,
+    "90d_temu": 10.2,
+    "rewizja_90d": -0.0565
+   },
+   "eps_+1y": {
+    "teraz": 12.14,
+    "90d_temu": 13.01,
+    "rewizja_90d": -0.0664
+   },
+   "xbrl": {
+    "akcje_rr": -0.0009,
+    "akcje_okno": "2025-11-03->2026-11-02",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2026-09-27",
+     "wartosc": 3452000000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": -0.0009,
+   "flaga_rozwodnienia": false
+  },
+  "AVGO": {
+   "cena": 350.8,
+   "data": "2026-12-11",
+   "szczyt_52t": 479.94,
+   "od_szczytu": -0.2691,
+   "chg_20s": -0.0372,
+   "waluta": "USD",
+   "fwd_pe": 11.5,
+   "eps_0y": {
+    "teraz": 19.76,
+    "90d_temu": 19.36,
+    "rewizja_90d": 0.0206
+   },
+   "eps_+1y": {
+    "teraz": 30.69,
+    "90d_temu": 30.29,
+    "rewizja_90d": 0.013
+   },
+   "xbrl": {
+    "akcje_rr": 0.0109,
+    "akcje_okno": "2025-08-29->2026-08-28",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-11-02",
+     "wartosc": 7568000000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": 0.0109,
+   "flaga_rozwodnienia": true
+  },
+  "MPWR": {
+   "cena": 1361.21,
+   "data": "2026-12-11",
+   "szczyt_52t": 1684.83,
+   "od_szczytu": -0.1921,
+   "chg_20s": -0.0595,
+   "waluta": "USD",
+   "fwd_pe": 28.0,
+   "eps_0y": {
+    "teraz": 29.24,
+    "90d_temu": 27.39,
+    "rewizja_90d": 0.0676
+   },
+   "eps_+1y": {
+    "teraz": 46.65,
+    "90d_temu": 34.8,
+    "rewizja_90d": 0.3407
+   },
+   "xbrl": {
+    "akcje_rr": 0.018,
+    "akcje_okno": "2025-10-29->2026-10-27",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-12-31",
+     "wartosc": 227491000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": 0.018,
+   "flaga_rozwodnienia": true
+  },
+  "ANET": {
+   "cena": 189.56,
+   "data": "2026-12-11",
+   "szczyt_52t": 216.74,
+   "od_szczytu": -0.1254,
+   "chg_20s": -0.0826,
+   "waluta": "USD",
+   "fwd_pe": 31.9,
+   "eps_0y": {
+    "teraz": 4.38,
+    "90d_temu": 4.11,
+    "rewizja_90d": 0.0642
+   },
+   "eps_+1y": {
+    "teraz": 6.04,
+    "90d_temu": 5.16,
+    "rewizja_90d": 0.1699
+   },
+   "xbrl": {
+    "akcje_rr": 0.0033,
+    "akcje_okno": "2025-10-30->2026-10-29",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-12-31",
+     "wartosc": 439200000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": 0.0033,
+   "flaga_rozwodnienia": false
+  },
+  "TXN": {
+   "cena": 275.85,
+   "data": "2026-12-11",
+   "szczyt_52t": 328.98,
+   "od_szczytu": -0.1615,
+   "chg_20s": -0.1172,
+   "waluta": "USD",
+   "fwd_pe": 22.5,
+   "eps_0y": {
+    "teraz": 9.06,
+    "90d_temu": 8.51,
+    "rewizja_90d": 0.0644
+   },
+   "eps_+1y": {
+    "teraz": 11.6,
+    "90d_temu": 10.1,
+    "rewizja_90d": 0.148
+   },
+   "xbrl": {
+    "akcje_rr": 0.0057,
+    "akcje_okno": "2025-10-14->2026-10-14",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-12-31",
+     "wartosc": 419000000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": 0.0057,
+   "flaga_rozwodnienia": true
+  },
+  "NXPI": {
+   "cena": 252.0,
+   "data": "2026-12-11",
+   "szczyt_52t": 328.75,
+   "od_szczytu": -0.2335,
+   "chg_20s": -0.0534,
+   "waluta": "USD",
+   "fwd_pe": 13.4,
+   "eps_0y": {
+    "teraz": 15.2,
+    "90d_temu": 15.06,
+    "rewizja_90d": 0.0093
+   },
+   "eps_+1y": {
+    "teraz": 18.36,
+    "90d_temu": 18.1,
+    "rewizja_90d": 0.0144
+   },
+   "xbrl": {
+    "akcje_rr": 0.0015,
+    "akcje_okno": "2025-10-24->2026-10-24",
+    "split_korekta": 1,
+    "zrodlo_akcji": "SEC XBRL dei",
+    "sbc_roczne": {
+     "okres_do": "2025-12-31",
+     "wartosc": 462000000,
+     "waluta": "USD"
+    }
+   },
+   "akcje_rozwodnione_rr": 0.0015,
+   "flaga_rozwodnienia": false
+  },
+  "ASM.AS": {
+   "cena": 616.4,
+   "data": "2026-12-11",
+   "szczyt_52t": 1079.0,
+   "od_szczytu": -0.4287,
+   "chg_20s": -0.1126,
+   "waluta": "EUR",
+   "fwd_pe": 17.7,
+   "eps_0y": {
+    "teraz": 24.22,
+    "90d_temu": 23.36,
+    "rewizja_90d": 0.0366
+   },
+   "eps_+1y": {
+    "teraz": 34.62,
+    "90d_temu": 30.68,
+    "rewizja_90d": 0.1284
+   },
+   "xbrl": {},
+   "flaga_rozwodnienia": null
+  },
+  "6146.T": {
+   "cena": 43310.0,
+   "data": "2026-12-11",
+   "szczyt_52t": 88177.48,
+   "od_szczytu": -0.5088,
+   "chg_20s": -0.0857,
+   "waluta": "JPY",
+   "fwd_pe": 32.6,
+   "eps_0y": {
+    "teraz": 1760.71,
+    "90d_temu": 1736.59,
+    "rewizja_90d": 0.0139
+   },
+   "eps_+1y": {
+    "teraz": 2237.67,
+    "90d_temu": 2123.43,
+    "rewizja_90d": 0.0538
+   },
+   "xbrl": {},
+   "flaga_rozwodnienia": null,
+   "lot_akcji": 100,
+   "koszt_lotu_lokalnie": 4331000
+  }
+ }
+}

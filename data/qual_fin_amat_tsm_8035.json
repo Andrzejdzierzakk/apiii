@@ -1,0 +1,80 @@
+{
+ "AMAT": {
+  "h5": "czyste",
+  "h5_powod": "W oknie 12.11-14.12.2026 EDGAR pokazuje tylko 8-K 12.11 (wyniki, 2.02) i 8-K 26.10 (ASR Besi, ~20% udzialu, warunek HSR) - brak obnizki prognozy, utraty klienta, nowych sankcji. Kara BIS 252,5 mln USD pochodzi z 11.02.2026 (poza oknem, zaplacona w Q2 FY26, DOJ/SEC zamknely sprawy). [CYTOWANE: EDGAR 8-K 0001628280-26-073360, 0001628280-26-067303; bis.gov press release 2026-02-11]",
+  "powod_spadku": "Spadek jest sektorowy, nie spolkowy: po wynikach 12.11 konsensus EPS rosl, ale cele cenowe cieto przez kompresje mnoznikow (JPM 660->500, Needham 580->470, MS 642->563). 4.12 SOX -6,4% (przesluchanie Huanga + wzrost rentownosci); 10.12 wyprzedaz po wstrzymaniu budowy kampusu DC przez Nscale, slabym odczycie OpenAI i podwyzce stop Fed 9.12 (10Y ok. 4,98-5%). [CYTOWANE: tikr.com, stocktwits, 247wallst 2026-12-05, stockstory] Ocena: wiarygodna, zrodla wtorne/automatyczne [NIEZWERYFIKOWANE co do dokladnej przyczyny 10.12]",
+  "kontekst_sektora": "Huang: 1.12 zamkniete przesluchanie komisji Izby (przyznal, ze czesc ukladow trafila do Chin - wg Meeksa), 3.12 publiczne przesluchanie Senate Banking (zaprzeczyl bezposrednim dostawom, wskazal 'leakages'); NVDA -2,4/-2,5%, spadek rozlal sie na sektor (AMD, MU, LRCX). Potwierdzone Axios/Roll Call; data 4.12 z zadania to w rzeczywistosci 1-3.12, SOX -6,4% przypadl na 4.12. [CYTOWANE: axios.com/2026/12/03/jensen-huang-hearing, rollcall.com 2026-12-03]. 10.12: patrz powod_spadku.",
+  "rewizje_eps_90d": "W gore, umiarkowanie: konsensus EPS FY2027 18,75 -> 19,29 USD (+2,9%), FY2028 24,07 -> 24,63; MS FY27 EPS 20,92, BofA CY27 +2%/CY28 +9%. Cel sredni 623 -> 562 USD (kompresja mnoznika). [CYTOWANE: tikr.com/blog applied-materials-2027-eps-estimate...; stocktwits] Dokladne okno 90 dni = ZAŁOŻENIE (zrodlo mowi 'od wynikow')",
+  "form4_P": "Brak transakcji kodu P w 90 dniach (od 15.09.2026). Form 4 w tym czasie: 5.10 (Deane, Sanders - kody F i S, rutynowe/podatkowe), 11.12 (Raja - kod G, 41 akcji, dar). Zadne oportunistyczne zakupy. [PRZETESTOWANE: EDGAR submissions + XML Form 4 0001628280-26-065093/065097/078687]",
+  "form144_30d": "0 zgloszen Form 144 w 30 dniach (14.11-14.12.2026); ostatnie w submissions AMAT nie wystepuja po 10.09. Wartosc 0 USD. [PRZETESTOWANE: data.sec.gov/submissions/CIK0000006951.json; pelnotekstowe efts zwrocilo 403 - NIEZWERYFIKOWANE niezaleznie]",
+  "katalizatory": "Wyniki Q1 FY27 ok. polowy lutego 2027 (data nieogloszona [ZAŁOŻENIE], guidance 11,1 mld USD +-0,5, EPS 4,35 +-0,20, 14 tygodni) [CYTOWANE: ir.appliedmaterials.com]; TSMC Q4 ok. 14-21.01.2027 i guidance capex 2027 (wplyw na WFE) [NIEZWERYFIKOWANE data]; HSR/Besi ASR; komentarze do regulacji BIS (uwagi do 18.01.2027); CES 2027 (6-9.01) [ZAŁOŻENIE, niski wplyw dla AMAT]; kolejne ruchy stop Fed/rentownosci.",
+  "ryzyko_fundamentalne": "Wysoka ekspozycja na cykl AI/WFE i na kontrole eksportu do Chin (kara 252,5 mln USD w 2026, nadzor audytowy; nowe przepisy BIS z 19.11) oraz kompresja mnoznikow. Wyniki i guidance mocne (rekord 10,41 mld USD, +53% r/r) - ryzyko wyceny, nie biezacej sprzedazy. [CYTOWANE: ir.appliedmaterials.com; bis.gov]",
+  "proby": [
+   "WebSearch wyniki Q4 FY26 (potwierdzone 10,41 mld/4,16/guid 11,1)",
+   "EDGAR submissions + 8-K 26.10 i 12.11 + Form 4 XML",
+   "WebSearch kara BIS (data 11.02.2026)",
+   "WebSearch rewizje EPS (tikr, stocktwits)",
+   "WebSearch Form 144 (brak 11-12.2026)",
+   "efts full-text 403 Forbidden"
+  ]
+ },
+ "TSM": {
+  "h5": "flaga (lagodna)",
+  "h5_powod": "Nowa regula BIS (Federal Register 19.11.2026, interim final rule: usuniecie sciezki liczby tranzystorow dla projektantow z Chin) - wg Reuters/FT TSMC wstrzymal czesc zamowien 16nm-i-nizej od chinskich projektantow AI do czasu licencji; TSMC deklaruje zgodnosc. Dodatkowo 6-K 12.11: nieautoryzowane udostepnienie danych pracownikow (bez dowodow na wlamanie do systemow). Brak obnizki guidance (Q4 66-69% zrealizowane). [CYTOWANE: Holland&Knight/Covington/casrai, Reuters przez zrodla wtorne; EDGAR 6-K 0001046179-26-000800] skala utraty przychodu [NIEZWERYFIKOWANE]",
+  "powod_spadku": "Sektorowy jak AMAT: przesluchania Huanga (1-3.12), SOX -6,4% 4.12, 10.12 obawy o budowe DC (Nscale), podwyzka stop Fed 9.12 i rentownosci ~5%; dodatkowo regula BIS z 19.11. Nie znaleziono pogorszenia fundamentow TSMC - listopadowe przychody -4,3% m/m wygladaja na rytm miesieczny (okazja do korekty sentymentu). [CYTOWANE: 247wallst, stockstory; ZAŁOŻENIE co do m/m] [NIEZWERYFIKOWANE dokladna przyczyna]",
+  "kontekst_sektora": "Jak dla AMAT: Huang 1.12 (Izba, zamkniete) i 3.12 (Senate Banking) - czesc ukladow trafila do Chin wg lawmakers; NVDA -2,5%, spadek sektora. Potwierdzone [CYTOWANE: axios.com 2026-12-03, rollcall.com]. Przyczyna 10.12: patrz powod_spadku (zrodla wtorne).",
+  "rewizje_eps_90d": "W gore: konsensus EPS 2027 ok. 21,77 -> 23,42 USD/ADR (+7,6%); 10 rewizji w gore vs 2 w dol w 30 dniach. [CYTOWANE: 247wallst 2026-12-11; webull] agregatory, [NIEZWERYFIKOWANE] metodologia",
+  "form4_P": "TSM = emitent zagraniczny (20-F/6-K), insiderzy nie skladaja Form 4 na akcjach TSM (Sekcja 16 nie dotyczy FPI); wpisy 'Form 4' pod CIK TSM w EDGAR to zgloszenia dotyczace innych spolek - nie traktowac jako insider TSMC. Kod P: nie dotyczy. [PRZETESTOWANE: EDGAR submissions CIK1046179 - tylko 6-K i Form 4 o niejasnym charakterze, tresci nie analizowano]",
+  "form144_30d": "Nie dotyczy (FPI). Brak Form 144 pod CIK TSM. [PRZETESTOWANE: EDGAR]",
+  "katalizatory": "Wyniki Q4 2026 ok. 14-15.01.2027 (liczniki sugeruja 14.01, CME mowi 21.01; data nieogloszona) [NIEZWERYFIKOWANE]; guidance capex 2027 (2026 capex 60-64 mld USD, oczekiwania 2028 do ~105 mld wg brokerow) [CYTOWANE: trendforce]; styczniowy przychod ok. 10.01.2027 (6-K); komentarze BIS do 18.01; CES 2027 (6-9.01, AI/PC, wplyw posredni) [ZAŁOŻENIE].",
+  "ryzyko_fundamentalne": "Geopolityka (BIS/Chiny/Tajwan) i ostroznosc zarzadu co do 2027; kapex rosnie, marza brutto spada przez ramp 2nm (66,4% w Q3). Popyt AI mocny (przychody +45% YTD). [CYTOWANE: trendforce, thenextweb]",
+  "tsmc_przychody_mies": {
+   "pazdziernik_2026": "NT$586,89 mld, +59,7% r/r, +14,7% m/m, rekord 2026 [CYTOWANE: pr.tsmc.com/english/news/3349; 6-K 0001046179-26-000796]",
+   "listopad_2026": "NT$561,91 mld, +63,5% r/r (listopad 2025: 343,61 mld), -4,3% m/m; YTD I-XI 5 047,52 mld, +45,3% [CYTOWANE: EDGAR 6-K tsm-revenue20261210.htm; focustaiwan.tw/business/202612100011]",
+   "vs_guidance_Q4": "Guidance Q4: 52,3-54,3 mld USD (kurs 31,8). Paz+lis = NT$1 148,8 mld = ok. 36,1 mld USD = 66-69% guidance (zrodlo: 68%). Do dolu guidance potrzeba grudnia ok. NT$515 mld, do gory ok. NT$579 mld (ponizej/ w okolicy listopada) [PRZETESTOWANE: obliczenie; ZAŁOŻENIE: kurs 31,8]. Tempo zgodne z guidance.",
+   "uwaga": "pr.tsmc.com niedostepny z sesji (DNS blokada) - liczby z 6-K EDGAR i Focus Taiwan"
+  },
+  "proby": [
+   "WebSearch pr.tsmc.com (wyniki oct/nov)",
+   "WebFetch pr.tsmc.com - ENOTFOUND (blokada sieci)",
+   "EDGAR 6-K/submissions",
+   "WebSearch BIS rule 19.11",
+   "WebSearch rewizje EPS 2027",
+   "focustaiwan/fourweekmba potwierdzenie"
+  ]
+ },
+ "dostepnosc": {
+  "8035.T": {
+   "XTB": "Brak potwierdzenia akcji rzeczywistej z Tokio (8035.T). XTB ma strone TKY.DE (Tokyo Electron, notowanie niemieckie, EUR) - czy to akcja rzeczywista czy CFD [NIEZWERYFIKOWANE]; xtb.com niedostepny z sesji. [CYTOWANE: xtb.com/en/shares/tky-de - wynik wyszukiwarki]",
+   "BOS": "DM BOŚ: USA (NYSE, NASDAQ, NYSE MKT), Londyn, Xetra, Toronto i kilka rynkow Europy; brak wzmianki o Tokio - dostep do TSE: NIE (nie potwierdzono) [CYTOWANE: bossa.pl/oferta/rynek-zagraniczny; lista instrumentow 20.10.2026 niepobrana - bossa.pl 403 proxy]. Mozna kupic ADR/OTC jesli na liscie [NIEZWERYFIKOWANE].",
+   "lot_min": "100 akcji (standardowy lot TSE) [ZAŁOŻENIE]",
+   "kwota_lota_USD": "ok. 5,3-6,7 tys. USD: TSE ok. 10 085 JPY/akcje (20.10.2026, po splicie 1:5 z 29.09.2026) x100 = ok. 1,0 mln JPY; TOELF 52,65-57,93 USD 3-4.12.2026 x100 [CYTOWANE: stockanalysis, roic.ai, yahoo/benzinga; kurs JPY ZAŁOŻENIE ~150-155; split NIEZWERYFIKOWANY niezaleznie]",
+   "ADR": "Ticker ADR zmieniony z TOELY na TELWY (od 17.09.2026), OTC; Trading212 ma TELWY.US [CYTOWANE: yahoo TOELY; trading212.com]. Dostepnosc TELWY w XTB/DM BOŚ [NIEZWERYFIKOWANE] (DM BOŚ: wg opisu 'wszystkie akcje i ADR na dostepnych gieldach', OTC raczej nie)."
+  },
+  "CAMT": {
+   "XTB": "Strona akcji XTB istnieje (CAMT.US) [CYTOWANE: xtb.com/en/shares/camtek-ltd]; rzeczywista akcja vs CFD niezweryfikowana",
+   "BOS": "NASDAQ - w zasadzie dostepne (wszystkie akcje na NYSE/NASDAQ) [CYTOWANE: bossa.pl/oferta/rynek-zagraniczny]; konkretna pozycja NIEZWERYFIKOWANA"
+  },
+  "CLS": {
+   "XTB": "Strona 'Invest in Celestica' z 0 prowizja [CYTOWANE: xtb.com/en/shares/celestica]",
+   "BOS": "NYSE - jak wyzej, NIEZWERYFIKOWANE pozycyjnie"
+  },
+  "VRT": {
+   "XTB": "VRT.US, ISIN US92537N1081, 0 prowizji, min. 10 USD [CYTOWANE: xtb.com/en/shares/vertiv]",
+   "BOS": "NYSE - jak wyzej, NIEZWERYFIKOWANE pozycyjnie"
+  },
+  "KLAC": {
+   "XTB": "Strona/analizy XTB dla KLA, [NIEZWERYFIKOWANE] czy akcja rzeczywista [CYTOWANE: xtb.com analizy 2026]",
+   "BOS": "NASDAQ - jak wyzej, NIEZWERYFIKOWANE pozycyjnie"
+  },
+  "AMAT": {
+   "XTB": "AMAT.US, ISIN US0382221051, 0 prowizji, min. 10 USD [CYTOWANE: xtb.com/en/shares/amat-us-1]",
+   "BOS": "NASDAQ - jak wyzej"
+  },
+  "TSM": {
+   "XTB": "TSM.US ADR, ISIN US8740391003, 0 prowizji (strona 'Cashstocks' + osobna CFD) [CYTOWANE: xtb.com/en/shares/tsmc]",
+   "BOS": "NYSE ADR - dostepne wg opisu 'ADR/GDR' [CYTOWANE: bossa.pl]"
+  },
+  "uwaga": "xtb.com i bossa.pl blokowane przez siec sesji; wnioski z wyszukiwarki. Ostateczna weryfikacja: tabela instrumentow XTB / lista zagranicznych DM BOŚ z 20.10.2026."
+ }
+}

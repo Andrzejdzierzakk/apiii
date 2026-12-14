@@ -1,0 +1,940 @@
+{
+ "data": "2026-12-14",
+ "sesja_ostatnia": "2026-12-11",
+ "finalisci": [
+  "CAMT",
+  "CLS",
+  "VRT",
+  "KLAC",
+  "AMAT",
+  "TSM"
+ ],
+ "spolki": {
+  "CAMT": {
+   "beta": {
+    "beta_SMH_60": 0.96,
+    "r2_SMH_60": 0.65,
+    "beta_SMH_120": 1.1,
+    "r2_SMH_120": 0.65,
+    "beta_SPY_60": 2.35,
+    "r2_SPY_60": 0.42,
+    "beta_SPY_120": 2.64,
+    "r2_SPY_120": 0.36,
+    "zwrot_20d": -0.1947,
+    "smh_20d": -0.1489,
+    "oczekiwany_20d_z_bety": -0.2306,
+    "residual_20d_vs_SMH": 0.0359,
+    "beta_est_120_przed": 1.31,
+    "corr_20d": 0.81,
+    "corr_120d": 0.81,
+    "zmiennosc_20d": 0.869,
+    "charakter_spadku": "systemowy (sektor)"
+   },
+   "sue": {
+    "niespodzianki_yahoo": [
+     {
+      "kw": "2025-12-31",
+      "eps": 0.81,
+      "est": 0.81325,
+      "surprise_pct": -0.004
+     },
+     {
+      "kw": "2026-03-31",
+      "eps": 0.7,
+      "est": 0.68467,
+      "surprise_pct": 0.0224
+     },
+     {
+      "kw": "2026-06-30",
+      "eps": 0.78,
+      "est": 0.75873,
+      "surprise_pct": 0.027999999
+     },
+     {
+      "kw": "2026-09-30",
+      "eps": 0.99,
+      "est": 0.9875,
+      "surprise_pct": 0.0025
+     }
+    ],
+    "trend_niespodzianek": "rośnie",
+    "sue_seria": [
+     {
+      "kw": "CY2016Q2",
+      "dEPS_rr": 0.02,
+      "SUE": 0.14
+     },
+     {
+      "kw": "CY2017Q2",
+      "dEPS_rr": -0.15,
+      "SUE": -1.05
+     },
+     {
+      "kw": "CY2018Q2",
+      "dEPS_rr": 0.23,
+      "SUE": 1.61
+     },
+     {
+      "kw": "CY2019Q2",
+      "dEPS_rr": 0.07,
+      "SUE": 0.49
+     },
+     {
+      "kw": "CY2020Q2",
+      "dEPS_rr": -0.06,
+      "SUE": -0.42
+     },
+     {
+      "kw": "CY2021Q2",
+      "dEPS_rr": 0.22,
+      "SUE": 1.54
+     }
+    ],
+    "sue_ostatni": 1.54,
+    "sue_trend": "słabnie"
+   },
+   "lazy_prices": {
+    "tekst": "pełny dokument (regex HTML)",
+    "najnowszy": "20-F 2026-03-19",
+    "porownanie_z": "20-F 2025-03-19",
+    "cosinus": 0.9993,
+    "udzial_nowych_zdan": 0.307,
+    "nowe_zdania_z_ryzykiem": 28,
+    "zmiana_gestosci_slow_ryzyka_na_10k": {
+     "export": -1.95,
+     "tariff": -0.54,
+     "delay": -0.39,
+     "impairment": -1.24,
+     "china": -1.23,
+     "restriction": -2.09,
+     "sanction": -0.69
+    },
+    "top3_nowe_ryzyka": [
+     {
+      "slowa": [
+       "export",
+       "restriction",
+       "sanction"
+      ],
+      "zdanie": "Geopolitical tensions may result in export control restrictions, trade sanctions, and more generally international trade regulations which may impact our ability to sell and deliver our systems, technology, and services."
+     },
+     {
+      "slowa": [
+       "tariff",
+       "china"
+      ],
+      "zdanie": "has continued to impose tariffs on imports from foreign countries, including China."
+     },
+     {
+      "slowa": [
+       "restriction",
+       "sanction"
+      ],
+      "zdanie": "While we continue to carefully monitor new sanctions and trade restrictions that could arise and conduct ongoing detailed assessments of applicable law, any alleged or actual violations of such laws whether U.S."
+     }
+    ]
+   },
+   "form144": {
+    "liczba_90d": 0,
+    "liczba_30d": 0,
+    "wartosc_30d_usd": 0,
+    "wartosc_90d_usd": 0,
+    "ostatnie": []
+   },
+   "opcje": {
+    "spot": 83.42,
+    "grudzien_opex": {
+     "wygasniecie": "2026-12-18",
+     "pc_oi": 1.07,
+     "pc_vol": 1.31,
+     "iv_atm": 0.834,
+     "skew_put_minus_call": -0.038,
+     "iv_do_rv20": 0.96,
+     "oi_call": 2547,
+     "oi_put": 2726
+    },
+    "styczen": {
+     "wygasniecie": "2027-01-15",
+     "pc_oi": 0.68,
+     "pc_vol": 0.23,
+     "iv_atm": 0.731,
+     "skew_put_minus_call": 0.003,
+     "iv_do_rv20": 0.84,
+     "oi_call": 18235,
+     "oi_put": 12351
+    },
+    "odczyt": "spokój/samozadowolenie (tanie puty)",
+    "uwaga": "IV z Yahoo dla opcji o niskiej płynności bywa zaszumiona [ZAŁOŻENIE: filtr OI>0, bid>0]"
+   }
+  },
+  "CLS": {
+   "beta": {
+    "beta_SMH_60": 1.08,
+    "r2_SMH_60": 0.6,
+    "beta_SMH_120": 1.11,
+    "r2_SMH_120": 0.49,
+    "beta_SPY_60": 2.65,
+    "r2_SPY_60": 0.38,
+    "beta_SPY_120": 2.87,
+    "r2_SPY_120": 0.31,
+    "zwrot_20d": -0.2035,
+    "smh_20d": -0.1489,
+    "oczekiwany_20d_z_bety": -0.1913,
+    "residual_20d_vs_SMH": -0.0123,
+    "beta_est_120_przed": 1.17,
+    "corr_20d": 0.8,
+    "corr_120d": 0.7,
+    "zmiennosc_20d": 0.986,
+    "charakter_spadku": "systemowy (sektor)"
+   },
+   "sue": {
+    "niespodzianki_yahoo": [
+     {
+      "kw": "2025-12-31",
+      "eps": 1.89,
+      "est": 1.76198,
+      "surprise_pct": 0.0727
+     },
+     {
+      "kw": "2026-03-31",
+      "eps": 2.16,
+      "est": 2.11606,
+      "surprise_pct": 0.0208
+     },
+     {
+      "kw": "2026-06-30",
+      "eps": 2.54,
+      "est": 2.30818,
+      "surprise_pct": 0.1004
+     },
+     {
+      "kw": "2026-09-30",
+      "eps": 3.3,
+      "est": 2.95963,
+      "surprise_pct": 0.115
+     }
+    ],
+    "trend_niespodzianek": "rośnie",
+    "sue_seria": [
+     {
+      "kw": "CY2025Q1",
+      "dEPS_rr": -0.03,
+      "SUE": -0.05
+     },
+     {
+      "kw": "CY2025Q2",
+      "dEPS_rr": 1.02,
+      "SUE": 1.66
+     },
+     {
+      "kw": "CY2025Q3",
+      "dEPS_rr": 1.56,
+      "SUE": 2.54
+     },
+     {
+      "kw": "CY2026Q1",
+      "dEPS_rr": 1.09,
+      "SUE": 1.78
+     },
+     {
+      "kw": "CY2026Q2",
+      "dEPS_rr": 1.35,
+      "SUE": 2.2
+     },
+     {
+      "kw": "CY2026Q3",
+      "dEPS_rr": 0.95,
+      "SUE": 1.55
+     }
+    ],
+    "sue_ostatni": 1.55,
+    "sue_trend": "słabnie"
+   },
+   "lazy_prices": {
+    "tekst": "pełny dokument (regex HTML)",
+    "najnowszy": "10-Q 2026-10-26",
+    "porownanie_z": "10-Q 2026-07-27",
+    "cosinus": 0.9885,
+    "udzial_nowych_zdan": 0.459,
+    "nowe_zdania_z_ryzykiem": 26,
+    "zmiana_gestosci_slow_ryzyka_na_10k": {
+     "export": 0.32
+    },
+    "top3_nowe_ryzyka": [
+     {
+      "slowa": [
+       "tariff",
+       "restriction"
+      ],
+      "zdanie": "no material changes to tariffs (including continuing or retaliatory tariff measures), trade restrictions, or customs administration from those in effect as of October 26, 2026;"
+     },
+     {
+      "slowa": [
+       "inventory",
+       "impairment"
+      ],
+      "zdanie": "Our review of the estimates, judgments and assumptions used in the preparation of the Q3 2026 Interim Financial Statements included those relating to, among others: our determination of the timing of revenue recognition, the determination of whether indicators of impairment existed for our assets and reporting units, our measurement of deferred tax assets and liabilities, our estimated inventory w"
+     },
+     {
+      "slowa": [
+       "inventory",
+       "impairment"
+      ],
+      "zdanie": "Our review of the estimates, judgments and assumptions used in the preparation of the Q3 2026 Interim Financial Statements included those relating to, among others: our determination of the timing of revenue recognition, the determination of whether indicators of impairment existed for our assets and reporting units, our measurement of deferred tax assets and liabilities, our estimated inventory w"
+     }
+    ]
+   },
+   "form144": {
+    "liczba_90d": 1,
+    "liczba_30d": 0,
+    "wartosc_30d_usd": 0,
+    "wartosc_90d_usd": 7242480,
+    "ostatnie": [
+     {
+      "data": "2026-09-23",
+      "osoba": "Cooper Todd C",
+      "wartosc_usd": 7242480.0
+     }
+    ]
+   },
+   "opcje": {
+    "spot": 203.37,
+    "grudzien_opex": {
+     "wygasniecie": "2026-12-18",
+     "pc_oi": 0.27,
+     "pc_vol": 0.39,
+     "iv_atm": 0.963,
+     "skew_put_minus_call": -0.127,
+     "iv_do_rv20": 0.98,
+     "oi_call": 31285,
+     "oi_put": 8581
+    },
+    "styczen": {
+     "wygasniecie": "2027-01-15",
+     "pc_oi": 0.69,
+     "pc_vol": 1.32,
+     "iv_atm": 0.833,
+     "skew_put_minus_call": -0.102,
+     "iv_do_rv20": 0.84,
+     "oi_call": 20600,
+     "oi_put": 14245
+    },
+    "odczyt": "spokój/samozadowolenie (tanie puty)",
+    "uwaga": "IV z Yahoo dla opcji o niskiej płynności bywa zaszumiona [ZAŁOŻENIE: filtr OI>0, bid>0]"
+   }
+  },
+  "VRT": {
+   "beta": {
+    "beta_SMH_60": 1.13,
+    "r2_SMH_60": 0.7,
+    "beta_SMH_120": 1.14,
+    "r2_SMH_120": 0.62,
+    "beta_SPY_60": 2.9,
+    "r2_SPY_60": 0.49,
+    "beta_SPY_120": 2.99,
+    "r2_SPY_120": 0.4,
+    "zwrot_20d": -0.1777,
+    "smh_20d": -0.1489,
+    "oczekiwany_20d_z_bety": -0.2046,
+    "residual_20d_vs_SMH": 0.0268,
+    "beta_est_120_przed": 1.13,
+    "corr_20d": 0.92,
+    "corr_120d": 0.78,
+    "zmiennosc_20d": 0.943,
+    "charakter_spadku": "systemowy (sektor)"
+   },
+   "sue": {
+    "niespodzianki_yahoo": [
+     {
+      "kw": "2025-12-31",
+      "eps": 1.36,
+      "est": 1.29646,
+      "surprise_pct": 0.049000002
+     },
+     {
+      "kw": "2026-03-31",
+      "eps": 1.17,
+      "est": 1.0115,
+      "surprise_pct": 0.1567
+     },
+     {
+      "kw": "2026-06-30",
+      "eps": 1.52,
+      "est": 1.42824,
+      "surprise_pct": 0.0642
+     },
+     {
+      "kw": "2026-09-30",
+      "eps": 2.21,
+      "est": 1.82366,
+      "surprise_pct": 0.21180001
+     }
+    ],
+    "trend_niespodzianek": "rośnie",
+    "sue_seria": [
+     {
+      "kw": "CY2024Q2",
+      "dEPS_rr": 0.24,
+      "SUE": 0.74
+     },
+     {
+      "kw": "CY2024Q3",
+      "dEPS_rr": 0.22,
+      "SUE": 0.68
+     },
+     {
+      "kw": "CY2025Q1",
+      "dEPS_rr": 0.44,
+      "SUE": 1.36
+     },
+     {
+      "kw": "CY2025Q2",
+      "dEPS_rr": 0.37,
+      "SUE": 1.14
+     },
+     {
+      "kw": "CY2025Q3",
+      "dEPS_rr": 0.56,
+      "SUE": 1.73
+     },
+     {
+      "kw": "CY2026Q1",
+      "dEPS_rr": 0.57,
+      "SUE": 1.76
+     },
+     {
+      "kw": "CY2026Q2",
+      "dEPS_rr": 0.44,
+      "SUE": 1.36
+     },
+     {
+      "kw": "CY2026Q3",
+      "dEPS_rr": 0.93,
+      "SUE": 2.88
+     }
+    ],
+    "sue_ostatni": 2.88,
+    "sue_trend": "rośnie"
+   },
+   "lazy_prices": {
+    "tekst": "Item 1A (edgartools)",
+    "najnowszy": "10-Q 2026-10-28",
+    "porownanie_z": "10-Q 2026-07-29",
+    "cosinus": 0.9998,
+    "udzial_nowych_zdan": 0.091,
+    "nowe_zdania_z_ryzykiem": 0,
+    "zmiana_gestosci_slow_ryzyka_na_10k": {},
+    "top3_nowe_ryzyka": []
+   },
+   "form144": {
+    "liczba_90d": 1,
+    "liczba_30d": 1,
+    "wartosc_30d_usd": 2869981,
+    "wartosc_90d_usd": 2869981,
+    "ostatnie": [
+     {
+      "data": "2026-12-01",
+      "osoba": "EDWARD MONSER",
+      "wartosc_usd": 2869981.38
+     }
+    ]
+   },
+   "opcje": {
+    "spot": 172.09,
+    "grudzien_opex": {
+     "wygasniecie": "2026-12-18",
+     "pc_oi": 1.57,
+     "pc_vol": 2.09,
+     "iv_atm": 0.881,
+     "skew_put_minus_call": -0.062,
+     "iv_do_rv20": 0.93,
+     "oi_call": 29905,
+     "oi_put": 46906
+    },
+    "styczen": {
+     "wygasniecie": "2027-01-15",
+     "pc_oi": 0.89,
+     "pc_vol": 2.62,
+     "iv_atm": 0.709,
+     "skew_put_minus_call": -0.043,
+     "iv_do_rv20": 0.75,
+     "oi_call": 84082,
+     "oi_put": 74488
+    },
+    "odczyt": "umiarkowany strach",
+    "uwaga": "IV z Yahoo dla opcji o niskiej płynności bywa zaszumiona [ZAŁOŻENIE: filtr OI>0, bid>0]"
+   }
+  },
+  "KLAC": {
+   "beta": {
+    "beta_SMH_60": 1.1,
+    "r2_SMH_60": 0.87,
+    "beta_SMH_120": 1.21,
+    "r2_SMH_120": 0.8,
+    "beta_SPY_60": 2.81,
+    "r2_SPY_60": 0.61,
+    "beta_SPY_120": 2.92,
+    "r2_SPY_120": 0.45,
+    "zwrot_20d": -0.0953,
+    "smh_20d": -0.1489,
+    "oczekiwany_20d_z_bety": -0.1869,
+    "residual_20d_vs_SMH": 0.0917,
+    "beta_est_120_przed": 1.32,
+    "corr_20d": 0.99,
+    "corr_120d": 0.89,
+    "zmiennosc_20d": 0.92,
+    "charakter_spadku": "lepiej niż sektor"
+   },
+   "sue": {
+    "niespodzianki_yahoo": [
+     {
+      "kw": "2025-12-31",
+      "eps": 0.885,
+      "est": 0.87978,
+      "surprise_pct": 0.0058999998
+     },
+     {
+      "kw": "2026-03-31",
+      "eps": 0.94,
+      "est": 0.91703,
+      "surprise_pct": 0.025
+     },
+     {
+      "kw": "2026-06-30",
+      "eps": 1.05,
+      "est": 0.99866,
+      "surprise_pct": 0.0514
+     },
+     {
+      "kw": "2026-09-30",
+      "eps": 1.22,
+      "est": 1.17822,
+      "surprise_pct": 0.0355
+     }
+    ],
+    "trend_niespodzianek": "rośnie",
+    "sue_seria": [
+     {
+      "kw": "CY2024Q1",
+      "dEPS_rr": -0.6,
+      "SUE": -0.39
+     },
+     {
+      "kw": "CY2024Q3",
+      "dEPS_rr": 1.6,
+      "SUE": 1.04
+     },
+     {
+      "kw": "CY2024Q4",
+      "dEPS_rr": 1.88,
+      "SUE": 1.23
+     },
+     {
+      "kw": "CY2025Q1",
+      "dEPS_rr": 3.73,
+      "SUE": 2.43
+     },
+     {
+      "kw": "CY2025Q3",
+      "dEPS_rr": -6.16,
+      "SUE": -4.02
+     },
+     {
+      "kw": "CY2025Q4",
+      "dEPS_rr": 2.52,
+      "SUE": 1.64
+     },
+     {
+      "kw": "CY2026Q1",
+      "dEPS_rr": 0.96,
+      "SUE": 0.63
+     },
+     {
+      "kw": "CY2026Q3",
+      "dEPS_rr": 0.33,
+      "SUE": 0.22
+     }
+    ],
+    "sue_ostatni": 0.22,
+    "sue_trend": "rośnie"
+   },
+   "lazy_prices": {
+    "tekst": "Item 1A (edgartools)",
+    "najnowszy": "10-Q 2026-10-29",
+    "porownanie_z": "10-Q 2026-04-30",
+    "cosinus": 0.7966,
+    "udzial_nowych_zdan": 0.957,
+    "nowe_zdania_z_ryzykiem": 2,
+    "zmiana_gestosci_slow_ryzyka_na_10k": {
+     "export": -54.03,
+     "tariff": -56.48,
+     "delay": -9.75,
+     "inventory": -4.91,
+     "impairment": -2.46,
+     "china": -49.12,
+     "restriction": -31.93,
+     "license": -12.2,
+     "sanction": -2.46,
+     "investigation": -7.37
+    },
+    "top3_nowe_ryzyka": [
+     {
+      "slowa": [
+       "license"
+      ],
+      "zdanie": "We also maintain exclusive and non-exclusive licenses with third parties for strategic technology used in certain products."
+     },
+     {
+      "slowa": [
+       "delay"
+      ],
+      "zdanie": "The termination of any such collaboration, or delays caused by disputes or other unanticipated challenges that may arise in connection with any such collaboration, could significantly impair our R&D efforts, which could have a material adverse impact on our business and operations."
+     }
+    ]
+   },
+   "form144": {
+    "liczba_90d": 3,
+    "liczba_30d": 1,
+    "wartosc_30d_usd": 3168925,
+    "wartosc_90d_usd": 26279077,
+    "ostatnie": [
+     {
+      "data": "2026-12-14",
+      "osoba": "Higgins Bren D.",
+      "wartosc_usd": 3168925.2
+     },
+     {
+      "data": "2026-11-10",
+      "osoba": "WALLACE RICHARD P",
+      "wartosc_usd": 10731526.28
+     },
+     {
+      "data": "2026-09-15",
+      "osoba": "WALLACE RICHARD P",
+      "wartosc_usd": 12378625.72
+     }
+    ]
+   },
+   "opcje": {
+    "spot": 137.01,
+    "grudzien_opex": {
+     "wygasniecie": "2026-12-18",
+     "pc_oi": 0.93,
+     "pc_vol": 1.15,
+     "iv_atm": 0.864,
+     "skew_put_minus_call": -0.177,
+     "iv_do_rv20": 0.94,
+     "oi_call": 39321,
+     "oi_put": 36563
+    },
+    "styczen": {
+     "wygasniecie": "2027-01-15",
+     "pc_oi": 1.3,
+     "pc_vol": 2.38,
+     "iv_atm": 0.684,
+     "skew_put_minus_call": -0.086,
+     "iv_do_rv20": 0.74,
+     "oi_call": 52049,
+     "oi_put": 67675
+    },
+    "odczyt": "umiarkowany strach",
+    "uwaga": "IV z Yahoo dla opcji o niskiej płynności bywa zaszumiona [ZAŁOŻENIE: filtr OI>0, bid>0]"
+   }
+  },
+  "AMAT": {
+   "beta": {
+    "beta_SMH_60": 1.14,
+    "r2_SMH_60": 0.87,
+    "beta_SMH_120": 1.26,
+    "r2_SMH_120": 0.79,
+    "beta_SPY_60": 3.07,
+    "r2_SPY_60": 0.67,
+    "beta_SPY_120": 3.16,
+    "r2_SPY_120": 0.47,
+    "zwrot_20d": -0.1854,
+    "smh_20d": -0.1489,
+    "oczekiwany_20d_z_bety": -0.18,
+    "residual_20d_vs_SMH": -0.0054,
+    "beta_est_120_przed": 1.34,
+    "corr_20d": 0.97,
+    "corr_120d": 0.89,
+    "zmiennosc_20d": 0.933,
+    "charakter_spadku": "systemowy (sektor)"
+   },
+   "sue": {
+    "niespodzianki_yahoo": [
+     {
+      "kw": "2026-01-31",
+      "eps": 2.38,
+      "est": 2.206,
+      "surprise_pct": 0.0789
+     },
+     {
+      "kw": "2026-04-30",
+      "eps": 2.86,
+      "est": 2.68545,
+      "surprise_pct": 0.065
+     },
+     {
+      "kw": "2026-07-31",
+      "eps": 3.5,
+      "est": 3.3944,
+      "surprise_pct": 0.0311
+     },
+     {
+      "kw": "2026-10-31",
+      "eps": 4.16,
+      "est": 4.0544,
+      "surprise_pct": 0.025999999
+     }
+    ],
+    "trend_niespodzianek": "słabnie",
+    "sue_seria": [
+     {
+      "kw": "CY2024Q1",
+      "dEPS_rr": 0.2,
+      "SUE": 0.55
+     },
+     {
+      "kw": "CY2024Q2",
+      "dEPS_rr": 0.2,
+      "SUE": 0.55
+     },
+     {
+      "kw": "CY2024Q4",
+      "dEPS_rr": -0.96,
+      "SUE": -2.63
+     },
+     {
+      "kw": "CY2025Q1",
+      "dEPS_rr": 0.57,
+      "SUE": 1.56
+     },
+     {
+      "kw": "CY2025Q2",
+      "dEPS_rr": 0.17,
+      "SUE": 0.47
+     },
+     {
+      "kw": "CY2025Q4",
+      "dEPS_rr": 1.09,
+      "SUE": 2.99
+     },
+     {
+      "kw": "CY2026Q1",
+      "dEPS_rr": 0.88,
+      "SUE": 2.41
+     },
+     {
+      "kw": "CY2026Q2",
+      "dEPS_rr": 0.95,
+      "SUE": 2.6
+     }
+    ],
+    "sue_ostatni": 2.6,
+    "sue_trend": "rośnie"
+   },
+   "lazy_prices": {
+    "tekst": "Item 1A (edgartools)",
+    "najnowszy": "10-K 2026-12-11",
+    "porownanie_z": "10-K 2025-12-12",
+    "cosinus": 0.9976,
+    "udzial_nowych_zdan": 0.547,
+    "nowe_zdania_z_ryzykiem": 39,
+    "zmiana_gestosci_slow_ryzyka_na_10k": {
+     "export": 2.73,
+     "tariff": 0.42,
+     "delay": 1.43,
+     "inventory": -0.85,
+     "impairment": -0.85,
+     "customer concentration": 1.04,
+     "china": -1.63,
+     "investigation": -1.86
+    },
+    "top3_nowe_ryzyka": [
+     {
+      "slowa": [
+       "export",
+       "tariff",
+       "china",
+       "sanction"
+      ],
+      "zdanie": "Factors that may lead to supply chain challenges include:\n\n•global trade issues and changes in and uncertainties regarding trade and export regulations, trade policies and sanctions, tariffs and international trade disputes, particularly those relating to exports of certain technologies to China, where a significant portion of our supply chain is located, and any retaliatory measures, that adverse"
+     },
+     {
+      "slowa": [
+       "export",
+       "china",
+       "license"
+      ],
+      "zdanie": "These regulations require us to obtain additional export licenses to supply certain of \n\nour products or provide services to certain customers in China."
+     },
+     {
+      "slowa": [
+       "delay",
+       "restriction"
+      ],
+      "zdanie": "delays or restrictions on personnel travel and in shipping materials or products;"
+     }
+    ]
+   },
+   "form144": {
+    "liczba_90d": 0,
+    "liczba_30d": 0,
+    "wartosc_30d_usd": 0,
+    "wartosc_90d_usd": 0,
+    "ostatnie": []
+   },
+   "opcje": {
+    "spot": 296.91,
+    "grudzien_opex": {
+     "wygasniecie": "2026-12-18",
+     "pc_oi": 1.07,
+     "pc_vol": 1.79,
+     "iv_atm": 0.845,
+     "skew_put_minus_call": -0.051,
+     "iv_do_rv20": 0.91,
+     "oi_call": 48244,
+     "oi_put": 51788
+    },
+    "styczen": {
+     "wygasniecie": "2027-01-15",
+     "pc_oi": 1.12,
+     "pc_vol": 2.66,
+     "iv_atm": 0.67,
+     "skew_put_minus_call": -0.043,
+     "iv_do_rv20": 0.72,
+     "oi_call": 55666,
+     "oi_put": 62290
+    },
+    "odczyt": "umiarkowany strach",
+    "uwaga": "IV z Yahoo dla opcji o niskiej płynności bywa zaszumiona [ZAŁOŻENIE: filtr OI>0, bid>0]"
+   }
+  },
+  "TSM": {
+   "beta": {
+    "beta_SMH_60": 0.88,
+    "r2_SMH_60": 0.91,
+    "beta_SMH_120": 0.86,
+    "r2_SMH_120": 0.86,
+    "beta_SPY_60": 2.45,
+    "r2_SPY_60": 0.75,
+    "beta_SPY_120": 2.4,
+    "r2_SPY_120": 0.64,
+    "zwrot_20d": -0.1812,
+    "smh_20d": -0.1489,
+    "oczekiwany_20d_z_bety": -0.1013,
+    "residual_20d_vs_SMH": -0.0799,
+    "beta_est_120_przed": 0.82,
+    "corr_20d": 0.96,
+    "corr_120d": 0.93,
+    "zmiennosc_20d": 0.793,
+    "charakter_spadku": "gorzej niż sektor"
+   },
+   "sue": {
+    "niespodzianki_yahoo": [
+     {
+      "kw": "2025-12-31",
+      "eps": 3.14,
+      "est": 2.97556,
+      "surprise_pct": 0.0553
+     },
+     {
+      "kw": "2026-03-31",
+      "eps": 3.49,
+      "est": 3.33393,
+      "surprise_pct": 0.0468
+     },
+     {
+      "kw": "2026-06-30",
+      "eps": 4.31,
+      "est": 3.88658,
+      "surprise_pct": 0.1089
+     },
+     {
+      "kw": "2026-09-30",
+      "eps": 4.6,
+      "est": 4.52449,
+      "surprise_pct": 0.0167
+     }
+    ],
+    "trend_niespodzianek": "słabnie",
+    "sue_blad": "'us-gaap'"
+   },
+   "lazy_prices": {
+    "tekst": "pełny dokument (regex HTML)",
+    "najnowszy": "20-F 2026-04-16",
+    "porownanie_z": "20-F 2025-04-17",
+    "cosinus": 0.9988,
+    "udzial_nowych_zdan": 0.358,
+    "nowe_zdania_z_ryzykiem": 66,
+    "zmiana_gestosci_slow_ryzyka_na_10k": {
+     "export": 0.4,
+     "lawsuit": 0.35,
+     "license": 0.39,
+     "investigation": 0.36
+    },
+    "top3_nowe_ryzyka": [
+     {
+      "slowa": [
+       "export",
+       "tariff",
+       "delay",
+       "license"
+      ],
+      "zdanie": "Additionally, ongoing trade tensions could result in increased prices for, or even unavailability of, key equipment, through 10 delay or denial of necessary export licenses, adoption of additional export control measures and other tariff or non-tariff barriers."
+     },
+     {
+      "slowa": [
+       "export",
+       "tariff",
+       "sanction"
+      ],
+      "zdanie": "These tensions have resulted or may result in the implementation of tariffs, non-tariff trade barriers, sanctions, export controls and other measures that have been particularly impactful to the semiconductor industry and related markets."
+     },
+     {
+      "slowa": [
+       "export",
+       "restriction",
+       "sanction"
+      ],
+      "zdanie": "Additionally, any increase in the use of export control restrictions and sanctions to target certain countries and entities, any expansion of the extraterritorial jurisdiction of such measures, or a complete or partial ban on semiconductor products sales to certain entities could impact not only our ability to continue supplying products to those customers, but also our customers’ demand for our p"
+     }
+    ]
+   },
+   "form144": {
+    "liczba_90d": 0,
+    "liczba_30d": 0,
+    "wartosc_30d_usd": 0,
+    "wartosc_90d_usd": 0,
+    "ostatnie": []
+   },
+   "opcje": {
+    "spot": 324.27,
+    "grudzien_opex": {
+     "wygasniecie": "2026-12-18",
+     "pc_oi": 1.14,
+     "pc_vol": 1.0,
+     "iv_atm": 0.546,
+     "skew_put_minus_call": 0.011,
+     "iv_do_rv20": 0.69,
+     "oi_call": 174708,
+     "oi_put": 198415
+    },
+    "styczen": {
+     "wygasniecie": "2027-01-15",
+     "pc_oi": 0.61,
+     "pc_vol": 0.7,
+     "iv_atm": 0.489,
+     "skew_put_minus_call": -0.022,
+     "iv_do_rv20": 0.62,
+     "oi_call": 372338,
+     "oi_put": 225563
+    },
+    "odczyt": "spokój/samozadowolenie (tanie puty)",
+    "uwaga": "IV z Yahoo dla opcji o niskiej płynności bywa zaszumiona [ZAŁOŻENIE: filtr OI>0, bid>0]"
+   }
+  }
+ },
+ "obejscia": []
+}

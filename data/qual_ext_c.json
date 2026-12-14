@@ -1,0 +1,66 @@
+{
+ "MPWR": {
+  "h5": "czyste",
+  "h5_powod": "Jedyny 8-K w oknie (10.12): dywidenda kwartalna 2,00 USD, wypłata 15.01.2027; brak obniżki prognozy/zmian zarządu/sankcji [CYTOWANE: SEC EDGAR submissions CIK1280452, 8-K 0001628280-26-078385]. 8-K z 29.10 (2.02+5.02) poza oknem.",
+  "powod_spadku": "Brak spółkowego newsa; spadek sektorowy (SOX -6,4% 4.12, -4,7% 10.12; obawy o zwroty z capex AI) + realizacja zysków po ~44% YTD; cena ~1300-1340 USD 7.12, zakres 52t 906-1714 [CYTOWANE: Yahoo/Schwab przez WebSearch] [ZAŁOŻENIE: beta sektorowa]",
+  "rewizje_eps_90d": "nie ustalono kierunku; konsensus FY2026 EPS ~17 (non-GAAP, Barchart) bez danych 2027 [NIEZWERYFIKOWANE]; 7.2026 Wells Fargo obniżył cel 1860->1700 przy Overweight [CYTOWANE: tikr.com]",
+  "form4_P": "0 transakcji kodu P (10 Form 4 w 90 dni, brak P) [CYTOWANE: EDGAR XML, parsowanie]; same sprzedaże/rutynowe",
+  "form144_30d": "5 zgłoszeń 14.11-14.12, suma ~262 tys. USD (192 szt.+100 szt.), drobne/rutynowe [CYTOWANE: EDGAR 144 XML]",
+  "katalizatory": "Wyniki Q4 zwykle ok. koniec stycznia/początek lutego (data niepotwierdzona; ~poza oknem 28.01) [NIEZWERYFIKOWANE]; ex-div 31.12; dane TSMC/AI-capex; CPI/Fed XII",
+  "ryzyko_fundamentalne": "Wysoka wycena i ekspozycja na capex AI (NVDA/serwery) - korekta sektora uderza w mnożnik; wcześniejsze spadki mimo beat Q3 (29.10) pokazują asymetrię reakcji [CYTOWANE: Trefis].",
+  "proby": [
+   "WebSearch MPWR XII 2026",
+   "WebSearch MPWR spadek/rewizje",
+   "EDGAR submissions + 8-K, 144, Form 4 XML",
+   "brak Reuters/openinsider (nie wymagane)"
+  ]
+ },
+ "ANET": {
+  "h5": "czyste",
+  "h5_powod": "Brak 8-K w 12.11-14.12 (ostatni 3.11: wyniki Q3) [CYTOWANE: EDGAR CIK1596532]; reiteracja prognozy 2027 (~18,5 mld USD, AI ~7 mld) na konferencji UBS 1.12 [CYTOWANE: WebSearch/tikr]. Flaga informacyjna: masowa sprzedaż insiderów (patrz Form 144).",
+  "powod_spadku": "Sektorowy sell-off + presja informacyjna od sprzedaży insiderów (Ullal 10b5-1, Bechtolsheim); -2,5% 4.12 i -2,5% 7.12; zamknięcie 193,62 8.12, ~11% poniżej rekordu 216,74 z 9.10 [CYTOWANE: 247wallst, defenseworld, tikr]",
+  "rewizje_eps_90d": "kierunek raczej w górę/stabilny: Evercore Outperform, cel 175 (11.12) i zdjęcie z Tactical list; prognoza 2027 podtrzymana; brak liczbowego konsensusu EPS 2027 [CYTOWANE: Yahoo/Evercore] [NIEZWERYFIKOWANE]",
+  "form4_P": "0 transakcji kodu P (40 Form 4 w 90 dni, brak P); wszystko sprzedaże/plany 10b5-1 [CYTOWANE: EDGAR XML]",
+  "form144_30d": "~9 zgłoszeń 14.11-14.12 (część bez parsowalnej kwoty), suma >= ~328 mln USD, w tym Ullal 300 636 szt. ~59,9 mln USD (2.12, plan 10b5-1 z 14.11.2025) i 1,32 mln szt. ~265,6 mln USD (3.12) -> sprzedaż oportunistyczno-masowa, ale planowa [CYTOWANE: EDGAR 144 XML; 247wallst]",
+  "katalizatory": "Wyniki Q4 2026: luty 2027 (poza oknem 28.01) [CYTOWANE: tikr/WebSearch]; dalsze Form 144/4; dane o capex hyperscalerów; CPI/Fed",
+  "ryzyko_fundamentalne": "Koncentracja na kilku hyperscalerach (Meta/Microsoft) i wycena ~35x fwd przy ryzyku cięcia capex AI; ciągła podaż akcji od insiderów [CYTOWANE: tikr].",
+  "proby": [
+   "WebSearch ANET XII 2026",
+   "WebSearch insider selling",
+   "EDGAR submissions + 144 XML",
+   "Form 4 P scan"
+  ]
+ },
+ "TXN": {
+  "h5": "czyste",
+  "h5_powod": "8-K 9.11: emisja 2,0 mld USD obligacji (5,0-5,75%, 2028-2036) - finansowanie, nie flaga operacyjna; brak obniżki prognozy/zmian zarządu w oknie [CYTOWANE: EDGAR 0001193125-26-453606]. Kontekst: przejęcie Silicon Labs, zamknięcie 1H2027 [CYTOWANE: investor.ti.com].",
+  "powod_spadku": "Spadek ~11% od 11.11 (309,81 -> 275,85 11.12): ostrożny komentarz o odbudowie popytu przemysłowego, wysokie capex, wycena ~36x trailing (vs ~29x średnia) + sektor (SOX) [CYTOWANE: tradingkey/tickeron/gurufocus; źródła niespójne co do cen]",
+  "rewizje_eps_90d": "mieszane: Goldman podniósł do Neutral, cel 325 (z 250) 3.12; brak liczb EPS 2027 [CYTOWANE: baseballnewssource/BBNS] [NIEZWERYFIKOWANE]",
+  "form4_P": "0 transakcji kodu P (7 Form 4 w 90 dni) [CYTOWANE: EDGAR XML]",
+  "form144_30d": "0 zgłoszeń w 14.11-14.12 (ostatnie 12.11, 5 w 90 dni) [CYTOWANE: EDGAR submissions]",
+  "katalizatory": "Wyniki Q4 2025 były 27.01.2026 (po zapowiedzi 6.01) -> Q4 2026 prawdopodobnie ok. 20-27.01.2027, data niepotwierdzona [ZAŁOŻENIE]; zapowiedź webcastu ok. początek stycznia; Silicon Labs",
+  "ryzyko_fundamentalne": "Powolna odbudowa przemysłu/analogów przy dużym capex i rosnącym zadłużeniu (emisja 2 mld + przejęcie SLAB); wycena wymaga cyklicznego odbicia [CYTOWANE: Baird/Jefferies 2025 kontekst] [ZAŁOŻENIE].",
+  "proby": [
+   "WebSearch TXN earnings date",
+   "WebSearch TXN XII 2026 x2",
+   "EDGAR 8-K/144/4",
+   "brak potwierdzenia daty z IR"
+  ]
+ },
+ "NXPI": {
+  "h5": "czyste",
+  "h5_powod": "8-K: 18-19.11 dywidenda 1,014 USD; 25.11 emisja 1 mld EUR obligacji (4,625% 2034, 4,875% 2037); 11.12 gwarancja 40% pożyczki EDB dla JV VSMC w Singapurze (zobowiązanie warunkowe, nie flaga operacyjna) [CYTOWANE: EDGAR CIK1413447]; brak obniżki prognozy/utraty klienta/zmian zarządu.",
+  "powod_spadku": "~-10% od 4.12 (286 -> ~258 11.12): brak newsa spółkowego; sektorowy sell-off (SOX) + beta 1,83; ew. wpływ nowych zobowiązań (VSMC) [CYTOWANE: Trefis/Schwab] [ZAŁOŻENIE]",
+  "rewizje_eps_90d": "nie ustalono; konsensus cel ~300 USD (Simply Wall St, bez daty) [NIEZWERYFIKOWANE]",
+  "form4_P": "0 transakcji kodu P (17 Form 4 w 90 dni) [CYTOWANE: EDGAR XML]",
+  "form144_30d": "0 zgłoszeń w 14.11-14.12 (ostatnie 12.11 i 4.11) [CYTOWANE: EDGAR submissions]",
+  "katalizatory": "Wyniki Q4 zwyczajowo ok. koniec stycznia/początek lutego (data niepotwierdzona) [NIEZWERYFIKOWANE]; wypłata dywidendy 7.01; sektor/auto, CPI/Fed",
+  "ryzyko_fundamentalne": "Cykliczność auto/przemysł i wysoka beta; rosnące zadłużenie i gwarancja VSMC (40%) zwiększają dźwignię [CYTOWANE: EDGAR 8-K].",
+  "proby": [
+   "WebSearch NXPI XII 2026 x2",
+   "EDGAR 8-K treść",
+   "EDGAR 144/Form 4 scan",
+   "brak newsa o spadku"
+  ]
+ }
+}

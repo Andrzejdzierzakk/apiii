@@ -1,0 +1,26 @@
+{
+"CLS":{
+"h5":"czyste",
+"h5_powod":"Brak negatywnego 8-K/6-K w oknie 12.11-14.12: ostatnie 8-K to 26.10 (wyniki), 27.10 (Investor Day, 7.01), 30.10 (NCIB 3,13 mln akcji) [CYTOWANE: data.sec.gov submissions CIK1030894]. Brak sygnałów utraty klienta/CEO/CFO [NIEZWERYFIKOWANE - brak pełnego przeszukania efts]",
+"powod_spadku":"Spadek sektorowy: 4.12 -10,9% do 205,10 USD, 7.12 -8% do 188,60 (AI hardware sell-off, OpenAI spowolnienie wzrostu, Nvidia przegląd dostaw TW) [CYTOWANE: gurufocus/marketbeat 10.12]; dodatkowo obawy o FCF: cięcie FCF 2026 z 600 do 460 mln USD (working capital), 2027 możliwy ujemny FCF [CYTOWANE: finviz Q3 PR; ujemny FCF 2027 = analiza wtórna, NIEZWERYFIKOWANE]. Brak newsa spółkowego [CYTOWANE: media]",
+"kontekst_sektora":"Huang: 1.12 zamknięte przesłuchania w Izbie, 3.12 Senate Banking (12h); przyznał 'leakages'/możliwe przekierowanie układów do Chin, przeprosił [CYTOWANE: axios 2026/12/03, rollcall]. NVDA spadła. 10.12: SOX -4,69%, NVDA -5,46%, Nasdaq -3,0%, Dow -1587 pkt; przyczyny: opóźnienie finansowania centrów danych (Nscale), ostrzeżenie w raporcie Nvidia o problemach partnerów neocloud, podwyżka stóp Fed i uporczywa inflacja, rotacja do defensywy [CYTOWANE: cnbc/247wallst/metatradingclub 10.12]. Skala indeksów różni się między źródłami.",
+"rewizje_eps_90d":"Nie wiem co do FY2027 (brak twardych danych o rewizjach konsensusu) [NIEZWERYFIKOWANE]. Przesłanki: guidance FY2027 EPS 21,50 USD i przychody 40 mld USD (Q3 27.10); FY2026 guidance EPS podniesione do 11,55 [CYTOWANE: finviz/Celestica PR] -> kierunek konsensusu prawdopodobnie w górę [ZAŁOŻENIE]",
+"form4_P":"0 transakcji kodu P (CLS składa Form 4 mimo statusu kanadyjskiego); od 14.09: S (Cooper 20 118 szt. @360, Mionis ~23 tys. szt. 24.09 - rutynowe/10b5-1 [ZAŁOŻENIE]), M/F (rozliczenie RSU 2.12), brak zakupów [CYTOWANE: EDGAR Form 4]. SEDI nie sprawdzone [NIEZWERYFIKOWANE]",
+"form144_30d":"0 w ostatnich 30 dniach; ostatni 23.09 (Todd Cooper, 20 118 szt., 7,24 mln USD) [CYTOWANE: EDGAR]",
+"katalizatory":"Q4 2026 wyniki: data nie potwierdzona (historycznie koniec stycznia, ok. 28-29.01.2027 [ZAŁOŻENIE]) [NIEZWERYFIKOWANE]; guidance Q4 przychody 6,275-6,575 mld, EPS 3,37-3,57 [CYTOWANE]; NCIB trwa od 3.11 [CYTOWANE]",
+"ryzyko_fundamentalne":"Wzrost 2027 (40 mld USD) wymaga ogromnych inwestycji w kapitał obrotowy: FCF 2026 obcięty do 460 mln, 2027 możliwy ujemny; koncentracja na klientach hyperscale i ryzyko cyklu AI-capex [CYTOWANE: Q3 PR; ujemny FCF NIEZWERYFIKOWANE]",
+"proby":["WebSearch Celestica Q3/FCF (potwierdzone 460 vs 600 mln)","EDGAR submissions CIK1030894: 8-K, Form 4, 144 sparsowane","8-K 30.10 i 27.10 przeczytane","WebSearch spadek grudzień (gurufocus, marketbeat)","WebSearch rewizje FY2027/data Q4: brak danych"]
+},
+"VRT":{
+"h5":"czyste",
+"h5_powod":"Okno: jedyny 8-K to 13.11 (podwyżka dywidendy 0,25->0,40 USD rocznie, wypłata 17.12) [CYTOWANE: EDGAR vrt-20261113.htm]; brak obniżki prognoz (Q3 28.10: FY26 EPS podniesione do 7,15) [CYTOWANE: finviz/rttnews]. Spadek = analitycy+sektor.",
+"powod_spadku":"Założenie z zadania (Wolfe -10% 12.12.2026) NIE potwierdzone: obniżka Wolfe do Peer Perform była 9.12.2025 [CYTOWANE: yahoo/fool 2025]. W 2026: Baird obniżka do Neutral, PT 200 z 320 ('wall of worry', ok. 23.11 lub 7.12 - daty sprzeczne; MarketBeat 7.12: -8,7% po downgrade, JPM cięcie PT) [CYTOWANE: tikr, marketbeat 2026-12-07]; 10.12 -8% do ok. 170 USD po ostrzeżeniu w raporcie Nvidia o opóźnieniach budowy centrów danych [CYTOWANE: tikr, marketbeat 2026-12-10]. Ruch 11-12.12 nie zweryfikowany [NIEZWERYFIKOWANE]",
+"kontekst_sektora":"Huang: 1.12 przesłuchania w Izbie, 3.12 Senate Banking: przyznał 'leakages' w eksporcie do Chin, przeprosił [CYTOWANE: axios 2026/12/03]. 10.12: SOX -4,7%, NVDA -5,5%, Dow -3,1% (Nscale, filing Nvidia o partnerach neocloud, hawkish Fed i inflacja, rotacja) [CYTOWANE: cnbc, 247wallst 10.12].",
+"rewizje_eps_90d":"Nie wiem co do FY2027 [NIEZWERYFIKOWANE]. Przesłanki: Q3 EPS 2,21 vs konsensus 1,83, FY26 EPS guidance 7,15 vs 6,65-6,75 i 6,74 konsensusu [CYTOWANE: rttnews/finviz] -> kierunek w górę [ZAŁOŻENIE]; cięcia PT (Baird, JPM) dotyczą wyceny, nie EPS",
+"form4_P":"0 transakcji kodu P; od 14.09: A (przyznania), F (podatek CFO Chamberlin 1234 szt. @202,07, 17.11), M+S dyrektora Monsera 15 287 szt. @200 (3.12) [CYTOWANE: EDGAR]. Brak zakupów oportunistycznych.",
+"form144_30d":"1 formularz: 1.12 Edward Monser (dyrektor), 15 287 szt., 2,87 mln USD [CYTOWANE: EDGAR]",
+"katalizatory":"Dywidenda 0,10 USD wypłata 17.12 [CYTOWANE]; wyniki Q4 2026: data niepotwierdzona (historycznie koniec lut., poza oknem do 28.01 [ZAŁOŻENIE]) [NIEZWERYFIKOWANE]; guidance Q4 EPS 2,22-2,28 [CYTOWANE]; dalsze nagłówki o finansowaniu AI-DC, Fed",
+"ryzyko_fundamentalne":"Wycena i sentyment: obawy o plateau capex AI i opóźnienia/finansowanie budów centrów danych (neoclouds) mogą opóźnić zamówienia; akcje ok. 50% poniżej szczytu z maja [CYTOWANE: tikr]; wysoka koncentracja na AI DC [ZAŁOŻENIE]",
+"proby":["WebSearch Wolfe grudzień 2026: wynik z 2025, tło błędne","WebSearch 'Vertiv shares drop': Baird/JPM/Nvidia","EDGAR submissions CIK1674101, 8-K 13.11, Form 4/144 sparsowane","WebSearch Baird (daty sprzeczne)","WebSearch rewizje FY2027/data Q4: brak"]
+}
+}

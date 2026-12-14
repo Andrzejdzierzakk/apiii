@@ -1,0 +1,44 @@
+{
+ "CAMT": {
+  "h5": "czyste",
+  "h5_powod": "Brak 6-K/8-K w oknie 12.11-14.12 (EDGAR: ostatni 6-K 4.11 = wyniki Q3; później tylko 13D/A 25.11) [CYTOWANE: data.sec.gov CIK1109138]. Spadek napędzany downgrade'ami analityków i sektorem, nie zdarzeniem spółki [CYTOWANE: defenseworld.net 2026/12/10; goldesel.de].",
+  "powod_spadku": "3.12 Goldman Neutral->Sell, PT 125->105 (ekspozycja na Chiny); 10.12 Needham PT 130->120 (-5.8%, min $89.30); do tego sektorowy rout AI 10.12; zamknięcie 11.12 $84.89 [CYTOWANE: defenseworld.net, goldesel.de, yahoo CAMT]. Q3: EPS 0.99 / przychód $161.3M, lekki miss, Q4 guidance ~$180M, 2027 >=$800M [CYTOWANE: prnewswire Camtek Q3 2026].",
+  "kontekst_sektora": {
+   "huang": "Zeznanie Huanga: Senate Banking 3.12.2026 (nie 4.12) o kontroli eksportu i przemycie chipów do Chin; 1.12 zamknięte przesłuchanie w komisjach Izby; 4.12 NIE potwierdzono [CYTOWANE: banking.senate.gov huang_testimony_12-3-26.pdf; techpolicy.press; dailysignal.com 2026/12/03]",
+   "spadek_10_12": "10.12 SOX -4.69%, NVDA -5.46%, AMD -6.94%, MU -3.97%; przyczyny w źródłach: wątpliwości ROI AI (Meta odsprzedaje nadwyżkę mocy, Nscale wstrzymuje DC), opóźniony 10-Q Nvidii, CPI 3.7% r/r i obawy o podwyżkę stóp; 11.12 odbicie SOX +3.5% [CYTOWANE: finance.yahoo.com stock-market-sell-off...; fool.com 2026/12/10 Micron; kalkine.com] — dokładna przyczyna niepotwierdzona jednoznacznie [NIEZWERYFIKOWANE]"
+  },
+  "rewizje_eps_90d": "Brak twardej serii rewizji FY2027. Konsensus FY2027 EPS ~$4.62 (zakres 4.17-5.13) ze strony o możliwie nieaktualnych danych; jeden analityk podniósł EPS 2027 o 2% [NIEZWERYFIKOWANE: wallstreetzen, goldesel]. Kierunek: ceny docelowe w dół (GS, Needham), EPS ~stabilne/lekko w górę [NIEZWERYFIKOWANE].",
+  "form4_P": "Emitent zagraniczny (Izrael, 6-K/20-F): brak Form 4 i Form 144 [CYTOWANE: data.sec.gov - wpisy tylko 6-K, 13D/G]. Zakupów P: brak danych; klasyfikacja oportunistyczny/rutynowy n/d.",
+  "form144_30d": "Nie dotyczy (emitent zagraniczny) [CYTOWANE: EDGAR]. Jedynie 13D/A z 25.11.2026 [CYTOWANE: EDGAR].",
+  "katalizatory": "Wyniki Q4 2026: 17-18.02.2027 (poza oknem do 28.01) [NIEZWERYFIKOWANE: yahoo/earningswhispers]. W oknie 15-45 dni: brak potwierdzonych wyników; potencjalnie wyniki KLAC ~27.01 i TSMC (połowa stycznia) jako sygnały sektorowe, dalsze zmiany BIS/ceł [ZAŁOŻENIE].",
+  "ryzyko_fundamentalne": "Wysoka ekspozycja na Chiny (kontrola eksportu/BIS) i koncentracja na klientach AI-packaging (TSMC/HBM); wycena ~40x EPS 2027 wg Stifel [CYTOWANE: goldesel.de, simplywall/Stifel snippet].",
+  "proby": [
+   "WebSearch Camtek news Dec 2026",
+   "EDGAR efts 6-K Camtek + data.sec.gov submissions",
+   "WebSearch Camtek shares fall Dec 2026",
+   "WebSearch EPS revisions Camtek",
+   "WebFetch defenseworld - blokada sieci"
+  ]
+ },
+ "KLAC": {
+  "h5": "czyste",
+  "h5_powod": "W oknie 12.11-14.12 brak 8-K (ostatni 8-K 6.11: pkt 5.07/8.01 - walne/komunikat; 28.10 wyniki) [CYTOWANE: data.sec.gov CIK319201]. Brak potwierdzonej zmiany CEO/CFO, utraty klienta ani nowego BIS dla KLAC w tym oknie; Form 4 tylko A i S.",
+  "powod_spadku": "Brak spółkowego katalizatora; spadek zgodny z sektorem (10.12 SOX -4.69%) i szczytem październikowym; w 2026 KLAC reagował na zaostrzenia eksportu do Chin [CYTOWANE: yahoo, finviz 'down nearly 30% from high']. Konkretnego artykułu KLAC dla grudnia nie znaleziono [NIEZWERYFIKOWANE].",
+  "kontekst_sektora": {
+   "huang": "Zeznanie Huanga: Senate Banking 3.12.2026 (nie 4.12) o kontroli eksportu i przemycie chipów do Chin; 1.12 zamknięte przesłuchanie w komisjach Izby; 4.12 NIE potwierdzono [CYTOWANE: banking.senate.gov huang_testimony_12-3-26.pdf; techpolicy.press; dailysignal.com 2026/12/03]",
+   "spadek_10_12": "10.12 SOX -4.69%, NVDA -5.46%, AMD -6.94%, MU -3.97%; przyczyny w źródłach: wątpliwości ROI AI (Meta odsprzedaje nadwyżkę mocy, Nscale wstrzymuje DC), opóźniony 10-Q Nvidii, CPI 3.7% r/r i obawy o podwyżkę stóp; 11.12 odbicie SOX +3.5% [CYTOWANE: finance.yahoo.com stock-market-sell-off...; fool.com 2026/12/10 Micron; kalkine.com] — dokładna przyczyna niepotwierdzona jednoznacznie [NIEZWERYFIKOWANE]"
+  },
+  "rewizje_eps_90d": "FY2027 EPS konsensus ok. 5.62 (30 analityków, stan 24.10.2026), zmiana +5.8% w 3 mies. (Chartmill); Zacks: $5.43, +7.7% w 30 dni (nieudatowane) - kierunek w górę po wynikach 28.10 [CYTOWANE: chartmill.com/stock/quote/KLAC/estimates; zacks] — brak danych po 24.10 [NIEZWERYFIKOWANE].",
+  "form4_P": "Brak zakupów (kod P) od 15.09: 8 Form 4 z 5.11 = kod A (granty dyrektorskie), Wallace 16.09 i 12.11 = kod S (sprzedaż 10b5-1) [CYTOWANE: EDGAR Form 4 XML]. Sprzedaże Wallace co ~2 miesiące (wrz/lis) = rutynowe wg CMP [ZAŁOŻENIE].",
+  "form144_30d": "Okno 14.11-14.12: 1 formularz - 14.12.2026, 22 545 akcji, $3.17M (ok. $140.6/akcję); wcześniejszy 10.11 (72 014 akcji, $10.73M) poza oknem 30d (34 dni). Osoba niepotwierdzona (prawdopodobnie CEO Wallace) [CYTOWANE: EDGAR 144 XML, accession 0001959173-26-008767 / -007891; kto: ZAŁOŻENIE].",
+  "katalizatory": "Wyniki FQ2 2027 ok. 27.01.2027 (szacunek, EPS ~1.48, przychód ~$4.81B; guidance 1.33-1.55) [NIEZWERYFIKOWANE: chartmill, oficjalna data niepotwierdzona]; Form 144/sprzedaże Wallace; wyniki TSMC/ASML w styczniu, ew. BIS [ZAŁOŻENIE].",
+  "ryzyko_fundamentalne": "Kontrola eksportu do Chin (BIS, GAA) i cykliczność WFE; wycena po rajdzie, KeyBanc downgrade 'brak katalizatorów' [CYTOWANE: investing.com KeyBanc; WebSearch]. Dane cenowe w źródłach niespójne (split?) [NIEZWERYFIKOWANE].",
+  "proby": [
+   "WebSearch KLAC news Dec 2026",
+   "EDGAR submissions + Form 4/144 XML parse",
+   "WebSearch KLA fall/downgrade Dec 2026",
+   "WebSearch EPS revisions FY2027",
+   "WebSearch Wallace sells"
+  ]
+ }
+}
