@@ -1,0 +1,122 @@
+{
+ "rev_g_sektor": {
+  "rozwoj": {
+   "spread": 0.0038,
+   "CI90": [
+    -0.0098,
+    0.018
+   ],
+   "p": 0.593,
+   "IC": -0.014,
+   "n_dat": 113,
+   "sr_n_spolek": 51
+  },
+  "rozwoj_po_becie": {
+   "spread": 0.0039,
+   "CI90": [
+    -0.0084,
+    0.0173
+   ],
+   "p": 0.5695,
+   "IC": -0.012,
+   "n_dat": 113,
+   "sr_n_spolek": 51
+  },
+  "holdout": {
+   "spread": 0.057,
+   "CI90": [
+    0.0008,
+    0.1085
+   ],
+   "p": 0.0865,
+   "IC": 0.053,
+   "n_dat": 21,
+   "sr_n_spolek": 70
+  },
+  "p_holm_26": 1.0,
+  "werdykt": "NIE DZIAŁA"
+ },
+ "log_adv_sektor": {
+  "rozwoj": {
+   "spread": 0.0154,
+   "CI90": [
+    0.0068,
+    0.0262
+   ],
+   "p": 0.0025,
+   "IC": 0.036,
+   "n_dat": 113,
+   "sr_n_spolek": 68
+  },
+  "rozwoj_po_becie": {
+   "spread": 0.0119,
+   "CI90": [
+    0.0035,
+    0.0226
+   ],
+   "p": 0.02,
+   "IC": 0.021,
+   "n_dat": 113,
+   "sr_n_spolek": 68
+  },
+  "holdout": {
+   "spread": 0.0171,
+   "CI90": [
+    -0.0106,
+    0.0443
+   ],
+   "p": 0.3275,
+   "IC": 0.118,
+   "n_dat": 21,
+   "sr_n_spolek": 97
+  },
+  "p_holm_26": 0.0625,
+  "werdykt": "DZIAŁA"
+ },
+ "dist200_sektor": {
+  "rozwoj": {
+   "spread": 0.013,
+   "CI90": [
+    0.0028,
+    0.0262
+   ],
+   "p": 0.049,
+   "IC": 0.016,
+   "n_dat": 113,
+   "sr_n_spolek": 68
+  },
+  "rozwoj_po_becie": {
+   "spread": 0.0119,
+   "CI90": [
+    0.0018,
+    0.0244
+   ],
+   "p": 0.0615,
+   "IC": 0.014,
+   "n_dat": 113,
+   "sr_n_spolek": 68
+  },
+  "holdout": {
+   "spread": 0.0167,
+   "CI90": [
+    -0.0124,
+    0.0418
+   ],
+   "p": 0.3265,
+   "IC": 0.028,
+   "n_dat": 21,
+   "sr_n_spolek": 97
+  },
+  "p_holm_26": 1.0,
+  "werdykt": "NIE DZIAŁA"
+ },
+ "log_adv_przezywalnosc": {
+  "spread_dev": 0.0165,
+  "sr_n_w_panelu": 68.2,
+  "sr_k_wycofane_zyjace": 58.7,
+  "sr_k_z_przejeciem": 37.6,
+  "prog_nadwyzki_wszystkie": 0.0447,
+  "prog_nadwyzki_tylko_przejete": 0.0682,
+  "interpretacja": "spread log_adv znika, jeśli brakujące spółki miały średnio o tyle wyższy zwrot 60 sesji niż uniwersum"
+ }
+}

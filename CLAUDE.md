@@ -6,11 +6,12 @@
 - Research jakościowy (H5, Form 4, rewizje) wykonuj subagentami WYŁĄCZNIE dla spółek, które przeszły twarde bramki ilościowe (lub top 5 watchlisty w reżimie B/C).
 - Rygor: styl polski, zero wstępów. Każdą liczbę/twierdzenie oznaczaj tagiem: `[PRZETESTOWANE]`, `[CYTOWANE]`, `[ZAŁOŻENIE]`, `[NIEZWERYFIKOWANE]`. Brak danej = „nie wiem” = bramka NIE PRZECHODZI. Ignoruj wadliwe endpointy Alpha Vantage (`REALTIME_BULK_QUOTES`, `COMPANY_OVERVIEW`, `TIME_SERIES_DAILY_ADJUSTED`). Nie pisz „kup” ani „sprzedaj”. Opcja „nie robić nic” jest zawsze w rankingu.
 
-## Model (stan po teście szerokim EDGAR, 14.12.2026)
-- BRAK potwierdzonego czynnika wyboru spółek. Szeroki test (135 notowanych spółek SIC 3674/3672/3559/3825/3827, 2016–2026, 22 czynniki + Holm; raport `reports/2026-12-14-test-szeroki-edgar.md`): rev_g, momentum, SUE, marże, zmienność, spadek, bramki H1–H4 i filtr stresu = NIE DZIAŁA. rev_g z v3 to artefakt wąskiego uniwersum i boomu 2025–26 (pre-rejestrowany test w płynnej podgrupie też negatywny).
-- log_adv (płynność/wielkość) przeszedł Holma, ale ze znakiem ODWROTNYM do pre-rejestracji i nie działa w przecenach → kandydat, nie sygnał; podejrzenie artefaktu przeżywalności (brak cen spółek przejętych/wycofanych).
-- Priorytet użytkownika: najpierw wiarygodność modelu, potem rankingi. Rankingi (v3 i inne) tylko informacyjnie i z tym zastrzeżeniem; v3 logowany w `data/forward_log/` jako test na przyszłych danych. H5 bez zmian (weto jakościowe, nietestowalne historycznie). H1/H2/Beneish/stres = flagi ryzyka.
-- Anty-przeuczenie: każdy nowy czynnik → skill factor-lab (`prereg.py` przed testem, placebo, Holm z licznikiem prób w `data/prereg/`, holdout 2025+). Spread = górny kwintyl minus ŚREDNIA (nie mediana — skośność zawyża wynik).
+## Model v4 (14.12.2026, po teście szerokim EDGAR i neutralizacji sektorowej)
+- Ranking: płynność/wielkość = log obrotu 20 sesji w USD (`scripts/model_v4_today.py` → `data/model_v4_today.json`); sygnał = górny kwintyl. Jedyny czynnik, który przeszedł: Holm 0,0625 przy 26 próbach (sektorowo neutralnie), po becie +1,2 pp, holdout +1,7 pp na 60 sesji. Raport `reports/2026-12-14-model-v4.md`.
+- Ograniczenia: efekt mały (~+1,5 pp/60 sesji), w przecenach SMH nieistotny (−0,7 pp) — a dziś reżim głęboki; brak 117 wycofanych spółek (efekt znika dopiero, gdyby miały średnio +4,5 pp/60 sesji nadwyżki). Górny kwintyl ≈ największe spółki ≈ SMH, więc przewaga nad samym SMH jest niepotwierdzona.
+- Wyrzucone (NIE DZIAŁA, także sektorowo): rev_g (v3), dist200, momentum, SUE, marże, zmienność/spadek (v2), stara matryca D4; bramki H1–H4 i stres = tylko flagi ryzyka. H5 = weto (nietestowalne historycznie).
+- Dziennik: `forward_log.py save data/model_v4_today.json` (v4) obok v3; rozliczenie po 60 sesjach (2027-03-11). Werdykt o przewadze po ≥ 6 wpisach.
+- Anty-przeuczenie: każdy nowy czynnik → skill factor-lab (`prereg.py` przed testem; licznik prób = 26 + nowe; Holm; holdout 2025+). Spread = górny kwintyl minus ŚREDNIA uniwersum.
 
 ## Token Guard (Web Bash & Context)
 - `pip install` zawsze z `-q`.
