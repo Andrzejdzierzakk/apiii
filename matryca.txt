@@ -1,0 +1,149 @@
+Matryca i instrukcja: największe okazje na rynku półprzewodników
+Dokument do wklejenia w nowym czacie. Wersja z 14 grudnia 2026. Zbudowany na podstawie Kompendium z 23 listopada 2026 i naszej wcześniejszej pracy.
+0. Jak tego użyć (3 kroki)
+1.	Wklej cały ten dokument do nowego czatu (albo załącz go jako plik). Włącz wyszukiwanie w internecie i narzędzia danych (Alpha Vantage), jeśli masz je dostępne.
+2.	Uzupełnij pola oznaczone [UZUPEŁNIJ] w części B. To kilka liczb o Twoim portfelu. Bez nich wielkość pozycji będzie tylko przykładem.
+3.	Napisz: „Na podstawie tego dokumentu i matrycy znajdź największe okazje giełdowe na rynku półprzewodników.”
+Opcjonalnie dołącz też pełne Kompendium (jest tam uzasadnienie badań i lista wszystkich testów). Ten dokument jest skrótem: zawiera tylko to, czego potrzeba do wykonania zadania.
+
+CZĘŚĆ A. Instrukcja dla Claude'a (czytaj to jako pierwsze)
+A1. Zadanie
+Znajdź i uszereguj największe okazje na rynku półprzewodników dla inwestora opisanego w części B, używając matrycy z części D na aktualnych danych. Wynik: ranking, karty dla 3 do 5 najlepszych spółek, plan wielkości pozycji i wyjścia oraz lista rzeczy, których nie wiesz. Opcja „nie robić nic” jest zawsze w rankingu i jest poprawną odpowiedzią, jeśli nic nie przechodzi bramek.
+A2. Zasady, których nie wolno łamać
+1.	Najpierw ustal dzisiejszą datę i pobierz aktualne dane. Liczby w części G pochodzą z 20 listopada 2026. To przykład, nie fakt na dziś.
+2.	Oznaczaj każdą liczbę i twierdzenie jednym ze znaczników:
+o	[PRZETESTOWANE]: policzyłeś to w tym czacie na danych z narzędzi.
+o	[CYTOWANE]: wynik z publikacji lub raportu, którego nie odtworzyłeś.
+o	[ZAŁOŻENIE]: wybór lub próg, nie wynik badania.
+o	[NIEZWERYFIKOWANE]: tak się mówi, ale nie masz dowodu.
+3.	Bez fałszywej precyzji. Tam, gdzie niepewność jest duża, podawaj przedziały i zaokrąglaj. Nie podawaj „73,4%” tam, gdzie wiesz „między 55 a 75%”.
+4.	Ramy probabilistyczne i stopy bazowe. Dla każdej okazji podaj trzy scenariusze (dobry, neutralny, zły) z orientacyjnymi prawdopodobieństwami jako przedziałami i z zaznaczeniem, że to oszacowania. Odnieś je do historii: po gwałtownych spadkach sektora zdarzały się szybkie odbicia (marzec 2020) i długie bessy (z pamięci, do weryfikacji: ok. minus 80% w 2000–2002, ok. minus 60% w 2007–2009, ok. minus 45% w 2021–2022). Na początku obie ścieżki wyglądają tak samo.
+5.	Żadnego zerkania w przyszłość i żadnego błędu przetrwania. Używaj wyłącznie informacji dostępnych w dniu decyzji. Nie oceniaj spółki dlatego, że potem wzrosła. Nie zawężaj uniwersum do dzisiejszych zwycięzców.
+6.	Sprzeczne źródła: wypisz sprzeczności (np. poziom VIX, ceny) i opieraj się na źródle najbardziej pierwotnym (API, komunikat spółki, zgłoszenie do SEC, giełda). Brak krytycznej danych oznacza „nie wiem”, a „nie wiem” w bramce oznacza „nie przechodzi”.
+7.	To nie jest porada inwestycyjna. Nie pisz „kup” ani „sprzedaj”. Podaj wynik matrycy, ryzyka i warunki, przy których teza przestaje działać. Decyzja należy do użytkownika.
+8.	Liczby sprawdzaj w kodzie, nie w głowie. Dotyczy wielkości pozycji, niepodzielności akcji, prowizji, Belki i udziału w portfelu. Wcześniejsze moje obliczenia miały błędy (m.in. benchmark nie dostawał pełnych wpłat, koszt niepodzielności przeszacowany 8-krotnie, prowizja minimalna podana 5 USD zamiast 4 USD).
+9.	Język: polski, prosty. Tabele tylko tam, gdzie pomagają. Kroki numerowane.
+10.	Jeśli nie masz dostępu do danych, powiedz to wprost i poproś użytkownika o wklejenie: ceny z ostatnich 25 sesji, marże, ROIC, dług netto i EBITDA. Nie zgaduj.
+A3. Pułapki, w które już wpadliśmy (nie powtarzaj)
+•	Porównywanie mediany z prawdopodobieństwem wygranej. Dodatnia mediana przewagi może iść w parze z szansą poniżej 50%.
+•	Podawanie cen i założeń z pamięci (np. „ASML po 700 do 1 000 USD”, a było ponad 1 200).
+•	Uznawanie sygnału za sprawdzony na podstawie 4 do 17 przypadków. Wyniki z małej próby znikały po dodaniu jednej kolejnej spółki.
+•	Mylenie korelacji z dywersyfikacją: spółki AI to w praktyce jeden czynnik ryzyka.
+•	Ignorowanie podatku Belki i kosztów przewalutowania przy zwrotach, które mają być „netto”.
+
+CZĘŚĆ B. Profil i ograniczenia inwestora
+(Pola z [UZUPEŁNIJ] zaktualizuj przed użyciem. Pozostałe dane potwierdź, jeśli się zmieniły.)
+•	Cel: dom w Polsce zapłacony gotówką, bez kredytu. Wydatek w PLN. Horyzont 7 do 10 lat, elastyczny (jeśli rynek spadnie tuż przed budową, budowa się przesuwa).
+•	Kapitał: około 220 000 PLN w jesieni 2026 [UZUPEŁNIJ aktualną wartość portfela]. Wpłaty: 6 300 PLN miesięcznie plus ok. 1 100 PLN kwartalnie z PPK.
+•	Konta:
+o	DM BOŚ IKE: 0% podatku. Subkonto USD. Prowizja 0,29%, minimum 4 USD za zlecenie. Brak akcji ułamkowych. 3 darmowe wymiany walut rocznie po kursie średnim (Dyspozycje, Wymiana walutowa). 0% kosztu FX przy transakcjach USD za USD. Limit IKE na 2026 jest wykorzystany [potwierdź], nowy limit od stycznia 2027.
+o	XTB (konto opodatkowane): 0% prowizji do limitu obrotu, Belka 19% od zrealizowanego zysku. Jeśli handel z rachunku w PLN, przewalutowanie ok. 0,5% na każdej nodze, więc preferuj subkonto USD.
+•	Pozycje dotychczasowe: półprzewodniki około 55 000 PLN (m.in. ASML, Broadcom, Nvidia, TSMC; potwierdź) oraz GOOGL, LLY, UNH około 40 600 PLN. Zamrożone. Sprzedaż tylko wg mechanicznych reguł: Altman Z poniżej 1,81, cięcie dywidendy, pozycja powyżej 15% portfela, Beneish M powyżej minus 1,78. Plus grudniowe zbieranie strat podatkowych (partie co najmniej 10% poniżej kosztu w PLN i warte co najmniej 2 000 PLN, odkup tego samego waloru, to odroczenie, nie oszczędność).
+•	Architektura: rdzeń pasywny Invesco S&P 500 UCITS (IE00B3YCGJ38), ETF w sumie nie więcej niż 40 do 50% portfela. Model 1 (IKE, taktyczny, pojedyncze akcje). Model 2 (XTB, 18 akcji z sita czynników).
+•	Moje własne reguły koncentracji: łączna ekspozycja na AI i półprzewodniki po nowym zakupie ma pozostać poniżej progu, który ustalam [UZUPEŁNIJ próg, np. 25% aktywów inwestycyjnych].
+•	Plan taktyczny: [UZUPEŁNIJ: czy jest otwarta lub planowana pozycja typu swing, na jaką kwotę, w którym koncie, na jaki horyzont (zwykle do kilku tygodni)].
+•	Dane do wpisania: wartość portfela [ ], wartość półprzewodników dziś [ ], gotówka do użycia [ ], tolerowana strata portfela z jednego pomysłu w % [ ].
+
+CZĘŚĆ C. Co wiemy o skuteczności (skrót)
+Uczciwa ocena tego, co ma oparcie w danych, a co nie:
+•	Warunek paniki systemowej (VIX): zwroty z odwracania krótkoterminowego rosną wraz z VIX i dotyczą też dużych spółek [CYTOWANE: Nagel 2012; Drechsler, Moreira i Savov]. To jedyna część silnika „dyslokacji” z literaturą.
+•	Jakość w kryzysie: spółki o wysokiej jakości zachowują się lepiej w spadkach [CYTOWANE: Asness, Frazzini i Pedersen 2019].
+•	Połączenie obu w jedną regułę (jakość plus panika plus spadek o co najmniej 15% w 20 sesji) nigdy nie było testowane razem. Próg 15% w 20 sesji to moja kalibracja [ZAŁOŻENIE]. Nie istnieje recenzowane badanie dla reguły „2,5 odchylenia standardowego poniżej średniej 50-dniowej plus RSI”.
+•	Po kosztach krótkoterminowe odwrócenie daje blisko zera dla typowego inwestora [CYTOWANE: Novy-Marx i Velikov 2016; Chen i Velikov 2023]. Dlatego pozycje są małe i rzadkie.
+•	Zakupy insiderów: efekt jest po stronie zakupów, silniejszy w mniejszych spółkach i w klastrach kilku insiderów [CYTOWANE: Jeng, Metrick i Zeckhauser 2003; Cohen, Malloy i Pomorski 2012; Kang, Kim i Wang]. Po publikacji efekt się rozmył o ok. 60 do 70%. Nieprzetestowane przeze mnie.
+•	Stop-lossy: przy zmienności 35 do 55% rocznie stop na minus 10% uruchamia się samym szumem w 69 do 80% przypadków [PRZETESTOWANE arytmetycznie], a stopy odejmują wartość przy odwróceniu do średniej [CYTOWANE: Kaminski i Lo 2014]. Ryzyko kontroluje się wielkością pozycji.
+•	Przy 6 pozycjach jedna pozycja z minus 70% kosztuje 11,7% sleeve'u.
+•	Kupowanie spadku po dobrych wynikach (180 zdarzeń): brak przewagi, t = minus 0,18 [PRZETESTOWANE].
+•	Wynik symulacji całej architektury: w scenariuszu środkowym szansa pokonania pasywnego S&P w danej realizacji to ok. 46,5%, w optymistycznym ok. 54% [PRZETESTOWANE, symulacja z założeniami]. Aktywne sleeve'y muszą dać realną przewagę, inaczej przegrywają z ETF-em.
+
+CZĘŚĆ D. MATRYCA
+Wszystkie progi i wagi poniżej to [ZAŁOŻENIE], chyba że oznaczono inaczej. To jest narzędzie do porządkowania, nie prognoza.
+D1. Uniwersum startowe (rozszerz, jeśli znajdziesz coś istotnego)
+Segment	Spółki
+Projektowanie, AI	NVDA, AVGO, AMD, MRVL, QCOM, ARM
+Produkcja (foundry)	TSM, INTC
+Sprzęt do fabryk	ASML, AMAT, LRCX, KLAC
+Pamięci	MU
+Analogowe i mocy	TXN, ADI, ON, NXPI, MCHP
+Tylko do pomiaru sektora	SMH, SOXX (ETF-y liczą się do limitu ETF użytkownika, więc nie jako cel zakupu)
+Dostępność w XTB i DM BOŚ musi potwierdzić użytkownik w platformie. Nie zakładaj jej.
+D2. Bramka reżimu (poziom rynku)
+Reżim	Warunek	Co wolno
+A	VIX powyżej 25 (potwierdź w dwóch źródłach) i co najmniej połowa uniwersum spadła o 15% lub więcej w 20 sesji	Silnik „dyslokacja jakości” aktywny
+B	VIX 20 do 25	Tylko lista obserwacyjna. Bez nowych wejść z silnika dyslokacji
+C	VIX poniżej 20	Silnik dyslokacji wyłączony. Działa tylko silnik insiderów (jeśli dotyczy)
+D3. Bramki twarde dla spółki (wszystkie muszą przejść, „nie wiem” znaczy „nie”)
+Nr	Bramka	Próg
+H1	Marża brutto	Powyżej 40% (średnia 5 lat oraz ostatnie 4 kwartały)
+H2	ROIC	Średnia z 5 lat powyżej 15%
+H3	Dług netto do EBITDA	Poniżej 1,5
+H4	Solidność księgowa	Altman Z powyżej 2,99 (Z″ powyżej 2,60 dla firm lekkich aktywami) oraz Beneish M poniżej minus 1,78
+H5	Brak negatywnego zdarzenia spółkowego w oknie 20 sesji	Brak obniżonej prognozy, odpisu, wpadki księgowej, sankcji lub zakazu eksportu dotyczącego tej spółki, niewyjaśnionej zmiany CEO lub CFO (sprawdź 8-K, komunikaty, wiadomości)
+H6	Wyzwalacz ceny	Spadek o co najmniej 15% w 20 sesji (z dziennych cen)
+H7	Wykonalność	Dostępna w koncie użytkownika, obrót dzienny co najmniej 50 mln USD, pula wybranego konta kupuje co najmniej 3 akcje
+Wzory: marża brutto = (przychody minus koszt własny) / przychody. ROIC = EBIT × (1 minus stawka podatku 15 do 21%) / (kapitał własny plus dług minus gotówka). Dług netto / EBITDA = (dług minus gotówka) / EBITDA.
+D4. Punktacja (tylko dla spółek, które przeszły H1 do H7)
+Każdą kategorię oceń 0 do 3. Wynik = suma (waga × punkty / 3), czyli skala 0 do 100.
+Kategoria	Waga	0 punktów	3 punkty	Źródło
+1. Jakość i trwałość marż	25%	Ledwo przechodzi progi, marża brutto zmienna (rozstęp ponad 10 pp w 5 latach)	Marża powyżej 50%, ROIC powyżej 25%, rozstęp poniżej 5 pp, dług netto ujemny	Sprawozdania
+2. Wycena względem własnej historii	15%	Percentyl wyceny (forward P/E lub EV/EBIT) w 5 latach co najmniej 80. Brak danych to 0	Percentyl poniżej 20	Sprawozdania, prognozy
+3. Rewizje prognoz zysków po spadku	15%	Prognozy istotnie obniżane. Brak danych to 0	Prognozy podwyższane mimo spadku ceny [CYTOWANE: Chan, Jegadeesh i Lakonishok 1996 o dryfie rewizji]	Wyniki, wiadomości
+4. Ryzyko cyklu, koncentracji, geopolityki	15%	Wysokie: jeden klient powyżej 30% przychodów, cykliczne ceny (pamięci), duża ekspozycja Tajwan lub Chiny	Niskie: wielu klientów, kontrakty wieloletnie, rozproszone regiony	Raporty, wiadomości
+5. Głębokość dyslokacji	10%	Poniżej 25% spadku (tylko przy minimalnym spełnieniu H6)	Powyżej 40%, ale tylko przy czystym H5. Głębsze spadki zwiększają ryzyko noża, nie gwarantują okazji	Dzienne ceny
+6. Insiderzy po spadku	10%	Brak zakupów	Co najmniej 3 insiderów kupuje na otwartym rynku w 15 dni, w tym CEO lub CFO. Dla spółek zagranicznych bez zgłoszeń Form 4 ta kategoria jest N/A, przelicz pozostałe wagi proporcjonalnie	Form 4 (EDGAR, OpenInsider)
+7. Wykonalność i koszt	10%	Pula kupuje 1 akcję lub niewykorzystane ponad 30%	Pula kupuje 5 lub więcej akcji, niewykorzystane poniżej 5%	Cena, kurs USD/PLN
+Interpretacja wyniku: 70 i więcej to kandydat do pogłębionej analizy. 50 do 69 to obserwacja. Poniżej 50 pomiń. Wynik to ranking porządkowy, nie prawdopodobieństwo zysku. Nigdy nie zamieniaj punktów na obiecany zwrot.
+D5. Kontrola koncentracji (obowiązkowa po rankingu)
+•	Efektywna liczba niezależnych zakładów = n / (1 + (n minus 1) × korelacja). Dla spółek AI przyjmij korelację około 0,8 [ZAŁOŻENIE]. Cztery spółki to około 1,2 zakładu.
+•	Udział półprzewodników po transakcji = (półprzewodniki dziś plus kwota) / (portfel dziś plus kwota, jeśli to nowe pieniądze; sam portfel, jeśli przesuwasz z innych pozycji). Porównaj z progiem użytkownika z części B.
+D6. Wielkość pozycji
+•	Maksymalna pozycja = tolerowana strata portfela / najgorszy spodziewany spadek pozycji. Przy dziennych ruchach rzędu minus 14% przyjmij najgorszy spadek minus 50% [ZAŁOŻENIE]. Przykład: tolerancja 2% portfela przy portfelu 220 000 PLN daje 2% / 50% = 4% portfela, czyli ok. 8 800 PLN.
+•	IKE: pula do 2 slotów (przy 28 200 PLN podzielonych na 6 slotów to ok. 2 500 USD, przy aktualnym kursie USD/PLN). Policz w kodzie, ile całych akcji kupuje pula dla każdej spółki i ile zostaje niewykorzystane. Prowizja 0,29% z minimum 4 USD za zlecenie.
+•	XTB: wielkość według wzoru wyżej. Dodaj Belkę i ewentualny koszt przewalutowania.
+D7. Wyjście (planuj przed wejściem)
+•	Silnik dyslokacji w IKE: dotknięcie 50-dniowej średniej (EMA) lub 60 dni, co nastąpi pierwsze.
+•	Swing w XTB: zapisz cel, maksymalny czas i warunek, który uznasz za zaprzeczenie tezy.
+•	Domyślnie bez sztywnego stop-lossu (patrz część C). Zamiast niego: mniejsza pozycja, obniżenie pozycji przy z góry ustalonym spadku, wyłącznik sleeve'u (żadnych nowych wejść, gdy sleeve spadł o 30% od szczytu).
+D8. Konto i podatek
+•	IKE (0% Belki) to właściwe miejsce dla silnika dyslokacji, gdy limit jest dostępny. Limit 2026 jest wykorzystany, nowy od stycznia 2027.
+•	XTB: zysk netto to 81% zysku brutto. Strata odlicza zyski z tego samego roku oraz z 5 kolejnych lat (nie więcej niż 50% pierwotnej straty rocznie). Bez zysków do odliczenia strata nie daje tarczy.
+•	Policz w kodzie scenariusze netto dla pozycji w XTB (np. plus 15%, plus 8%, minus 10%, minus 20%).
+
+CZĘŚĆ E. Procedura krok po kroku
+1.	Data i stan rynku. Ustal dzisiejszą datę i status giełd (narzędzie MARKET_STATUS, jeśli jest). Pobierz VIX (FRED, serie VIXCLS, plus druga strona), poziomy SMH lub SOX i S&P 500. Wypisz sprzeczności między źródłami.
+2.	Reżim. Określ A, B albo C (D2). W B i C nie szukaj wejść z silnika dyslokacji, tylko zbuduj listę obserwacyjną.
+3.	Ceny. Dla każdej spółki z uniwersum: GLOBAL_QUOTE (bieżąca cena) i TIME_SERIES_DAILY z outputsize=compact (ostatnie 100 sesji, OHLC). Policz zmianę z 20 sesji, odległość od 50-dniowej średniej i lukę otwarcia z ostatnich dni. Uwaga: dane dzienne są nieskorygowane o splity i dywidendy, więc sprawdź SPLITS.
+4.	Fundamenty. INCOME_STATEMENT, BALANCE_SHEET (i CASH_FLOW), aby policzyć H1 do H4. EARNINGS i EARNINGS_CALENDAR, aby sprawdzić okno wyników (H5).
+5.	Insiderzy. INSIDER_TRANSACTIONS z parametrem daty początkowej. Uwaga: zwraca typ transakcji A (nabycie), D (zbycie) lub G (przyznanie). Typ G to np. przyznanie akcji za 0 USD, a nie zakup na rynku. Zakup na otwartym rynku (kod P) potwierdź w EDGAR lub OpenInsider. ASML i TSM nie składają formularzy Form 4.
+6.	Wiadomości. NEWS_SENTIMENT oraz wyszukiwarka internetowa, tylko do bramki H5 i kontekstu. Sentyment tekstu nie jest sygnałem kupna.
+7.	Macierz. Przepuść każdą spółkę przez bramki H1 do H7. Dla tych, które przeszły, policz punktację (D4) i posortuj.
+8.	Karty dla 3 do 5 najlepszych (format w części F) oraz kontrola koncentracji (D5) i wielkość pozycji (D6) policzone w kodzie.
+9.	Wynik końcowy w formacie z części F, razem z opcją „nie robić nic”.
+Co działało, a co nie w narzędziach danych (sprawdzone w poprzednim środowisku, zweryfikuj w nowym): GLOBAL_QUOTE działał. TIME_SERIES_DAILY (compact, nieskorygowane) działał. INSIDER_TRANSACTIONS działał. REALTIME_BULK_QUOTES zwracał dane przykładowe, nie używaj. COMPANY_OVERVIEW zwracał puste wyniki. Dzienne dane skorygowane (TIME_SERIES_DAILY_ADJUSTED) były płatne.
+
+CZĘŚĆ F. Format odpowiedzi
+1. Stan rynku i reżim (data, VIX z dwóch źródeł, sektor, sprzeczności).
+2. Tabela zbiorcza: spółka, cena, zmiana 20 sesji, bramki H1 do H7 (tak, nie albo nie wiem), punktacja, decyzja matrycy (kandydat, obserwacja, pomiń).
+3. Karta dla każdego kandydata:
+•	Co przeszło i co nie (z liczbami i znacznikami dowodów).
+•	Trzy scenariusze (dobry, neutralny, zły): zakres zwrotu, horyzont, orientacyjne prawdopodobieństwo jako przedział.
+•	Ryzyka kluczowe i co by mnie przekonało, że się mylę.
+•	Wielkość pozycji w PLN i w akcjach, konto, koszt (prowizja, spread, Belka), policzone w kodzie.
+•	Plan wyjścia.
+•	Czego nie wiem.
+4. Kontrola koncentracji: efektywna liczba zakładów i udział po transakcji względem progu użytkownika.
+5. Opcja zerowa: co kosztuje nicnierobienie.
+6. Pewność dowodów: ile wniosków jest [PRZETESTOWANE], a ile [ZAŁOŻENIE] lub [NIEZWERYFIKOWANE]. Jeśli większość to założenia, napisz to otwarcie.
+
+CZĘŚĆ G. Przykład: stan z 20 listopada 2026 (NIEAKTUALNY, tylko do porównania)
+Ceny z zamknięcia piątku 20.11.2026 (Alpha Vantage): NVDA 125,53 (minus 14,0% w dzień), MU 594,51 (minus 13,9%), AMD 424,39 (minus 13,2%), AVGO 304,41 (minus 12,2%), AMAT 302,63 (minus 10,7%), LRCX 183,27 (minus 10,0%), TSM 318,71 (minus 9,5%), ASML 1 266,22 (minus 6,6%). ASML: minus 19,1% od 30.10 i minus 36,7% od czerwcowego maksimum. S&P 500 minus 3,7% (ok. 6 910), Nasdaq minus 5,3% (ok. 22 618). VIX według Reutersa powyżej 30 w trakcie sesji, jeden serwis podawał ok. 36.
+Wstępna ocena jakości z ogólnej wiedzy, bez weryfikacji w sprawozdaniach [NIEZWERYFIKOWANE]: ASML, TSM, NVDA, AMAT, LRCX prawdopodobnie przechodzą progi jakości. AVGO do sprawdzenia (zadłużenie). AMD i MU prawdopodobnie nie przechodzą (ROIC, cykliczność).
+Trzy lekcje z tamtego okresu:
+1.	Pierwsza fala nie była dnem. Wejście w NVDA po zamknięciu 5.11 (181,60) miało po 20.11 wynik około minus 31%.
+2.	Po załamaniu były gwałtowne odbicia i powroty. AMAT: 302,63 (20.11), 346,87 (23.11, plus 14,6% w jeden dzień), 309,87 (11.12) [PRZETESTOWANE, dane dzienne z API z 14.12]. Dzienne wahania rzędu 10% w obie strony sprawiają, że moment wejścia ma znaczenie, a luka otwarcia jest realnym kosztem.
+3.	ASML przy cenie ponad 1 200 USD: pula dwóch slotów (ok. 2 500 USD) kupuje jedną akcję i prawie połowa puli leży bezczynnie. Założenie z wcześniejszej specyfikacji (ASML po 700 do 1 000 USD) jest nieaktualne.
+
+CZĘŚĆ H. Kryteria zamknięcia (kiedy przestać)
+•	Silnik dyslokacji / sleeve taktyczny w IKE: zamknij, jeśli po 24 miesiącach wynik jest gorszy niż równo ważony koszyk tych samych spółek, albo jeśli sleeve spadnie o ponad 30% od szczytu (wtedy tylko wstrzymanie nowych wejść).
+•	Model 2 (18 akcji): zamknij, jeśli po 36 miesiącach wynik jest gorszy od Invesco S&P 500 o więcej niż 2 pp albo obrót przekroczy 35% rocznie.
+•	Dziennik: zapisuj każdą transakcję: datę, cenę zamierzoną i rzeczywistą (mierzy lukę), powód, plan wyjścia, wynik. Bez dziennika nie da się ocenić, czy to działa.

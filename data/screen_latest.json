@@ -1,0 +1,900 @@
+{
+ "data": "2026-12-14",
+ "rezim": "nie wiem (brak 2 źródeł VIX) -> traktuj jak B",
+ "vix": {
+  "FRED_VIXCLS": null,
+  "CBOE": null
+ },
+ "sprzecznosci": [],
+ "kursy": {
+  "usd": 4.1319,
+  "eur": 4.446,
+  "zrodlo": "portfolio.yaml [ZAŁOŻENIE]"
+ },
+ "benchmarki": {
+  "SMH": null,
+  "SOXX": null,
+  "SPY": null
+ },
+ "portfel": {
+  "ekspozycja_pln": {
+   "AMZN": 8343,
+   "AVGO": 12145,
+   "TSM": 26874,
+   "V": 8871,
+   "WDC": 2511,
+   "LRCX": 6016,
+   "AMAT": 6606,
+   "ASM": 34761,
+   "ASML": 8018,
+   "000660.KS": 8052,
+   "MU": 12458,
+   "GOOGL": 13874,
+   "NVDA": 25239,
+   "LLY": 22713,
+   "UNH": 7260
+  },
+  "akcje_pln": 203739,
+  "gotowka_pln": 29130,
+  "razem_policzone_pln": 232869,
+  "semi_policzone_pln": 140168,
+  "razem_yaml_pln": 232869,
+  "semi_yaml_pln": 140168
+ },
+ "d5": {
+  "semi_dzis_pct": 60.19,
+  "prog_pct": 65.0,
+  "n_semi_pozycji": 9,
+  "efektywna_liczba_zakladow_dzis": 1.22,
+  "efektywna_po_dodaniu_1": 1.22,
+  "max_nowych_semi_do_progu_pln": 11197,
+  "max_nowych_semi_do_progu_z_10k_pln": 17697,
+  "warianty": {
+   "1 slot": {
+    "kwota_pln": 14462,
+    "udzial_semi_po_pct": 66.4,
+    "powyzej_progu": true
+   },
+   "2 sloty (7 000 USD)": {
+    "kwota_pln": 28923,
+    "udzial_semi_po_pct": 72.6,
+    "powyzej_progu": true
+   },
+   "2 sloty + 10 000 PLN": {
+    "kwota_pln": 38923,
+    "udzial_semi_po_pct": 73.7,
+    "powyzej_progu": true
+   }
+  },
+  "rho": 0.8
+ },
+ "spolki": [
+  {
+   "ticker": "NVDA",
+   "segment": "Projektowanie, AI",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 1.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 25239,
+   "udzial_pct": 10.84,
+   "zapas_do_15pct_pln": 9691,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "AVGO",
+   "segment": "Projektowanie, AI",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 12145,
+   "udzial_pct": 5.22,
+   "zapas_do_15pct_pln": 22785,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "AMD",
+   "segment": "Projektowanie, AI",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 1.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "MRVL",
+   "segment": "Projektowanie, AI",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 1.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "QCOM",
+   "segment": "Projektowanie, AI",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 1.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "ARM",
+   "segment": "Projektowanie, AI",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 1.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "TSM",
+   "segment": "Foundry",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 0.0,
+    "dyslokacja": 0.0,
+    "insiderzy": null,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 26874,
+   "udzial_pct": 11.54,
+   "zapas_do_15pct_pln": 8056,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "INTC",
+   "segment": "Foundry",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 1.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "ASML",
+   "segment": "Sprzęt",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": null,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 8018,
+   "udzial_pct": 3.44,
+   "zapas_do_15pct_pln": 26912,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "AMAT",
+   "segment": "Sprzęt",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 6606,
+   "udzial_pct": 2.84,
+   "zapas_do_15pct_pln": 28324,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "LRCX",
+   "segment": "Sprzęt",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 6016,
+   "udzial_pct": 2.58,
+   "zapas_do_15pct_pln": 28914,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "KLAC",
+   "segment": "Sprzęt",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "ASM",
+   "segment": "Sprzęt",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": null,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 34761,
+   "udzial_pct": 14.93,
+   "zapas_do_15pct_pln": 169,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "MU",
+   "segment": "Pamięci",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 0.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 12458,
+   "udzial_pct": 5.35,
+   "zapas_do_15pct_pln": 22472,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "000660.KS",
+   "segment": "Pamięci",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 0.0,
+    "dyslokacja": 0.0,
+    "insiderzy": null,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": true,
+   "ekspozycja_pln": 8052,
+   "udzial_pct": 3.46,
+   "zapas_do_15pct_pln": 26878,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "TXN",
+   "segment": "Analogowe i mocy",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 3.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "ADI",
+   "segment": "Analogowe i mocy",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 3.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "ON",
+   "segment": "Analogowe i mocy",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "NXPI",
+   "segment": "Analogowe i mocy",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  },
+  {
+   "ticker": "MCHP",
+   "segment": "Analogowe i mocy",
+   "cena": null,
+   "chg20_pct": null,
+   "od_ema50_pct": null,
+   "gap_ost_pct": null,
+   "bramki": {
+    "H1": "nie wiem",
+    "H2": "nie wiem",
+    "H3": "nie wiem",
+    "H4": "nie wiem",
+    "H5": "nie wiem",
+    "H6": "nie wiem",
+    "H7": "nie wiem"
+   },
+   "fundamenty": null,
+   "punkty": {
+    "jakosc": 0.0,
+    "wycena": 0.0,
+    "rewizje": 0.0,
+    "ryzyko": 2.0,
+    "dyslokacja": 0.0,
+    "insiderzy": 0.0,
+    "wykonalnosc": 0.0
+   },
+   "wynik_D4": null,
+   "decyzja": "pomiń/nie wiem",
+   "w_portfelu": false,
+   "ekspozycja_pln": 0,
+   "udzial_pct": 0.0,
+   "zapas_do_15pct_pln": 34930,
+   "slot": null,
+   "belka_netto_slot": null
+  }
+ ],
+ "ranking_A_spoza_portfela": [],
+ "ranking_B_z_zapasem_15pct": [],
+ "koszyk_strat_xtb": {
+  "cel_pln": 10526.0,
+  "tarcza_belki_pln": 2000,
+  "kandydaci": [
+   {
+    "konto": "XTB_PLN",
+    "ticker": "NVDA",
+    "strata_pln": 3933,
+    "wartosc_pln": 21069,
+    "semi": true
+   },
+   {
+    "konto": "XTB_PLN",
+    "ticker": "ASM",
+    "strata_pln": 3088,
+    "wartosc_pln": 27667,
+    "semi": true
+   },
+   {
+    "konto": "XTB_EUR",
+    "ticker": "LRCX",
+    "strata_pln": 2875,
+    "wartosc_pln": 6016,
+    "semi": true
+   },
+   {
+    "konto": "XTB_EUR",
+    "ticker": "AMAT",
+    "strata_pln": 2289,
+    "wartosc_pln": 6606,
+    "semi": true
+   },
+   {
+    "konto": "XTB_USD",
+    "ticker": "MU",
+    "strata_pln": 1981,
+    "wartosc_pln": 12458,
+    "semi": true
+   },
+   {
+    "konto": "XTB_EUR",
+    "ticker": "ASM",
+    "strata_pln": 1786,
+    "wartosc_pln": 7094,
+    "semi": true
+   },
+   {
+    "konto": "XTB_EUR",
+    "ticker": "ASML",
+    "strata_pln": 1763,
+    "wartosc_pln": 8018,
+    "semi": true
+   },
+   {
+    "konto": "XTB_PLN",
+    "ticker": "GOOGL",
+    "strata_pln": 1122,
+    "wartosc_pln": 13874,
+    "semi": false
+   },
+   {
+    "konto": "XTB_EUR",
+    "ticker": "000660.KS",
+    "strata_pln": 840,
+    "wartosc_pln": 8052,
+    "semi": true
+   },
+   {
+    "konto": "XTB_PLN",
+    "ticker": "NVDA",
+    "strata_pln": 831,
+    "wartosc_pln": 4169,
+    "semi": true
+   },
+   {
+    "konto": "XTB_PLN",
+    "ticker": "TSM",
+    "strata_pln": 796,
+    "wartosc_pln": 22771,
+    "semi": true
+   }
+  ],
+  "koszyk": [
+   {
+    "konto": "XTB_PLN",
+    "ticker": "NVDA",
+    "strata_pln": 3933,
+    "wartosc_pln": 21069,
+    "semi": true
+   },
+   {
+    "konto": "XTB_PLN",
+    "ticker": "ASM",
+    "strata_pln": 3088,
+    "wartosc_pln": 27667,
+    "semi": true
+   },
+   {
+    "konto": "XTB_EUR",
+    "ticker": "LRCX",
+    "strata_pln": 2875,
+    "wartosc_pln": 6016,
+    "semi": true
+   },
+   {
+    "konto": "XTB_EUR",
+    "ticker": "AMAT",
+    "strata_pln": 2289,
+    "wartosc_pln": 6606,
+    "semi": true
+   }
+  ],
+  "suma_strat_koszyka_pln": 12185,
+  "wartosc_do_przekierowania_pln": 61358,
+  "z_czego_semi_pln": 61358,
+  "uwaga": "Odkup tego samego waloru = odroczenie, nie oszczędność [ZAŁOŻENIE z części B]. Kryterium partii >=10% poniżej kosztu: [NIEZWERYFIKOWANE] (brak danych per partia).",
+  "semi_po_sprzedazy_koszyka_i_odkupie_innego_semi_pct": 60.19,
+  "uwaga_koncentracja": "Rotacja semi->semi nie zmienia udziału semi; sprzedaż GOOGL i zakup semi zwiększa udział."
+ },
+ "wywolania_av": 0,
+ "bledy": [
+  "vix_fred: ProxyError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded ",
+  "vix_cboe: ProxyError: HTTPSConnectionPool(host='cdn.cboe.com', port=443): Max retries exceeded with ur"
+ ],
+ "klucz_av": false
+}

@@ -1,0 +1,45 @@
+data_aktualizacji: "2026-12-14"
+kursy_bazowe:
+  usd_pln: 4.1319
+  eur_pln: 4.4460
+
+podsumowanie:
+  wartosc_portfela_pln: 232869          # akcje ~203 739 PLN + wolne 7 000 USD + 46.47 EUR; 0% ETF-ów
+  wartosc_polprzewodnikow_pln: 140168   # 60.19% portfela
+  wolne_usd: 7000                       # jedyna aktualnie dostępna gotówka (~28 923 PLN)
+  wolne_eur_xtb: 46.47
+  konto_dla_7000_usd: "XTB_USD"         # zmień na "BOS_IKE" jeśli te 7k USD leży na DM BOŚ IKE
+  planowana_gotowka_za_2_tyg_pln: 10000 # opcjonalna druga transza za ~2 tygodnie (przełom 2026/2027)
+  liczba_slotow_na_7000_usd: 2          # 2 sloty po ~3 500 USD
+  prog_koncentracji_ai_semi_pct: 65.0   # obecny udział to 60.19%; powyżej 65% wchodzimy tylko przez rotację
+  max_udzial_jednej_spolki_pct: 15.0    # twardy limit ekspozycji na 1 spółkę across wszystkie konta
+  limit_ike_2026_wykorzystany: true
+  cel_podatkowy_2026: "Zebranie ~10 526 PLN straty na XTB pod zbicie ~2 000 PLN podatku Belki za 2026 + rotacja w spółkę o najwyższym potencjale odbicia"
+
+pozycje:
+  # --- DM BOŚ IKE (subkonto USD, 0% Belki, brak ułamków, prowizja 0.29% min 4 USD) ---
+  - {konto: "BOS_IKE_USD", ticker: "AMZN", nazwa: "Amazon", sektor: "inne", waluta_notowania: "USD", ilosc: 8.0, wartosc: 2019.12, waluta_wartosci: "USD", zysk_niezrealizowany: 16.61}
+  - {konto: "BOS_IKE_USD", ticker: "AVGO", nazwa: "Broadcom", sektor: "semi", waluta_notowania: "USD", ilosc: 4.0, wartosc: 1403.20, waluta_wartosci: "USD", zysk_niezrealizowany: 58.64}
+  - {konto: "BOS_IKE_USD", ticker: "TSM", nazwa: "TSMC", sektor: "semi", waluta_notowania: "USD", ilosc: 3.0, wartosc: 992.91, waluta_wartosci: "USD", zysk_niezrealizowany: -291.64}
+  - {konto: "BOS_IKE_USD", ticker: "V", nazwa: "Visa", sektor: "inne", waluta_notowania: "USD", ilosc: 5.0, wartosc: 2147.00, waluta_wartosci: "USD", zysk_niezrealizowany: 329.24}
+  - {konto: "BOS_IKE_USD", ticker: "WDC", nazwa: "Western Digital", sektor: "inne", waluta_notowania: "USD", ilosc: 2.0, wartosc: 607.78, waluta_wartosci: "USD", zysk_niezrealizowany: -139.68}
+
+  # --- XTB Subkonto EUR (opodatkowane 19% Belki w PLN) ---
+  - {konto: "XTB_EUR", ticker: "LRCX", nazwa: "Lam Research", sektor: "semi", waluta_notowania: "EUR", ilosc: 8.0353, wartosc: 1353.22, waluta_wartosci: "EUR", zysk_niezrealizowany: -646.69}
+  - {konto: "XTB_EUR", ticker: "AMAT", nazwa: "Applied Materials", sektor: "semi", waluta_notowania: "EUR", ilosc: 5.1835, wartosc: 1485.83, waluta_wartosci: "EUR", zysk_niezrealizowany: -514.76}
+  - {konto: "XTB_EUR", ticker: "ASM", nazwa: "ASM International", sektor: "semi", waluta_notowania: "EUR", ilosc: 2.5952, wartosc: 1595.53, waluta_wartosci: "EUR", zysk_niezrealizowany: -401.74}
+  - {konto: "XTB_EUR", ticker: "ASML", nazwa: "ASML", sektor: "semi", waluta_notowania: "EUR", ilosc: 1.4782, wartosc: 1803.40, waluta_wartosci: "EUR", zysk_niezrealizowany: -396.46}
+  - {konto: "XTB_EUR", ticker: "000660.KS", nazwa: "SK Hynix", sektor: "semi", waluta_notowania: "EUR", ilosc: 15.2642, wartosc: 1810.99, waluta_wartosci: "EUR", zysk_niezrealizowany: -188.87}
+
+  # --- XTB Subkonto USD (opodatkowane 19% Belki w PLN) ---
+  - {konto: "XTB_USD", ticker: "MU", nazwa: "Micron", sektor: "semi", waluta_notowania: "USD", ilosc: 3.9858, wartosc: 3015.14, waluta_wartosci: "USD", zysk_niezrealizowany: -479.40}
+
+  # --- XTB Subkonto PLN (opodatkowane 19% Belki, ok. 0.5% FX przy obrocie) ---
+  - {konto: "XTB_PLN", ticker: "GOOGL", nazwa: "Alphabet (2 partie)", sektor: "inne", waluta_notowania: "USD", ilosc: 12.6848, wartosc: 13873.54, waluta_wartosci: "PLN", zysk_niezrealizowany: -1121.71, partie_stratne_pln: -1121.71}
+  - {konto: "XTB_PLN", ticker: "TSM", nazwa: "TSMC (5 partii)", sektor: "semi", waluta_notowania: "USD", ilosc: 16.6825, wartosc: 22771.16, waluta_wartosci: "PLN", zysk_niezrealizowany: 618.74, partie_stratne_pln: -795.73}
+  - {konto: "XTB_PLN", ticker: "AVGO", nazwa: "Broadcom", sektor: "semi", waluta_notowania: "USD", ilosc: 4.3800, wartosc: 6346.69, waluta_wartosci: "PLN", zysk_niezrealizowany: 1350.08}
+  - {konto: "XTB_PLN", ticker: "NVDA", nazwa: "Nvidia (linia EUR)", sektor: "semi", waluta_notowania: "EUR", ilosc: 7.9138, wartosc: 4169.11, waluta_wartosci: "PLN", zysk_niezrealizowany: -831.46, partie_stratne_pln: -831.46}
+  - {konto: "XTB_PLN", ticker: "NVDA", nazwa: "Nvidia (linia USD)", sektor: "semi", waluta_notowania: "USD", ilosc: 40.0190, wartosc: 21069.47, waluta_wartosci: "PLN", zysk_niezrealizowany: -3933.45, partie_stratne_pln: -3933.45}
+  - {konto: "XTB_PLN", ticker: "ASM", nazwa: "ASM International (5 partii: 1 zyskowna +2741.19 PLN, 4 stratne -3087.56 PLN)", sektor: "semi", waluta_notowania: "EUR", ilosc: 10.1211, wartosc: 27666.89, waluta_wartosci: "PLN", zysk_niezrealizowany: -346.37, partie_stratne_pln: -3087.56}
+  - {konto: "XTB_PLN", ticker: "LLY", nazwa: "Eli Lilly", sektor: "inne", waluta_notowania: "USD", ilosc: 4.0000, wartosc: 22712.56, waluta_wartosci: "PLN", zysk_niezrealizowany: 13130.12}
+  - {konto: "XTB_PLN", ticker: "UNH", nazwa: "UnitedHealth", sektor: "inne", waluta_notowania: "USD", ilosc: 5.1434, wartosc: 7259.90, waluta_wartosci: "PLN", zysk_niezrealizowany: 2187.76}
