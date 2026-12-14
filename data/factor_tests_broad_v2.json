@@ -1,0 +1,2221 @@
+{
+ "data": "2026-12-14",
+ "n_obs": 17290,
+ "n_spolek": 241,
+ "n_dat": 137,
+ "zakres": [
+  "2016-02-01",
+  "2026-11-24"
+ ],
+ "czynniki": {
+  "rev_g": {
+   "opis": "przychód r/r (kwartał)",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.8,
+   "rozwoj_y60": {
+    "spread": -0.0138,
+    "CI90": [
+     -0.0274,
+     -0.0004
+    ],
+    "p": 0.087,
+    "IC": -0.025,
+    "n_dat": 113,
+    "sr_n_spolek": 95
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0182,
+    "CI90": [
+     -0.0305,
+     -0.006
+    ],
+    "p": 0.0145,
+    "IC": -0.021,
+    "n_dat": 113,
+    "sr_n_spolek": 95
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0041,
+    "CI90": [
+     -0.0169,
+     0.0343
+    ],
+    "p": 0.7115,
+    "IC": 0.003,
+    "n_dat": 18,
+    "sr_n_spolek": 102
+   },
+   "holdout_y60": {
+    "spread": 0.0373,
+    "CI90": [
+     -0.0015,
+     0.0861
+    ],
+    "p": 0.117,
+    "IC": 0.05,
+    "n_dat": 21,
+    "sr_n_spolek": 127
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "ACMR",
+     "ANET",
+     "NVDA",
+     "CRDO"
+    ],
+    "bez_top": {
+     "spread": -0.0237,
+     "CI90": [
+      -0.0375,
+      -0.0119
+     ],
+     "p": 0.0003,
+     "IC": -0.035,
+     "n_dat": 113,
+     "sr_n_spolek": 92
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0195,
+     "CI90": [
+      -0.0326,
+      -0.0079
+     ],
+     "p": 0.002,
+     "IC": -0.034,
+     "n_dat": 101,
+     "sr_n_spolek": 95
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0018,
+     0.0033,
+     0.0073,
+     0.0085,
+     -0.017
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "rev_acc": {
+   "opis": "przyspieszenie przychodu r/r",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.8,
+   "rozwoj_y60": {
+    "spread": 0.0059,
+    "CI90": [
+     -0.0042,
+     0.0177
+    ],
+    "p": 0.3295,
+    "IC": 0.018,
+    "n_dat": 113,
+    "sr_n_spolek": 95
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.003,
+    "CI90": [
+     -0.0072,
+     0.0143
+    ],
+    "p": 0.608,
+    "IC": 0.023,
+    "n_dat": 113,
+    "sr_n_spolek": 95
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.007,
+    "CI90": [
+     -0.0131,
+     0.0351
+    ],
+    "p": 0.455,
+    "IC": 0.047,
+    "n_dat": 18,
+    "sr_n_spolek": 102
+   },
+   "holdout_y60": {
+    "spread": -0.0002,
+    "CI90": [
+     -0.0084,
+     0.0175
+    ],
+    "p": 0.5595,
+    "IC": -0.051,
+    "n_dat": 21,
+    "sr_n_spolek": 126
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "SMCI",
+     "NVDA",
+     "SITM",
+     "AMD",
+     "ENPH"
+    ],
+    "bez_top": {
+     "spread": 0.0001,
+     "CI90": [
+      -0.0103,
+      0.0101
+     ],
+     "p": 0.9825,
+     "IC": 0.015,
+     "n_dat": 113,
+     "sr_n_spolek": 91
+    },
+    "bez_roku": 2021,
+    "bez_najlepszego_roku": {
+     "spread": 0.0018,
+     "CI90": [
+      -0.0084,
+      0.0114
+     ],
+     "p": 0.7355,
+     "IC": 0.011,
+     "n_dat": 100,
+     "sr_n_spolek": 93
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0097,
+     -0.0014,
+     0.0011,
+     0.003,
+     0.0073
+    ],
+    "monotoniczne": true
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "gm_chg": {
+   "opis": "zmiana marży brutto r/r",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.7,
+   "rozwoj_y60": {
+    "spread": -0.0046,
+    "CI90": [
+     -0.0151,
+     0.0057
+    ],
+    "p": 0.437,
+    "IC": -0.025,
+    "n_dat": 113,
+    "sr_n_spolek": 82
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0057,
+    "CI90": [
+     -0.0145,
+     0.0039
+    ],
+    "p": 0.3415,
+    "IC": -0.02,
+    "n_dat": 113,
+    "sr_n_spolek": 82
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0143,
+    "CI90": [
+     -0.033,
+     0.0101
+    ],
+    "p": 0.3985,
+    "IC": -0.043,
+    "n_dat": 18,
+    "sr_n_spolek": 90
+   },
+   "holdout_y60": {
+    "spread": 0.0618,
+    "CI90": [
+     0.0236,
+     0.1169
+    ],
+    "p": 0.0085,
+    "IC": 0.061,
+    "n_dat": 21,
+    "sr_n_spolek": 110
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "AMD",
+     "NVDA",
+     "SMCI",
+     "ACMR"
+    ],
+    "bez_top": {
+     "spread": -0.0155,
+     "CI90": [
+      -0.0267,
+      -0.0066
+     ],
+     "p": 0.011,
+     "IC": -0.038,
+     "n_dat": 113,
+     "sr_n_spolek": 79
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0095,
+     "CI90": [
+      -0.0191,
+      -0.0019
+     ],
+     "p": 0.0435,
+     "IC": -0.035,
+     "n_dat": 101,
+     "sr_n_spolek": 82
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0049,
+     0.0017,
+     -0.0005,
+     0.0099,
+     -0.0057
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "sue": {
+   "opis": "niespodzianka EPS sezonowa",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.76,
+   "rozwoj_y60": {
+    "spread": -0.002,
+    "CI90": [
+     -0.0112,
+     0.0084
+    ],
+    "p": 0.8275,
+    "IC": 0.001,
+    "n_dat": 113,
+    "sr_n_spolek": 89
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0015,
+    "CI90": [
+     -0.0099,
+     0.009
+    ],
+    "p": 0.9185,
+    "IC": 0.01,
+    "n_dat": 113,
+    "sr_n_spolek": 89
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0068,
+    "CI90": [
+     -0.013,
+     0.0354
+    ],
+    "p": 0.4525,
+    "IC": 0.01,
+    "n_dat": 18,
+    "sr_n_spolek": 95
+   },
+   "holdout_y60": {
+    "spread": 0.035,
+    "CI90": [
+     0.0192,
+     0.0511
+    ],
+    "p": 0.0003,
+    "IC": 0.095,
+    "n_dat": 21,
+    "sr_n_spolek": 128
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "SMCI",
+     "NVDA",
+     "FTNT",
+     "ACMR",
+     "AVGO"
+    ],
+    "bez_top": {
+     "spread": -0.0101,
+     "CI90": [
+      -0.0198,
+      0.0004
+     ],
+     "p": 0.1135,
+     "IC": -0.014,
+     "n_dat": 113,
+     "sr_n_spolek": 86
+    },
+    "bez_roku": 2017,
+    "bez_najlepszego_roku": {
+     "spread": -0.0079,
+     "CI90": [
+      -0.0159,
+      0.0022
+     ],
+     "p": 0.205,
+     "IC": -0.02,
+     "n_dat": 100,
+     "sr_n_spolek": 90
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0083,
+     0.0121,
+     -0.0005,
+     0.0004,
+     -0.0033
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "mom_12_1": {
+   "opis": "momentum 12-1",
+   "kierunek_literatura": 1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": 0.0055,
+    "CI90": [
+     -0.0054,
+     0.0215
+    ],
+    "p": 0.331,
+    "IC": -0.004,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.0011,
+    "CI90": [
+     -0.0093,
+     0.0157
+    ],
+    "p": 0.6335,
+    "IC": -0.012,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0001,
+    "CI90": [
+     -0.0137,
+     0.0475
+    ],
+    "p": 0.3795,
+    "IC": 0.011,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": 0.0267,
+    "CI90": [
+     -0.0274,
+     0.0871
+    ],
+    "p": 0.306,
+    "IC": 0.039,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "SMCI",
+     "CLS",
+     "NVDA",
+     "DQ"
+    ],
+    "bez_top": {
+     "spread": -0.0064,
+     "CI90": [
+      -0.0153,
+      0.0058
+     ],
+     "p": 0.4545,
+     "IC": -0.014,
+     "n_dat": 113,
+     "sr_n_spolek": 114
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0009,
+     "CI90": [
+      -0.0114,
+      0.013
+     ],
+     "p": 0.8615,
+     "IC": -0.006,
+     "n_dat": 101,
+     "sr_n_spolek": 118
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0094,
+     0.0004,
+     0.0046,
+     0.0002,
+     0.0043
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "mom_6_1": {
+   "opis": "momentum 6-1",
+   "kierunek_literatura": 1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": 0.0079,
+    "CI90": [
+     -0.0008,
+     0.021
+    ],
+    "p": 0.1305,
+    "IC": 0.024,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.004,
+    "CI90": [
+     -0.0035,
+     0.0153
+    ],
+    "p": 0.294,
+    "IC": 0.02,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0046,
+    "CI90": [
+     -0.0169,
+     0.0472
+    ],
+    "p": 0.4965,
+    "IC": 0.01,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": 0.0372,
+    "CI90": [
+     -0.0094,
+     0.1002
+    ],
+    "p": 0.1785,
+    "IC": 0.04,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "NVDA",
+     "ENPH",
+     "SMCI",
+     "AMD",
+     "AEHR"
+    ],
+    "bez_top": {
+     "spread": 0.0002,
+     "CI90": [
+      -0.0085,
+      0.012
+     ],
+     "p": 0.79,
+     "IC": 0.016,
+     "n_dat": 113,
+     "sr_n_spolek": 114
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": 0.003,
+     "CI90": [
+      -0.0065,
+      0.0156
+     ],
+     "p": 0.4615,
+     "IC": 0.028,
+     "n_dat": 101,
+     "sr_n_spolek": 118
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0168,
+     -0.0035,
+     0.0085,
+     0.0063,
+     0.0058
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "ret20": {
+   "opis": "odwrócenie 20 s",
+   "kierunek_literatura": -1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": -0.005,
+    "CI90": [
+     -0.0087,
+     0.0006
+    ],
+    "p": 0.1655,
+    "IC": -0.002,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0058,
+    "CI90": [
+     -0.0097,
+     0.0002
+    ],
+    "p": 0.124,
+    "IC": -0.006,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0247,
+    "CI90": [
+     -0.0923,
+     -0.0043
+    ],
+    "p": 0.049,
+    "IC": -0.061,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": 0.0255,
+    "CI90": [
+     0.004,
+     0.047
+    ],
+    "p": 0.042,
+    "IC": 0.049,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "AAOI",
+     "NVDA",
+     "SMCI",
+     "AMD"
+    ],
+    "bez_top": {
+     "spread": -0.0105,
+     "CI90": [
+      -0.0158,
+      -0.004
+     ],
+     "p": 0.0065,
+     "IC": -0.009,
+     "n_dat": 113,
+     "sr_n_spolek": 114
+    },
+    "bez_roku": 2023,
+    "bez_najlepszego_roku": {
+     "spread": -0.0056,
+     "CI90": [
+      -0.0097,
+      0.0008
+     ],
+     "p": 0.1605,
+     "IC": -0.005,
+     "n_dat": 101,
+     "sr_n_spolek": 115
+    },
+    "kwintyle_Q1_Q5": [
+     0.0002,
+     -0.0006,
+     0.0028,
+     0.0025,
+     -0.0049
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "dd52": {
+   "opis": "głębokość spadku od szczytu (niżej = lepiej?)",
+   "kierunek_literatura": -1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": 0.0021,
+    "CI90": [
+     -0.0061,
+     0.0136
+    ],
+    "p": 0.549,
+    "IC": 0.067,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.0074,
+    "CI90": [
+     -0.0006,
+     0.0175
+    ],
+    "p": 0.119,
+    "IC": 0.08,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0238,
+    "CI90": [
+     -0.0524,
+     -0.0001
+    ],
+    "p": 0.0945,
+    "IC": 0.003,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": 0.0257,
+    "CI90": [
+     -0.0133,
+     0.0501
+    ],
+    "p": 0.297,
+    "IC": 0.11,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "SMCI",
+     "NVDA",
+     "ENPH",
+     "AMD",
+     "FTNT"
+    ],
+    "bez_top": {
+     "spread": -0.0015,
+     "CI90": [
+      -0.0101,
+      0.0095
+     ],
+     "p": 0.941,
+     "IC": 0.064,
+     "n_dat": 113,
+     "sr_n_spolek": 113
+    },
+    "bez_roku": 2023,
+    "bez_najlepszego_roku": {
+     "spread": -0.0014,
+     "CI90": [
+      -0.0096,
+      0.0093
+     ],
+     "p": 0.9865,
+     "IC": 0.055,
+     "n_dat": 101,
+     "sr_n_spolek": 115
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0194,
+     -0.0062,
+     0.0092,
+     0.0137,
+     0.0032
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "dist200": {
+   "opis": "odległość od 200 DMA",
+   "kierunek_literatura": -1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": 0.0122,
+    "CI90": [
+     0.0037,
+     0.0246
+    ],
+    "p": 0.0285,
+    "IC": 0.026,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.0099,
+    "CI90": [
+     0.0026,
+     0.0205
+    ],
+    "p": 0.0415,
+    "IC": 0.021,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.006,
+    "CI90": [
+     -0.0044,
+     0.028
+    ],
+    "p": 0.3635,
+    "IC": -0.004,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": 0.0392,
+    "CI90": [
+     -0.02,
+     0.1171
+    ],
+    "p": 0.244,
+    "IC": 0.06,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 0.684,
+   "robust": {
+    "bez_top_spolek": [
+     "NVDA",
+     "ENPH",
+     "SMCI",
+     "AEHR",
+     "AAOI"
+    ],
+    "bez_top": {
+     "spread": 0.0008,
+     "CI90": [
+      -0.0078,
+      0.0112
+     ],
+     "p": 0.6785,
+     "IC": 0.014,
+     "n_dat": 113,
+     "sr_n_spolek": 114
+    },
+    "bez_roku": 2023,
+    "bez_najlepszego_roku": {
+     "spread": 0.0079,
+     "CI90": [
+      0.0002,
+      0.0192
+     ],
+     "p": 0.0925,
+     "IC": 0.009,
+     "n_dat": 101,
+     "sr_n_spolek": 115
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0183,
+     -0.0017,
+     0.006,
+     0.0034,
+     0.0109
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "beta": {
+   "opis": "beta vs SMH",
+   "kierunek_literatura": 1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": 0.0135,
+    "CI90": [
+     0.0014,
+     0.0246
+    ],
+    "p": 0.0665,
+    "IC": 0.026,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0186,
+    "CI90": [
+     -0.0304,
+     -0.0072
+    ],
+    "p": 0.0135,
+    "IC": -0.081,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0301,
+    "CI90": [
+     0.0138,
+     0.0457
+    ],
+    "p": 0.0003,
+    "IC": 0.054,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": 0.0786,
+    "CI90": [
+     0.007,
+     0.1506
+    ],
+    "p": 0.036,
+    "IC": 0.09,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "NVDA",
+     "AMD",
+     "ENPH",
+     "SMCI",
+     "AAOI"
+    ],
+    "bez_top": {
+     "spread": 0.0071,
+     "CI90": [
+      -0.0043,
+      0.0161
+     ],
+     "p": 0.3205,
+     "IC": 0.019,
+     "n_dat": 113,
+     "sr_n_spolek": 114
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": 0.0101,
+     "CI90": [
+      -0.0027,
+      0.0215
+     ],
+     "p": 0.2075,
+     "IC": 0.009,
+     "n_dat": 101,
+     "sr_n_spolek": 118
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0165,
+     -0.0028,
+     0.0017,
+     0.0055,
+     0.0123
+    ],
+    "monotoniczne": true
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "idio_vol": {
+   "opis": "zmienność idiosynkratyczna (anomalia niskiej zmienności)",
+   "kierunek_literatura": -1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": -0.0129,
+    "CI90": [
+     -0.0306,
+     0.0085
+    ],
+    "p": 0.3665,
+    "IC": -0.108,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0181,
+    "CI90": [
+     -0.0355,
+     0.004
+    ],
+    "p": 0.186,
+    "IC": -0.114,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0008,
+    "CI90": [
+     -0.0215,
+     0.0227
+    ],
+    "p": 0.9585,
+    "IC": -0.066,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": -0.0062,
+    "CI90": [
+     -0.0603,
+     0.0498
+    ],
+    "p": 0.955,
+    "IC": -0.095,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "SMCI",
+     "DQ",
+     "AEHR",
+     "AAOI"
+    ],
+    "bez_top": {
+     "spread": -0.0254,
+     "CI90": [
+      -0.0446,
+      -0.0051
+     ],
+     "p": 0.0445,
+     "IC": -0.117,
+     "n_dat": 113,
+     "sr_n_spolek": 114
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0248,
+     "CI90": [
+      -0.0405,
+      -0.0077
+     ],
+     "p": 0.01,
+     "IC": -0.123,
+     "n_dat": 101,
+     "sr_n_spolek": 118
+    },
+    "kwintyle_Q1_Q5": [
+     0.0133,
+     0.0076,
+     0.0019,
+     -0.0064,
+     -0.0164
+    ],
+    "monotoniczne": true
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "log_adv": {
+   "opis": "wielkość/płynność (efekt małych spółek)",
+   "kierunek_literatura": -1,
+   "pokrycie": 1.0,
+   "rozwoj_y60": {
+    "spread": 0.0159,
+    "CI90": [
+     0.0065,
+     0.0285
+    ],
+    "p": 0.0135,
+    "IC": 0.059,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.0081,
+    "CI90": [
+     -0.0007,
+     0.0194
+    ],
+    "p": 0.124,
+    "IC": 0.042,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0068,
+    "CI90": [
+     -0.0039,
+     0.0481
+    ],
+    "p": 0.172,
+    "IC": 0.002,
+    "n_dat": 18,
+    "sr_n_spolek": 127
+   },
+   "holdout_y60": {
+    "spread": 0.0363,
+    "CI90": [
+     0.0169,
+     0.0579
+    ],
+    "p": 0.0003,
+    "IC": 0.114,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 0.3375,
+   "robust": {
+    "bez_top_spolek": [
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "SMCI",
+     "LRCX"
+    ],
+    "bez_top": {
+     "spread": 0.0072,
+     "CI90": [
+      0.0002,
+      0.0179
+     ],
+     "p": 0.096,
+     "IC": 0.043,
+     "n_dat": 113,
+     "sr_n_spolek": 113
+    },
+    "bez_roku": 2023,
+    "bez_najlepszego_roku": {
+     "spread": 0.0095,
+     "CI90": [
+      0.0012,
+      0.0199
+     ],
+     "p": 0.067,
+     "IC": 0.044,
+     "n_dat": 101,
+     "sr_n_spolek": 115
+    },
+    "kwintyle_Q1_Q5": [
+     -0.002,
+     -0.0078,
+     -0.0111,
+     0.0035,
+     0.0172
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "asset_g": {
+   "opis": "wzrost aktywów r/r (efekt inwestycji)",
+   "kierunek_literatura": -1,
+   "pokrycie": 0.94,
+   "rozwoj_y60": {
+    "spread": -0.0024,
+    "CI90": [
+     -0.0158,
+     0.0139
+    ],
+    "p": 0.85,
+    "IC": 0.016,
+    "n_dat": 113,
+    "sr_n_spolek": 111
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0086,
+    "CI90": [
+     -0.0229,
+     0.0097
+    ],
+    "p": 0.451,
+    "IC": 0.003,
+    "n_dat": 113,
+    "sr_n_spolek": 111
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0005,
+    "CI90": [
+     -0.0193,
+     0.048
+    ],
+    "p": 0.6775,
+    "IC": -0.022,
+    "n_dat": 18,
+    "sr_n_spolek": 119
+   },
+   "holdout_y60": {
+    "spread": -0.0351,
+    "CI90": [
+     -0.0744,
+     0.0066
+    ],
+    "p": 0.1725,
+    "IC": 0.016,
+    "n_dat": 21,
+    "sr_n_spolek": 156
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "NVDA",
+     "AMD",
+     "CRDO",
+     "SMCI"
+    ],
+    "bez_top": {
+     "spread": -0.0098,
+     "CI90": [
+      -0.0222,
+      0.0049
+     ],
+     "p": 0.2905,
+     "IC": 0.01,
+     "n_dat": 113,
+     "sr_n_spolek": 107
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0107,
+     "CI90": [
+      -0.0231,
+      0.0011
+     ],
+     "p": 0.146,
+     "IC": 0.004,
+     "n_dat": 101,
+     "sr_n_spolek": 111
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0128,
+     0.0089,
+     -0.002,
+     0.0109,
+     -0.0045
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "gp_ta": {
+   "opis": "zysk brutto/aktywa (Novy-Marx)",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.84,
+   "rozwoj_y60": {
+    "spread": 0.0044,
+    "CI90": [
+     -0.0064,
+     0.0156
+    ],
+    "p": 0.516,
+    "IC": 0.047,
+    "n_dat": 113,
+    "sr_n_spolek": 98
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.008,
+    "CI90": [
+     -0.0028,
+     0.0191
+    ],
+    "p": 0.223,
+    "IC": 0.055,
+    "n_dat": 113,
+    "sr_n_spolek": 98
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.012,
+    "CI90": [
+     -0.0168,
+     -0.0001
+    ],
+    "p": 0.098,
+    "IC": -0.02,
+    "n_dat": 18,
+    "sr_n_spolek": 108
+   },
+   "holdout_y60": {
+    "spread": -0.0155,
+    "CI90": [
+     -0.0685,
+     0.0413
+    ],
+    "p": 0.4215,
+    "IC": 0.041,
+    "n_dat": 21,
+    "sr_n_spolek": 141
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "AMD",
+     "AEHR",
+     "FTNT",
+     "UI",
+     "NVDA"
+    ],
+    "bez_top": {
+     "spread": -0.0055,
+     "CI90": [
+      -0.0146,
+      0.0039
+     ],
+     "p": 0.3415,
+     "IC": 0.034,
+     "n_dat": 113,
+     "sr_n_spolek": 94
+    },
+    "bez_roku": 2021,
+    "bez_najlepszego_roku": {
+     "spread": -0.0006,
+     "CI90": [
+      -0.0113,
+      0.0092
+     ],
+     "p": 0.8535,
+     "IC": 0.033,
+     "n_dat": 100,
+     "sr_n_spolek": 96
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0126,
+     0.0014,
+     0.0022,
+     0.0046,
+     0.0047
+    ],
+    "monotoniczne": true
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "accruals": {
+   "opis": "memoriał (NI-CFO)/aktywa (Sloan)",
+   "kierunek_literatura": -1,
+   "pokrycie": 0.88,
+   "rozwoj_y60": {
+    "spread": -0.0,
+    "CI90": [
+     -0.0097,
+     0.0108
+    ],
+    "p": 0.9175,
+    "IC": 0.002,
+    "n_dat": 113,
+    "sr_n_spolek": 101
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0027,
+    "CI90": [
+     -0.0134,
+     0.0095
+    ],
+    "p": 0.803,
+    "IC": 0.005,
+    "n_dat": 113,
+    "sr_n_spolek": 101
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0172,
+    "CI90": [
+     -0.0015,
+     0.0388
+    ],
+    "p": 0.1125,
+    "IC": 0.001,
+    "n_dat": 18,
+    "sr_n_spolek": 112
+   },
+   "holdout_y60": {
+    "spread": -0.0226,
+    "CI90": [
+     -0.0483,
+     0.0045
+    ],
+    "p": 0.187,
+    "IC": 0.004,
+    "n_dat": 21,
+    "sr_n_spolek": 153
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "SMCI",
+     "UI",
+     "PAR",
+     "NVDA",
+     "ANET"
+    ],
+    "bez_top": {
+     "spread": -0.0055,
+     "CI90": [
+      -0.014,
+      0.0045
+     ],
+     "p": 0.3755,
+     "IC": -0.009,
+     "n_dat": 113,
+     "sr_n_spolek": 97
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0046,
+     "CI90": [
+      -0.0144,
+      0.0064
+     ],
+     "p": 0.523,
+     "IC": 0.001,
+     "n_dat": 101,
+     "sr_n_spolek": 101
+    },
+    "kwintyle_Q1_Q5": [
+     0.0001,
+     0.0073,
+     -0.0076,
+     -0.0004,
+     0.0006
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "rd_int": {
+   "opis": "R&D/przychody",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.84,
+   "rozwoj_y60": {
+    "spread": -0.0052,
+    "CI90": [
+     -0.0157,
+     0.0041
+    ],
+    "p": 0.367,
+    "IC": -0.016,
+    "n_dat": 113,
+    "sr_n_spolek": 99
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.0113,
+    "CI90": [
+     -0.0234,
+     -0.0002
+    ],
+    "p": 0.0935,
+    "IC": -0.034,
+    "n_dat": 113,
+    "sr_n_spolek": 99
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0075,
+    "CI90": [
+     -0.0062,
+     0.0173
+    ],
+    "p": 0.397,
+    "IC": -0.007,
+    "n_dat": 18,
+    "sr_n_spolek": 106
+   },
+   "holdout_y60": {
+    "spread": -0.0099,
+    "CI90": [
+     -0.0403,
+     0.0318
+    ],
+    "p": 0.946,
+    "IC": -0.045,
+    "n_dat": 21,
+    "sr_n_spolek": 139
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "NVDA",
+     "CRDO",
+     "AMD",
+     "LSCC",
+     "PANW"
+    ],
+    "bez_top": {
+     "spread": -0.0158,
+     "CI90": [
+      -0.026,
+      -0.0071
+     ],
+     "p": 0.003,
+     "IC": -0.032,
+     "n_dat": 113,
+     "sr_n_spolek": 95
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0075,
+     "CI90": [
+      -0.0185,
+      0.002
+     ],
+     "p": 0.2005,
+     "IC": -0.015,
+     "n_dat": 101,
+     "sr_n_spolek": 99
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0009,
+     -0.0004,
+     0.0121,
+     -0.0031,
+     -0.0076
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "issuance": {
+   "opis": "emisja akcji r/r",
+   "kierunek_literatura": -1,
+   "pokrycie": 0.93,
+   "rozwoj_y60": {
+    "spread": -0.0045,
+    "CI90": [
+     -0.0228,
+     0.0156
+    ],
+    "p": 0.7015,
+    "IC": -0.059,
+    "n_dat": 113,
+    "sr_n_spolek": 109
+   },
+   "rozwoj_y60_res": {
+    "spread": -0.011,
+    "CI90": [
+     -0.0294,
+     0.0095
+    ],
+    "p": 0.395,
+    "IC": -0.076,
+    "n_dat": 113,
+    "sr_n_spolek": 109
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0017,
+    "CI90": [
+     -0.0209,
+     0.0511
+    ],
+    "p": 0.5955,
+    "IC": -0.06,
+    "n_dat": 18,
+    "sr_n_spolek": 117
+   },
+   "holdout_y60": {
+    "spread": 0.0116,
+    "CI90": [
+     -0.0404,
+     0.0776
+    ],
+    "p": 0.4215,
+    "IC": -0.02,
+    "n_dat": 21,
+    "sr_n_spolek": 154
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "CRDO",
+     "DQ",
+     "AAOI",
+     "ACMR"
+    ],
+    "bez_top": {
+     "spread": -0.0145,
+     "CI90": [
+      -0.0291,
+      0.001
+     ],
+     "p": 0.1205,
+     "IC": -0.066,
+     "n_dat": 113,
+     "sr_n_spolek": 106
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": -0.0166,
+     "CI90": [
+      -0.0329,
+      -0.0016
+     ],
+     "p": 0.069,
+     "IC": -0.077,
+     "n_dat": 101,
+     "sr_n_spolek": 109
+    },
+    "kwintyle_Q1_Q5": [
+     0.0048,
+     -0.0048,
+     0.007,
+     0.0009,
+     -0.0078
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "H1": {
+   "opis": "bramka marża brutto",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.84,
+   "rozwoj_y60": {
+    "spread": -0.0015,
+    "CI90": [
+     -0.0191,
+     0.0116
+    ],
+    "p": 0.762,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 98
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.003,
+    "CI90": [
+     -0.0142,
+     0.0156
+    ],
+    "p": 0.8605,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 98
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0035,
+    "CI90": [
+     -0.0399,
+     0.043
+    ],
+    "p": 0.9525,
+    "IC": null,
+    "n_dat": 18,
+    "sr_n_spolek": 107
+   },
+   "holdout_y60": {
+    "spread": -0.0174,
+    "CI90": [
+     -0.079,
+     0.0436
+    ],
+    "p": 0.455,
+    "IC": null,
+    "n_dat": 21,
+    "sr_n_spolek": 139
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ACMR",
+     "EXTR",
+     "BIO",
+     "CAMT",
+     "ACLS"
+    ],
+    "bez_top": {
+     "spread": -0.0023,
+     "CI90": [
+      -0.0206,
+      0.0114
+     ],
+     "p": 0.7065,
+     "IC": null,
+     "n_dat": 113,
+     "sr_n_spolek": 94
+    },
+    "bez_roku": 2018,
+    "bez_najlepszego_roku": {
+     "spread": -0.0057,
+     "CI90": [
+      -0.0245,
+      0.0081
+     ],
+     "p": 0.431,
+     "IC": null,
+     "n_dat": 101,
+     "sr_n_spolek": 99
+    },
+    "kwintyle_Q1_Q5": [
+     0.0178,
+     -0.0027,
+     0.0044,
+     0.0024,
+     -0.0219
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "H2": {
+   "opis": "bramka ROIC",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.91,
+   "rozwoj_y60": {
+    "spread": 0.0024,
+    "CI90": [
+     -0.0065,
+     0.0117
+    ],
+    "p": 0.5865,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 106
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.0004,
+    "CI90": [
+     -0.0082,
+     0.0093
+    ],
+    "p": 0.866,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 106
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0061,
+    "CI90": [
+     -0.0337,
+     0.0241
+    ],
+    "p": 0.693,
+    "IC": null,
+    "n_dat": 18,
+    "sr_n_spolek": 114
+   },
+   "holdout_y60": {
+    "spread": -0.0017,
+    "CI90": [
+     -0.0637,
+     0.0318
+    ],
+    "p": 0.6185,
+    "IC": null,
+    "n_dat": 21,
+    "sr_n_spolek": 153
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "SMCI",
+     "STX",
+     "JBL",
+     "ENPH",
+     "ACLS"
+    ],
+    "bez_top": {
+     "spread": 0.0006,
+     "CI90": [
+      -0.0089,
+      0.0104
+     ],
+     "p": 0.8645,
+     "IC": null,
+     "n_dat": 113,
+     "sr_n_spolek": 102
+    },
+    "bez_roku": 2017,
+    "bez_najlepszego_roku": {
+     "spread": 0.0009,
+     "CI90": [
+      -0.0084,
+      0.0109
+     ],
+     "p": 0.821,
+     "IC": null,
+     "n_dat": 100,
+     "sr_n_spolek": 108
+    },
+    "kwintyle_Q1_Q5": [
+     0.0239,
+     0.0072,
+     -0.0084,
+     -0.0112,
+     -0.012
+    ],
+    "monotoniczne": true
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "H3": {
+   "opis": "bramka dług netto/EBITDA",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.92,
+   "rozwoj_y60": {
+    "spread": 0.0121,
+    "CI90": [
+     -0.0014,
+     0.0264
+    ],
+    "p": 0.1345,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 107
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.0127,
+    "CI90": [
+     -0.0004,
+     0.0261
+    ],
+    "p": 0.112,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 107
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0027,
+    "CI90": [
+     -0.0319,
+     0.0204
+    ],
+    "p": 0.6755,
+    "IC": null,
+    "n_dat": 18,
+    "sr_n_spolek": 116
+   },
+   "holdout_y60": {
+    "spread": 0.0012,
+    "CI90": [
+     -0.0306,
+     0.0236
+    ],
+    "p": 0.657,
+    "IC": null,
+    "n_dat": 21,
+    "sr_n_spolek": 154
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "ACMR",
+     "OLED",
+     "ATEN",
+     "AZTA"
+    ],
+    "bez_top": {
+     "spread": 0.0091,
+     "CI90": [
+      -0.005,
+      0.0239
+     ],
+     "p": 0.256,
+     "IC": null,
+     "n_dat": 113,
+     "sr_n_spolek": 104
+    },
+    "bez_roku": 2017,
+    "bez_najlepszego_roku": {
+     "spread": 0.0108,
+     "CI90": [
+      -0.0042,
+      0.0269
+     ],
+     "p": 0.2355,
+     "IC": null,
+     "n_dat": 100,
+     "sr_n_spolek": 110
+    },
+    "kwintyle_Q1_Q5": [
+     0.0127,
+     -0.0121,
+     0.0192,
+     -0.0023,
+     -0.0176
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "H4": {
+   "opis": "bramka Altman",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.9,
+   "rozwoj_y60": {
+    "spread": 0.0054,
+    "CI90": [
+     -0.004,
+     0.0149
+    ],
+    "p": 0.3415,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 105
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.0063,
+    "CI90": [
+     -0.0028,
+     0.0154
+    ],
+    "p": 0.2535,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 105
+   },
+   "rozwoj_przecena_y60": {
+    "spread": 0.0029,
+    "CI90": [
+     -0.0077,
+     0.0227
+    ],
+    "p": 0.64,
+    "IC": null,
+    "n_dat": 18,
+    "sr_n_spolek": 114
+   },
+   "holdout_y60": {
+    "spread": -0.0257,
+    "CI90": [
+     -0.066,
+     0.0014
+    ],
+    "p": 0.1445,
+    "IC": null,
+    "n_dat": 21,
+    "sr_n_spolek": 152
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "SEDG",
+     "OLED",
+     "PACB",
+     "PAR",
+     "MXL"
+    ],
+    "bez_top": {
+     "spread": 0.0014,
+     "CI90": [
+      -0.0077,
+      0.0105
+     ],
+     "p": 0.822,
+     "IC": null,
+     "n_dat": 113,
+     "sr_n_spolek": 101
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": 0.0092,
+     "CI90": [
+      0.0009,
+      0.0182
+     ],
+     "p": 0.0595,
+     "IC": null,
+     "n_dat": 101,
+     "sr_n_spolek": 105
+    },
+    "kwintyle_Q1_Q5": [
+     0.0208,
+     -0.0203,
+     0.0178,
+     0.0078,
+     -0.0261
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "stres_ok": {
+   "opis": "brak stresu: Altman >= 1,81 i ND/EBITDA <= 3",
+   "kierunek_literatura": 1,
+   "pokrycie": 0.9,
+   "rozwoj_y60": {
+    "spread": 0.0103,
+    "CI90": [
+     -0.0059,
+     0.0277
+    ],
+    "p": 0.271,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 105
+   },
+   "rozwoj_y60_res": {
+    "spread": 0.013,
+    "CI90": [
+     -0.0039,
+     0.0307
+    ],
+    "p": 0.1935,
+    "IC": null,
+    "n_dat": 113,
+    "sr_n_spolek": 105
+   },
+   "rozwoj_przecena_y60": {
+    "spread": -0.0229,
+    "CI90": [
+     -0.0464,
+     0.0081
+    ],
+    "p": 0.2345,
+    "IC": null,
+    "n_dat": 18,
+    "sr_n_spolek": 114
+   },
+   "holdout_y60": {
+    "spread": 0.0142,
+    "CI90": [
+     -0.0204,
+     0.0439
+    ],
+    "p": 0.8905,
+    "IC": null,
+    "n_dat": 21,
+    "sr_n_spolek": 152
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "SEDG",
+     "ACLS",
+     "ACMR",
+     "SYNA",
+     "AZTA"
+    ],
+    "bez_top": {
+     "spread": 0.008,
+     "CI90": [
+      -0.0079,
+      0.0252
+     ],
+     "p": 0.3695,
+     "IC": null,
+     "n_dat": 113,
+     "sr_n_spolek": 101
+    },
+    "bez_roku": 2020,
+    "bez_najlepszego_roku": {
+     "spread": 0.0179,
+     "CI90": [
+      0.0032,
+      0.0355
+     ],
+     "p": 0.0465,
+     "IC": null,
+     "n_dat": 101,
+     "sr_n_spolek": 105
+    },
+    "kwintyle_Q1_Q5": [
+     0.0169,
+     -0.019,
+     0.0177,
+     0.0011,
+     -0.0167
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "rev_g_sektor": {
+   "opis": "sektorowo-neutralne rev_g",
+   "rozwoj_y60": {
+    "spread": -0.0111,
+    "CI90": [
+     -0.021,
+     -0.0011
+    ],
+    "p": 0.0645,
+    "IC": -0.014,
+    "n_dat": 113,
+    "sr_n_spolek": 95
+   },
+   "rozwoj_y60_res": null,
+   "rozwoj_przecena_y60": null,
+   "holdout_y60": {
+    "spread": 0.0196,
+    "CI90": [
+     -0.0178,
+     0.069
+    ],
+    "p": 0.3745,
+    "IC": 0.028,
+    "n_dat": 21,
+    "sr_n_spolek": 127
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "ENPH",
+     "ANET",
+     "CRDO",
+     "NVDA",
+     "ACMR"
+    ],
+    "bez_top": {
+     "spread": -0.0195,
+     "CI90": [
+      -0.0297,
+      -0.0105
+     ],
+     "p": 0.0005,
+     "IC": -0.023,
+     "n_dat": 113,
+     "sr_n_spolek": 92
+    },
+    "bez_roku": 2017,
+    "bez_najlepszego_roku": {
+     "spread": -0.0136,
+     "CI90": [
+      -0.0241,
+      -0.0023
+     ],
+     "p": 0.0485,
+     "IC": -0.021,
+     "n_dat": 100,
+     "sr_n_spolek": 96
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0039,
+     -0.0015,
+     0.0107,
+     0.0086,
+     -0.0134
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "log_adv_sektor": {
+   "opis": "sektorowo-neutralne log_adv",
+   "rozwoj_y60": {
+    "spread": 0.0094,
+    "CI90": [
+     0.0007,
+     0.0203
+    ],
+    "p": 0.077,
+    "IC": 0.055,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": null,
+   "rozwoj_przecena_y60": null,
+   "holdout_y60": {
+    "spread": 0.0325,
+    "CI90": [
+     0.0153,
+     0.0477
+    ],
+    "p": 0.0003,
+    "IC": 0.115,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "PANW",
+     "MU"
+    ],
+    "bez_top": {
+     "spread": 0.0023,
+     "CI90": [
+      -0.0048,
+      0.012
+     ],
+     "p": 0.48,
+     "IC": 0.04,
+     "n_dat": 113,
+     "sr_n_spolek": 113
+    },
+    "bez_roku": 2023,
+    "bez_najlepszego_roku": {
+     "spread": 0.0044,
+     "CI90": [
+      -0.004,
+      0.0134
+     ],
+     "p": 0.333,
+     "IC": 0.041,
+     "n_dat": 101,
+     "sr_n_spolek": 115
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0031,
+     -0.0084,
+     -0.0061,
+     0.0072,
+     0.0104
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  },
+  "dist200_sektor": {
+   "opis": "sektorowo-neutralne dist200",
+   "rozwoj_y60": {
+    "spread": 0.0087,
+    "CI90": [
+     0.0015,
+     0.0197
+    ],
+    "p": 0.0625,
+    "IC": 0.011,
+    "n_dat": 113,
+    "sr_n_spolek": 117
+   },
+   "rozwoj_y60_res": null,
+   "rozwoj_przecena_y60": null,
+   "holdout_y60": {
+    "spread": 0.0216,
+    "CI90": [
+     -0.0241,
+     0.086
+    ],
+    "p": 0.478,
+    "IC": 0.035,
+    "n_dat": 21,
+    "sr_n_spolek": 164
+   },
+   "p_holm": 1.0,
+   "robust": {
+    "bez_top_spolek": [
+     "NVDA",
+     "ENPH",
+     "SMCI",
+     "AAOI",
+     "AEHR"
+    ],
+    "bez_top": {
+     "spread": -0.0015,
+     "CI90": [
+      -0.0079,
+      0.0067
+     ],
+     "p": 0.975,
+     "IC": -0.003,
+     "n_dat": 113,
+     "sr_n_spolek": 114
+    },
+    "bez_roku": 2023,
+    "bez_najlepszego_roku": {
+     "spread": 0.0045,
+     "CI90": [
+      -0.0028,
+      0.0152
+     ],
+     "p": 0.2275,
+     "IC": -0.004,
+     "n_dat": 101,
+     "sr_n_spolek": 115
+    },
+    "kwintyle_Q1_Q5": [
+     -0.0129,
+     0.002,
+     0.0042,
+     -0.0002,
+     0.0072
+    ],
+    "monotoniczne": false
+   },
+   "werdykt": "NIE DZIAŁA / nieistotne"
+  }
+ }
+}
