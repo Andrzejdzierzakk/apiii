@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>GA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000876279</cik>
+          <formerly-names>&lt;name&gt;RESTOR INDUSTRIES INC&lt;/name&gt;&lt;last_date&gt;Fri Jun 21 1996 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;WORLD ACCESS INC&lt;/name&gt;&lt;last_date&gt;Fri Apr 24 1998 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WA TELCOM PRODUCTS CO INC</name>
+          <sic>3661</sic>
+          <state>GA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000876279</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000876279&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000876279, &lt;strong&gt;State:&lt;/strong&gt; GA&lt;br /&gt;formerly: RESTOR INDUSTRIES INC (filings through Fri Jun 21 1996 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;WORLD ACCESS INC (filings through Fri Apr 24 1998 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WA TELCOM PRODUCTS CO INC</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>IL</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001002135</cik>
+          <name>WESTELL TECHNOLOGIES INC</name>
+          <sic>3661</sic>
+          <state>IL</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001002135</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001002135&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001002135, &lt;strong&gt;State:&lt;/strong&gt; IL</summary>
+      <title>WESTELL TECHNOLOGIES INC</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000818674</cik>
+          <formerly-names>&lt;name&gt;INTELLICALL INC&lt;/name&gt;&lt;last_date&gt;Mon Feb 05 2001 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WIRELESS WEBCONNECT INC</name>
+          <sic>3661</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000818674</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000818674&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000818674, &lt;strong&gt;State:&lt;/strong&gt; TX&lt;br /&gt;formerly: INTELLICALL INC (filings through Mon Feb 05 2001 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WIRELESS WEBCONNECT INC</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>AR</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000742550</cik>
+          <formerly-names>&lt;name&gt;XETA CORP&lt;/name&gt;&lt;last_date&gt;Tue Feb 08 2000 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>XETA TECHNOLOGIES INC</name>
+          <sic>3661</sic>
+          <state>AR</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000742550</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000742550&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000742550, &lt;strong&gt;State:&lt;/strong&gt; AR&lt;br /&gt;formerly: XETA CORP (filings through Tue Feb 08 2000 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>XETA TECHNOLOGIES INC</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001119853</cik>
+          <name>XPEED NETWORKS INC</name>
+          <sic>3661</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001119853</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001119853&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001119853, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>XPEED NETWORKS INC</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001122051</cik>
+          <formerly-names>&lt;name&gt;XTERA COMMUNICATIONS INC&lt;/name&gt;&lt;last_date&gt;Mon Dec 10 2007 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>XTERA COMMUNICATIONS, INC.</name>
+          <sic>3661</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001122051</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001122051&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001122051, &lt;strong&gt;State:&lt;/strong&gt; TX&lt;br /&gt;formerly: XTERA COMMUNICATIONS INC (filings through Mon Dec 10 2007 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>XTERA COMMUNICATIONS, INC.</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000914698</cik>
+          <name>XYLAN CORP</name>
+          <sic>3661</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000914698</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000914698&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000914698, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>XYLAN CORP</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000822708</cik>
+          <formerly-names>&lt;name&gt;ZOOM TELEPHONICS INC&lt;/name&gt;&lt;last_date&gt;Wed Feb 13 2002 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ZOOM TECHNOLOGIES INC</name>
+          <sic>3661</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000822708</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000822708&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000822708, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: ZOOM TELEPHONICS INC (filings through Wed Feb 13 2002 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ZOOM TECHNOLOGIES INC</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001097703</cik>
+          <formerly-names>&lt;name&gt;ZHONE TECHNOLOGIES INC&lt;/name&gt;&lt;last_date&gt;Wed Nov 12 2003 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ZTI MERGER SUBSIDIARY III INC</name>
+          <sic>3661</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001097703</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001097703&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001097703, &lt;strong&gt;State:&lt;/strong&gt; CA&lt;br /&gt;formerly: ZHONE TECHNOLOGIES INC (filings through Wed Nov 12 2003 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ZTI MERGER SUBSIDIARY III INC</title>
+      <updated>2026-12-14T14:56:32-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3661&amp;owner=include&amp;count=100</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3661&amp;owner=include&amp;count=100&amp;start=200&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3661&amp;owner=include&amp;count=100&amp;start=200" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=3661&amp;owner=include&amp;count=100&amp;output=atom&amp;start=100" rel="prev" type="application/atom+xml" />
+    <title>Company Search Feed</title>
+    <updated>2026-12-14T14:56:32-05:00</updated>
+</feed>

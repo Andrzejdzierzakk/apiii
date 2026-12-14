@@ -1,0 +1,10 @@
+{
+ "czynnik": "tech_uniwersum_v3_test",
+ "definicja": "te same ~25 czynników (22 szeroki test + rev_g/log_adv/dist200 sektorowo-neutralnie) przeliczone na PEŁNYM sektorze technologicznym (584 spółki notowane: półprzewodniki+pokrewne z v2 ORAZ oprogramowanie/programowanie/projektowanie systemów SIC 7371/7372/7373, celowo wcześniej wykluczone - teraz włączone na wyraźną prośbę użytkownika 14.12.2026, żeby zwiększyć szerokość (BR) i obniżyć średnią korelację między spółkami per prawo Grinolda), ta sama metoda (Holm, bootstrap blokowy, robust()); werdykt DZIAŁA tylko jeśli przechodzi WSZYSTKIE te same progi",
+ "kierunek": 0,
+ "zrodlo": "rozszerzenie próby na szerszy, mniej skorelowany sektor (nie nowy czynnik) - kierunek każdego czynnika z literatury jak dotychczas, patrz FACTORS w factor_tests_broad.py",
+ "zapisano": "2026-12-14T20:10:00",
+ "git_head": "b53c5b5",
+ "kryterium": "Holm p<0.10 (dev 2016-2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+ ORAZ robust() (bez top-5 kontrybutorów, bez najlepszego roku, monotoniczność kwintyli)",
+ "proba_nr": 35
+}

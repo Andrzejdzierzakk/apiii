@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001055823</cik>
+          <name>WALLACE JONATHAN D ESQ</name>
+          <sic>7373</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001055823</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001055823&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001055823, &lt;strong&gt;State:&lt;/strong&gt; TX</summary>
+      <title>WALLACE JONATHAN D ESQ</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>UT</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000837987</cik>
+          <name>WASATCH EDUCATION SYSTEMS CORP /UT/</name>
+          <sic>7373</sic>
+          <state>UT</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000837987</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000837987&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000837987, &lt;strong&gt;State:&lt;/strong&gt; UT</summary>
+      <title>WASATCH EDUCATION SYSTEMS CORP /UT/</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>UT</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001990354</cik>
+          <name>Waystar Holding Corp.</name>
+          <sic>7373</sic>
+          <state>UT</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001990354</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001990354&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001990354, &lt;strong&gt;State:&lt;/strong&gt; UT</summary>
+      <title>Waystar Holding Corp.</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001011901</cik>
+          <formerly-names>&lt;name&gt;ONLINE SYSTEM SERVICES INC&lt;/name&gt;&lt;last_date&gt;Mon Jul 12 1999 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;Web Global Holdings Inc.&lt;/name&gt;&lt;last_date&gt;Tue Aug 06 2019 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;WEBB INTERACTIVE SERVICES INC&lt;/name&gt;&lt;last_date&gt;Thu Dec 28 2017 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>Web Blockchain Media, Inc.</name>
+          <sic>7373</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001011901</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001011901&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001011901, &lt;strong&gt;State:&lt;/strong&gt; CA&lt;br /&gt;formerly: ONLINE SYSTEM SERVICES INC (filings through Mon Jul 12 1999 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;Web Global Holdings Inc. (filings through Tue Aug 06 2019 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;WEBB INTERACTIVE SERVICES INC (filings through Thu Dec 28 2017 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Web Blockchain Media, Inc.</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business" />
+            <address type="mailing" />
+          </addresses>
+          <cik>0001867729</cik>
+          <name>WeRide Inc.</name>
+          <sic>7373</sic>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001867729</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001867729&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001867729</summary>
+      <title>WeRide Inc.</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>VA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001034760</cik>
+          <formerly-names>&lt;name&gt;ZMAX CORP&lt;/name&gt;&lt;last_date&gt;Thu Apr 20 2000 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WIDEPOINT CORP</name>
+          <sic>7373</sic>
+          <state>VA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001034760</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001034760&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001034760, &lt;strong&gt;State:&lt;/strong&gt; VA&lt;br /&gt;formerly: ZMAX CORP (filings through Thu Apr 20 2000 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WIDEPOINT CORP</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>A1</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001344867</cik>
+          <name>Wi-Net Communications Inc.</name>
+          <sic>7373</sic>
+          <state>A1</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001344867</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001344867&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001344867, &lt;strong&gt;State:&lt;/strong&gt; A1</summary>
+      <title>Wi-Net Communications Inc.</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>OR</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001029140</cik>
+          <formerly-names>&lt;name&gt;BRIGHTON TECHNOLOGIES CORP&lt;/name&gt;&lt;last_date&gt;Fri Mar 09 2001 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;SEEDLING TECHNOLOGIES CORP&lt;/name&gt;&lt;last_date&gt;Tue Aug 14 2001 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WORLDMODAL NETWORK SERVICES INC</name>
+          <sic>7373</sic>
+          <state>OR</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001029140</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001029140&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001029140, &lt;strong&gt;State:&lt;/strong&gt; OR&lt;br /&gt;formerly: BRIGHTON TECHNOLOGIES CORP (filings through Fri Mar 09 2001 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;SEEDLING TECHNOLOGIES CORP (filings through Tue Aug 14 2001 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WORLDMODAL NETWORK SERVICES INC</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0000721176</cik>
+          <formerly-names>&lt;name&gt;WATER JEL TECHNOLOGIES INC&lt;/name&gt;&lt;last_date&gt;Fri Feb 27 1998 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;X CEED INC&lt;/name&gt;&lt;last_date&gt;Fri Jan 15 1999 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;XCEED INC&lt;/name&gt;&lt;last_date&gt;Tue Apr 11 2000 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>WORLDWIDE XCEED GROUP INC</name>
+          <sic>7373</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000721176</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000721176&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000721176, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: WATER JEL TECHNOLOGIES INC (filings through Fri Feb 27 1998 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;X CEED INC (filings through Fri Jan 15 1999 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;XCEED INC (filings through Tue Apr 11 2000 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>WORLDWIDE XCEED GROUP INC</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>PA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001018525</cik>
+          <name>XLCONNECT SOLUTIONS INC</name>
+          <sic>7373</sic>
+          <state>PA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001018525</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001018525&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001018525, &lt;strong&gt;State:&lt;/strong&gt; PA</summary>
+      <title>XLCONNECT SOLUTIONS INC</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>PA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001516580</cik>
+          <name>XUNNA INFORMATION TECHNOLOGY INC.</name>
+          <sic>7373</sic>
+          <state>PA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001516580</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001516580&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001516580, &lt;strong&gt;State:&lt;/strong&gt; PA</summary>
+      <title>XUNNA INFORMATION TECHNOLOGY INC.</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001712041</cik>
+          <name>YAPPA WORLD INCOPORATED</name>
+          <sic>7373</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001712041</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001712041&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001712041, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>YAPPA WORLD INCOPORATED</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>MA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001406407</cik>
+          <formerly-names>&lt;name&gt;STONE CONSULTING SERVICES INC&lt;/name&gt;&lt;last_date&gt;Wed Nov 19 2008 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>YATINOO, INC.</name>
+          <sic>7373</sic>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001406407</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001406407&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001406407, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: STONE CONSULTING SERVICES INC (filings through Wed Nov 19 2008 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>YATINOO, INC.</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>TX</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001092930</cik>
+          <name>ZACHARIAS ELIZEBETH</name>
+          <sic>7373</sic>
+          <state>TX</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001092930</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001092930&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001092930, &lt;strong&gt;State:&lt;/strong&gt; TX</summary>
+      <title>ZACHARIAS ELIZEBETH</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>CA</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001097119</cik>
+          <name>ZENGINE INC</name>
+          <sic>7373</sic>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001097119</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001097119&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001097119, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>ZENGINE INC</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NY</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001636300</cik>
+          <name>Ziwira, Inc.</name>
+          <sic>7373</sic>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001636300</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001636300&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001636300, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>Ziwira, Inc.</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <state>NV</state>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cik>0001094806</cik>
+          <formerly-names>&lt;name&gt;NETBANX COM CORP&lt;/name&gt;&lt;last_date&gt;Thu Dec 09 1999 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;NETJ COM CORP&lt;/name&gt;&lt;last_date&gt;Thu Nov 14 2002 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <name>ZOOLINK CORP</name>
+          <sic>7373</sic>
+          <state>NV</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001094806</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001094806&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001094806, &lt;strong&gt;State:&lt;/strong&gt; NV&lt;br /&gt;formerly: NETBANX COM CORP (filings through Thu Dec 09 1999 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;NETJ COM CORP (filings through Thu Nov 14 2002 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>ZOOLINK CORP</title>
+      <updated>2026-12-14T14:58:05-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=7373&amp;owner=include&amp;count=100</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=7373&amp;owner=include&amp;count=100&amp;start=500&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=7373&amp;owner=include&amp;count=100&amp;start=500" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=7373&amp;owner=include&amp;count=100&amp;output=atom&amp;start=400" rel="prev" type="application/atom+xml" />
+    <title>Company Search Feed</title>
+    <updated>2026-12-14T14:58:05-05:00</updated>
+</feed>
