@@ -1,0 +1,14 @@
+Prawo Grinolda: IR = IC*sqrt(BR); P(lepiej niż średnia sektora) = Phi(IR*sqrt(T)); BR_eff = N/(1+(N-1)rho) * okresy/rok
+IC | portfel | BR/rok | IR | P(1 rok) | P(3 lata) | P(10 lat)
+0.02 | 1 spółka | 4.0 | 0.04 | 52% | 53% | 55%
+0.02 | 5 spółek | 6.7 | 0.05 | 52% | 54% | 56%
+0.02 | 20 spółek | 7.6 | 0.06 | 52% | 54% | 57%
+0.05 | 1 spółka | 4.0 | 0.10 | 54% | 57% | 62%
+0.05 | 5 spółek | 6.7 | 0.13 | 55% | 59% | 66%
+0.05 | 20 spółek | 7.6 | 0.14 | 55% | 59% | 67%
+0.1 | 1 spółka | 4.0 | 0.20 | 58% | 64% | 74%
+0.1 | 5 spółek | 6.7 | 0.26 | 60% | 67% | 79%
+0.1 | 20 spółek | 7.6 | 0.28 | 61% | 68% | 81%
+Moc wykrycia (t=IC*sqrt(n_dat*N_eff)): przy 113 datach i N_eff≈5 (rho 0,5 przy 70 spółkach→~2; liczymy optymistycznie 5)
+IC 0.02: t≈0.48  (próg Harvey-Liu-Zhu 3,0)
+IC 0.05: t≈1.19  (próg Harvey-Liu-Zhu 3,0)
