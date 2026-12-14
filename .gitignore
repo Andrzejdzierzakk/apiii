@@ -1,2 +1,3 @@
 __pycache__/
 *.pyc
+data/cache/*/sec_https___www_sec_gov_Archives_*

@@ -1,0 +1,120 @@
+{
+ "CAMT": {
+  "h5": "nie wiem",
+  "h5_zrodlo": "brak wyników z okna 12.11-11.12.2026 [NIEZWERYFIKOWANE]",
+  "powod_spadku": "nie wiem: wyniki Q3 2026 (4.11) miały wyraźnie stalled gross margin i minimalny miss, ale przyczyny spadku 30-60% nie potwierdzono [NIEZWERYFIKOWANE]",
+  "katalizator": "wyniki Q4 2026: 17-18.02.2027 (Yahoo 18.02, Benzinga 17.02) [CYTOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "prnewswire.com 2026-11 (Q3 2026, guidance Q4 ~180 mln USD)",
+   "finviz.com 2026-11 (stalled gross margin)",
+   "benzinga.com/finance.yahoo.com (data wyników)"
+  ]
+ },
+ "KLAC": {
+  "h5": "nie wiem",
+  "h5_zrodlo": "brak newsów firmowych z grudnia 2026 w wynikach [NIEZWERYFIKOWANE]",
+  "powod_spadku": "nie wiem: wg Trefis spadek tylko -13,9% (31.07-12.11.2026) przez niższe P/E; 30-60% nie potwierdzono [CYTOWANE: trefis/aaii]",
+  "katalizator": "nie wiem (brak daty wyników w wynikach wyszukiwania) [NIEZWERYFIKOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "aaii.com 2026-12-04",
+   "fool.com 2026-10-29 (wyniki wrzesień, guidance 4,5-4,9 mld USD)"
+  ]
+ },
+ "FIX": {
+  "h5": "nie wiem",
+  "h5_zrodlo": "wyniki dotyczyły 23.10 (odejście CFO Bill George, poza oknem) [CYTOWANE: fool.com 2026-10-23]; okno 12.11-11.12 brak danych",
+  "powod_spadku": "wyprzedaż sektora infrastruktury AI/data center (-9% 23.10 po ogłoszeniu odejścia CFO, -15% 4.11 bez newsu firmowego; -40% od 6.10 wg Trefis) [CYTOWANE]",
+  "katalizator": "nie wiem (brak daty w wynikach) [NIEZWERYFIKOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "fool.com 2026-10-23",
+   "trefis.com 2026-11-05",
+   "quiverquant.com (bez daty)"
+  ]
+ },
+ "ADBE": {
+  "h5": "jest: 9.12.2026 wyniki Q4 FY26 - przychód kreacyjny ok. płaski w FY27, gwidancja przychodu FY27 poniżej oczekiwań, ARR poniżej guidance; nowy CEO Chakravarthy, tymczasowy CFO Steve Day; downgrade Bernstein [CYTOWANE]",
+  "h5_zrodlo": "finviz.com, stocktwits.com, 247wallst.com 2026-12-10",
+  "powod_spadku": "obawy o zakłócenie przez AI (CEO: 'AI is a headwind'), słaba gwidancja FY27; ok. -40% YTD [CYTOWANE]",
+  "katalizator": "nie wiem; następne wyniki prawdopodobnie ok. marca 2027, niepotwierdzone [NIEZWERYFIKOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "247wallst.com 2026-12-10",
+   "finviz.com 2026-12-10",
+   "cryptobriefing.com 2026-12"
+  ]
+ },
+ "INTU": {
+  "h5": "jest: 19.11.2026 wyniki Q1 FY27 i obniżenie prognozy przychodów na rok, akcja -12,8% 20.11 (przekaz z jednego źródła streszczającego) [CYTOWANE]; dodatkowo trwające pozwy zbiorowe (z maja 2026) [CYTOWANE]",
+  "h5_zrodlo": "fool.com 2026-11-20; dandodiary.com/barchart.com 2026-07/08",
+  "powod_spadku": "AI-disruption w SaaS, spadek 20% 21.05.2026 (cięcie prognozy TurboTax, redukcja ~17% etatów), słaba gwidancja FY27 z 26.08, -12,8% 20.11 [CYTOWANE]",
+  "katalizator": "nie wiem (brak daty w wynikach) [NIEZWERYFIKOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "fool.com 2026-11-20",
+   "fool.com 2026-05-21",
+   "trefis.com 2026-11-23",
+   "barchart.com 2026-08"
+  ]
+ },
+ "DECK": {
+  "h5": "nie wiem",
+  "h5_zrodlo": "ostatni news z 23.10.2026 (Q2 FY27, cięcie prognozy sprzedaży), poza oknem [CYTOWANE: financialcontent.com 2026-10-23]",
+  "powod_spadku": "cięcie prognozy sprzedaży FY27 do 5,70-5,725 mld USD, spowolnienie UGG i Hoka, wcześniej cła [CYTOWANE]",
+  "katalizator": "wyniki Q3 FY27: ok. 27-28.01.2027, data szacunkowa, niepotwierdzona [NIEZWERYFIKOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "financialcontent.com 2026-10-23",
+   "fxempire.com/walnutinvest.com (szacunek daty)",
+   "finviz.com Q2 FY27"
+  ]
+ },
+ "TPL": {
+  "h5": "nie wiem",
+  "h5_zrodlo": "23.11.2026: umowa przejęcia EagleRock za ok. 3 mld USD w akcjach (rozwodnienie ~14%), akcja -3,9%; nie jest profit warning, ocena niejednoznaczna [CYTOWANE: quiverquant.com, boereport.com 2026-11-23]",
+  "powod_spadku": "kwiecień 2026: -15,7% w dzień po śmierci Murraya Stahla (Horizon Kinetics, największy akcjonariusz); później obawy o rozwodnienie EagleRock; spadek 30-60% niepotwierdzony [CYTOWANE]",
+  "katalizator": "zamknięcie EagleRock w H1 2027; data wyników Q4 nie wiem [CYTOWANE/NIEZWERYFIKOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "quiverquant.com 2026-11",
+   "news.bgov.com 2026-04",
+   "boereport.com 2026-11-23"
+  ]
+ },
+ "APP": {
+  "h5": "nie wiem",
+  "h5_zrodlo": "brak newsów w oknie; SEC prowadziło śledztwo (aktywne wg SEC w marcu 2026) - poza oknem [CYTOWANE: aol.com/morningstar.com]",
+  "powod_spadku": "obawy o zakłócenie przez AI, raporty short-sellerów (Fuzzy Panda, Muddy Waters) i śledztwo SEC; ok. -35 do -42% YTD [CYTOWANE]",
+  "katalizator": "wyniki Q4: luty 2027 (dokładna data nie wiem) [CYTOWANE: trefis.com 2026-12-09]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "trefis.com 2026-12-09",
+   "aol.com 2026",
+   "stockanalysis.com 2026-11-04"
+  ]
+ },
+ "P": {
+  "h5": "brak",
+  "h5_zrodlo": "Q3 FY27 (18.11.2026): przychód 1,46 mld USD +51%, EPS adj. 0,86 vs 0,78, podniesiona gwidancja; brak negatywnego zdarzenia w wynikach [CYTOWANE: finviz.com/cxotoday.com 2026-11-18]",
+  "powod_spadku": "po rekordzie 157,57 USD (12.10) spadek >30% przed wynikami Q3; w sierpniu -14% przez marże brutto produktów [CYTOWANE]",
+  "katalizator": "nie wiem (wyniki Q4 FY27 zwykle koniec lutego, niepotwierdzone) [NIEZWERYFIKOWANE]",
+  "xtb_akcje": "nie wiem",
+  "xtb_zrodlo": "brak potwierdzenia w wynikach wyszukiwania [NIEZWERYFIKOWANE]",
+  "zrodla": [
+   "prnewswire.com 2026-04-07 (zmiana PSTG->P od 17.04.2026; dawny Pure Storage, rebranding 23.02.2026)",
+   "finviz.com 2026-11-18",
+   "fool.com 2026-08-30"
+  ],
+  "tozsamosc": "Everpure = dawny Pure Storage (PSTG), ticker P od 17.04.2026, NYSE [CYTOWANE]"
+ }
+}

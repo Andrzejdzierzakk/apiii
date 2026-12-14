@@ -1,0 +1,37 @@
+{
+ "wszystkie": {
+  "n": 51736,
+  "mediana_63s_vs_spx_pct": -1.5,
+  "p_dodatni_pct": 45.6,
+  "p10_pct": -19.5,
+  "p90_pct": 21.3
+ },
+ "dd<=-25%": {
+  "n": 10594,
+  "mediana_63s_vs_spx_pct": -0.4,
+  "p_dodatni_pct": 49.2,
+  "p10_pct": -23.6,
+  "p90_pct": 30.4
+ },
+ "dd<=-40%": {
+  "n": 2947,
+  "mediana_63s_vs_spx_pct": 1.8,
+  "p_dodatni_pct": 52.6,
+  "p10_pct": -24.8,
+  "p90_pct": 38.0
+ },
+ "dd<=-55%": {
+  "n": 551,
+  "mediana_63s_vs_spx_pct": 2.0,
+  "p_dodatni_pct": 53.4,
+  "p10_pct": -23.2,
+  "p90_pct": 38.4
+ },
+ "dd<=-40% i 20s<=-15%": {
+  "n": 754,
+  "mediana_63s_vs_spx_pct": 5.7,
+  "p_dodatni_pct": 58.0,
+  "p10_pct": -19.8,
+  "p90_pct": 48.0
+ }
+}

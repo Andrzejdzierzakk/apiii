@@ -1,0 +1,14 @@
+{
+"rynek":[
+{"opis":"Przecena akcji AI i polprzewodnikow na obawach o koszt budowy infrastruktury AI vs zwrot (spadki 25.11.2026)","zrodlo":"thestar.com.my, 2026-11-25","tag":"[CYTOWANE]"},
+{"opis":"Obawy o finansowanie data center (Nscale wstrzymuje projekt dla Anthropic; CoreWeave -5%, Nebius -9%) oraz oczekiwania podwyzek stóp; spadki na Wall Street 10.12.2026","zrodlo":"businessday.co.za (Reuters), 2026-12-10; morningstar.com (bez daty w snippecie)","tag":"[CYTOWANE]"},
+{"opis":"Spadek polprzewodnikow 4.12.2026 po raporcie WSJ i zeznaniach Huanga (tresc nie wiem)","zrodlo":"fastcompany.com, 2026-12-04","tag":"[CYTOWANE]"},
+{"opis":"Capex hyperscalerow 2026 ok. 600-700 mld USD; UBS: +76% w 2026 do 673 mld, +25% w 2027, +6% w 2028","zrodlo":"advisorperspectives.com, 2026-07-20","tag":"[CYTOWANE]"},
+{"opis":"Wczesniejsze fale: lipiec 2026 (chips panic) i wrzesien 2026 (obawy o spowolnienie AI); poczatek przeceny nie wiem","zrodlo":"fortune.com, 2026-07-28 i 2026-09-14","tag":"[CYTOWANE]"},
+{"opis":"Skala spadkow 40-70% od szczytow, regulacje/eksport do Chin, prognozy strategow na Q1-Q2 2027: nie wiem","zrodlo":"brak","tag":"[NIEZWERYFIKOWANE]"}
+],
+"daty":["FOMC grudzien 2026: nie wiem","FOMC styczen 2027: nie wiem","CPI: nie wiem","Wyniki hyperscalerow: nie wiem","Zaobserwowane dni spadkow: 2026-11-25, 2026-12-04, 2026-12-10"],
+"gaar_prog":{"wartosc":"100 000 PLN korzysci podatkowej (art. 119b); zrodla sprzeczne: artykul infor 2018 zapowiadal zniesienie limitu od 2019, raport Grant Thornton 2026 nadal podaje 100 tys.; aktualnego tekstu ustawy nie zweryfikowano","zrodlo":"ksiegowosc.infor.pl (Klauzula... nie bedzie limitu 100 tys. zl); grantthornton.pl (Raport 10 lecie GAAR, 2026-07)","tag":"[NIEZWERYFIKOWANE]"},
+"xtb_specific_lot":{"wartosc":"Tak, od 29.05.2026 (anty-FIFO): zamkniecie wybranej pozycji w calosci; bez wyboru dziala FIFO; SII analizuje status prawny (art. 30b PIT); wg strony HU moze byc tylko w aplikacji mobilnej","zrodlo":"sii.org.pl; xtb.com/pl/centrum-pomocy (Sprzedaz OMI FIFO vs wybor pozycji); financemagnates.com","tag":"[CYTOWANE]"},
+"ike_zwrot_podstawa":{"wartosc":"Tak, 19% liczone od zysku (roznica wartosc srodkow minus wplaty), nie od calej kwoty","zrodlo":"rf.gov.pl Poradnik RF IKE IKZE (2024-01); nn.pl","tag":"[CYTOWANE]"}
+}

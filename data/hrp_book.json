@@ -1,0 +1,66 @@
+{
+ "kandydaci": [
+  "CAMT",
+  "CLS",
+  "8035.T",
+  "ARM",
+  "VRT",
+  "ADBE",
+  "FIX",
+  "P",
+  "6146.T",
+  "KLAC",
+  "APP",
+  "TPL"
+ ],
+ "udzial_kapitalu": {
+  "Financials": 0.044,
+  "Health Care": 0.147,
+  "semi_AI": 0.809
+ },
+ "udzial_ryzyka": {
+  "Financials": -0.002,
+  "Health Care": 0.008,
+  "semi_AI": 0.994
+ },
+ "zmiennosc_portfela_roczna": 0.33,
+ "top_kontrybucje_ryzyka": {
+  "ASM.AS": 0.225,
+  "TSM": 0.162,
+  "NVDA": 0.14,
+  "MU": 0.129,
+  "AVGO": 0.061,
+  "AMAT": 0.056,
+  "LRCX": 0.056,
+  "ASML": 0.049
+ },
+ "hrp_alokacja_gotowki_pln": {
+  "TPL": 16041.0,
+  "P": 5844.0,
+  "ADBE": 2269.0,
+  "FIX": 2047.0,
+  "APP": 674.0,
+  "8035.T": 521.0,
+  "6146.T": 430.0,
+  "KLAC": 336.0,
+  "VRT": 293.0,
+  "CAMT": 172.0,
+  "CLS": 157.0,
+  "ARM": 139.0
+ },
+ "hrp_klastry": {
+  "CAMT": "semi_AI",
+  "CLS": "semi_AI",
+  "8035.T": "semi_AI",
+  "ARM": "semi_AI",
+  "VRT": "semi_AI",
+  "ADBE": "semi_AI",
+  "FIX": "Industrials",
+  "P": "Information Technology",
+  "6146.T": "semi_AI",
+  "KLAC": "semi_AI",
+  "APP": "semi_AI",
+  "TPL": "Energy"
+ },
+ "uwaga": "HRP minimalizuje ryzyko, nie maksymalizuje zysku; wynik indykatywny [ZAŁOŻENIE]"
+}
