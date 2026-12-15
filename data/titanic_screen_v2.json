@@ -1,0 +1,224 @@
+{
+ "wersja": "v2 (ostrzejsza, zdefiniowana po obejrzeniu danych; NIE walidowana)",
+ "progi": {
+  "spadek_przychodow": -0.1,
+  "spadek_zysku": -0.5,
+  "cena_udzial_szczytu": 0.5,
+  "min_przyjetych": 2
+ },
+ "uwaga": "Filtr ryzyka, nie prognoza zwrotów. Kandydat = wyłącznie przegląd; sprzedaż wymaga ręcznego wpisu użytkownika.",
+ "opcja_nie_robic_nic": "zawsze w rankingu: brak sprzedaży",
+ "wyniki": [
+  {
+   "ticker": "000660.KS",
+   "status": "NIE WIEM",
+   "powod": "brak mapowania CIK (SEC)",
+   "przyjete": [],
+   "nie_wiem": [
+    "wszystkie"
+   ],
+   "sygnaly": {}
+  },
+  {
+   "ticker": "AMAT",
+   "cik": 6951,
+   "ostatni_rok_fy": 2025,
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
+   "przyjete": [
+    "P5_cena_ponizej_50pct_szczytu_12m"
+   ],
+   "nie_wiem": [],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_lub_strata_operacyjna": false,
+    "F5_zysk_netto_spadek_50pct": false,
+    "P5_cena_ponizej_50pct_szczytu_12m": true
+   }
+  },
+  {
+   "ticker": "AMZN",
+   "cik": 1018724,
+   "ostatni_rok_fy": 2025,
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
+   "przyjete": [],
+   "nie_wiem": [],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_lub_strata_operacyjna": false,
+    "F5_zysk_netto_spadek_50pct": false,
+    "P5_cena_ponizej_50pct_szczytu_12m": false
+   }
+  },
+  {
+   "ticker": "ASM",
+   "status": "NIE WIEM",
+   "powod": "brak mapowania CIK (SEC)",
+   "przyjete": [],
+   "nie_wiem": [
+    "wszystkie"
+   ],
+   "sygnaly": {}
+  },
+  {
+   "ticker": "ASML",
+   "status": "NIE WIEM",
+   "powod": "brak mapowania CIK (SEC)",
+   "przyjete": [],
+   "nie_wiem": [
+    "wszystkie"
+   ],
+   "sygnaly": {}
+  },
+  {
+   "ticker": "AVGO",
+   "status": "NIE WIEM",
+   "powod": "brak mapowania CIK (SEC)",
+   "przyjete": [],
+   "nie_wiem": [
+    "wszystkie"
+   ],
+   "sygnaly": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "cik": 1652044,
+   "ostatni_rok_fy": 2025,
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
+   "przyjete": [],
+   "nie_wiem": [],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_lub_strata_operacyjna": false,
+    "F5_zysk_netto_spadek_50pct": false,
+    "P5_cena_ponizej_50pct_szczytu_12m": false
+   }
+  },
+  {
+   "ticker": "LLY",
+   "cik": 59478,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "F4_przychody_spadek_lub_strata_operacyjna"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_lub_strata_operacyjna": null,
+    "F5_zysk_netto_spadek_50pct": false,
+    "P5_cena_ponizej_50pct_szczytu_12m": false
+   }
+  },
+  {
+   "ticker": "LRCX",
+   "cik": 707549,
+   "ostatni_rok_fy": 2026,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "P5_cena_ponizej_50pct_szczytu_12m"
+   ],
+   "nie_wiem": [
+    "F3_kapital_wlasny_ujemny"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": null,
+    "F4_przychody_spadek_lub_strata_operacyjna": false,
+    "F5_zysk_netto_spadek_50pct": false,
+    "P5_cena_ponizej_50pct_szczytu_12m": true
+   }
+  },
+  {
+   "ticker": "MU",
+   "cik": 723125,
+   "ostatni_rok_fy": 2025,
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
+   "przyjete": [],
+   "nie_wiem": [],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_lub_strata_operacyjna": false,
+    "F5_zysk_netto_spadek_50pct": false,
+    "P5_cena_ponizej_50pct_szczytu_12m": false
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "cik": 1045810,
+   "ostatni_rok_fy": 2026,
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
+   "przyjete": [],
+   "nie_wiem": [],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_lub_strata_operacyjna": false,
+    "F5_zysk_netto_spadek_50pct": false,
+    "P5_cena_ponizej_50pct_szczytu_12m": false
+   }
+  },
+  {
+   "ticker": "TSM",
+   "status": "NIE WIEM",
+   "powod": "brak mapowania CIK (SEC)",
+   "przyjete": [],
+   "nie_wiem": [
+    "wszystkie"
+   ],
+   "sygnaly": {}
+  },
+  {
+   "ticker": "UNH",
+   "status": "NIE WIEM",
+   "powod": "brak mapowania CIK (SEC)",
+   "przyjete": [],
+   "nie_wiem": [
+    "wszystkie"
+   ],
+   "sygnaly": {}
+  },
+  {
+   "ticker": "V",
+   "status": "NIE WIEM",
+   "powod": "brak mapowania CIK (SEC)",
+   "przyjete": [],
+   "nie_wiem": [
+    "wszystkie"
+   ],
+   "sygnaly": {}
+  },
+  {
+   "ticker": "WDC",
+   "cik": 106040,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "P5_cena_ponizej_50pct_szczytu_12m"
+   ],
+   "nie_wiem": [
+    "F3_kapital_wlasny_ujemny",
+    "F5_zysk_netto_spadek_50pct"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_2lata": false,
+    "F2_CFO_ujemny_rok": false,
+    "F3_kapital_wlasny_ujemny": null,
+    "F4_przychody_spadek_lub_strata_operacyjna": false,
+    "F5_zysk_netto_spadek_50pct": null,
+    "P5_cena_ponizej_50pct_szczytu_12m": true
+   }
+  }
+ ]
+}
