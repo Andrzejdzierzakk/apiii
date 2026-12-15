@@ -486,5 +486,36 @@ class PoprawkiAudytu3(unittest.TestCase):
         self.assertTrue(pipeline_freeze.RDZEN <= set(pipeline_freeze.FROZEN) | {"scripts/pipeline_freeze.py"})
 
 
+import gpa_test  # noqa: E402
+
+
+class RentownoscGPA(unittest.TestCase):
+    def test_gp_bezposrednio(self):
+        self.assertAlmostEqual(gpa_test.oblicz_gpa(30.0, None, None, 100.0), 0.30)
+
+    def test_fallback_przychod_minus_koszt(self):
+        self.assertAlmostEqual(gpa_test.oblicz_gpa(None, 100.0, 60.0, 200.0), 0.20)
+
+    def test_gp_ma_pierwszenstwo(self):
+        self.assertAlmostEqual(gpa_test.oblicz_gpa(50.0, 100.0, 90.0, 100.0), 0.50)
+
+    def test_brak_danych_i_ujemne_aktywa(self):
+        self.assertIsNone(gpa_test.oblicz_gpa(None, 100.0, None, 100.0))
+        self.assertIsNone(gpa_test.oblicz_gpa(10.0, None, None, 0.0))
+        self.assertIsNone(gpa_test.oblicz_gpa(10.0, None, None, None))
+
+
+class FormowanieWrzesien(unittest.TestCase):
+    def test_przekroj_wrzesnia_ma_12_miesiecy_od_pazdziernika(self):
+        # panel sztuczny zbudowany na czerwcu: dla form_m=9 ceny z (2011,9) istnieją, zwroty od (2011,10)
+        panel = SzerokiTest()._panel(n=200)
+        przek = fm_test.przekroje(panel, False, form_m=9)
+        self.assertEqual(list(przek), [2010])
+        x, R = przek[2010]
+        self.assertEqual(R.shape, (200, 12))
+        # tylko 9 z 12 miesięcy ma dane (rok syntetyczny kończy się w czerwcu 2012)
+        self.assertEqual(int(np.isfinite(R).any(axis=0).sum()), 9)
+
+
 if __name__ == "__main__":
     unittest.main()

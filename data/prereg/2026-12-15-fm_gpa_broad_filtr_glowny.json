@@ -1,0 +1,34 @@
+{
+ "czynnik": "fm_gpa_broad_filtr_glowny",
+ "definicja": "Rentowność brutto GP/A (Novy-Marx): GrossProfit lub przychód minus koszt, przez Assets (ramki XBRL roczne CY{y} i CY{y}Q4I), uniwersum USA bez finansów notowane dziś; Fama-MacBeth na randze GP/A (-0,5;0,5], zwroty winsoryzowane 1/99%, filtr główny; formowanie WRZESIEŃ roku t+1 (korekta look-ahead dla rocznych FYE do czerwca), trzymanie 12 mies. (październik-wrzesień); podokresy wg roku bilansu 2008-2018 i 2019-2024. ZASTRZEŻENIA: czynnik wybrany po obejrzeniu RMW Frencha (dodatnie w USA 2009-2025): to test zgodności, nie niezależny dowód; wcześniej testowany gp_ta 14.12 na węższym uniwersum; ramki XBRL = wartości najnowsze; przeżywalność; brak kosztów; holdout niewydzielony",
+ "kierunek": 1,
+ "zrodlo": "Novy-Marx 2013 (ZAŁOŻENIE: źródło nieotwarte w tej sesji); Fama-French 2015 RMW (dane French w tej sesji)",
+ "zapisano": "2026-12-15T13:27:28",
+ "git_head": "e3c0ddacb190047be89a9fbb93007def4c519d0c",
+ "kryterium": "SPEŁNIA_KRYTERIUM tylko gdy: ten sam znak dodatni w obu podokresach i całości, |t NW(12)| > max(1,96; t_krytyczne(lat-1)), bootstrap roczny boot_p<0,05 (>=8 lat), efekt >= MDE 0,6 pp/mies.; w przeciwnym razie NIEROZSTRZYGNIĘTE; brak efektu raportowany z MDE zmierzonym i flagą mocy; nawet SPEŁNIA nie jest potwierdzeniem",
+ "mde_pp_mies": 0.6,
+ "parametry": {
+  "test": "fm_gpa_broad",
+  "cecha": "GP/A: GrossProfit albo przychod-koszt, przez Assets (ramki XBRL)",
+  "filtr_glowny": {
+   "cena_nominalna_min_usd": 5.0,
+   "plynnosc_percentyl_min": 20,
+   "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+   "kolejnosc": "cena_potem_plynnosc"
+  },
+  "wykluczenia": "finanse_SIC_6000_6999",
+  "regresor": "ranga_przekroju_(-0.5,0.5]",
+  "zwroty": "adjclose_winsoryzowane_1_99_w_przekroju_miesiaca",
+  "nw_lag": 12,
+  "min_przekroj": 100,
+  "podokresy_rok_bilansu": [
+   "2008-2018",
+   "2019-2024"
+  ],
+  "formowanie": "wrzesien_t+1_trzymanie_12_pazdziernik_do_wrzesnia",
+  "straz": "GrossProfit_CY_2009_2024_wymagane",
+  "decyzja": "werdykt_fm_test"
+ },
+ "pipeline": "pipeline-v16",
+ "proba_nr": 49
+}

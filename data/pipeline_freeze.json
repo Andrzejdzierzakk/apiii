@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v15",
+ "wersja": "pipeline-v16",
  "data": "2026-12-15",
  "zgodne_z": {
   "pipeline-v8": {
@@ -26,9 +26,28 @@
    "powod": "Poprawka po red-team: wstrzyknięcie w symulacji mocy (diagnostyka) na randze zamiast surowej wartości momentum; reguła decyzyjna, parametry i prereg #48 bez zmian",
    "od_wersji": "pipeline-v14",
    "data": "2026-12-15"
+  },
+  "pipeline-v15": {
+   "powod": "Dodano scripts/gpa_test.py i fetch_gpa_frames.py (nowy test GP/A); fm_test.przekroje dostał parametr form_m (domyślnie 6, zachowanie B/M i FM bez zmiany, jedynie koniec dnia splitu liczony jako ostatni dzień miesiąca); brak zmian w rdzeniu",
+   "od_wersji": "pipeline-v16",
+   "data": "2026-12-15",
+   "zmienione_pliki": {
+    "scripts/fm_test.py": [
+     "5d9fd342d8c01f53bd1170f6dfa0cf65b6be41958c0316a814297125ac9f65dc",
+     "09ce1301981884a64345bfa600d03e88c8ff6ce0f1037e062088ac84be17e7ac"
+    ],
+    "scripts/gpa_test.py": [
+     null,
+     "2b821edc45332bc2790f0ba2cdf94a7b1ca9985bc11c0e566f81501707ebfa6d"
+    ],
+    "tests/test_pipeline.py": [
+     "b7909195d1372afe8f91af8a809d7f12127d8a18a65865415a4ae105b78d43c8",
+     "04089d233d0a89b3d7cacf8fe90604502c8f310151239793abb2f980a4dd9941"
+    ]
+   }
   }
  },
- "git_head_przed_zamrozeniem": "9c71aada57201857ac1d70fb4f73de8d6c1084dc",
+ "git_head_przed_zamrozeniem": "e3c0ddacb190047be89a9fbb93007def4c519d0c",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -46,8 +65,9 @@
   "scripts/deflate.py": "7b6a45dd116f1197007550e6e999b0a45bc205ba15c996056de155a62f0e1aef",
   "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
   "scripts/broad_test.py": "78b2f345d819d7dcdfac6b7ff090d6f52e0458a858ffc013863fcef85899a918",
-  "scripts/fm_test.py": "5d9fd342d8c01f53bd1170f6dfa0cf65b6be41958c0316a814297125ac9f65dc",
+  "scripts/fm_test.py": "09ce1301981884a64345bfa600d03e88c8ff6ce0f1037e062088ac84be17e7ac",
   "scripts/momentum_all.py": "1bdefb797184a307a16f07ff04e4818424762ce8ba0a2a69b1863d255bebc310",
-  "tests/test_pipeline.py": "b7909195d1372afe8f91af8a809d7f12127d8a18a65865415a4ae105b78d43c8"
+  "scripts/gpa_test.py": "2b821edc45332bc2790f0ba2cdf94a7b1ca9985bc11c0e566f81501707ebfa6d",
+  "tests/test_pipeline.py": "04089d233d0a89b3d7cacf8fe90604502c8f310151239793abb2f980a4dd9941"
  }
 }

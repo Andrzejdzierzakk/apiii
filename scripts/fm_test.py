@@ -9,6 +9,7 @@ Kontrole: placebo (permutacja rang B/M w przekroju roku, 50 prób) i moc (wstrzy
 OBCIĄŻENIA jak w broad_test.py: przeżywalność, brak kosztów, kapitał z ramek (ostatnio złożony), tickers[0].
 Użycie: python3 -I scripts/fm_test.py data/prereg/<plik>.json > /tmp/fm.log 2>&1   |   --print-params
 """
+import calendar
 import json
 import math
 import sys
@@ -85,11 +86,11 @@ def nw(b, lag=NW_LAG):
     return {"srednia": mu, "se": se, "t": mu / se, "T": T}
 
 
-def przekroje(panel, filtr):
+def przekroje(panel, filtr, form_m=6):
     """Dla każdego roku bilansu y: (x_ranga, R_zwinsoryzowane[n,12]) po filtrze; None gdy przekrój < MIN_PRZEKROJ."""
     out = {}
     for y in range(2005, 2025):
-        fy, fm = y + 1, 6
+        fy, fm = y + 1, form_m
         cand = []
         for cik, (d, b) in panel.items():
             if y not in b:
@@ -97,7 +98,7 @@ def przekroje(panel, filtr):
             cur = d["mon"].get((fy, fm))
             if not cur:
                 continue
-            px_nom = cur[0] * v2.split_factor_after(d["splits"], fy, 6, 30)
+            px_nom = cur[0] * v2.split_factor_after(d["splits"], fy, fm, calendar.monthrange(fy, fm)[1])
             dv = cur[0] * cur[2] if len(cur) > 2 else 0.0
             rets = []
             for k in range(1, 13):

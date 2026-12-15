@@ -78,6 +78,14 @@
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-momentum_all_us_filtr_glowny.json",
    "uwaga": ""
+  },
+  {
+   "id": 49,
+   "nazwa": "fm_gpa_broad_filtr_glowny",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-fm_gpa_broad_filtr_glowny.json",
+   "uwaga": "",
+   "sha256": "3fa3c923c89bae3a59dc9396798577d4ad5d7d944e4e01d32102c5885240fa61"
   }
  ],
  "kalibracje_nie_liczone": [
