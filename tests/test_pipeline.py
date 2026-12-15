@@ -622,5 +622,41 @@ class RangiSrednie(unittest.TestCase):
         np.testing.assert_allclose(kt.ranga_srednia(x), fm_test.ranga(x))
 
 
+import forward_log as fl  # noqa: E402
+import pandas as pd  # noqa: E402
+
+
+class ForwardLog(unittest.TestCase):
+    def test_parsuj_chart(self):
+        body = json.dumps({"chart": {"result": [{"timestamp": [1609459200, 1609545600], "indicators": {"adjclose": [{"adjclose": [10.0, None]}]}}]}})
+        s = fl.parsuj_chart(body)
+        self.assertEqual(len(s), 1)
+        self.assertAlmostEqual(float(s.iloc[0]), 10.0)
+        self.assertIsNone(fl.parsuj_chart("{}"))
+
+    def test_settle_uzywa_spojnej_ceny_startowej_i_dolnego_kwintyla(self):
+        import tempfile
+        d = Path(tempfile.mkdtemp())
+        ranking = [f"A{i}" for i in range(10)]
+        entry = {"sesja": "2026-12-15", "model": "t", "horyzont_sesji": 3, "rezim": None, "ranking": ranking,
+                 "ceny_start": {t: 100.0 for t in ranking + ["SMH"]}, "rozliczenie": None}
+        (d / "e.json").write_text(json.dumps(entry))
+        dni = pd.date_range("2026-12-15", periods=5, freq="B")
+        # start w nowej serii inny niż zapisany (korekta dywidendy): zwrot ma być liczony z nowej serii
+        ceny = pd.DataFrame({t: [50.0, 50.0, 50.0, 55.0 + (i if i < 5 else -i), 56.0] for i, t in enumerate(ranking)}, index=dni)
+        ceny["SMH"] = [50.0, 50.0, 50.0, 50.0, 50.0]
+        old_log, old_px = fl.LOG, fl.px
+        fl.LOG, fl.px = d, lambda tickers, start: ceny
+        try:
+            fl.settle()
+        finally:
+            fl.LOG, fl.px = old_log, old_px
+        r = json.loads((d / "e.json").read_text())["rozliczenie"]
+        self.assertAlmostEqual(r["SMH"], 0.0)                       # 50/50 z nowej serii, nie 50/100
+        self.assertAlmostEqual(r["srednia_uniwersum"], np.mean([(55.0 + (i if i < 5 else -i)) / 50.0 - 1 for i in range(10)]))
+        self.assertIn("dolny_kwintyl", r)
+        self.assertGreater(r["top_kwintyl"], r["dolny_kwintyl"])
+
+
 if __name__ == "__main__":
     unittest.main()

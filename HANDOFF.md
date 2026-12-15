@@ -6,7 +6,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Model: BRAK potwierdzonego czynnika wyboru spółek. Punkt odniesienia: „nie robić nic" i SMH; koszyk zamiast pojedynczej spółki.
 
 ## 2. Policzone i zacommitowane
-- Potok ZAMROŻONY `pipeline-v17` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 84 testy `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 50 (baza 37 nieodtwarzalna z plików).
+- Potok ZAMROŻONY `pipeline-v17` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 86 testów `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 50 (baza 37 nieodtwarzalna z plików).
 - Audyt: `reports/2026-12-15-audyt-metodyki.md` (+ ustalenia agenta Haiku zweryfikowane), `reports/2026-12-15-quant-research-ocena.md` (Deflated Sharpe N=41: B/M v3 0,21; issuance 0,01; momentum 0,00).
 - B/M: v1 (t≈3,4) i v2 BŁĘDNE (splity). B/M filtr główny (`data/bm_v3_results.json`, prereg #43): cały +0,50 pp/mies., t_rok 1,13, boot_p 0,24, MDE 1,32: NIEROZSTRZYGNIĘTE (`reports/2026-12-15-filtr-glowny.md`). Issuance (prereg #44, filtr główny): +0,105, t 0,22: nierozstrzygnięte. Stary czynnik issuance zanieczyszczony splitami (76% błędów w oknach splitu).
 - Kontrola dodatnia `reports/2026-12-15-kontrola-dodatnia.md`: wyrównanie OK; znak ujemny momentum = artefakt tanich akcji (z filtrem +0,2 pp/mies., t≈0,6). Jeden filtr główny w `scripts/filters.py` (od v6); moc kalibracji: 0,5 pp/mies. 60–63%, 1,0 pp 99,7%.
@@ -18,7 +18,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Momentum na całym rynku USA z finansami (prereg #48, `reports/2026-12-15-momentum-caly-rynek.md`): +0,18 pp/mies., t 0,57, MDE 0,91: NIEROZSTRZYGNIĘTE.
 
 - GP/A (rentowność) Fama-MacBeth (prereg #49, `reports/2026-12-15-czynnik-rentownosc.md`): filtr główny +0,35 pp/mies., t 1,07; bez filtra +1,10 (t 3,76): efekt koncentruje się w mikrokapach; NIEROZSTRZYGNIĘTE.
-- KOMPOZYT fundamentalny z wagami czasowymi 1,0/0,6/0,3 (prereg #50, `reports/2026-12-15-kompozyt-fundamentalny.md`): +0,44 pp/mies., t 0,99, NIEROZSTRZYGNIĘTE; 4 z 5 składników ze znakiem z literatury; bayes +0,26..+0,38 pp/mies. (prior French, założenie). Dalej: koszyk z kompozytu + forward-log (`forward_log.py save`).
+- KOMPOZYT fundamentalny z wagami czasowymi 1,0/0,6/0,3 (prereg #50, `reports/2026-12-15-kompozyt-fundamentalny.md`): +0,44 pp/mies., t 0,99, NIEROZSTRZYGNIĘTE; 4 z 5 składników ze znakiem z literatury; bayes +0,26..+0,38 pp/mies. (prior French, założenie). Zapisano w forward-logu: `data/forward_log/2026-12-14-kompozyt-v17.json` (1396 spółek, rozliczenie ok. połowy marca 2027: `python3 -I scripts/forward_log.py settle`), raport `reports/2026-12-15-koszyk-kompozyt-forward.md`. Wpisy forward: v3 (2026-12-11), v4 (2026-12-11), kompozyt (2026-12-14). `forward_log.py` działa bez yfinance (fallback Yahoo chart).
 - Walidacja French (`reports/2026-12-15-walidacja-french.md`), audyty (`reports/2026-12-15-audyt-metodyki.md`, sekcje 2 i 3).
 
 ## 3. Ślepe zaułki i niedziałające źródła

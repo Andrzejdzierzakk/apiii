@@ -1,0 +1,535 @@
+{
+ "sesja": "2026-12-14",
+ "n_w_rankingu": 1396,
+ "kwintyl_n": 279,
+ "top25": [
+  {
+   "poz": 1,
+   "ticker": "RNG",
+   "sic": 7374,
+   "cena_nominalna": 69.84,
+   "kompozyt_ranga": 0.5,
+   "skladniki": {
+    "bm": null,
+    "gpa": 1.2096,
+    "ag": -0.1677,
+    "iss": null,
+    "mom": 1.8986
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 2,
+   "ticker": "EVC",
+   "sic": 4833,
+   "cena_nominalna": 9.5,
+   "kompozyt_ranga": 0.499,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.6799,
+    "ag": -0.2047,
+    "iss": null,
+    "mom": 1.2895
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 3,
+   "ticker": "IBTA",
+   "sic": 7310,
+   "cena_nominalna": 58.1,
+   "kompozyt_ranga": 0.499,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.5159,
+    "ag": -0.2248,
+    "iss": null,
+    "mom": 1.0377
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 4,
+   "ticker": "PBI",
+   "sic": 3579,
+   "cena_nominalna": 15.3,
+   "kompozyt_ranga": 0.498,
+   "skladniki": {
+    "bm": null,
+    "gpa": null,
+    "ag": -0.0673,
+    "iss": -0.1797,
+    "mom": 0.6883
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 5,
+   "ticker": "PCRX",
+   "sic": 2834,
+   "cena_nominalna": 36.48,
+   "kompozyt_ranga": 0.497,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.4559,
+    "ag": -0.1858,
+    "iss": -0.1497,
+    "mom": null
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 6,
+   "ticker": "BMBL",
+   "sic": 7370,
+   "cena_nominalna": 6.0,
+   "kompozyt_ranga": 0.496,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.4801,
+    "ag": -0.4356,
+    "iss": null,
+    "mom": 0.6873
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 7,
+   "ticker": "TALO",
+   "sic": 1311,
+   "cena_nominalna": 15.52,
+   "kompozyt_ranga": 0.496,
+   "skladniki": {
+    "bm": 0.8158,
+    "gpa": null,
+    "ag": -0.1033,
+    "iss": -0.0646,
+    "mom": 0.5908
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 8,
+   "ticker": "BVS",
+   "sic": 3841,
+   "cena_nominalna": 10.39,
+   "kompozyt_ranga": 0.495,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.5678,
+    "ag": -0.061,
+    "iss": null,
+    "mom": 0.7556
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 9,
+   "ticker": "BJRI",
+   "sic": 5812,
+   "cena_nominalna": 64.69,
+   "kompozyt_ranga": 0.494,
+   "skladniki": {
+    "bm": null,
+    "gpa": 1.0299,
+    "ag": -0.0246,
+    "iss": null,
+    "mom": 0.6305
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 10,
+   "ticker": "BLMN",
+   "sic": 5812,
+   "cena_nominalna": 11.67,
+   "kompozyt_ranga": 0.494,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.876,
+    "ag": -0.0629,
+    "iss": null,
+    "mom": 0.4887
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 11,
+   "ticker": "AMPL",
+   "sic": 7372,
+   "cena_nominalna": 17.5,
+   "kompozyt_ranga": 0.493,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.6036,
+    "ag": -0.0566,
+    "iss": null,
+    "mom": 0.6615
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 12,
+   "ticker": "CLYM",
+   "sic": 2834,
+   "cena_nominalna": 10.38,
+   "kompozyt_ranga": 0.492,
+   "skladniki": {
+    "bm": 0.3156,
+    "gpa": null,
+    "ag": -0.2277,
+    "iss": -0.1514,
+    "mom": 4.4233
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 13,
+   "ticker": "RSKD",
+   "sic": 7389,
+   "cena_nominalna": 10.5,
+   "kompozyt_ranga": 0.491,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.4337,
+    "ag": -0.172,
+    "iss": null,
+    "mom": 0.7348
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 14,
+   "ticker": "AMN",
+   "sic": 7363,
+   "cena_nominalna": 35.03,
+   "kompozyt_ranga": 0.491,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.3696,
+    "ag": -0.1331,
+    "iss": null,
+    "mom": 1.8294
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 15,
+   "ticker": "SHO",
+   "sic": 7011,
+   "cena_nominalna": 12.79,
+   "kompozyt_ranga": 0.49,
+   "skladniki": {
+    "bm": 1.063,
+    "gpa": null,
+    "ag": -0.025,
+    "iss": -0.0733,
+    "mom": 0.4162
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 16,
+   "ticker": "APA",
+   "sic": 1311,
+   "cena_nominalna": 46.77,
+   "kompozyt_ranga": 0.489,
+   "skladniki": {
+    "bm": 0.6531,
+    "gpa": null,
+    "ag": -0.084,
+    "iss": -0.0297,
+    "mom": 1.1758
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 17,
+   "ticker": "CRCT",
+   "sic": 3559,
+   "cena_nominalna": 8.9,
+   "kompozyt_ranga": 0.489,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.6722,
+    "ag": -0.1619,
+    "iss": null,
+    "mom": 0.3394
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 18,
+   "ticker": "PTEN",
+   "sic": 1381,
+   "cena_nominalna": 10.63,
+   "kompozyt_ranga": 0.488,
+   "skladniki": {
+    "bm": 0.9964,
+    "gpa": null,
+    "ag": -0.0451,
+    "iss": -0.0176,
+    "mom": 1.3923
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 19,
+   "ticker": "DINO",
+   "sic": 4610,
+   "cena_nominalna": 89.29,
+   "kompozyt_ranga": 0.487,
+   "skladniki": {
+    "bm": 0.758,
+    "gpa": null,
+    "ag": -0.008,
+    "iss": -0.0432,
+    "mom": 1.2244
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 20,
+   "ticker": "BOX",
+   "sic": 7372,
+   "cena_nominalna": 44.16,
+   "kompozyt_ranga": 0.486,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.6032,
+    "ag": -0.0728,
+    "iss": -0.0438,
+    "mom": 0.4709
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 21,
+   "ticker": "RXO",
+   "sic": 4700,
+   "cena_nominalna": 29.15,
+   "kompozyt_ranga": 0.486,
+   "skladniki": {
+    "bm": 0.588,
+    "gpa": null,
+    "ag": -0.0401,
+    "iss": null,
+    "mom": 1.0794
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 22,
+   "ticker": "COKE",
+   "sic": 2086,
+   "cena_nominalna": 217.65,
+   "kompozyt_ranga": 0.485,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.6675,
+    "ag": -0.1901,
+    "iss": null,
+    "mom": 0.2977
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 23,
+   "ticker": "WOLF",
+   "sic": 3674,
+   "cena_nominalna": 19.68,
+   "kompozyt_ranga": 0.484,
+   "skladniki": {
+    "bm": 0.8886,
+    "gpa": null,
+    "ag": -0.555,
+    "iss": -0.7102,
+    "mom": 0.0838
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 24,
+   "ticker": "HZO",
+   "sic": 5531,
+   "cena_nominalna": 52.98,
+   "kompozyt_ranga": 0.484,
+   "skladniki": {
+    "bm": 1.5667,
+    "gpa": 0.3089,
+    "ag": -0.0782,
+    "iss": -0.0299,
+    "mom": 1.2566
+   },
+   "liczba_skladnikow": 5
+  },
+  {
+   "poz": 25,
+   "ticker": "DVA",
+   "sic": 8090,
+   "cena_nominalna": 165.31,
+   "kompozyt_ranga": 0.483,
+   "skladniki": {
+    "bm": null,
+    "gpa": null,
+    "ag": 0.0113,
+    "iss": -0.165,
+    "mom": 0.5667
+   },
+   "liczba_skladnikow": 3
+  }
+ ],
+ "dol10": [
+  {
+   "poz": 1387,
+   "ticker": "SYM",
+   "sic": 3569,
+   "cena_nominalna": 39.99,
+   "kompozyt_ranga": -0.494,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.1446,
+    "ag": 0.7452,
+    "iss": null,
+    "mom": -0.5472
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 1388,
+   "ticker": "HSAI",
+   "sic": 3569,
+   "cena_nominalna": 13.64,
+   "kompozyt_ranga": -0.494,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.1123,
+    "ag": 0.9625,
+    "iss": null,
+    "mom": -0.3666
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 1389,
+   "ticker": "CRWV",
+   "sic": 7372,
+   "cena_nominalna": 47.96,
+   "kompozyt_ranga": -0.495,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.0746,
+    "ag": 1.7646,
+    "iss": null,
+    "mom": -0.2496
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 1390,
+   "ticker": "RGTI",
+   "sic": 7371,
+   "cena_nominalna": 8.91,
+   "kompozyt_ranga": -0.496,
+   "skladniki": {
+    "bm": 0.1171,
+    "gpa": 0.0031,
+    "ag": 1.3406,
+    "iss": 0.1621,
+    "mom": -0.56
+   },
+   "liczba_skladnikow": 5
+  },
+  {
+   "poz": 1391,
+   "ticker": "KC",
+   "sic": 7372,
+   "cena_nominalna": 6.91,
+   "kompozyt_ranga": -0.496,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.0562,
+    "ag": 0.5859,
+    "iss": null,
+    "mom": -0.3714
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 1392,
+   "ticker": "QBTS",
+   "sic": 7374,
+   "cena_nominalna": 8.12,
+   "kompozyt_ranga": -0.497,
+   "skladniki": {
+    "bm": 0.1237,
+    "gpa": 0.0222,
+    "ag": 3.5824,
+    "iss": 0.2743,
+    "mom": -0.5302
+   },
+   "liczba_skladnikow": 5
+  },
+  {
+   "poz": 1393,
+   "ticker": "QXO",
+   "sic": 5030,
+   "cena_nominalna": 12.01,
+   "kompozyt_ranga": -0.498,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.099,
+    "ag": 2.1161,
+    "iss": null,
+    "mom": -0.4106
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 1394,
+   "ticker": "BETA",
+   "sic": 3721,
+   "cena_nominalna": 18.08,
+   "kompozyt_ranga": -0.499,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.0122,
+    "ag": 2.1608,
+    "iss": null,
+    "mom": -0.2648
+   },
+   "liczba_skladnikow": 3
+  },
+  {
+   "poz": 1395,
+   "ticker": "CELC",
+   "sic": 8071,
+   "cena_nominalna": 72.43,
+   "kompozyt_ranga": -0.499,
+   "skladniki": {
+    "bm": 0.0182,
+    "gpa": null,
+    "ag": 0.9034,
+    "iss": 0.2774,
+    "mom": -0.3165
+   },
+   "liczba_skladnikow": 4
+  },
+  {
+   "poz": 1396,
+   "ticker": "LEU",
+   "sic": 1400,
+   "cena_nominalna": 88.33,
+   "kompozyt_ranga": -0.5,
+   "skladniki": {
+    "bm": null,
+    "gpa": 0.048,
+    "ag": 1.237,
+    "iss": null,
+    "mom": -0.6017
+   },
+   "liczba_skladnikow": 3
+  }
+ ],
+ "uwaga": "Ranking kompozytu NIE jest zweryfikowany (prereg #50: nierozstrzygnięte); to zapis do forward-logu, nie rekomendacja transakcji."
+}
