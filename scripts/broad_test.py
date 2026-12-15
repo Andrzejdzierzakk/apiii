@@ -107,7 +107,7 @@ def run_bm(panel, filtr):
             rets = []
             for k in range(1, 13):
                 a, p = d["mon"].get(m.next_month(fy, fm, k)), d["mon"].get(m.next_month(fy, fm, k - 1))
-                rets.append(a[1] / p[1] - 1 if a and p else None)
+                rets.append(a[1] / p[1] - 1 if a and p and p[1] > 0 else None)
             cand.append((px_nom, dv, (b[y], rets)))
         rows = filters.wybierz(cand) if filtr else [c[2] for c in cand]
         if len(rows) < MIN_PRZEKROJ:

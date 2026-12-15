@@ -47,10 +47,19 @@ def main():
     print("\n".join(tail))
     if r.returncode != 0:
         sys.exit("testy nie przeszły — brak zamrożenia")
-    prev = load()["wersja"] if OUT.exists() else "pipeline-v0"
+    prev_fr = load() if OUT.exists() else {"wersja": "pipeline-v0"}
+    prev = prev_fr["wersja"]
     wersja = f"pipeline-v{int(prev.rsplit('v', 1)[1]) + 1}"
+    zgodne = dict(prev_fr.get("zgodne_z", {}))
+    if "--zgodna-z" in sys.argv:
+        # jawny, audytowalny wyjątek: poprawka awarii BEZ zmiany definicji testu; prereg z wersji X nadal obowiązuje
+        poprzednia = sys.argv[sys.argv.index("--zgodna-z") + 1]
+        powod = sys.argv[sys.argv.index("--powod") + 1] if "--powod" in sys.argv else ""
+        if not powod:
+            sys.exit("--zgodna-z wymaga --powod \"...\"")
+        zgodne[poprzednia] = {"powod": powod, "od_wersji": wersja, "data": date.today().isoformat()}
     OUT.write_text(json.dumps({
-        "wersja": wersja, "data": date.today().isoformat(),
+        "wersja": wersja, "data": date.today().isoformat(), "zgodne_z": zgodne,
         "git_head_przed_zamrozeniem": subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip(),
         "testy": tail[-1] if tail else "", "pliki": {p: sha(p) for p in FROZEN},
     }, ensure_ascii=False, indent=1), encoding="utf-8")

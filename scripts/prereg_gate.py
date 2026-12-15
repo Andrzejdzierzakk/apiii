@@ -31,7 +31,7 @@ def problemy(prereg_path, parametry, wymagaj_commitu=True, freeze=None):
     if pr:
         return pr
     fr = freeze if freeze is not None else (pipeline_freeze.load() if pipeline_freeze.OUT.exists() else {"wersja": None})
-    if d["pipeline"] != fr.get("wersja"):
+    if d["pipeline"] != fr.get("wersja") and d["pipeline"] not in fr.get("zgodne_z", {}):
         pr.append(f"prereg na {d['pipeline']}, potok to {fr.get('wersja')}")
     if freeze is None:
         ok, pow_ = pipeline_freeze.check()

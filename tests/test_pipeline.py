@@ -356,5 +356,19 @@ class WerdyktMaszynowy(unittest.TestCase):
         return SzerokiTest()._panel(n=200)
 
 
+class ZgodnoscWersji(unittest.TestCase):
+    base = BramkaPrereg.base
+
+    def test_zgodna_wersja_akceptowana(self):
+        f = BramkaPrereg()._plik(self.base)   # prereg na pipeline-v9
+        fr = {"wersja": "pipeline-v10", "zgodne_z": {"pipeline-v9": {"powod": "awaria bez zmiany definicji"}}}
+        self.assertEqual(prereg_gate.problemy(f, {"filtr": False}, wymagaj_commitu=False, freeze=fr), [])
+
+    def test_niezgodna_bez_wpisu(self):
+        f = BramkaPrereg()._plik(self.base)
+        fr = {"wersja": "pipeline-v10", "zgodne_z": {}}
+        self.assertTrue(any("potok" in x for x in prereg_gate.problemy(f, {"filtr": False}, wymagaj_commitu=False, freeze=fr)))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -45,7 +45,7 @@ def build_cross_sections(filtr=True):
             a = mon.get(m.next_month(y, mo, -1))
             b = mon.get(m.next_month(y, mo, -12))
             c0, c1 = mon.get((y, mo)), mon.get(m.next_month(y, mo, 1))
-            if a and b and c0 and c1:
+            if a and b and c0 and c1 and b[1] > 0 and c0[1] > 0:
                 px_nom = c0[0] * v2.split_factor_after(d["splits"], y, mo, 28)
                 dv = c0[0] * c0[2] if len(c0) > 2 else 0.0
                 cand.append((px_nom, dv, (a[1] / b[1] - 1, c1[1] / c0[1] - 1)))

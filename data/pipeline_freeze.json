@@ -1,7 +1,14 @@
 {
- "wersja": "pipeline-v8",
+ "wersja": "pipeline-v9",
  "data": "2026-12-15",
- "git_head_przed_zamrozeniem": "35e7df6e1c63d05bc337c80f1e8354be8a3edc2a",
+ "zgodne_z": {
+  "pipeline-v8": {
+   "powod": "Awaria ZeroDivisionError (adjclose=0) w calibrate_momentum przed zapisem jakichkolwiek wyników testu bm_broad; zmiana to wyłącznie ochrona przed dzieleniem przez zero (calibrate_momentum, broad_test), bez zmiany definicji testu, filtra, parametrów ani kryterium prereg #46",
+   "od_wersji": "pipeline-v9",
+   "data": "2026-12-15"
+  }
+ },
+ "git_head_przed_zamrozeniem": "0b15c2bdb13c7d198a4db291ec7db84fef1112b1",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -9,16 +16,16 @@
   "scripts/bm_test_v3.py": "177ebf6cd435ef2b4f63a570fad15b4cd8b6ada6acf322a1c03d7499df4b857b",
   "scripts/issuance_test.py": "b9c6797b0986fe525e52f85083f30e1a60c36546566ca27a5decd73bda208176",
   "scripts/audit_issuance.py": "33a429030433d03e074af1b9918f6cb6b585e3c3d2142f78b518bd97e8bc8d92",
-  "scripts/calibrate_momentum.py": "73a3bb1ea55cfb1b11f25fa5bc89b3a1dbe980aeaeb2b635e05a8d3aed1e3761",
+  "scripts/calibrate_momentum.py": "5170d102b7778910a21fc767983789b615728f78be4468b4679b117a9ad9494b",
   "scripts/mde.py": "eb83a7935c897d33fe16c5077f411153afde7bf6161304cb7436d2e473dfcdee",
   "scripts/verify_quotes.py": "1ef88308a358fd746a3e99cd10748b34ab651f71a5e044915cdefd4c6980a7d6",
   "scripts/trial_registry.py": "fe7d1770f3fc1ebebd2a7bf355698adac073d5e3f830daad277adedf6fce04fb",
   "scripts/boot.py": "3d92336ec0e5f766690425796879b038329400cf3d935289ce07c5369e759eb4",
-  "scripts/prereg_gate.py": "3cc244b8f1f82eec3732c5f05bec09ba82401262bec1bfcccca38e9718b02a1c",
+  "scripts/prereg_gate.py": "659040431b15e535da399d4029e3914681af6cf466fda09b03bdde62a70640dc",
   "scripts/prereg.py": "4a78b5acee08c72035ba45414a1695d9856db7b747512a300f7582c03ca377ac",
   "scripts/deflate.py": "d6dcd9a92970795df731e0efe152479b8c0629c2f4b41263d5252399b97f95a2",
   "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
-  "scripts/broad_test.py": "70b04ef1f2171e362f3fca6af32eceeaac357a1e1adfc533243a949435fd2fe5",
-  "tests/test_pipeline.py": "ecb0f01e87b774d6379b65bf15832e3d933a621ef1353a3e74d538733e260f64"
+  "scripts/broad_test.py": "539b732b911f7cfd182d52163ef8583a18256e0fbfe7dc4dcf5858f649626364",
+  "tests/test_pipeline.py": "98b991f401ba15c41a53011d736a54427895831c50e5adf33df918ffd53e8af5"
  }
 }
