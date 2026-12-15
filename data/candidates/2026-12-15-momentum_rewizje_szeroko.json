@@ -1,0 +1,17 @@
+{"uwaga_ogolna":"CYTOWANE = agent otworzył stronę arXiv i podał cytat z fragmentu; wymaga weryfikacji przy pre-rejestracji. NIEZWERYFIKOWANE = brak otwartego źródła (nber, JoF, stooq ok, ale PDF nieotwarte). Pozycja 14 to kandydat wewnętrzny, nie literaturowy.","kandydaci":[
+{"czynnik":"Momentum 52-week high","zrodlo_url":"https://arxiv.org/html/1208.2775.pdf","cytat":"The dominance of the 52-week high momentum criterion is also observed in the various international stock markets.","kierunek":"+1","tag":"CYTOWANE"},
+{"czynnik":"Odległość od 52T szczytu przy zakupach insiderów (mikrokapy)","zrodlo_url":"https://arxiv.org/html/2602.06198","cytat":"are followed by a first-day abnormal return that rises steeply with the stock’s distance below its 52-week high.","kierunek":"-1","uwaga":"mikrokapy, filtr <5 USD, wynik kontrowersyjny","tag":"CYTOWANE"},
+{"czynnik":"Factor momentum","zrodlo_url":"https://arxiv.org/abs/2009.04824","cytat":"We then ask if factor momentum is spanned by stock momentum.","kierunek":"+1","tag":"CYTOWANE"},
+{"czynnik":"Factor momentum w spanningu mean-variance","zrodlo_url":"https://arxiv.org/abs/2501.19213","cytat":"highlight factor momentum, along with several stock momentum and return factors","kierunek":"+1","tag":"CYTOWANE"},
+{"czynnik":"Dryf po wynikach z uwzględnieniem horyzontu inwestorów","zrodlo_url":"https://arxiv.org/html/2512.00280","cytat":"Horizon composition meaningfully shapes earnings-announcement returns.","kierunek":"+1","uwaga":"preprint, tylko pierwszy fragment","tag":"CYTOWANE"},
+{"czynnik":"Price momentum 12-1 (JT 1993)","zrodlo_url":null,"cytat":null,"kierunek":"+1","uwaga":"źródło pierwotne nieotwarte","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Price momentum 6M","zrodlo_url":null,"cytat":null,"kierunek":"+1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Krótkoterminowy reversal 1M","zrodlo_url":null,"cytat":null,"kierunek":"-1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Industry momentum (MG 1999)","zrodlo_url":null,"cytat":null,"kierunek":"+1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Industry momentum międzynarodowy","zrodlo_url":null,"cytat":null,"kierunek":"+1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Industry-adjusted stock momentum","zrodlo_url":"https://arxiv.org/abs/2501.19213","cytat":"highlight factor momentum, along with several stock momentum and return factors","kierunek":"+1","uwaga":"sformułowanie industry-adjusted niepotwierdzone","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"PEAD po SUE (Bernard-Thomas 1989)","zrodlo_url":null,"cytat":null,"kierunek":"+1","uwaga":"wymaga danych konsensusu, niedostępnych","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Rewizje konsensusu EPS (CJL 1996)","zrodlo_url":null,"cytat":null,"kierunek":"+1","uwaga":"wymaga danych konsensusu, niedostępnych","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Momentum zysków z EDGAR (XBRL)","zrodlo_url":null,"cytat":null,"kierunek":"+1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Momentum 12-1 w uniwersum półprzewodnikowym (wewnętrzny)","zrodlo_url":null,"cytat":null,"kierunek":"+1","uwaga":"kandydat wewnętrzny, nie literaturowy","tag":"NIEZWERYFIKOWANE"}
+]}
