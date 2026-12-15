@@ -1,0 +1,1229 @@
+{
+ "opis": "Manifest ramek luk (fetch_sec_gap_frames.py); surowe JSON poza git (ok. 294 MB), odtwarzalne skryptem",
+ "pliki": {
+  "AssetsCurrent_CY2009Q4I.json": {
+   "bytes": 139429,
+   "sha256": "c53e0cd920036757905a4e1e1084e5260e8937d4adb1d99fd13617d351e179ab"
+  },
+  "AssetsCurrent_CY2010Q4I.json": {
+   "bytes": 649708,
+   "sha256": "b24a7d45ab6e904b1edb4c0406d4589c1444a047b39ff556a2f838020fd8b956"
+  },
+  "AssetsCurrent_CY2011Q4I.json": {
+   "bytes": 835913,
+   "sha256": "c56d5fc501abf6560c235948f7d2e4b71eebb7cec8fd3dccbf52791468e9ab16"
+  },
+  "AssetsCurrent_CY2012Q4I.json": {
+   "bytes": 804020,
+   "sha256": "2f555e4791d8487bf7338362a97cecbdf691e789aecea77332e885eb20b8b9c2"
+  },
+  "AssetsCurrent_CY2013Q4I.json": {
+   "bytes": 793530,
+   "sha256": "b71a2dfab5db1ebe8499deca12ff25c05a18e9bf11fe5650288a9e9c169f164f"
+  },
+  "AssetsCurrent_CY2014Q4I.json": {
+   "bytes": 772064,
+   "sha256": "84f755fc3ba36182f24ec067e4ec40c32844302a0c5c528f32c72b33cea83a32"
+  },
+  "AssetsCurrent_CY2015Q4I.json": {
+   "bytes": 724462,
+   "sha256": "ce00dfa5b6ad4198061347db9c6cc046799115412b0416291f6963a61a6f0f78"
+  },
+  "AssetsCurrent_CY2016Q4I.json": {
+   "bytes": 687760,
+   "sha256": "7ca26741fff18ceccea6f2d0417d65dc38cdf3dd14f1d41b014c97a0311be5c4"
+  },
+  "AssetsCurrent_CY2017Q4I.json": {
+   "bytes": 669639,
+   "sha256": "990eb554e484bfed54a8e0429ae8d390a7d1147dca793fb16bd204f9a2f5ca77"
+  },
+  "AssetsCurrent_CY2018Q4I.json": {
+   "bytes": 657220,
+   "sha256": "962a797d6c9ccae59c3c5cc4517edeb230ca47d68e8bce7b633c11b4222f211f"
+  },
+  "AssetsCurrent_CY2019Q4I.json": {
+   "bytes": 650073,
+   "sha256": "b47033bcf3109566662ace62e2cd014a162bce3aa183c1c876153af1fcf8ce65"
+  },
+  "AssetsCurrent_CY2020Q4I.json": {
+   "bytes": 733762,
+   "sha256": "5287f96c6eb14c881e687e6c98f1bdd75eb1f83c7ec433370fd9babd1b6dedad"
+  },
+  "AssetsCurrent_CY2021Q4I.json": {
+   "bytes": 787295,
+   "sha256": "8165277534e38b3dd0b5b1b8e36bebaab3b287eca1fc837c3cc835b79ab8cb9e"
+  },
+  "AssetsCurrent_CY2022Q4I.json": {
+   "bytes": 738244,
+   "sha256": "684c8362f3c5c7890dd60481ea7e1a9429fff4951471f7474761ce6b46f7ae2a"
+  },
+  "AssetsCurrent_CY2023Q4I.json": {
+   "bytes": 677091,
+   "sha256": "10563661df83f605af7a947817121b0993d656796ea426bf6513a80a566c4d6c"
+  },
+  "AssetsCurrent_CY2024Q4I.json": {
+   "bytes": 655068,
+   "sha256": "5b9a410f797e3ae8c913138c4198ff72c995416522139394bfcb4b3ee5d0b4c3"
+  },
+  "AssetsCurrent_CY2025Q4I.json": {
+   "bytes": 651542,
+   "sha256": "2ff2f97a3fae785a4195ae5d21caf92b42e27fabafc29b7e1e3e722d718cd1de"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2009Q4I.json": {
+   "bytes": 771237,
+   "sha256": "62947f751bc08d21a41d99005e335da402e8617c40cd6c07180b510313901b80"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2010Q4I.json": {
+   "bytes": 1028791,
+   "sha256": "65696e4e404ebe6a01561f3125ac604906af7640397708048c4cb85aa6b41a60"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2011Q4I.json": {
+   "bytes": 1071030,
+   "sha256": "0c431823f97e707d614c500fd43e984d131426564192edbfa4aefe3c81172b6f"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2012Q4I.json": {
+   "bytes": 1025089,
+   "sha256": "475de28b617584f35ddd257708b46ffd0006c2f0b2a96ffedb2d78c12884a577"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2013Q4I.json": {
+   "bytes": 997682,
+   "sha256": "1cd92274a1278a6e264f7761a5dcdadac34ded527e22ed71c7c47fdaf28efc22"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2014Q4I.json": {
+   "bytes": 960378,
+   "sha256": "8820d3f6c37b2e03ad882a7e9012e6dd0fabd6a59738ef7f004bc35faa490a5f"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2015Q4I.json": {
+   "bytes": 889207,
+   "sha256": "9a1d5cf35f4493fe71f16fc2b5ca4134a5a0df790306d8421a4bf540f52ed957"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2016Q4I.json": {
+   "bytes": 838690,
+   "sha256": "dab342a07723a8271830b7c4d728ecb5c51f3cd21288134f434608b615a716e3"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2017Q4I.json": {
+   "bytes": 803643,
+   "sha256": "cf5440af48775e63a0a02902e624c84f845329c8867e29e4a783cadc30ea236d"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2018Q4I.json": {
+   "bytes": 771407,
+   "sha256": "c4ed559b3cb8aa792bf82153b712be1e2be96f88ddf929f60288174702719783"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2019Q4I.json": {
+   "bytes": 758686,
+   "sha256": "705326a30766a5092cc1a86b517bf3445e385a29725113461e638914481e73ee"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2020Q4I.json": {
+   "bytes": 815281,
+   "sha256": "7920b521b481c215e7efb34c8440e2b3c752977932f4904524f083584d0a8227"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2021Q4I.json": {
+   "bytes": 832201,
+   "sha256": "f130e0e443d2e5f9f42ec3f35f8e4bfdc4b46ad87ad7160ab5a7ab374a61183b"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2022Q4I.json": {
+   "bytes": 761790,
+   "sha256": "4368c639e050e0b50d3247fc7213a2b31579de39a62e544fa8c87626901f1d23"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2023Q4I.json": {
+   "bytes": 705611,
+   "sha256": "e21e19fc190dfab2547dd1dfe9c3271c10abdd5275ce668c326e1f3a1fba6148"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2024Q4I.json": {
+   "bytes": 681753,
+   "sha256": "67a5bbe0446a70ff0412733e42b073b71a211c66ee4cb779cef0f824e5bc85e8"
+  },
+  "CashAndCashEquivalentsAtCarryingValue_CY2025Q4I.json": {
+   "bytes": 662318,
+   "sha256": "27df249af530fc5612e4f5dad4ce7701eedc3f7a6f600bc84a273ff9bc24427f"
+  },
+  "DepreciationAndAmortization_CY2009.json": {
+   "bytes": 197413,
+   "sha256": "3dec53486f5df7368c6146484a801a665253e5523feece533f7f728428992433"
+  },
+  "DepreciationAndAmortization_CY2010.json": {
+   "bytes": 329005,
+   "sha256": "c069adbda6d4ed095a9326247ad47b78ff379b7aa70ceba97d1de334052f1dfa"
+  },
+  "DepreciationAndAmortization_CY2011.json": {
+   "bytes": 386400,
+   "sha256": "d8cadf07df526a85e2f3cf0720a0b0ef169719c4211b606712c267d36bc718c9"
+  },
+  "DepreciationAndAmortization_CY2012.json": {
+   "bytes": 382602,
+   "sha256": "e1be66beaacc2d9636e8c474b0f143bdb4dd0ddcab3454ac116730c92433a44b"
+  },
+  "DepreciationAndAmortization_CY2013.json": {
+   "bytes": 375815,
+   "sha256": "6f1c877626c2548a9a5152647c5f9c9afc654dad5e861e942cea8212355fe476"
+  },
+  "DepreciationAndAmortization_CY2014.json": {
+   "bytes": 367141,
+   "sha256": "3cf0a7121efb35f828f53bd1e354afb596fdd0ec308a0568b1fad85eac41f501"
+  },
+  "DepreciationAndAmortization_CY2015.json": {
+   "bytes": 339260,
+   "sha256": "bb102737e5797a4cabcfd0cba55d068a3d3cc1236ae30e72615372b0f4ae6ee3"
+  },
+  "DepreciationAndAmortization_CY2016.json": {
+   "bytes": 315764,
+   "sha256": "be426bf44fc5410accf0e17f02d8814cf753752ce9e83884812f8d79717b208a"
+  },
+  "DepreciationAndAmortization_CY2017.json": {
+   "bytes": 304347,
+   "sha256": "7136f6465cf3060e56d7260259f975b87e5733e814c8793753d8e1bcbdad1400"
+  },
+  "DepreciationAndAmortization_CY2018.json": {
+   "bytes": 305917,
+   "sha256": "25d5420af81beebccbb2f42e8c2d64aaefb6814885a93f05b09f21d792624628"
+  },
+  "DepreciationAndAmortization_CY2019.json": {
+   "bytes": 306968,
+   "sha256": "4643a556089694c004b1e215350cc0cbf35315f559156560741121d74f223a84"
+  },
+  "DepreciationAndAmortization_CY2020.json": {
+   "bytes": 314765,
+   "sha256": "05e56e76bc001126e8af92054a3f00823f70250856ad493c6a61b54694438bda"
+  },
+  "DepreciationAndAmortization_CY2021.json": {
+   "bytes": 318556,
+   "sha256": "cc398e2d428ade979e5b1dec815f825a3288e6702f14d735e5302957b6556e56"
+  },
+  "DepreciationAndAmortization_CY2022.json": {
+   "bytes": 323207,
+   "sha256": "f2b72e8beed1263eebb6f2c73fefa6c7a4ad680d8e3798449c7f9e5c89451702"
+  },
+  "DepreciationAndAmortization_CY2023.json": {
+   "bytes": 314982,
+   "sha256": "c82416c9372f3941b7984276609f9d96e6d166db1b7178479479fbd4dad6349a"
+  },
+  "DepreciationAndAmortization_CY2024.json": {
+   "bytes": 298951,
+   "sha256": "b8786d450b6943d842e8408edd23bd8a208e296af0fca4393d1538bee8f84783"
+  },
+  "DepreciationAndAmortization_CY2025.json": {
+   "bytes": 268372,
+   "sha256": "0aac5e630f1dbd955b6e6790ea29736b1784ceccd4e8680b6ce0b1ce2397a42b"
+  },
+  "DepreciationDepletionAndAmortization_CY2009.json": {
+   "bytes": 322064,
+   "sha256": "b029678ad6c2bed98cce81456f9897387de254d2f7b9a5882bd74c48ca7be6a8"
+  },
+  "DepreciationDepletionAndAmortization_CY2010.json": {
+   "bytes": 496708,
+   "sha256": "f4312a16f7080c5774087d26dfe84afaa07bfefa8776c62e4c5a683a21fff9a9"
+  },
+  "DepreciationDepletionAndAmortization_CY2011.json": {
+   "bytes": 572304,
+   "sha256": "d282902cbb6f89aec1cdb7a65b620480eb62c0009efec5faa255de6a494d8b80"
+  },
+  "DepreciationDepletionAndAmortization_CY2012.json": {
+   "bytes": 575684,
+   "sha256": "d9ad47c2fb00e603bf50b70de345ba39aad3a4b0333cc5294664b92d1982f502"
+  },
+  "DepreciationDepletionAndAmortization_CY2013.json": {
+   "bytes": 572145,
+   "sha256": "fe1e3f261198e765788656a2bf65f852312d53dabfaff5e51377bfdbab0cddcd"
+  },
+  "DepreciationDepletionAndAmortization_CY2014.json": {
+   "bytes": 555335,
+   "sha256": "ba7db2dd7c448d00d8af4aaa180de8818fc2a272e08a9488d1b8cc61db4a317f"
+  },
+  "DepreciationDepletionAndAmortization_CY2015.json": {
+   "bytes": 528937,
+   "sha256": "605f2584a70bb0b9d0a2b48c22e12ffe0dee73108369b07ecd720e254b9d65fa"
+  },
+  "DepreciationDepletionAndAmortization_CY2016.json": {
+   "bytes": 505723,
+   "sha256": "5e03716dd4193b89f2d34d33e2aaaae4aa7fa249a29d19ef15fb1ef60f7d5629"
+  },
+  "DepreciationDepletionAndAmortization_CY2017.json": {
+   "bytes": 494903,
+   "sha256": "8473b5e603ed04098982b5b76eca177cbd49375677fc4bd274798dbae35325b8"
+  },
+  "DepreciationDepletionAndAmortization_CY2018.json": {
+   "bytes": 492693,
+   "sha256": "8216019f95e50e58469344a673c61b3cbee3659d752c2155ff30a52f9e26f7ce"
+  },
+  "DepreciationDepletionAndAmortization_CY2019.json": {
+   "bytes": 505913,
+   "sha256": "293dbe73d9478914d8e1573307c4a4e01afa73db3a3534bcd091cbf217966f64"
+  },
+  "DepreciationDepletionAndAmortization_CY2020.json": {
+   "bytes": 511550,
+   "sha256": "bf143113299f569b3d53ee2439905e277390dd8d59659b8737b5a945ac646f94"
+  },
+  "DepreciationDepletionAndAmortization_CY2021.json": {
+   "bytes": 521371,
+   "sha256": "748074ce9f2be8cfa97b8bc1ce0fd48f78524f1cd44e763a45a92628b55f3404"
+  },
+  "DepreciationDepletionAndAmortization_CY2022.json": {
+   "bytes": 520627,
+   "sha256": "d88611729a0d18575504917e4a577c7bb1f778f367eef5690f9a7bd27f076a03"
+  },
+  "DepreciationDepletionAndAmortization_CY2023.json": {
+   "bytes": 497716,
+   "sha256": "d52fcd619c42a51f28003017a889edc47c11fbf6ab7012b69982611cf493cb68"
+  },
+  "DepreciationDepletionAndAmortization_CY2024.json": {
+   "bytes": 463579,
+   "sha256": "62421ebf89c0f4feabe700244f1713f08d85d31539544e5b6d966e3033ce729e"
+  },
+  "DepreciationDepletionAndAmortization_CY2025.json": {
+   "bytes": 419492,
+   "sha256": "8695c72dc0c4dca62952a3d044c979a5e01effe2042abda55df4a505ca3e2a4b"
+  },
+  "LiabilitiesCurrent_CY2009Q4I.json": {
+   "bytes": 139291,
+   "sha256": "b730706d72a726562e8f29103256cc14409de6814f7818fbe0384f33a006ba0b"
+  },
+  "LiabilitiesCurrent_CY2010Q4I.json": {
+   "bytes": 649174,
+   "sha256": "731c19d93871f0636dac3021035c3a8e56d3fc90468349d89db17544df173d53"
+  },
+  "LiabilitiesCurrent_CY2011Q4I.json": {
+   "bytes": 833017,
+   "sha256": "809c2cf55892f0e72ba78af1bc00cca2625e2dd1189db2cc4fbfce8c646cf415"
+  },
+  "LiabilitiesCurrent_CY2012Q4I.json": {
+   "bytes": 802516,
+   "sha256": "492e480060ea045bf912b03992194a5658cc1e485fdb13c0c7d20fa68579e8cc"
+  },
+  "LiabilitiesCurrent_CY2013Q4I.json": {
+   "bytes": 796710,
+   "sha256": "7cfc3084f54fe429ad6353ffc3e8147236231dd0042032e43d3d0ecac2bb2ed3"
+  },
+  "LiabilitiesCurrent_CY2014Q4I.json": {
+   "bytes": 773155,
+   "sha256": "771f15c595a31a90fb74c78915425c8627e65aba170e19e774629882831010d5"
+  },
+  "LiabilitiesCurrent_CY2015Q4I.json": {
+   "bytes": 725655,
+   "sha256": "e7a6353eb509c69ab4cbebd3598c0df14c3b3cfe62dde14ae9d1506098c22c5d"
+  },
+  "LiabilitiesCurrent_CY2016Q4I.json": {
+   "bytes": 691018,
+   "sha256": "b1626fd497043b5e49c08081301aed985fb965914b60dbf60365885c6e1c13d4"
+  },
+  "LiabilitiesCurrent_CY2017Q4I.json": {
+   "bytes": 671997,
+   "sha256": "301fc155f852bdf02f457fb2fea79659087992a8767ed9c6c7caa158728fdb79"
+  },
+  "LiabilitiesCurrent_CY2018Q4I.json": {
+   "bytes": 658221,
+   "sha256": "9a4bf1a8a8eba23377f67aa88d2a383dcb0990353b580393bfa2e087a143e78f"
+  },
+  "LiabilitiesCurrent_CY2019Q4I.json": {
+   "bytes": 651794,
+   "sha256": "2d0fad8b5eb1b812fc08e211a70bd0e56aad2035e5131fd4887bb5c9a6fe43a7"
+  },
+  "LiabilitiesCurrent_CY2020Q4I.json": {
+   "bytes": 739776,
+   "sha256": "e0e1544dacbbe4683ed9a1477a837a7e51ccb5146f3d80738e261f0f00cc9225"
+  },
+  "LiabilitiesCurrent_CY2021Q4I.json": {
+   "bytes": 789535,
+   "sha256": "dca215106871c5df938d8b69e8f56f6c621c43ef7a09f5f38e4063bbc6da596d"
+  },
+  "LiabilitiesCurrent_CY2022Q4I.json": {
+   "bytes": 738132,
+   "sha256": "52746aba6bf10b2664dcb72d08af18a9e5bf7193cf908eaf57601d4f912b0c82"
+  },
+  "LiabilitiesCurrent_CY2023Q4I.json": {
+   "bytes": 676804,
+   "sha256": "99968177fcc7259c858e3c726be2b783f142631cb3b58a194524c2ba78d73bf6"
+  },
+  "LiabilitiesCurrent_CY2024Q4I.json": {
+   "bytes": 654581,
+   "sha256": "e2fdcfb4db5a5b80f1b89dada92820536e45fdcd8fc83c5d3381488b83047d21"
+  },
+  "LiabilitiesCurrent_CY2025Q4I.json": {
+   "bytes": 649985,
+   "sha256": "a2ad51ea157917a7c245fa84193c2d1a223c77c11476e1da5e0ed866d18d54b1"
+  },
+  "Liabilities_CY2009Q4I.json": {
+   "bytes": 117063,
+   "sha256": "df30b84c31b782c9472e3af02c3d7b4260aedf28ad07d9240afcee19dc30c649"
+  },
+  "Liabilities_CY2010Q4I.json": {
+   "bytes": 642333,
+   "sha256": "ec7cac63958eb49ee311dcf78841ee03b4ed5d229c36e31f7ea9bc07f13263bb"
+  },
+  "Liabilities_CY2011Q4I.json": {
+   "bytes": 810529,
+   "sha256": "7337bd0cb0f4a9f089d84c6d55f35dc3c99e74f866d3f07a1ad4abe17b6d8b17"
+  },
+  "Liabilities_CY2012Q4I.json": {
+   "bytes": 794865,
+   "sha256": "d9b2a39a75b984b1895711f7f040c6676247886cd925c1b9c0244841dee943ad"
+  },
+  "Liabilities_CY2013Q4I.json": {
+   "bytes": 795012,
+   "sha256": "1954d2f2f0c56428152cfff8510b38b5cef9f6e11b4e59ce96b4f2b5b721c64d"
+  },
+  "Liabilities_CY2014Q4I.json": {
+   "bytes": 782596,
+   "sha256": "be2257f12323cd304f4715b36793380827fb7134f1b734c610edfc3fa6324380"
+  },
+  "Liabilities_CY2015Q4I.json": {
+   "bytes": 743282,
+   "sha256": "20727d444d1d4b4c3607c248f0e0253f8ab2971ccdcdfe1dee100bf950fd4447"
+  },
+  "Liabilities_CY2016Q4I.json": {
+   "bytes": 715842,
+   "sha256": "f6cf4790a4b8e341dceee9b017a402b7116d4dc3ba60529c63f8070bc02f3f8f"
+  },
+  "Liabilities_CY2017Q4I.json": {
+   "bytes": 708302,
+   "sha256": "4e81229e773cb8c5707c9b5bdd03a34e552a4ff519dd091abe50bc1a78a3975d"
+  },
+  "Liabilities_CY2018Q4I.json": {
+   "bytes": 704035,
+   "sha256": "2077f893e29206b0a6057e0f34c224ed893cd43fbd7b0f4976f7b886222408cf"
+  },
+  "Liabilities_CY2019Q4I.json": {
+   "bytes": 700599,
+   "sha256": "f323475d7df0493009a02346c22f984d67459cf8925dbfec95c113009fafc969"
+  },
+  "Liabilities_CY2020Q4I.json": {
+   "bytes": 798281,
+   "sha256": "efa3227f3167d87fe21408eb7b2ef6d1fede959b7ae2a69b131144726e3be65d"
+  },
+  "Liabilities_CY2021Q4I.json": {
+   "bytes": 853121,
+   "sha256": "f95cbf1ca1f816a9a01e7e9c5dc145f5eb6d0c721fe943fd7615621617b49539"
+  },
+  "Liabilities_CY2022Q4I.json": {
+   "bytes": 815956,
+   "sha256": "53936b230374e7ce0fdb3352b4bf9e424a64b042f683b7e732fb1e68fea0d55c"
+  },
+  "Liabilities_CY2023Q4I.json": {
+   "bytes": 764648,
+   "sha256": "f8edc2ee7fa4ef20051eec91f9425a6baeb994f629522d9a9bdd235b7f069a23"
+  },
+  "Liabilities_CY2024Q4I.json": {
+   "bytes": 751326,
+   "sha256": "eaafa31248c68a56b35f31524c68845eed3a10ab2fab076394ec4451c46680b8"
+  },
+  "Liabilities_CY2025Q4I.json": {
+   "bytes": 747079,
+   "sha256": "dc5ff530dabf248b8ff61678360f5c67e9fe3495eb1aee0857ac39fcc3370b0d"
+  },
+  "NetIncomeLoss_CY2009.json": {
+   "bytes": 702205,
+   "sha256": "7950e9c9072707ec6ffd56097b74cca46086a701793700e53307773b55bacca9"
+  },
+  "NetIncomeLoss_CY2009Q1.json": {
+   "bytes": 69188,
+   "sha256": "fa37897151af1c0452514c5aacdef1fcc5540d101219250c035852453683df93"
+  },
+  "NetIncomeLoss_CY2009Q2.json": {
+   "bytes": 179150,
+   "sha256": "b3ff84f41a5617ff7ba2eb4df63715e912f68277d96d6bc4b13cc316db7801c5"
+  },
+  "NetIncomeLoss_CY2009Q3.json": {
+   "bytes": 182757,
+   "sha256": "0eecb052aeaac71672b631285aa8689747cf3bb214d4deee53f321976a21f174"
+  },
+  "NetIncomeLoss_CY2009Q4.json": {
+   "bytes": 85429,
+   "sha256": "532ea41b7d700ad9e9c5209193c06a740e35186081d8acc1a8282ab237c6b9f7"
+  },
+  "NetIncomeLoss_CY2010.json": {
+   "bytes": 1066516,
+   "sha256": "a8d809b1a326c5861940a479c1509a311f7d98feee92bb8a3a2c89151bb9ea15"
+  },
+  "NetIncomeLoss_CY2010Q1.json": {
+   "bytes": 248911,
+   "sha256": "74602c9ae2e0450b0988533257c38f2d8d263b423b5dd9e5383bf16dc3610743"
+  },
+  "NetIncomeLoss_CY2010Q2.json": {
+   "bytes": 888687,
+   "sha256": "adb6a5cd0d27cd7506e38527c85b5edf8cbc8cc94b327262ed1eaf1c7694b463"
+  },
+  "NetIncomeLoss_CY2010Q3.json": {
+   "bytes": 939070,
+   "sha256": "a2868eae0d43812cf11214fd3d033b3e40c1757ccf5b1811b7715a25818282bd"
+  },
+  "NetIncomeLoss_CY2010Q4.json": {
+   "bytes": 412559,
+   "sha256": "e84efcf14cfa0cfc6de73c61faf81ec91d78afd8b610c47ff8b7b4f0be07abbc"
+  },
+  "NetIncomeLoss_CY2011.json": {
+   "bytes": 1188392,
+   "sha256": "2e3ca2b2f0775ebcfc2d2e6a7c98bb43b6faab69e81b607a4b7414d249baede4"
+  },
+  "NetIncomeLoss_CY2011Q1.json": {
+   "bytes": 969005,
+   "sha256": "98be65e6fd28b41da2e4fe511c3574c3c5e65ac365e5fdc8f066932c3e5ba403"
+  },
+  "NetIncomeLoss_CY2011Q2.json": {
+   "bytes": 1061715,
+   "sha256": "3fa7185a0d947db44cf9d74f3d880438d05aaf7718f994f7cf00161a36c61795"
+  },
+  "NetIncomeLoss_CY2011Q3.json": {
+   "bytes": 1063807,
+   "sha256": "d9820abfbf9915efda81177d8eb5ed6bfdb32781afa7f247c3debf44b71863c0"
+  },
+  "NetIncomeLoss_CY2011Q4.json": {
+   "bytes": 634353,
+   "sha256": "7753e702f07c31dae34cf3a3a539cefc3a60335f779d4e01f569ee9a9400df07"
+  },
+  "NetIncomeLoss_CY2012.json": {
+   "bytes": 1159367,
+   "sha256": "9510856bc567a534dee3f4568364aece7d1add3f5ee707049331709ae33bbf0a"
+  },
+  "NetIncomeLoss_CY2012Q1.json": {
+   "bytes": 1072555,
+   "sha256": "84a8acd525560fa02c2a0037bb5aa6f2d0c98741226e8cd6b8ea5df7853c793b"
+  },
+  "NetIncomeLoss_CY2012Q2.json": {
+   "bytes": 1034725,
+   "sha256": "d8d3714f7c2c6df3e77f6634a6db7cdad6892614d34688a09adcca5ce0370580"
+  },
+  "NetIncomeLoss_CY2012Q3.json": {
+   "bytes": 1030046,
+   "sha256": "b1b84b13149e0ddb2f549aa2a13fa9254ab0da17ddbf8256437e4c116b7eec3c"
+  },
+  "NetIncomeLoss_CY2012Q4.json": {
+   "bytes": 649519,
+   "sha256": "050d169f239ddb377a236391be3d6ce63ae93dbb53a39848067b336fc8b8f523"
+  },
+  "NetIncomeLoss_CY2013.json": {
+   "bytes": 1131386,
+   "sha256": "b39538db6ed5ba9d9fdfc646c158f97364fb0d81980493fa8be2ee3883205907"
+  },
+  "NetIncomeLoss_CY2013Q1.json": {
+   "bytes": 1043928,
+   "sha256": "61e27f258a4b25302bb641db6a484f64ad4202f112129f58937961a5aabb5b41"
+  },
+  "NetIncomeLoss_CY2013Q2.json": {
+   "bytes": 1013121,
+   "sha256": "3687c2317fb64d22987fbc6e91f442947dba8188618e5ecfebd368fb87de0488"
+  },
+  "NetIncomeLoss_CY2013Q3.json": {
+   "bytes": 1022153,
+   "sha256": "799579483f063a16684ffb733e998040fbf5e66a98ab087b54e526aac5302413"
+  },
+  "NetIncomeLoss_CY2013Q4.json": {
+   "bytes": 646675,
+   "sha256": "b952daaabc328a1074e7a432c78bf3b728998dbb020e8a5a05b618c0229f9d47"
+  },
+  "NetIncomeLoss_CY2014.json": {
+   "bytes": 1095321,
+   "sha256": "63884eda5d1633cc0a7207fc17789f6425daedbc120c0ce534c042a2d3dd375e"
+  },
+  "NetIncomeLoss_CY2014Q1.json": {
+   "bytes": 1030180,
+   "sha256": "27794541d88e03f2d603122bb058862abb6ae5560dec3285cd1834c0f07f5ac8"
+  },
+  "NetIncomeLoss_CY2014Q2.json": {
+   "bytes": 1000428,
+   "sha256": "9cf847120e4dffe439ca1c4bdd036a215157afdeccd8fde205fbb98f893e1f6d"
+  },
+  "NetIncomeLoss_CY2014Q3.json": {
+   "bytes": 1004006,
+   "sha256": "97834493cc318f5c6a8f04d05f436679ad04b6825db0c1d8e9c72047f05aedda"
+  },
+  "NetIncomeLoss_CY2014Q4.json": {
+   "bytes": 640764,
+   "sha256": "daa63689d42f92711fdb2ed56df21f402082bfce61864844045c497a04a99cbd"
+  },
+  "NetIncomeLoss_CY2015.json": {
+   "bytes": 1037082,
+   "sha256": "e747cef0b21a9464775995d9a5233974aff32c4b4683e366d171170fe0b5ec42"
+  },
+  "NetIncomeLoss_CY2015Q1.json": {
+   "bytes": 1003693,
+   "sha256": "4b896e0f90285f77a01d922bdd6623849cb808770182a76b2558c95181aaf0dd"
+  },
+  "NetIncomeLoss_CY2015Q2.json": {
+   "bytes": 967042,
+   "sha256": "7ff247ab1f4265695f196da12c49d536f352396ce30b5f332b8060712411a333"
+  },
+  "NetIncomeLoss_CY2015Q3.json": {
+   "bytes": 957176,
+   "sha256": "878d6b2d4d57391b54aa9fbabf5bdd797b13fd2b895f64c34c74b68c476a3e2a"
+  },
+  "NetIncomeLoss_CY2015Q4.json": {
+   "bytes": 602291,
+   "sha256": "8ce930dfbc23e97eb5034e81c2f4b42e2f21bddf0ff9a080ecb1b25ace0b4e0c"
+  },
+  "NetIncomeLoss_CY2016.json": {
+   "bytes": 987170,
+   "sha256": "7249d5864e06904b4d1f7ce5fa7e7d0d09d3d69db59404582c97b4bce009b35f"
+  },
+  "NetIncomeLoss_CY2016Q1.json": {
+   "bytes": 943458,
+   "sha256": "43d71955d4aed4127afcaf2b63419273d1fb317d5f0ffb1fb9071afa1de10009"
+  },
+  "NetIncomeLoss_CY2016Q2.json": {
+   "bytes": 917344,
+   "sha256": "cf696cfc544e048f29d3a9ea8c10950da9c96508634f97817fb31e6a824008c7"
+  },
+  "NetIncomeLoss_CY2016Q3.json": {
+   "bytes": 907146,
+   "sha256": "03d53e3bf6a3a3b540f76356af111d4d181ee76522325fb41d67cf41e2443f85"
+  },
+  "NetIncomeLoss_CY2016Q4.json": {
+   "bytes": 578627,
+   "sha256": "ed3e1ebb258354bf2524835221cdae8df56d0c3d402da4040554916602ce32a9"
+  },
+  "NetIncomeLoss_CY2017.json": {
+   "bytes": 956461,
+   "sha256": "8ab0eb719b0f4e0e917737d8a7b267863b4d0f62eb9874e2f312fd8108aa7559"
+  },
+  "NetIncomeLoss_CY2017Q1.json": {
+   "bytes": 904696,
+   "sha256": "f191b1fa215d2c005a2da1201a63c0f04c97b76390c8ccf08acaf5773d32de28"
+  },
+  "NetIncomeLoss_CY2017Q2.json": {
+   "bytes": 884154,
+   "sha256": "51cf7c98ecc212c845cff606d6430b8a09318b07de518cea18b6d1478d86545c"
+  },
+  "NetIncomeLoss_CY2017Q3.json": {
+   "bytes": 880987,
+   "sha256": "86fb80494d7fd685b4f46c7f29f9a31e60c938d53c8d8006b427f6ecba046519"
+  },
+  "NetIncomeLoss_CY2017Q4.json": {
+   "bytes": 558232,
+   "sha256": "d41f1ea7c82a207d70146b3cb1b39c9edf4f39ac7b401555049aca2026ddda58"
+  },
+  "NetIncomeLoss_CY2018.json": {
+   "bytes": 936791,
+   "sha256": "6db6ec2cacbab9c4d7a6d88c23c3cfd371df7a7eab14a123f3ccc1750ad74c89"
+  },
+  "NetIncomeLoss_CY2018Q1.json": {
+   "bytes": 887647,
+   "sha256": "fd86fb8574ed8c128a566a776b411ad52d7c567d2203179516ccb7be140e3824"
+  },
+  "NetIncomeLoss_CY2018Q2.json": {
+   "bytes": 866802,
+   "sha256": "4bd2246127e80e98835cd06e7bfb13475ca9f18e5f4b2c18ec21b3b8c0d384b0"
+  },
+  "NetIncomeLoss_CY2018Q3.json": {
+   "bytes": 869142,
+   "sha256": "61778a4b1bfa675532cd3d31a8b05ab8e5a67273c798b2076be8ce562ea54cbe"
+  },
+  "NetIncomeLoss_CY2018Q4.json": {
+   "bytes": 535277,
+   "sha256": "b6aeae2c224c8f0627e6b006f3e769ca2c0502d8e36176c9d831350616996b70"
+  },
+  "NetIncomeLoss_CY2019.json": {
+   "bytes": 946165,
+   "sha256": "f15e595eca6bdf09ae07048657334f06a82b80b385355f3f4715eb23362f6dbe"
+  },
+  "NetIncomeLoss_CY2019Q1.json": {
+   "bytes": 861361,
+   "sha256": "04db0880a14d8703b9413cc0b1bb8cd18b283bd6f0a22c5bdb58a0d34a657e2a"
+  },
+  "NetIncomeLoss_CY2019Q2.json": {
+   "bytes": 842986,
+   "sha256": "9d97c96f3862ae3a9cead6090fc387b598a9750482a759f232810c8c8d631350"
+  },
+  "NetIncomeLoss_CY2019Q3.json": {
+   "bytes": 844416,
+   "sha256": "21eaa4b63f7e5449093a8f2f6707b7446ced144715c08dc37acc703583954549"
+  },
+  "NetIncomeLoss_CY2019Q4.json": {
+   "bytes": 504406,
+   "sha256": "794106599656c494a2f037c10c47b093156576afbcf01ab503d19c42a22ab77f"
+  },
+  "NetIncomeLoss_CY2020.json": {
+   "bytes": 977348,
+   "sha256": "dc6d20885afb1a95a301535220f7849abe7c9d1274505ede9842b49b1de91449"
+  },
+  "NetIncomeLoss_CY2020Q1.json": {
+   "bytes": 873519,
+   "sha256": "6473fe4514a8a6119aebbef1db8f64465307c00cf090b9424824b57273ae9959"
+  },
+  "NetIncomeLoss_CY2020Q2.json": {
+   "bytes": 866540,
+   "sha256": "7c549e99bf8a1bb0b2a519d08672352d6b049e140258a43066daa195212a6e17"
+  },
+  "NetIncomeLoss_CY2020Q3.json": {
+   "bytes": 892798,
+   "sha256": "722e846d59c3acb0ff7e3d7991ce98cb2a01580d449277f4c9b94ec3f2a03d75"
+  },
+  "NetIncomeLoss_CY2020Q4.json": {
+   "bytes": 429300,
+   "sha256": "72034ac0ac4565298d28e6de0620579bed31ad1cb89846e8bbf49922ec16415e"
+  },
+  "NetIncomeLoss_CY2021.json": {
+   "bytes": 1060740,
+   "sha256": "98ad1e03c5cfc60b3da4fe613d633b27e35648cb409a5e620abc0d7d6f374ca5"
+  },
+  "NetIncomeLoss_CY2021Q1.json": {
+   "bytes": 959454,
+   "sha256": "62f0aad7f2a3141e2a8d343e97987f31e0f7e45a4417bd40e2183a4f97808213"
+  },
+  "NetIncomeLoss_CY2021Q2.json": {
+   "bytes": 964449,
+   "sha256": "e16df1fe0796946398b7864a1cf0687e9e2f004245caa348be4bbbb519fab532"
+  },
+  "NetIncomeLoss_CY2021Q3.json": {
+   "bytes": 959336,
+   "sha256": "f0bdf55968c5b21ef6e169476331ba6adbb0e9dda557b544cae96776f61eaff5"
+  },
+  "NetIncomeLoss_CY2021Q4.json": {
+   "bytes": 255194,
+   "sha256": "89985d39a5f6e83366f7f0b7d2d0388cdef5377c217b92083c2b217ac94500f5"
+  },
+  "NetIncomeLoss_CY2022.json": {
+   "bytes": 1043951,
+   "sha256": "2d6027e241286859224b78a7516237dd55b447eeb8dbfa00fae1e3ae1e869065"
+  },
+  "NetIncomeLoss_CY2022Q1.json": {
+   "bytes": 988241,
+   "sha256": "cf352aafab731e834d4b307073269e7629449fdf369b3d6bfec1036d5fe9d6c5"
+  },
+  "NetIncomeLoss_CY2022Q2.json": {
+   "bytes": 967070,
+   "sha256": "4cdf8586cbeccb791bfda37c85c2618891295b9ac5b9fae00c9c3d731a628a97"
+  },
+  "NetIncomeLoss_CY2022Q3.json": {
+   "bytes": 949184,
+   "sha256": "9da0d1d88d734a6da4dea9f06ade7d6212730b654bc020faef235a78b4bd54a7"
+  },
+  "NetIncomeLoss_CY2022Q4.json": {
+   "bytes": 227416,
+   "sha256": "131420c21651ff8e706419130c5f8c00e471c15142f778e6df42cc018c084a5a"
+  },
+  "NetIncomeLoss_CY2023.json": {
+   "bytes": 975359,
+   "sha256": "d069b7c6575c94d3bba55be49d9e3d06a797bd77ebe6c616c67ecc479892c701"
+  },
+  "NetIncomeLoss_CY2023Q1.json": {
+   "bytes": 917910,
+   "sha256": "1796157b4b34b207aefe026df86eddbabc6022b8dce67bcddfdbe0a32bc1ea0e"
+  },
+  "NetIncomeLoss_CY2023Q2.json": {
+   "bytes": 884312,
+   "sha256": "f014a4b17c81086e07f559d603610c7f690cdcb4fc79173c94808ffa8110eeed"
+  },
+  "NetIncomeLoss_CY2023Q3.json": {
+   "bytes": 867228,
+   "sha256": "09b74769dbb7dd42262df96a6b57625ea97cb484e36957d4b4f524ba3db6667d"
+  },
+  "NetIncomeLoss_CY2023Q4.json": {
+   "bytes": 207922,
+   "sha256": "1a2cf07ac506dc931b0d353fa3a04c767823441b97664fa2ca9348530279bc84"
+  },
+  "NetIncomeLoss_CY2024.json": {
+   "bytes": 927985,
+   "sha256": "1251fa37b32b6105fab63b1d900204bc1cd36b230a5e63082e6cf07721880c9c"
+  },
+  "NetIncomeLoss_CY2024Q1.json": {
+   "bytes": 852226,
+   "sha256": "837bd85d1e91c7bef486bf9257d606ffb7e84b773e689245120ac9dffd05d4f3"
+  },
+  "NetIncomeLoss_CY2024Q2.json": {
+   "bytes": 832637,
+   "sha256": "05bc8ef22b72c0f07dc210a123d81082ff180020156be594450d01dd235ec8ce"
+  },
+  "NetIncomeLoss_CY2024Q3.json": {
+   "bytes": 829937,
+   "sha256": "0d40686aed9a9acffe08b82cc8fcf5c5904a2aacc8b8739430b9044b32881d0a"
+  },
+  "NetIncomeLoss_CY2024Q4.json": {
+   "bytes": 191998,
+   "sha256": "1f5f6a14b5b29eaadf2f8c0229fda86dce44c025087b22db978292763c83e3b5"
+  },
+  "NetIncomeLoss_CY2025.json": {
+   "bytes": 874754,
+   "sha256": "98df71373b71850c0d980a19de100e835e60f4b3b2b7d4749c0cbfbbac4bb214"
+  },
+  "NetIncomeLoss_CY2025Q1.json": {
+   "bytes": 826515,
+   "sha256": "d8694d1e6c16bdb66e81c434746c40b7e5d4ca51b3efe5db45f7a9ed297698aa"
+  },
+  "NetIncomeLoss_CY2025Q2.json": {
+   "bytes": 819609,
+   "sha256": "dc1a51e8cb9a7af076daac93da96f1f72fe2956dc21897ef3ec06701fe018da2"
+  },
+  "NetIncomeLoss_CY2025Q3.json": {
+   "bytes": 821495,
+   "sha256": "3372626fbecbee1ae2ce87813fb5ca368ffad3cb5d953d20367f98cbbbf7d11e"
+  },
+  "NetIncomeLoss_CY2025Q4.json": {
+   "bytes": 169991,
+   "sha256": "87b8301979857abc8ba1318ca9bd31c4b45fff41995b8474ca09659f0f84ff95"
+  },
+  "PaymentsOfDividends_CY2009.json": {
+   "bytes": 100948,
+   "sha256": "190a76952b28554f7b2562b2599fd460410be2aa81014230058213c8a0e9323e"
+  },
+  "PaymentsOfDividends_CY2010.json": {
+   "bytes": 132977,
+   "sha256": "6a9450200e3f211dbf98c072519c9664a7d0cd0a6cb8820a4d70c311913c0c19"
+  },
+  "PaymentsOfDividends_CY2011.json": {
+   "bytes": 151242,
+   "sha256": "b4840b820cdb59ebf445bb2722a5e796f3571270a6a0f3adb5c56b29163e8424"
+  },
+  "PaymentsOfDividends_CY2012.json": {
+   "bytes": 163983,
+   "sha256": "8ad81c7ad21ff194cdf3292faa93a7c4c986831d7b8add65c389eeab4c4234c4"
+  },
+  "PaymentsOfDividends_CY2013.json": {
+   "bytes": 167868,
+   "sha256": "1a07f3b4dbb2fafc8bf31a2362f17178c98594ae480619dd532eae273360cd13"
+  },
+  "PaymentsOfDividends_CY2014.json": {
+   "bytes": 165009,
+   "sha256": "a78ad764e24d29d9c82b6bf4ca7d0b2f79611c69968a4a67e28faa25cf592f1a"
+  },
+  "PaymentsOfDividends_CY2015.json": {
+   "bytes": 161072,
+   "sha256": "80e68152ec4572695dd264aa838f28127888fac859a79a8c220e1335d712599c"
+  },
+  "PaymentsOfDividends_CY2016.json": {
+   "bytes": 159354,
+   "sha256": "d348a933ad701250eaaf6bb5a4c122e1ff95e49edddacac85ccd71b286f11382"
+  },
+  "PaymentsOfDividends_CY2017.json": {
+   "bytes": 157088,
+   "sha256": "49f1868bc9dadb4da3d92755bf879c523a6064671cc90fae526bbad8bd245126"
+  },
+  "PaymentsOfDividends_CY2018.json": {
+   "bytes": 151403,
+   "sha256": "0a4f4bf0106b3416b31bece5d89f1aa380aa10f65fadb7bf9fb24c13cf7ffce3"
+  },
+  "PaymentsOfDividends_CY2019.json": {
+   "bytes": 150544,
+   "sha256": "64fddadc4098b5a9697e639440aabe4b9c5d954a1f639ca64e15fe8a0fd90406"
+  },
+  "PaymentsOfDividends_CY2020.json": {
+   "bytes": 145354,
+   "sha256": "14748e6fef3c3e926d828547f12f140625d923dbf143767e6d9a22f093f804c5"
+  },
+  "PaymentsOfDividends_CY2021.json": {
+   "bytes": 147709,
+   "sha256": "c827efc0ac7b236d605f34edb94c501d9857add140f31cf75dea30e8feb914be"
+  },
+  "PaymentsOfDividends_CY2022.json": {
+   "bytes": 153404,
+   "sha256": "26361163d335704ee866d81abff470d874bdb669851a48b206affbba4f8b69ac"
+  },
+  "PaymentsOfDividends_CY2023.json": {
+   "bytes": 152741,
+   "sha256": "f4e17019d5c1b9274cdc686b4a2a0083973c2a5268c2ed12562975565adb7082"
+  },
+  "PaymentsOfDividends_CY2024.json": {
+   "bytes": 145386,
+   "sha256": "1a829fe8d3e14ca1e0b650cc615467e637b63f82da2b363acf982106e58c8711"
+  },
+  "PaymentsOfDividends_CY2025.json": {
+   "bytes": 134582,
+   "sha256": "2a99b5fef5a01fda4074eef1929943862d88611cd9eb4186782b8a4055871b36"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2009Q4I.json": {
+   "bytes": 171731,
+   "sha256": "590d61c953dd566124a73e18ceb122587c7a85eac6372dcc256086f801921050"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2010Q4I.json": {
+   "bytes": 721861,
+   "sha256": "28723c0e9474b4b772c65523b4b8cb9da20e5c493a6c972981e0a87872762a32"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2011Q4I.json": {
+   "bytes": 882173,
+   "sha256": "59d36ba2a4b762d3c4a0f0519521f384fad2e55e3835a0e70cabdf7ad1ad9f09"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2012Q4I.json": {
+   "bytes": 857206,
+   "sha256": "056ffd003134799daf8a28b9a4de9e05f3012d95023169032ddb04071756f8d4"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2013Q4I.json": {
+   "bytes": 877089,
+   "sha256": "21d060a9ca35685c3fd473e7390628ad93a3d9827c411482e289063f76224739"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2014Q4I.json": {
+   "bytes": 897066,
+   "sha256": "7017db3a11d9d4ee7a865e202314871ac378333a98d49a56b6812b89f0efd5e0"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2015Q4I.json": {
+   "bytes": 861449,
+   "sha256": "2a2961894330c7b283fc1b1c03113dd72b0b69b8848cb61a3c20fa6abc0c2c24"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2016Q4I.json": {
+   "bytes": 822990,
+   "sha256": "1b522753b3ce73b58e4d7561871889d4e6fa08e4b8c583a6bcf943b8a9030ff7"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2017Q4I.json": {
+   "bytes": 805617,
+   "sha256": "97e13389a03e27dce7afc176bf4948f6b6bfba5c0e76f2956b209d66bfe124f8"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2018Q4I.json": {
+   "bytes": 787067,
+   "sha256": "319cfb85ccf67672994e81e0d5b4dccd757c6a42d2b6dfaf3c75fbe9ad5ff8f9"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2019Q4I.json": {
+   "bytes": 774575,
+   "sha256": "8c2975cbba6880c3b7b1110491278c9a2d22949bef03d6a62a2fe01b1883eb5e"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2020Q4I.json": {
+   "bytes": 867192,
+   "sha256": "b8ee88af16cfed4361f3d7c2f0bcfb35d43df47ee5a28f97ee0eef45e9f4cc29"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2021Q4I.json": {
+   "bytes": 922131,
+   "sha256": "167982d3e1591aa11191be9db173f2e5f4216a9a95ab4d4d2506148e61c626f3"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2022Q4I.json": {
+   "bytes": 880652,
+   "sha256": "7ed8291e6125a46641dede6f559b07c200e04839c37f41d6f005b169cf1301c0"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2023Q4I.json": {
+   "bytes": 821794,
+   "sha256": "6b90785ef59fd951d191bf0b1946b11f314063f14d66eb182f87dfff9ae40cc0"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2024Q4I.json": {
+   "bytes": 799812,
+   "sha256": "4e72e1e4d40494c4c2cbbb16c37c5c3c515f12949ceb793fe16283f9185975b5"
+  },
+  "RetainedEarningsAccumulatedDeficit_CY2025Q4I.json": {
+   "bytes": 793143,
+   "sha256": "8da36b8d3208a930c41a5ca6dd863c913b8f172b1857731b380f214a5bb47783"
+  },
+  "Revenues_CY2009.json": {
+   "bytes": 278950,
+   "sha256": "742e44e896ac369ab1c03ff1af0327aa795a377b88edc0abad987a594f6534fe"
+  },
+  "Revenues_CY2009Q1.json": {
+   "bytes": 40446,
+   "sha256": "c8b9de21748fec789e5d8d05d6647a01aa46dbab97c2d50165de8965832d041e"
+  },
+  "Revenues_CY2009Q2.json": {
+   "bytes": 94104,
+   "sha256": "78eea01cdfab699ff872e1653893e80ec7a3b6b71d401c6e3050ddc0939aa68f"
+  },
+  "Revenues_CY2009Q3.json": {
+   "bytes": 95812,
+   "sha256": "27bf9bcc601d76c700996bf9d12f02bf0cb57f2aace28cd523a8e70d08d7bebe"
+  },
+  "Revenues_CY2009Q4.json": {
+   "bytes": 37961,
+   "sha256": "7328efcd52e2e97ce77e3c75bba342fab9778bd17d398358986c12cd2f87f69c"
+  },
+  "Revenues_CY2010.json": {
+   "bytes": 473639,
+   "sha256": "b7b7dbaea77a87f1f45468a8bc92b8dc6d0ad0e2454c5981c61b2ad9651c2c51"
+  },
+  "Revenues_CY2010Q1.json": {
+   "bytes": 122999,
+   "sha256": "90d4703c2f74b5dd06c66e986c4106dc255c13749c467cd9cfaad0feddabf62b"
+  },
+  "Revenues_CY2010Q2.json": {
+   "bytes": 408823,
+   "sha256": "ffddc1334e2ff902246e4799c56686137eeac81b518b371e9eb2440bd03d8bcc"
+  },
+  "Revenues_CY2010Q3.json": {
+   "bytes": 424849,
+   "sha256": "99513825b60a3521f2c3ce652e037c69cbba10fb7da4e7b1edfd3ad44e95c4c3"
+  },
+  "Revenues_CY2010Q4.json": {
+   "bytes": 175646,
+   "sha256": "b9fb769ad427f9c3e431c41b6901136d7a208fae694c37fd2c5db366a25aacff"
+  },
+  "Revenues_CY2011.json": {
+   "bytes": 588705,
+   "sha256": "39a92f7048bf381e8522c23cbbba68d95552c03ea7d5715c1efd272d18a51acb"
+  },
+  "Revenues_CY2011Q1.json": {
+   "bytes": 427320,
+   "sha256": "8f2cda7889de805d30aca2d68c833da7389ed623a35a2bb27dfd770d4a3075b1"
+  },
+  "Revenues_CY2011Q2.json": {
+   "bytes": 502584,
+   "sha256": "e93962757da7b4186c03976dc507ef7961afe41fac509c3ef2bf2523895ea056"
+  },
+  "Revenues_CY2011Q3.json": {
+   "bytes": 510236,
+   "sha256": "b56ea2164444544ce9ffdf845df7de95dc0c5eca8e6e726c4008572fbd637b24"
+  },
+  "Revenues_CY2011Q4.json": {
+   "bytes": 285454,
+   "sha256": "26319d0badb627c6da4f4ff2f1c48dcc533f0e84824389400b61ba3aa96851f3"
+  },
+  "Revenues_CY2012.json": {
+   "bytes": 592131,
+   "sha256": "10b9cd9344e183c3ed61c455fa99542365cc25d12993018abddcab676cb3d039"
+  },
+  "Revenues_CY2012Q1.json": {
+   "bytes": 496237,
+   "sha256": "1ab6f7e048c85941f9080f0124b717e34b96541760186c14c8aa5adb3d1fc1b2"
+  },
+  "Revenues_CY2012Q2.json": {
+   "bytes": 500557,
+   "sha256": "62dd58aa1d2711270eb7f0be3249ad07d9d97aa5ccaf02d0fe694ef60a68dc7e"
+  },
+  "Revenues_CY2012Q3.json": {
+   "bytes": 505637,
+   "sha256": "902fe209a1c5f502de6141d50bd0bb1b2c48e2ae82997e0e9bc56eb4cad7524d"
+  },
+  "Revenues_CY2012Q4.json": {
+   "bytes": 298517,
+   "sha256": "7ef97b1016c000de2ba578ee226c8e0ecd08bfc67d6b711a24ed1c11562a9cb5"
+  },
+  "Revenues_CY2013.json": {
+   "bytes": 573005,
+   "sha256": "8a42ba405b9d107085b485666f8f9c68c138e5bb3d84589502cb296a896a03dd"
+  },
+  "Revenues_CY2013Q1.json": {
+   "bytes": 505451,
+   "sha256": "820ae4ed2dcb43f7fa593ad4cac89c1c48c7ffade5c7924cbebc15a570c2a840"
+  },
+  "Revenues_CY2013Q2.json": {
+   "bytes": 502238,
+   "sha256": "895387992ed65e8d4f3376d9bcc832759e5cb3a502b1671dc470d8b853e605d9"
+  },
+  "Revenues_CY2013Q3.json": {
+   "bytes": 498244,
+   "sha256": "59cb3dceabba2df307fe6bd62af54be885a56502b084fadb11c49be77cec2f38"
+  },
+  "Revenues_CY2013Q4.json": {
+   "bytes": 298791,
+   "sha256": "6bfe46d648ab0aeaef2605127089a194899c74073995bb226bfd0968c5681a90"
+  },
+  "Revenues_CY2014.json": {
+   "bytes": 550544,
+   "sha256": "cf38a339e888e96d90aa030b053445df34d045c2e33e13e288a06704753834ee"
+  },
+  "Revenues_CY2014Q1.json": {
+   "bytes": 499054,
+   "sha256": "772361de5c5409489d37820cfca72317a9f0f8af1f7f4fd9b3b9040425975823"
+  },
+  "Revenues_CY2014Q2.json": {
+   "bytes": 494145,
+   "sha256": "88403e9b0cb6d90b3266d52419cd0b333bf514d9a259c246229c396bbfb2b711"
+  },
+  "Revenues_CY2014Q3.json": {
+   "bytes": 493225,
+   "sha256": "aa5d42ca86ac630a262a3c780e2dbf13b5c80034795193ade957f4c8202c1f15"
+  },
+  "Revenues_CY2014Q4.json": {
+   "bytes": 292666,
+   "sha256": "d7d0c4ae08620ce5b37e9c736aa805507d0ed26f302ecf628aade7727c4b2549"
+  },
+  "Revenues_CY2015.json": {
+   "bytes": 516799,
+   "sha256": "76ec53a3653d8a3c32dded41e78a9fd74737b5ce236f29d89ed31d166c817060"
+  },
+  "Revenues_CY2015Q1.json": {
+   "bytes": 481719,
+   "sha256": "4f35db262061943bfae230c02061f362897c44069b7ecfd87a979a0bec36d9d1"
+  },
+  "Revenues_CY2015Q2.json": {
+   "bytes": 472720,
+   "sha256": "1d999445392c93a0b89b79e7c3e60ef2520f5b00616b3ca083036a2e6fec12ec"
+  },
+  "Revenues_CY2015Q3.json": {
+   "bytes": 460385,
+   "sha256": "a426079476db305b82e6d21d2e9ae3dd6447c38e5abaca41fe7554472d055435"
+  },
+  "Revenues_CY2015Q4.json": {
+   "bytes": 276369,
+   "sha256": "5e9ffe57e682bc109eb2b5d496d7442cc98ad0f719e935e409d2f53bd9ba1e62"
+  },
+  "Revenues_CY2016.json": {
+   "bytes": 555670,
+   "sha256": "a067683870f8873d4c36f84d6ed40bf0a279c5a931caab9f86a60f1d986da21a"
+  },
+  "Revenues_CY2016Q1.json": {
+   "bytes": 451973,
+   "sha256": "1d4007e2005e7ef0c21de42e3994b2e7daffd0349f9d7d94d4007d516abc4d79"
+  },
+  "Revenues_CY2016Q2.json": {
+   "bytes": 443459,
+   "sha256": "6efdcf8a80385caaaf562e0bbd5f58a8342ae89f851ae379aea88bda3b55c027"
+  },
+  "Revenues_CY2016Q3.json": {
+   "bytes": 438639,
+   "sha256": "dab0b4ef08f9fdd81d56b58fbfb8b98370794c2acfd28fc7d99b41d0035f6b5a"
+  },
+  "Revenues_CY2016Q4.json": {
+   "bytes": 280614,
+   "sha256": "941b872a6b9f859bc8dc8177bd73c7556406e4ae0ebee196341be0c00424845d"
+  },
+  "Revenues_CY2017.json": {
+   "bytes": 593196,
+   "sha256": "fb9f5f9cb9c3bd811a422ffeb34281039db885d258b849b07b55f678d98d2a5d"
+  },
+  "Revenues_CY2017Q1.json": {
+   "bytes": 507341,
+   "sha256": "eb6893aa4b5b676fb9a957d09aeb12ec945506fca662c10013b3bba24e82144c"
+  },
+  "Revenues_CY2017Q2.json": {
+   "bytes": 532253,
+   "sha256": "902710091809daab236e5d5aaa2c9247b53575ac3e47cd81262199ace17457a8"
+  },
+  "Revenues_CY2017Q3.json": {
+   "bytes": 535880,
+   "sha256": "fd4549ed956a929c90312b3c90143c4160440358da0b2e460e1069018be33911"
+  },
+  "Revenues_CY2017Q4.json": {
+   "bytes": 335368,
+   "sha256": "368a6439dbe742253b8799a85e772d20d89ec280f23703e2ac6316ecd8db7bab"
+  },
+  "Revenues_CY2018.json": {
+   "bytes": 500061,
+   "sha256": "7c5e117d0a3269f65a2391da40ec4186cb38b63cd505ddb4aae9548d104a51fa"
+  },
+  "Revenues_CY2018Q1.json": {
+   "bytes": 525952,
+   "sha256": "15b2e2f17694c4c22c634ce258d3c45624944b0f7612d59effe288632ecd7265"
+  },
+  "Revenues_CY2018Q2.json": {
+   "bytes": 493994,
+   "sha256": "29087ea974e05a516614d8e60cf8fc870ec0e6067c5fbb174392cfb458525ac5"
+  },
+  "Revenues_CY2018Q3.json": {
+   "bytes": 472258,
+   "sha256": "b214cb00aa88e6f923c0edbb321b02b477e91fd77c2955bb741ef2ee8d91d4db"
+  },
+  "Revenues_CY2018Q4.json": {
+   "bytes": 275910,
+   "sha256": "09b994e417f42b6cbffc6be9e09663189684522e3d045f426f1bd3a1305c4bb5"
+  },
+  "Revenues_CY2019.json": {
+   "bytes": 435064,
+   "sha256": "112eb1b4349f7fbd491900b3f92f6f4650eded0987980e35120fa21e36aff39d"
+  },
+  "Revenues_CY2019Q1.json": {
+   "bytes": 414895,
+   "sha256": "e3777dfdcbdc133f65221b7dd37963da4d5b80bffdef00069b06703ea4900e2f"
+  },
+  "Revenues_CY2019Q2.json": {
+   "bytes": 401324,
+   "sha256": "8031c471d60b5fc379db3bb290c3c0acc11f20116dcac44854ab30f66f6daae4"
+  },
+  "Revenues_CY2019Q3.json": {
+   "bytes": 386515,
+   "sha256": "e0c6b5de4b82ccfbc85708d3eee817acb0572f6611e76e88be4a2b6c1414ff98"
+  },
+  "Revenues_CY2019Q4.json": {
+   "bytes": 230193,
+   "sha256": "2fd59203e0d235d833061631dfe1c9b8e495e51b1b67ce1665088ae51cf9f831"
+  },
+  "Revenues_CY2020.json": {
+   "bytes": 422753,
+   "sha256": "5bcc9b206699f30bf380a11ecac52565eb2365b6d7b4c4af599dc58ac92a2c5b"
+  },
+  "Revenues_CY2020Q1.json": {
+   "bytes": 365315,
+   "sha256": "11ac550ebc3e7ec491028c6751394ee399ea927576d91c65a52789d38789e81c"
+  },
+  "Revenues_CY2020Q2.json": {
+   "bytes": 358718,
+   "sha256": "0da95633daf49e5459d9f6f42f16a4bea7558ed6992e1a26a71c0dca0042b8f4"
+  },
+  "Revenues_CY2020Q3.json": {
+   "bytes": 363022,
+   "sha256": "3cd1549e87c86e9060d6441eb15e5531fd8cc25717251d44d8d6ca52ce259c05"
+  },
+  "Revenues_CY2020Q4.json": {
+   "bytes": 162836,
+   "sha256": "b163f6beda8bf1b5a4ea4a76c756d941b72cb0e70347d83fec526a7b868e8030"
+  },
+  "Revenues_CY2021.json": {
+   "bytes": 425184,
+   "sha256": "202b53bea6aee5eba99a43cd5612a04ae887a8545c346383184c0db6db3b6bc3"
+  },
+  "Revenues_CY2021Q1.json": {
+   "bytes": 352181,
+   "sha256": "2940a952497c173a6396ef3eedf57d81ecc8758061d862ba45c953d9dc5a0699"
+  },
+  "Revenues_CY2021Q2.json": {
+   "bytes": 345050,
+   "sha256": "16ae802dc44bcd0bb24dafcda16c3f0cf2d76fab38f2a6ee3c48d6502ed4f0ba"
+  },
+  "Revenues_CY2021Q3.json": {
+   "bytes": 340763,
+   "sha256": "2488b21723c629382f0608fadd7fc77042a0b01189c201408e2cf87d1777586f"
+  },
+  "Revenues_CY2021Q4.json": {
+   "bytes": 93546,
+   "sha256": "7824475566386b116defbebf9d761123605a6604ecb971970c1db1d4ae27994e"
+  },
+  "Revenues_CY2022.json": {
+   "bytes": 427663,
+   "sha256": "cee62a00e5d8b537176ec94b46bfb148dac5c03202b996528b2e949ab7de7e62"
+  },
+  "Revenues_CY2022Q1.json": {
+   "bytes": 349869,
+   "sha256": "e3d25aa649f0f909101d74c5cee02177d1706a4cb38029f19260c2bed2146af7"
+  },
+  "Revenues_CY2022Q2.json": {
+   "bytes": 339446,
+   "sha256": "e22b38d56e1c8b1bed680fc7159ac85c27172ae15fd71b549a15d65a5f19307e"
+  },
+  "Revenues_CY2022Q3.json": {
+   "bytes": 334293,
+   "sha256": "9a1a27552cf8770745172de8dfbb2bda403ee349f62e9efe627a76fc81c20619"
+  },
+  "Revenues_CY2022Q4.json": {
+   "bytes": 88285,
+   "sha256": "9bd4b738a70757b4a0c609085b3ca0f27d3b73e5c2bd63e0236470ae5730b570"
+  },
+  "Revenues_CY2023.json": {
+   "bytes": 410433,
+   "sha256": "363c939d1f088d9118cade4e423ec48c40d4a30041ddc0de74e3ac132ed33d9a"
+  },
+  "Revenues_CY2023Q1.json": {
+   "bytes": 336809,
+   "sha256": "f031ff7e8e9f14b164e5c697263f29285136ddb215b091c5bd357d4b1da881c3"
+  },
+  "Revenues_CY2023Q2.json": {
+   "bytes": 324369,
+   "sha256": "6200bd6e26f8c0a3a9e95efcb388ae7a3aa49bde5400291229ae00ba9f951b60"
+  },
+  "Revenues_CY2023Q3.json": {
+   "bytes": 319602,
+   "sha256": "9a5117416f24c67849e057b683f3e01ad3a5615deb68c57fddaf14ee7a0b9e18"
+  },
+  "Revenues_CY2023Q4.json": {
+   "bytes": 78081,
+   "sha256": "f5fdd1f88e2682812a631e532a16031d76b650d1aaed7c44c1c524eba6eedbf5"
+  },
+  "Revenues_CY2024.json": {
+   "bytes": 384979,
+   "sha256": "884a0f6d7d0c54bf0ae79b1603dfeab362007f28589a8d54183403be2bcb6020"
+  },
+  "Revenues_CY2024Q1.json": {
+   "bytes": 319823,
+   "sha256": "d98b874b1597f5b04170254af4f8ed0c783e5b7e509ab02753ab0634ece0c045"
+  },
+  "Revenues_CY2024Q2.json": {
+   "bytes": 308141,
+   "sha256": "1fb3506d3d6cdc8fcb90fae3ebe6fe2bfac210aac38727bf2b0206bc709ad0ab"
+  },
+  "Revenues_CY2024Q3.json": {
+   "bytes": 307116,
+   "sha256": "5cae3e45ea33439b0b5b799c6df84f3dc4416b93618b197e34f9eab041e47449"
+  },
+  "Revenues_CY2024Q4.json": {
+   "bytes": 69644,
+   "sha256": "d77db1894f385b4f081fb9e4001b19bc6a2e1ce3620b492e70393108090f063c"
+  },
+  "Revenues_CY2025.json": {
+   "bytes": 348442,
+   "sha256": "15add66f5b3f0bb4a8856fbec6828fde695eed8f96bb6805fadbc4ce76c75852"
+  },
+  "Revenues_CY2025Q1.json": {
+   "bytes": 296235,
+   "sha256": "2d61e77fab4286252fae0657eec1c563b47c0673d489e494dce24d7de2fa8187"
+  },
+  "Revenues_CY2025Q2.json": {
+   "bytes": 296996,
+   "sha256": "c3ee7dd471408245538e1be1560174819bbe9c674f381c7973b982a82a181660"
+  },
+  "Revenues_CY2025Q3.json": {
+   "bytes": 296334,
+   "sha256": "004c4c276dbbe9497576af5958938d5eb89a6edcd8b1934c6a78e1135507ff41"
+  },
+  "Revenues_CY2025Q4.json": {
+   "bytes": 58130,
+   "sha256": "c566573f584e2d1d5c76bcf5640d815a395e98b2739be9f6c3e9238f075ae4de"
+  }
+ }
+}
