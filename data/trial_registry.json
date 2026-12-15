@@ -90,6 +90,11 @@
    "nazwa": "positive_control_momentum",
    "data": "2026-12-15",
    "prereg": "docstring scripts/positive_control.py (plan zacommitowany przed uruchomieniem)"
+  },
+  {
+   "nazwa": "french_check",
+   "data": "2026-12-15",
+   "prereg": "docstring scripts/french_check.py (plan zacommitowany przed uruchomieniem); walidacja zewnętrzna, nie wybór spółek"
   }
  ]
 }
