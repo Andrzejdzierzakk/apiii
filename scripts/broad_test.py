@@ -2,7 +2,7 @@
 """Szerokie uniwersum (wszystkie sektory poza finansami, spółki notowane dziś): B/M + moc testu na tym samym filtrze głównym.
 
 Źródła: metadane SEC (ticker, SIC), ramki XBRL (kapitał własny, ostatnio złożony fakt), ramki dei (okładkowa liczba akcji, nieprzeliczana),
-ceny Yahoo miesięczne ze splitami (cache). Kapitalizacja = cena NOMINALNA z dnia okładki * akcje z okładki. Filtr: scripts/filters.py.
+ceny Yahoo miesięczne ze splitami (cache). Kapitalizacja = cena NOMINALNA z MIESIĄCA okładki (miesięczny close, skorygowany do jednostek z daty) * akcje z okładki. Filtr: scripts/filters.py.
 OBCIĄŻENIA: tylko spółki notowane dziś (przeżywalność), brak kosztów, kapitał z ramek = wartość z najnowszego zgłoszenia (możliwy mały wpływ restatements),
 dei od 2009 (pierwsze formowanie: FY2008 z okładek 2009), tickers[0] jako stała tożsamość spółki.
 Użycie: python3 -I scripts/broad_test.py data/prereg/<plik>.json > /tmp/broad.log 2>&1   |   --print-params
@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bm_test_20y as m  # noqa: E402
 import bm_test_v2 as v2  # noqa: E402
 import calibrate_momentum as cal  # noqa: E402
+import mde as mdemod  # noqa: E402
 import filters  # noqa: E402
 import pipeline_freeze  # noqa: E402
 import prereg_gate  # noqa: E402
@@ -29,7 +30,7 @@ PODOKRESY = {"2008-2018": (2008, 2018), "2019-2024": (2019, 2024)}
 PARAMS = {"test": "bm_broad", "filtr_glowny": filters.FILTR_GLOWNY, "warianty": ["bez_filtra", "filtr_glowny"],
           "wykluczenia": "finanse_SIC_6000_6999", "uniwersum": "notowane_dzis_sec_meta_ceny_yahoo_cache",
           "podokresy_rok_bilansu": ["2008-2018", "2019-2024"], "min_przekroj": MIN_PRZEKROJ,
-          "kapital": "ramki_StockholdersEquity", "akcje": "dei_okladka_ramki", "moc": "momentum_wstrzykniecie_100_prob"}
+          "kapital": "ramki_StockholdersEquity", "akcje": "dei_okladka_ramki", "moc": "momentum_wstrzykniecie_100_prob_t_roczny_df", "placebo": "permutacja_BM_w_przekroju_20_prob", "werdykt": "maszynowy_z_prereg"}
 
 
 def universe():
@@ -138,13 +139,63 @@ def moc_momentum(uni):
     mu, tn, ty, n = cal.summarize(sub)
     res["momentum_caly"] = {"Q5-Q1_pp_mies": round(mu, 3), "t_naiwny": round(tn, 2), "t_roczny": round(ty, 2), "miesiecy": n}
     sec9 = [(ym, mom, ret) for ym, mom, ret in secs if 2009 <= ym[0] <= 2019]
+    df = len({ym[0] for ym, _, _ in sec9}) - 1
+    prog = mdemod.t_crit_5pct(df)
+    res["prog_t_roczny_df"] = [df, prog]
     for delta in (0.0, 0.0025, 0.005, 0.01):
-        ts = []
+        tn, ty = [], []
         for _ in range(100):
             sp = {ym: cal.quint_spread(cal.RNG.random(len(mom)), ret, delta) for ym, mom, ret in sec9}
-            ts.append(cal.summarize(sp)[1])
-        res[f"wykrycia_delta_{delta*100:.2f}pp"] = round(float((abs(np.array(ts)) > 2).mean()), 3)
+            _, a, b, _ = cal.summarize(sp)
+            tn.append(a)
+            ty.append(b)
+        res[f"wykrycia_delta_{delta*100:.2f}pp"] = {"t_naiwny>2": round(float((abs(np.array(tn)) > 2).mean()), 3),
+                                                    "t_roczny>t(df)": round(float((abs(np.array(ty)) > prog).mean()), 3)}
     return res
+
+
+def placebo_bm(panel, n=20):
+    """Placebo wycieku: B/M permutowane w przekroju w każdym roku; spread musi być ok. 0."""
+    rng = np.random.default_rng(20261215)
+    lata = sorted({y for _, (_, b) in panel.items() for y in b})
+    out = []
+    for _ in range(n):
+        nowe = {cik: (d, {}) for cik, (d, b) in panel.items()}
+        for y in lata:
+            ck = [c for c, (d, b) in panel.items() if y in b]
+            vals = rng.permutation([panel[c][1][y] for c in ck])
+            for c, v in zip(ck, vals):
+                nowe[c][1][y] = float(v)
+        st = run_bm(nowe, True)["caly"]["Q5-Q1"]
+        if st:
+            out.append((st["srednia_mies_pp"], st["t_roczny"], st["prog_t_5pct"]))
+    sr = np.array([o[0] for o in out])
+    return {"prob": len(out), "srednia_pp": round(float(sr.mean()), 3), "sd_pp": round(float(sr.std(ddof=1)), 3),
+            "odsetek_istotnych": round(float(np.mean([(o[1] is not None and o[2] is not None and abs(o[1]) > o[2]) for o in out])), 3)}
+
+
+def werdykt(res_filtr, prereg_json):
+    """Maszynowa ocena kryterium z prereg: ten sam znak (zgodny z kierunkiem) w obu podokresach i całości, t_roczny>t(df),
+    boot_p<0,05 (rozstrzygający, >=8 lat), |efekt|>=MDE z prereg. W przeciwnym razie NIEROZSTRZYGNIĘTE."""
+    kier = prereg_json["kierunek"]
+    mde = prereg_json["mde_pp_mies"]
+    s = {k: res_filtr[k]["Q5-Q1"] for k in list(PODOKRESY) + ["caly"]}
+    if any(v is None for v in s.values()):
+        return {"werdykt": "NIEROZSTRZYGNIĘTE", "powod": "brak danych w podokresie"}
+    znaki = all(v["srednia_mies_pp"] * kier > 0 for v in s.values())
+    c = s["caly"]
+    war = {"ten_sam_znak_zgodny_z_kierunkiem": znaki, "t_roczny_ponad_prog": bool(c["istotne_5pct"]),
+           "boot_p_ponizej_0.05": bool(c["boot_p"] is not None and c["boot_p"] < 0.05 and c["boot_rozstrzygajace"]),
+           "efekt_ponad_MDE": abs(c["srednia_mies_pp"]) >= mde}
+    return {"werdykt": "SPEŁNIA_KRYTERIUM" if all(war.values()) else "NIEROZSTRZYGNIĘTE", "warunki": war,
+            "MDE_prereg_pp_mies": mde, "MDE_zmierzone_pp_mies": c["mde_pp_mies_80pct"]}
+
+
+def sprawdz_dane():
+    brak = [f for y in range(2008, 2025) for f in (f"dei_shares_{y}Q4I.json", f"dei_shares_{y+1}Q1I.json", f"StockholdersEquity_{y}.json")
+            if not (CACHE / "sec_frames" / f).exists()]
+    if brak:
+        sys.exit(f"BRAK DANYCH: {len(brak)} plików ramek, np. {brak[:3]}")
 
 
 def main():
@@ -154,6 +205,8 @@ def main():
     if len(sys.argv) < 2:
         sys.exit("wymagany prereg: python3 -I scripts/broad_test.py <data/prereg/...json>")
     gate = prereg_gate.require(sys.argv[1], PARAMS)
+    prereg_json = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    sprawdz_dane()
     uni = universe()
     print(f"spółek notowanych (bez finansów) z tickerem: {len(uni)}")
     data = {}
@@ -164,7 +217,11 @@ def main():
     print(f"z cenami Yahoo: {len(data)}")
     panel = build_panel(uni, data)
     print(f"spółek z B/M: {len(panel)}")
+    if len(panel) < 1000:
+        sys.exit(f"ZA MAŁY PANEL ({len(panel)} < 1000): dane niekompletne")
     res = {"bez_filtra": run_bm(panel, False), "filtr_glowny": run_bm(panel, True)}
+    res["werdykt_filtr_glowny"] = werdykt(res["filtr_glowny"], prereg_json)
+    res["placebo_bm"] = placebo_bm(panel)
     res["moc_momentum"] = moc_momentum(uni)
     meta = {"prereg": gate, "pipeline": pipeline_freeze.load()["wersja"], "parametry": PARAMS}
     (m.ROOT / "data" / "broad_results.json").write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -174,6 +231,8 @@ def main():
             s = res[k][per]["Q5-Q1"]
             if s:
                 print(f"  {per}: Q5-Q1 {s['srednia_mies_pp']:+.3f} pp/mies | t_rok {s['t_roczny']} (prog {s['prog_t_5pct']}) | boot_p {s['boot_p']} | MDE {s['mde_pp_mies_80pct']} | lat {s['lat']}")
+    print("WERDYKT wg prereg:", json.dumps(res["werdykt_filtr_glowny"], ensure_ascii=False))
+    print("placebo B/M:", json.dumps(res["placebo_bm"], ensure_ascii=False))
     print("moc/momentum:", json.dumps(res["moc_momentum"], ensure_ascii=False))
 
 

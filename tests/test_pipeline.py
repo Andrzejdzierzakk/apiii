@@ -326,5 +326,35 @@ class SzerokiTest(unittest.TestCase):
         self.assertEqual(broad_test.run_bm(self._panel(n=50), False)["n_po_latach"], {})
 
 
+class WerdyktMaszynowy(unittest.TestCase):
+    def _s(self, mean, boot_p=0.01, istotne=True, rozstrz=True, mde=1.0):
+        return {"Q5-Q1": {"srednia_mies_pp": mean, "istotne_5pct": istotne, "boot_p": boot_p, "boot_rozstrzygajace": rozstrz,
+                          "mde_pp_mies_80pct": mde}}
+
+    def test_spelnia(self):
+        r = {"2008-2018": self._s(1.5), "2019-2024": self._s(1.2), "caly": self._s(1.4)}
+        self.assertEqual(broad_test.werdykt(r, {"kierunek": 1, "mde_pp_mies": 1.0})["werdykt"], "SPEŁNIA_KRYTERIUM")
+
+    def test_rozne_znaki_nierozstrzygniete(self):
+        r = {"2008-2018": self._s(1.5), "2019-2024": self._s(-0.2), "caly": self._s(1.4)}
+        self.assertEqual(broad_test.werdykt(r, {"kierunek": 1, "mde_pp_mies": 1.0})["werdykt"], "NIEROZSTRZYGNIĘTE")
+
+    def test_efekt_ponizej_mde(self):
+        r = {"2008-2018": self._s(0.5), "2019-2024": self._s(0.6), "caly": self._s(0.55)}
+        self.assertEqual(broad_test.werdykt(r, {"kierunek": 1, "mde_pp_mies": 1.0})["werdykt"], "NIEROZSTRZYGNIĘTE")
+
+    def test_kierunek_ujemny(self):
+        r = {"2008-2018": self._s(-1.5), "2019-2024": self._s(-1.2), "caly": self._s(-1.4)}
+        self.assertEqual(broad_test.werdykt(r, {"kierunek": -1, "mde_pp_mies": 1.0})["werdykt"], "SPEŁNIA_KRYTERIUM")
+
+    def test_placebo_bez_efektu(self):
+        r = broad_test.placebo_bm(self._panel_sztuczny(), n=5)
+        self.assertEqual(r["prob"], 5)
+        self.assertLess(abs(r["srednia_pp"]), 1.0)
+
+    def _panel_sztuczny(self):
+        return SzerokiTest()._panel(n=200)
+
+
 if __name__ == "__main__":
     unittest.main()

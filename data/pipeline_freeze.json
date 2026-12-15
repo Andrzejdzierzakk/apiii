@@ -1,7 +1,7 @@
 {
- "wersja": "pipeline-v7",
+ "wersja": "pipeline-v8",
  "data": "2026-12-15",
- "git_head_przed_zamrozeniem": "0d9cc1f43d37c4cf9a88d4beff9ca1594153626d",
+ "git_head_przed_zamrozeniem": "35e7df6e1c63d05bc337c80f1e8354be8a3edc2a",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -18,7 +18,7 @@
   "scripts/prereg.py": "4a78b5acee08c72035ba45414a1695d9856db7b747512a300f7582c03ca377ac",
   "scripts/deflate.py": "d6dcd9a92970795df731e0efe152479b8c0629c2f4b41263d5252399b97f95a2",
   "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
-  "scripts/broad_test.py": "acf2ae5c44615bade029a39db244d96e442b600f29a2d9fd71e2c76675c5d735",
-  "tests/test_pipeline.py": "d668272fa6f173647c486110af5fb09609e6140c16e2f602057f37db3ecfd2c9"
+  "scripts/broad_test.py": "70b04ef1f2171e362f3fca6af32eceeaac357a1e1adfc533243a949435fd2fe5",
+  "tests/test_pipeline.py": "ecb0f01e87b774d6379b65bf15832e3d933a621ef1353a3e74d538733e260f64"
  }
 }

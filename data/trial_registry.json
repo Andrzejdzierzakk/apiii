@@ -56,6 +56,13 @@
    "nazwa": "bm_broad_filtr_glowny",
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-bm_broad_filtr_glowny.json",
+   "uwaga": "NIEURUCHOMIONA: zastąpiona próbą #46 po red-team (zmiana kodu = nowa wersja potoku). Liczona w N dla ostrożności."
+  },
+  {
+   "id": 46,
+   "nazwa": "bm_broad_filtr_glowny_v2",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-bm_broad_filtr_glowny_v2.json",
    "uwaga": ""
   }
  ],

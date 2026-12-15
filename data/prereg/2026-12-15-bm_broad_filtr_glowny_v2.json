@@ -1,0 +1,37 @@
+{
+ "czynnik": "bm_broad_filtr_glowny_v2",
+ "definicja": "B/M na szerokim uniwersum (wszystkie sektory poza finansami SIC 6000-6999, notowane dziś, ceny Yahoo, ramki XBRL kapitału, akcje dei z okładki, cena nominalna z MIESIĄCA okładki); kwintyle, formowanie czerwiec t+1, trzymanie 12 mies.; SPECYFIKACJA GŁÓWNA: filtr główny (cena nominalna>=5 USD, płynność>=20. percentyl); podokresy wg roku bilansu 2008-2018 i 2019-2024; min. przekrój 100; werdykt maszynowy z prereg; placebo permutacji B/M (20 prób); kontrola mocy momentum. Holdout NIE jest wydzielony (formowania do 2024 sięgają 2026): werdykt nie jest potwierdzający, potwierdzenie tylko przez forward-log",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 1992 (ZAŁOŻENIE, źródło nieotwarte)",
+ "zapisano": "2026-12-15T12:53:29",
+ "git_head": "35e7df6e1c63d05bc337c80f1e8354be8a3edc2a",
+ "kryterium": "SPEŁNIA_KRYTERIUM tylko gdy: ten sam znak dodatni w obu podokresach i całości, t_roczny>t(df), boot_p<0,05 (>=8 lat), |efekt|>=MDE 1,0 pp/mies.; w przeciwnym razie NIEROZSTRZYGNIĘTE; brak efektu raportowany tylko z MDE; bez filtra tylko diagnostycznie",
+ "mde_pp_mies": 1.0,
+ "parametry": {
+  "test": "bm_broad",
+  "filtr_glowny": {
+   "cena_nominalna_min_usd": 5.0,
+   "plynnosc_percentyl_min": 20,
+   "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+   "kolejnosc": "cena_potem_plynnosc"
+  },
+  "warianty": [
+   "bez_filtra",
+   "filtr_glowny"
+  ],
+  "wykluczenia": "finanse_SIC_6000_6999",
+  "uniwersum": "notowane_dzis_sec_meta_ceny_yahoo_cache",
+  "podokresy_rok_bilansu": [
+   "2008-2018",
+   "2019-2024"
+  ],
+  "min_przekroj": 100,
+  "kapital": "ramki_StockholdersEquity",
+  "akcje": "dei_okladka_ramki",
+  "moc": "momentum_wstrzykniecie_100_prob_t_roczny_df",
+  "placebo": "permutacja_BM_w_przekroju_20_prob",
+  "werdykt": "maszynowy_z_prereg"
+ },
+ "pipeline": "pipeline-v8",
+ "proba_nr": 46
+}
