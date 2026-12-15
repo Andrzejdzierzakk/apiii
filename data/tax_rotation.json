@@ -3,48 +3,48 @@
  "belka_zbita_pln": 2000,
  "kursy_nbp": {
   "usd": [
-   "2026-12-14",
-   4.1458
+   "2026-12-15",
+   4.1515
   ],
   "eur": [
-   "2026-12-14",
-   4.4621
+   "2026-12-15",
+   4.4595
   ]
  },
  "linie_stratne": [
   {
    "id": "LRCX|XTB_EUR|EUR",
-   "strata_pln": 2885.6,
+   "strata_pln": 2883.91,
    "fifo_ryzyko": false,
    "gaar_flaga": false
   },
   {
    "id": "AMAT|XTB_EUR|EUR",
-   "strata_pln": 2296.91,
+   "strata_pln": 2295.57,
    "fifo_ryzyko": false,
    "gaar_flaga": false
   },
   {
    "id": "ASM|XTB_EUR|EUR",
-   "strata_pln": 1792.6,
+   "strata_pln": 1791.56,
    "fifo_ryzyko": false,
    "gaar_flaga": false
   },
   {
    "id": "ASML|XTB_EUR|EUR",
-   "strata_pln": 1769.04,
+   "strata_pln": 1768.01,
    "fifo_ryzyko": false,
    "gaar_flaga": false
   },
   {
    "id": "000660.KS|XTB_EUR|EUR",
-   "strata_pln": 842.76,
+   "strata_pln": 842.27,
    "fifo_ryzyko": false,
    "gaar_flaga": false
   },
   {
    "id": "MU|XTB_USD|USD",
-   "strata_pln": 1987.5,
+   "strata_pln": 1990.23,
    "fifo_ryzyko": false,
    "gaar_flaga": true
   },
@@ -79,7 +79,7 @@
    "gaar_flaga": false
   }
  ],
- "suma_dostepna_pln": 21344,
+ "suma_dostepna_pln": 21341,
  "top_kombinacje": [
   {
    "sklad": [
@@ -90,8 +90,8 @@
     "000660.KS|XTB_EUR|EUR",
     "GOOGL|XTB_PLN|USD"
    ],
-   "strata_pln": 10709,
-   "nadwyzka_pln": 183,
+   "strata_pln": 10703,
+   "nadwyzka_pln": 177,
    "flagi": []
   },
   {
@@ -102,8 +102,8 @@
     "NVDA|XTB_PLN|EUR",
     "NVDA|XTB_PLN|USD"
    ],
-   "strata_pln": 10541,
-   "nadwyzka_pln": 15,
+   "strata_pln": 10539,
+   "nadwyzka_pln": 13,
    "flagi": [
     "GAAR"
    ]
@@ -116,8 +116,8 @@
     "GOOGL|XTB_PLN|USD",
     "NVDA|XTB_PLN|USD"
    ],
-   "strata_pln": 10553,
-   "nadwyzka_pln": 27,
+   "strata_pln": 10549,
+   "nadwyzka_pln": 23,
    "flagi": [
     "GAAR"
    ]
@@ -130,8 +130,22 @@
     "NVDA|XTB_PLN|EUR",
     "NVDA|XTB_PLN|USD"
    ],
-   "strata_pln": 10565,
-   "nadwyzka_pln": 39,
+   "strata_pln": 10562,
+   "nadwyzka_pln": 36,
+   "flagi": [
+    "GAAR"
+   ]
+  },
+  {
+   "sklad": [
+    "LRCX|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "000660.KS|XTB_EUR|EUR",
+    "GOOGL|XTB_PLN|USD",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "strata_pln": 10573,
+   "nadwyzka_pln": 47,
    "flagi": [
     "GAAR"
    ]
@@ -151,20 +165,6 @@
   },
   {
    "sklad": [
-    "LRCX|XTB_EUR|EUR",
-    "ASM|XTB_EUR|EUR",
-    "000660.KS|XTB_EUR|EUR",
-    "GOOGL|XTB_PLN|USD",
-    "NVDA|XTB_PLN|USD"
-   ],
-   "strata_pln": 10576,
-   "nadwyzka_pln": 50,
-   "flagi": [
-    "GAAR"
-   ]
-  },
-  {
-   "sklad": [
     "AMAT|XTB_EUR|EUR",
     "ASM|XTB_EUR|EUR",
     "ASML|XTB_EUR|EUR",
@@ -172,8 +172,8 @@
     "TSM|XTB_PLN|USD",
     "ASM|XTB_PLN|EUR"
    ],
-   "strata_pln": 10585,
-   "nadwyzka_pln": 59,
+   "strata_pln": 10581,
+   "nadwyzka_pln": 55,
    "flagi": [
     "FIFO"
    ]
@@ -199,8 +199,8 @@
     "GOOGL|XTB_PLN|USD",
     "NVDA|XTB_PLN|USD"
    ],
-   "strata_pln": 10604,
-   "nadwyzka_pln": 78,
+   "strata_pln": 10605,
+   "nadwyzka_pln": 79,
    "flagi": [
     "GAAR"
    ]
@@ -214,8 +214,8 @@
     "MU|XTB_USD|USD",
     "NVDA|XTB_PLN|EUR"
    ],
-   "strata_pln": 10613,
-   "nadwyzka_pln": 87,
+   "strata_pln": 10611,
+   "nadwyzka_pln": 85,
    "flagi": [
     "GAAR"
    ]
