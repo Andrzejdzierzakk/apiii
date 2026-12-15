@@ -1,0 +1,16 @@
+{
+ "wierszy_firma_rok": 51807,
+ "pokrycie_niepuste": {
+  "sale_gr1": 19167,
+  "sale_gr3": 13861,
+  "ebit_sale": 18418,
+  "sale_me": 12114,
+  "z_score": 6832,
+  "o_score": 15993,
+  "niq_su": 9291,
+  "saleq_su": 9112,
+  "ni_inc8q": 9291,
+  "wszystkie_ceny": 38767
+ },
+ "uwaga": "kz_index niezbudowany; ceny = Yahoo close czerwca (nominalne, bez korekty split\u00f3w po stronie skryptu)"
+}
