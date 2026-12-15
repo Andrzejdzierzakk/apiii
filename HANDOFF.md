@@ -6,14 +6,14 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Model: BRAK potwierdzonego czynnika wyboru spółek. Punkt odniesienia: „nie robić nic" i SMH; koszyk zamiast pojedynczej spółki.
 
 ## 2. Policzone i zacommitowane
-- Potok ZAMROŻONY `pipeline-v6` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 40 testów `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 44 (baza 37 nieodtwarzalna z plików).
+- Potok ZAMROŻONY `pipeline-v9` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 50 testów `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 46 (baza 37 nieodtwarzalna z plików).
 - Audyt: `reports/2026-12-15-audyt-metodyki.md` (+ ustalenia agenta Haiku zweryfikowane), `reports/2026-12-15-quant-research-ocena.md` (Deflated Sharpe N=41: B/M v3 0,21; issuance 0,01; momentum 0,00).
 - B/M: v1 (t≈3,4) i v2 BŁĘDNE (splity). B/M filtr główny (`data/bm_v3_results.json`, prereg #43): cały +0,50 pp/mies., t_rok 1,13, boot_p 0,24, MDE 1,32: NIEROZSTRZYGNIĘTE (`reports/2026-12-15-filtr-glowny.md`). Issuance (prereg #44, filtr główny): +0,105, t 0,22: nierozstrzygnięte. Stary czynnik issuance zanieczyszczony splitami (76% błędów w oknach splitu).
 - Kontrola dodatnia `reports/2026-12-15-kontrola-dodatnia.md`: wyrównanie OK; znak ujemny momentum = artefakt tanich akcji (z filtrem +0,2 pp/mies., t≈0,6). Jeden filtr główny w `scripts/filters.py` (od v6); moc kalibracji: 0,5 pp/mies. 60–63%, 1,0 pp 99,7%.
 - Kalibracja momentum `data/calibration_momentum.json`: Q5−Q1 −0,61 pp/mies. (znak odwrotny do literatury; przeżywalność?); moc: efekt 0,5 pp wykrywany w 22–25%, 1,0 pp w 62%.
 - Kandydaci czynników: `data/candidates/*.json` (7 klastrów); `data/candidates/quote_check_2026-12-15.json` (118 cytatów: 30 A/T1, 4 A/T2, 1 A/T3, 7 A*, 1 B, 75 C); `data/candidates/dopuszczeni_do_prereg.json` = 41 dopuszczonych. `scripts/verify_quotes.py`.
 - `docs/learnings.md` (pułapki: adjclose+akcje, ramki XBRL, blokady).
-- Szerokie uniwersum (W TOKU): `scripts/fetch_universe_all.py meta|dei|prices`; cache `data/cache/2026-12-15/` (sec_meta 6855 CIK, 4573 notowanych; ramki dei; ceny Yahoo ~3200/4650). `scripts/broad_test.py` napisany, NIEURUCHOMIONY.
+- Szerokie uniwersum WYKONANE (prereg #46, `reports/2026-12-15-szerokie-uniwersum.md`, `data/broad_results.json`): B/M cały +0,07 pp/mies., t 0,18, podokresy −0,53 i +1,07: NIEROZSTRZYGNIĘTE; placebo OK; moc momentum 0,25 pp 81–84%. Cache `data/cache/2026-12-15/` (sec_meta 6855 CIK, ceny Yahoo 4266 plików, ramki dei/equity).
 
 ## 3. Ślepe zaułki i niedziałające źródła
 - Bez kosztów, N_eff<30 (B/M ~15 lat), OOS 2025+ zużyty dla B/M/issuance/momentum: kończymy te czynniki na tym zbiorze (wniosek: nierozstrzygnięte).
@@ -30,5 +30,5 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 ## 5. Pierwszy krok w nowej sesji
 1. `git log -3`; `python3 -I scripts/pipeline_freeze.py --check`; `python3 -I -m unittest discover -s tests`.
 2. Dokończ ceny: `nohup python3 -I scripts/fetch_universe_all.py prices > /tmp/u_prices.log 2>&1 &` (pomija istniejące), potem commit cache.
-3. Skill `red-team` na kodzie `broad_test.py` PRZED testem; kalibracja momentum na szerokim uniwersum (podmień `m.cik_to_ticker`) → MDE; dopiero potem prereg B/M broad (7 argumentów) i test.
+3. Następny krok metodyczny: regresja Fama-MacBetha (miesięczne przekroje, Newey-West) zamiast rocznych kwintyli, na szerokim uniwersum z filtrem głównym; prereg (7 argumentów, parametry maszynowe) + skill `red-team` PRZED uruchomieniem; testy jednostkowe nowego kodu; po zmianie plików potoku `pipeline_freeze.py` (przy poprawce awarii bez zmiany testu: `--zgodna-z <wersja> --powod`).
 4. Skille wywołuj sam wg tabeli w CLAUDE.md. Commity: stopka Co-Authored-By (model zgodny z bieżącym) + Claude-Session.
