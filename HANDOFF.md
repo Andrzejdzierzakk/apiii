@@ -35,6 +35,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Zostało z audytu: test czytający prereg we wszystkich skryptach, kontrola dodatnia, próg pokrycia, holdout, Holm po rodzinie, SIC point-in-time.
 
 ## 5. Pierwszy krok w nowej sesji
+0. PLAN NA NAJBLIŻSZE DNI: `reports/2026-12-15-plan-5-dni.md` (model v5: bramka dowodowa JKP, koszty netto, kompozyt v2 + posterior, ranking v5, automat miesięczny). Zacznij od Dnia 1, chyba że użytkownik zdecyduje inaczej.
 1. `git log -3`; `python3 -I scripts/pipeline_freeze.py --check`; `python3 -I -m unittest discover -s tests`.
 2. Dokończ ceny: `nohup python3 -I scripts/fetch_universe_all.py prices > /tmp/u_prices.log 2>&1 &` (pomija istniejące), potem commit cache.
 3. Fama-MacBeth WYKONANY (prereg #47, `reports/2026-12-15-fama-macbeth.md`): nachylenie cały +0,007 pp/mies., podokresy −0,70 i +1,19: NIEROZSTRZYGNIĘTE; MDE zmierzone 1,13 pp/mies. (FM NIE podniósł mocy; symulacje mocy w losowy sygnał zawyżają moc). Dalszy wzrost mocy tylko przez dłuższe dane (CRSP/Compustat), inne rynki lub forward-log. Nowy test: prereg (7 arg.) + `red-team` PRZED uruchomieniem; poprawka awarii bez zmiany testu: `pipeline_freeze.py --zgodna-z <wersja> --powod`.
