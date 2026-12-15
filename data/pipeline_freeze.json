@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v16",
+ "wersja": "pipeline-v17",
  "data": "2026-12-15",
  "zgodne_z": {
   "pipeline-v8": {
@@ -47,7 +47,7 @@
    }
   }
  },
- "git_head_przed_zamrozeniem": "e3c0ddacb190047be89a9fbb93007def4c519d0c",
+ "git_head_przed_zamrozeniem": "72e4feac2ddae7492f33020aceb2e7b6741e6f5a",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -59,7 +59,7 @@
   "scripts/mde.py": "95d351c821ce38056214a8ce17c058c793b5f4e296919de9b4f66284a66b44c8",
   "scripts/verify_quotes.py": "1ef88308a358fd746a3e99cd10748b34ab651f71a5e044915cdefd4c6980a7d6",
   "scripts/trial_registry.py": "b0c93e629b253b6be303ea40a36a74c018a6f6650e98c4328875446c95d8de50",
-  "scripts/boot.py": "3d92336ec0e5f766690425796879b038329400cf3d935289ce07c5369e759eb4",
+  "scripts/boot.py": "3e51ceaa02f323a7db4d903974ea73b5a5349bdf78c6ac826aed8c7fdd229ee4",
   "scripts/prereg_gate.py": "b0858bbc4a46a74b5ce4ca4fd25448af67b084fbab5420f26bc05a3caa7f476a",
   "scripts/prereg.py": "ccf71614e9d3f7569ee25255970a4c9a5a42fbeabce0c542a1dedefec94621c1",
   "scripts/deflate.py": "7b6a45dd116f1197007550e6e999b0a45bc205ba15c996056de155a62f0e1aef",
@@ -68,6 +68,7 @@
   "scripts/fm_test.py": "09ce1301981884a64345bfa600d03e88c8ff6ce0f1037e062088ac84be17e7ac",
   "scripts/momentum_all.py": "1bdefb797184a307a16f07ff04e4818424762ce8ba0a2a69b1863d255bebc310",
   "scripts/gpa_test.py": "2b821edc45332bc2790f0ba2cdf94a7b1ca9985bc11c0e566f81501707ebfa6d",
-  "tests/test_pipeline.py": "04089d233d0a89b3d7cacf8fe90604502c8f310151239793abb2f980a4dd9941"
+  "scripts/kompozyt_test.py": "a22e43102cb56188d6a481a602c32ec44935ba9e0bb8e28750c1d03915fd1bdb",
+  "tests/test_pipeline.py": "5f11247a0e037205739818df0680fb3146db698cd522c2838a34ad0714d4a67c"
  }
 }

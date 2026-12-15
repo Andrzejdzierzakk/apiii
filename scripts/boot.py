@@ -27,3 +27,21 @@ def boot_mean(yearly, blok_lat=1, n_boot=10000):
     lo, hi = np.percentile(means, [2.5, 97.5])
     return {"srednia": float(y.mean()), "p_boot": round(float(p), 4), "ci95": [float(lo), float(hi)],
             "lat": n, "blok_lat": blok_lat, "rozstrzygajace": n >= MIN_LAT}
+
+
+def boot_mean_wazone(yearly, wagi, blok_lat=1, n_boot=10000):
+    """Jak boot_mean, ale średnia ważona (wagi lat = suma wag miesięcy): estymator sum(W*y)/sum(W) w każdej próbce."""
+    y = np.asarray(yearly, dtype=float)
+    w = np.asarray(wagi, dtype=float)
+    n = len(y)
+    if n < 3 or len(w) != n or (w <= 0).any():
+        return None
+    rng = np.random.default_rng(SEED)
+    k = int(np.ceil(n / blok_lat))
+    starts = rng.integers(0, n, size=(n_boot, k))
+    idx = ((starts[:, :, None] + np.arange(blok_lat)[None, None, :]) % n).reshape(n_boot, -1)[:, :n]
+    means = (w[idx] * y[idx]).sum(axis=1) / w[idx].sum(axis=1)
+    p = min(1.0, 2 * min((means <= 0).mean(), (means >= 0).mean()))
+    lo, hi = np.percentile(means, [2.5, 97.5])
+    return {"srednia": float((w * y).sum() / w.sum()), "p_boot": round(float(p), 4), "ci95": [float(lo), float(hi)],
+            "lat": n, "blok_lat": blok_lat, "rozstrzygajace": n >= MIN_LAT}

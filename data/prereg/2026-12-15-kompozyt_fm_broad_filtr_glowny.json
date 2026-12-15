@@ -1,0 +1,61 @@
+{
+ "czynnik": "kompozyt_fm_broad_filtr_glowny",
+ "definicja": "Kompozyt fundamentalny z literatury (nie z naszych wyników): rangi B/M (+), GP/A (+), wzrostu aktywów (-), emisji akcji z korektą splitów (-), momentum 12-1 (+); równe wagi rang w przekroju po filtrze głównym, rangi średnie przy remisach, min. 3 składniki; Fama-MacBeth na randze kompozytu, szerokie uniwersum USA bez finansów notowane dziś, formowanie wrzesień t+1, trzymanie 12 mies., zwroty winsoryzowane 1/99%. WAGI CZASOWE miesięcy ustalone z góry: ostatnie 5 lat 1,0; 5-10 lat 0,6; starsze 0,3 (odniesienie wrzesień 2026) w średniej, błędzie Newey-West(12) i bootstrapie po latach; wynik z równymi wagami tylko diagnostycznie. Prior bayesowski opisowo (średnia premii Frencha 0,35 pp; wariant z dyskontem 50%). ZASTRZEŻENIA: ramki XBRL = wartości najnowsze, przeżywalność, brak kosztów, holdout niewydzielony, skład i wagi wybrane przed wynikiem, ale zainspirowane walidacją French",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 1993/2015, Novy-Marx 2013, Cooper-Gulen-Schill 2008, Pontiff-Woodgate 2008, Jegadeesh-Titman 1993 (ZAŁOŻENIE: źródła nieotwarte w tej sesji); data/french_check.json",
+ "zapisano": "2026-12-15T13:33:31",
+ "git_head": "72e4feac2ddae7492f33020aceb2e7b6741e6f5a",
+ "kryterium": "SPEŁNIA_KRYTERIUM tylko gdy (na statystyce ważonej): ten sam znak dodatni w obu podokresach i całości, |t NW(12)| > max(1,96; t_krytyczne(lat-1)), boot_p<0,05 (>=8 lat), efekt >= MDE 0,8 pp/mies.; w przeciwnym razie NIEROZSTRZYGNIĘTE; brak efektu raportowany z MDE zmierzonym i flagą mocy; nawet SPEŁNIA nie jest potwierdzeniem",
+ "mde_pp_mies": 0.8,
+ "parametry": {
+  "test": "kompozyt_fm_broad",
+  "skladniki": {
+   "bm": 1,
+   "gpa": 1,
+   "ag": -1,
+   "iss": -1,
+   "mom": 1
+  },
+  "min_skladnikow": 3,
+  "waga": "rowna_rang",
+  "filtr_glowny": {
+   "cena_nominalna_min_usd": 5.0,
+   "plynnosc_percentyl_min": 20,
+   "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+   "kolejnosc": "cena_potem_plynnosc"
+  },
+  "wykluczenia": "finanse_SIC_6000_6999",
+  "formowanie": "wrzesien_t+1_trzymanie_12",
+  "nw_lag": 12,
+  "min_przekroj": 100,
+  "podokresy_rok_bilansu": [
+   "2008-2018",
+   "2019-2024"
+  ],
+  "zwroty": "adjclose_winsoryzowane_1_99",
+  "prior": {
+   "zrodlo": "data/french_check.json (średnie pełne okresy: HML 0,30; RMW 0,24; CMA 0,25; MOM 0,61 %/mies.)",
+   "srednia_pelnych": 0.35,
+   "warianty": {
+    "bez_dyskonta": {
+     "mu": 0.35,
+     "sd": 0.3
+    },
+    "dyskonto_50pct": {
+     "mu": 0.175,
+     "sd": 0.3
+    }
+   }
+  },
+  "wagi_czasowe": {
+   "ostatnie_5_lat": 1.0,
+   "5_do_10_lat": 0.6,
+   "starsze": 0.3,
+   "odniesienie": "2026-09",
+   "uwaga": "wagi ustalone z góry [ZAŁOŻENIE], wg wskazania, że nowsze dane są cenniejsze"
+  },
+  "decyzja": "werdykt_fm_test_na_statystyce_wazonej"
+ },
+ "pipeline": "pipeline-v17",
+ "proba_nr": 50
+}

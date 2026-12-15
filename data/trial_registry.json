@@ -86,6 +86,14 @@
    "prereg": "data/prereg/2026-12-15-fm_gpa_broad_filtr_glowny.json",
    "uwaga": "",
    "sha256": "3fa3c923c89bae3a59dc9396798577d4ad5d7d944e4e01d32102c5885240fa61"
+  },
+  {
+   "id": 50,
+   "nazwa": "kompozyt_fm_broad_filtr_glowny",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-kompozyt_fm_broad_filtr_glowny.json",
+   "uwaga": "",
+   "sha256": "30842f31894992d4223457e4e8974f2b7be587017de5f475b1ce4a94d2503e88"
   }
  ],
  "kalibracje_nie_liczone": [

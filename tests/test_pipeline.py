@@ -517,5 +517,110 @@ class FormowanieWrzesien(unittest.TestCase):
         self.assertEqual(int(np.isfinite(R).any(axis=0).sum()), 9)
 
 
+import kompozyt_test as kt  # noqa: E402
+
+
+class Kompozyt(unittest.TestCase):
+    def _wart(self, n=100, seed=0):
+        rng = np.random.default_rng(seed)
+        return {k: rng.normal(size=n) for k in kt.SKLADNIKI}
+
+    def test_znak_skladnikow_odwraca_rangi(self):
+        w = self._wart()
+        w["ag"] = np.arange(100.0)          # rosnący wzrost aktywów = gorszy (znak -)
+        x, liczba, rangi = kt.zloz(w)
+        self.assertEqual(float(rangi["ag"][0]), 0.5)      # najniższy wzrost => najwyższa ranga po odwróceniu
+        self.assertEqual(float(rangi["ag"][99]), -0.5)
+
+    def test_kompozyt_podaza_za_wszystkimi_skladnikami(self):
+        n = 200
+        baza = np.linspace(0, 1, n)
+        w = {"bm": baza, "gpa": baza, "ag": -baza, "iss": -baza, "mom": baza}   # wszystkie wskazują ten sam porządek
+        x, liczba, rangi = kt.zloz(w)
+        self.assertTrue(np.all(np.diff(x) > 0))
+        self.assertEqual(int(liczba.min()), 5)
+
+    def test_min_trzy_skladniki(self):
+        w = self._wart(100)
+        for k in ("bm", "gpa", "ag"):
+            w[k][:10] = np.nan                 # pierwsze 10 wierszy ma tylko 2 składniki
+        x, liczba, rangi = kt.zloz(w)
+        self.assertTrue(np.all(np.isnan(x[:10])))
+        self.assertTrue(np.all(np.isfinite(x[10:])))
+
+    def test_momentum_12_1(self):
+        mon = {m.next_month(2011, 9, -12): (1, 100.0), m.next_month(2011, 9, -1): (1, 150.0), (2011, 9): (1, 90.0)}
+        self.assertAlmostEqual(kt.momentum_12_1(mon, 2011, 9), 0.5)   # pomija ostatni miesiąc (90 ignorowane)
+        self.assertTrue(math.isnan(kt.momentum_12_1({}, 2011, 9)))
+
+    def test_posterior(self):
+        mu, sd = kt.posterior(1.0, 0.5, 0.0, 0.5)     # równe wagi => środek
+        self.assertAlmostEqual(mu, 0.5)
+        self.assertAlmostEqual(sd, math.sqrt(0.5 * 0.5 * 0.5 / (0.5 ** 2 + 0.5 ** 2)) * 1.0, places=6) if False else self.assertAlmostEqual(sd, 0.5 / math.sqrt(2), places=6)
+        mu2, _ = kt.posterior(1.0, 0.01, 0.0, 10.0)   # bardzo precyzyjna estymata dominuje
+        self.assertAlmostEqual(mu2, 1.0, places=2)
+
+    def test_efekt_z_jednego_skladnika_odzyskany(self):
+        rng = np.random.default_rng(9)
+        przek = {}
+        for y in range(2008, 2024):
+            w = {k: rng.normal(size=300) for k in kt.SKLADNIKI}
+            x, liczba, rangi = kt.zloz(w)
+            R = rng.normal(0, 0.1, (300, 12)) + 0.02 * np.where(np.isfinite(rangi["bm"]), rangi["bm"], 0.0)[:, None]
+            przek[y] = (x, R, rangi, 5.0)   # format jak z przekroje_kompozyt: (x, R, rangi, srednia_liczba_skladnikow)
+        s = np.mean([v for _, v in kt.seria_skladnika(przek, "bm")])
+        self.assertAlmostEqual(s, 0.02, delta=0.005)       # nachylenie rangi B/M odzyskane
+
+
+class WagiCzasowe(unittest.TestCase):
+    def test_waga_miesiaca(self):
+        ref = kt.REF_IDX
+        self.assertEqual(kt.waga_miesiaca(ref), 1.0)                  # najnowszy miesiąc
+        self.assertEqual(kt.waga_miesiaca(ref - 5 * 12), 1.0)         # dokładnie 5 lat
+        self.assertEqual(kt.waga_miesiaca(ref - 5 * 12 - 1), 0.6)
+        self.assertEqual(kt.waga_miesiaca(ref - 10 * 12 - 1), 0.3)
+
+    def test_srednia_wazona_przy_rownych_wagach_rowna_zwyklej(self):
+        seria = [(2010 + i // 12, 0.01 * (i % 5), 1.0) for i in range(120)]
+        st = kt.statystyki_wazone(seria, 2000, 2100)
+        self.assertAlmostEqual(st["srednia_mies_pp"], np.mean([s for _, s, _ in seria]) * 100, places=3)
+        self.assertAlmostEqual(st["n_efektywne_Kisha"], 120.0, places=1)
+
+    def test_nowsze_dane_waza_wiecej(self):
+        # stare lata +1 pp, nowe lata -1 pp; wagi 0,3 vs 1,0 => średnia ważona ujemna
+        seria = [(2010, 0.01, 0.3)] * 60 + [(2020, -0.01, 1.0)] * 60
+        self.assertLess(kt.statystyki_wazone(seria, 2000, 2100)["srednia_mies_pp"], 0.0)
+
+    def test_nw_wazone_zbiega_do_klasycznego_przy_iid_i_rownych_wagach(self):
+        rng = np.random.default_rng(11)
+        b = rng.normal(0.01, 0.05, 600)
+        seria = [(2000 + i // 12, float(v), 1.0) for i, v in enumerate(b)]
+        st = kt.statystyki_wazone(seria, 1900, 2100, lag=6)
+        klas = b.mean() / (b.std(ddof=1) / math.sqrt(len(b)))
+        self.assertAlmostEqual(st["t_NW"], klas, delta=0.5)
+
+    def test_bootstrap_wazony(self):
+        import boot
+        y = [0.02, 0.03, 0.025, 0.04, 0.015, 0.03, 0.02, 0.035, 0.028, 0.022]
+        r = boot.boot_mean_wazone(y, [12.0] * 10)
+        self.assertLess(r["p_boot"], 0.05)
+        self.assertIsNone(boot.boot_mean_wazone(y, [1.0] * 9))        # niezgodna długość
+        # zerowa/ujemna waga niedozwolona
+        self.assertIsNone(boot.boot_mean_wazone(y, [0.0] + [1.0] * 9))
+
+
+class RangiSrednie(unittest.TestCase):
+    def test_remisy_uśredniane_niezaleznie_od_kolejnosci(self):
+        a = kt.ranga_srednia(np.array([0.0, 0.0, 1.0, 2.0]))
+        b = kt.ranga_srednia(np.array([2.0, 0.0, 1.0, 0.0]))
+        np.testing.assert_allclose(a, [-1 / 3, -1 / 3, 1 / 6, 0.5], atol=1e-9)
+        np.testing.assert_allclose(sorted(a), sorted(b))
+        self.assertAlmostEqual(float(a.sum()), 0.0, places=9)    # rangi średnie zachowują średnią 0 dla symetrycznej siatki
+
+    def test_bez_remisow_jak_ranga(self):
+        x = np.array([5.0, 1.0, 3.0])
+        np.testing.assert_allclose(kt.ranga_srednia(x), fm_test.ranga(x))
+
+
 if __name__ == "__main__":
     unittest.main()
