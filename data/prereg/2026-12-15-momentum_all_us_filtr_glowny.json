@@ -1,0 +1,33 @@
+{
+ "czynnik": "momentum_all_us_filtr_glowny",
+ "definicja": "Momentum 12-1 na całym rynku USA notowanym dziś, WSZYSTKIE sektory włącznie z finansami (4573 spółki, dane z cache Yahoo 20 lat 2005-2026), filtr główny (cena nominalna>=5 USD, płynność>=20. percentyl), kwintyle równe wagi, rebalans miesięczny, zwrot t-12..t-1 pomijając ostatni miesiąc; podokresy 2005-2012, 2013-2019, 2020-2026; OBCIĄŻENIA: przeżywalność, brak kosztów, brak spółek spoza USA",
+ "kierunek": 1,
+ "zrodlo": "Jegadeesh & Titman 1993 (ZAŁOŻENIE, źródło nieotwarte; odniesienie z data/candidates)",
+ "zapisano": "2026-12-15T13:07:51",
+ "git_head": "f37898f1a1d66f747f333b0575c5230197734821",
+ "kryterium": "SPEŁNIA_KRYTERIUM tylko gdy: ten sam znak w trzech podokresach i całości, |t_NW(12)| > max(1,96; t_krytyczne(lat-1)), bootstrap roczny p<0,05 (>=8 lat), efekt >= MDE 0,5 pp/mies.; w przeciwnym razie NIEROZSTRZYGNIĘTE; nawet SPEŁNIA nie jest potwierdzeniem (przeżywalność)",
+ "mde_pp_mies": 0.5,
+ "parametry": {
+  "test": "momentum_all_us",
+  "sygnal": "zwrot_t-12..t-1_pominiety_ostatni_miesiac",
+  "filtr_glowny": {
+   "cena_nominalna_min_usd": 5.0,
+   "plynnosc_percentyl_min": 20,
+   "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+   "kolejnosc": "cena_potem_plynnosc"
+  },
+  "uniwersum": "wszystkie_notowane_dzis_SEC_wlacznie_z_finansami",
+  "okno": "2005-07..2026-11",
+  "min_przekroj": 100,
+  "podokresy": [
+   "2005-2012",
+   "2013-2019",
+   "2020-2026"
+  ],
+  "statystyka": "srednia_rocznych_spreadow_boot_blok_rok_plus_NW12",
+  "placebo": "permutacja_sygnalu_w_przekroju_100",
+  "moc": "wstrzykniecie_0.25_0.5pp_100"
+ },
+ "pipeline": "pipeline-v12",
+ "proba_nr": 48
+}

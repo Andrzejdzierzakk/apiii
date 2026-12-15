@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v11",
+ "wersja": "pipeline-v12",
  "data": "2026-12-15",
  "zgodne_z": {
   "pipeline-v8": {
@@ -11,9 +11,14 @@
    "powod": "Awaria TypeError (numpy.bool_ nie serializuje się do JSON) przy zapisie wyników fm_test.py, przed jakimkolwiek wydrukiem lub zapisem wyników; zmiana wyłącznie rzutowanie typów i serializacja, bez zmiany definicji testu, parametrów ani kryterium prereg #47",
    "od_wersji": "pipeline-v11",
    "data": "2026-12-15"
+  },
+  "pipeline-v11": {
+   "powod": "Dodano scripts/momentum_all.py (test cenowy, wszystkie sektory) i universe_all() w broad_test.py; universe() i definicje testów B/M/FM bez zmian",
+   "od_wersji": "pipeline-v12",
+   "data": "2026-12-15"
   }
  },
- "git_head_przed_zamrozeniem": "05df9a17d1dd8526b0e37da2b52c609e4b1fe00f",
+ "git_head_przed_zamrozeniem": "f37898f1a1d66f747f333b0575c5230197734821",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -30,7 +35,7 @@
   "scripts/prereg.py": "4a78b5acee08c72035ba45414a1695d9856db7b747512a300f7582c03ca377ac",
   "scripts/deflate.py": "d6dcd9a92970795df731e0efe152479b8c0629c2f4b41263d5252399b97f95a2",
   "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
-  "scripts/broad_test.py": "539b732b911f7cfd182d52163ef8583a18256e0fbfe7dc4dcf5858f649626364",
+  "scripts/broad_test.py": "ddd2db643afc0d1d756d0801378d758dccb208cc5d7756ffea0332e75e4beec0",
   "scripts/fm_test.py": "0978c5b0b5864b6b1bb8b255cd302d563a098cd74e0af6c5402d44edcc7af6ff",
   "tests/test_pipeline.py": "270770ace865a90e3367564f1bddd44a1229673de8e0421a23e92252ac73a5a2"
  }

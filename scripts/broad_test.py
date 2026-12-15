@@ -46,6 +46,16 @@ def universe():
     return out
 
 
+def universe_all():
+    """Wszystkie notowane spółki (włącznie z finansami) — do testów czysto cenowych."""
+    meta = json.loads((CACHE / "sec_meta.json").read_text(encoding="utf-8"))
+    out = {}
+    for c, v in meta.items():
+        if v.get("tickers") and v.get("gielda") and (set(v["gielda"]) & LISTED):
+            out[int(c)] = {"ticker": v["tickers"][0], "sic": v.get("sic")}
+    return out
+
+
 def frame_rows(path):
     f = CACHE / "sec_frames" / path
     return json.loads(f.read_text(encoding="utf-8")).get("data", []) if f.exists() else []
