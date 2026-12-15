@@ -1,0 +1,10 @@
+{
+ "czynnik": "issuance_splity_v2",
+ "definicja": "Emisja akcji: (akcje z okładki 10-K roku t+1 / S) / akcje z okładki roku t - 1, gdzie S = iloczyn splitów Yahoo między datami okładek (akcje dei, spółki z rokiem kalendarzowym). Kwintyle, formowanie czerwiec, trzymanie 12 mies., zwroty adjclose. Test: spread Q1(niska emisja) minus Q5(wysoka emisja), kierunek -1; podokresy 2009-2019 i 2020-2026; porownanie z heurystyka starego kodu (10:1, 2:1).",
+ "kierunek": -1,
+ "zrodlo": "Pontiff & Woodgate 2008 (ZAŁOŻENIE, nie otwarto źródła); powtórzenie testu po naprawie splitów",
+ "zapisano": "2026-12-15T10:58:19",
+ "git_head": "5ce7d903a7b3b735e567fcdb6a6cc3a3f95274e5",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 37
+}

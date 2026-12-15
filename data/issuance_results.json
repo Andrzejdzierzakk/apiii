@@ -1,0 +1,202 @@
+{
+ "prawda_bez": {
+  "2009-2019": {
+   "Q1-Q5": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.394,
+    "t_naiwny": -0.7,
+    "t_roczny": -0.56
+   },
+   "Q1-sr": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.493,
+    "t_naiwny": -1.46,
+    "t_roczny": -1.42
+   }
+  },
+  "2020-2026": {
+   "Q1-Q5": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.301,
+    "t_naiwny": 0.26,
+    "t_roczny": 0.19
+   },
+   "Q1-sr": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": -0.251,
+    "t_naiwny": -0.61,
+    "t_roczny": -0.36
+   }
+  },
+  "caly": {
+   "Q1-Q5": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": -0.162,
+    "t_naiwny": -0.3,
+    "t_roczny": -0.24
+   },
+   "Q1-sr": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": -0.412,
+    "t_naiwny": -1.56,
+    "t_roczny": -1.31
+   }
+  }
+ },
+ "prawda_filtr": {
+  "2009-2019": {
+   "Q1-Q5": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.196,
+    "t_naiwny": -0.55,
+    "t_roczny": -0.71
+   },
+   "Q1-sr": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.131,
+    "t_naiwny": -0.73,
+    "t_roczny": -1.06
+   }
+  },
+  "2020-2026": {
+   "Q1-Q5": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.812,
+    "t_naiwny": 1.14,
+    "t_roczny": 0.63
+   },
+   "Q1-sr": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.258,
+    "t_naiwny": 0.86,
+    "t_roczny": 0.65
+   }
+  },
+  "caly": {
+   "Q1-Q5": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": 0.14,
+    "t_naiwny": 0.42,
+    "t_roczny": 0.31
+   },
+   "Q1-sr": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": -0.001,
+    "t_naiwny": -0.01,
+    "t_roczny": -0.01
+   }
+  }
+ },
+ "heurystyka_bez": {
+  "2009-2019": {
+   "Q1-Q5": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.77,
+    "t_naiwny": -1.54,
+    "t_roczny": -1.71
+   },
+   "Q1-sr": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.739,
+    "t_naiwny": -2.26,
+    "t_roczny": -2.84
+   }
+  },
+  "2020-2026": {
+   "Q1-Q5": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.426,
+    "t_naiwny": 0.4,
+    "t_roczny": 0.24
+   },
+   "Q1-sr": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": -0.1,
+    "t_naiwny": -0.21,
+    "t_roczny": -0.14
+   }
+  },
+  "caly": {
+   "Q1-Q5": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": -0.371,
+    "t_naiwny": -0.77,
+    "t_roczny": -0.58
+   },
+   "Q1-sr": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": -0.526,
+    "t_naiwny": -1.96,
+    "t_roczny": -1.83
+   }
+  }
+ },
+ "heurystyka_filtr": {
+  "2009-2019": {
+   "Q1-Q5": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.345,
+    "t_naiwny": -0.93,
+    "t_roczny": -1.17
+   },
+   "Q1-sr": {
+    "miesiecy": 120,
+    "lat": 10,
+    "srednia_mies_pp": -0.192,
+    "t_naiwny": -1.11,
+    "t_roczny": -1.48
+   }
+  },
+  "2020-2026": {
+   "Q1-Q5": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.719,
+    "t_naiwny": 1.12,
+    "t_roczny": 0.66
+   },
+   "Q1-sr": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.278,
+    "t_naiwny": 1.0,
+    "t_roczny": 0.96
+   }
+  },
+  "caly": {
+   "Q1-Q5": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": 0.01,
+    "t_naiwny": 0.03,
+    "t_roczny": 0.02
+   },
+   "Q1-sr": {
+    "miesiecy": 180,
+    "lat": 15,
+    "srednia_mies_pp": -0.036,
+    "t_naiwny": -0.24,
+    "t_roczny": -0.26
+   }
+  }
+ }
+}
