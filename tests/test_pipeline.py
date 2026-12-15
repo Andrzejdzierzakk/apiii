@@ -132,3 +132,68 @@ class ProgiT(unittest.TestCase):
         sh_rows = [{"end": "2021-02-10", "val": 10}]
         d = {"mon": {(2021, 2): (20.0, 20.0)}, "splits": []}
         self.assertAlmostEqual(v3.bm_by_year(eq_rows, sh_rows, d)[2020][0], 0.5)  # 100/200, nie 150/200
+
+
+import boot  # noqa: E402
+import prereg_gate  # noqa: E402
+
+
+class Bootstrap(unittest.TestCase):
+    def test_silny_efekt_p_male(self):
+        y = [0.02, 0.03, 0.025, 0.04, 0.015, 0.03, 0.02, 0.035, 0.028, 0.022]
+        r = boot.boot_mean(y)
+        self.assertLess(r["p_boot"], 0.05)
+        self.assertTrue(r["rozstrzygajace"])
+        self.assertGreater(r["ci95"][0], 0)
+
+    def test_szum_p_duze(self):
+        y = [0.02, -0.03, 0.01, -0.02, 0.03, -0.01, 0.0, -0.02, 0.02, -0.01]
+        r = boot.boot_mean(y)
+        self.assertGreater(r["p_boot"], 0.3)
+        self.assertLess(r["ci95"][0], 0)
+        self.assertGreater(r["ci95"][1], 0)
+
+    def test_powtarzalnosc(self):
+        y = [0.01, 0.02, -0.01, 0.03, 0.0, 0.015, -0.005, 0.02]
+        self.assertEqual(boot.boot_mean(y), boot.boot_mean(y))
+
+    def test_malo_lat_nierozstrzygajace(self):
+        self.assertFalse(boot.boot_mean([0.01, 0.02, 0.03, 0.04, 0.05])["rozstrzygajace"])
+
+    def test_za_malo_danych(self):
+        self.assertIsNone(boot.boot_mean([0.01, 0.02]))
+
+
+class BramkaPrereg(unittest.TestCase):
+    base = {"czynnik": "x", "definicja": "d", "kierunek": 1, "kryterium": "k", "mde_pp_mies": 1.0,
+            "parametry": {"filtr": False}, "pipeline": "pipeline-v9", "proba_nr": 42}
+
+    def _plik(self, d):
+        import json
+        import tempfile
+        f = Path(tempfile.mkdtemp()) / "p.json"
+        f.write_text(json.dumps(d))
+        return f
+
+    def test_zgodny(self):
+        f = self._plik(self.base)
+        self.assertEqual(prereg_gate.problemy(f, {"filtr": False}, wymagaj_commitu=False, freeze={"wersja": "pipeline-v9"}), [])
+
+    def test_inne_parametry(self):
+        f = self._plik(self.base)
+        pr = prereg_gate.problemy(f, {"filtr": True}, wymagaj_commitu=False, freeze={"wersja": "pipeline-v9"})
+        self.assertTrue(any("parametry" in x for x in pr))
+
+    def test_inna_wersja_potoku(self):
+        f = self._plik(self.base)
+        pr = prereg_gate.problemy(f, {"filtr": False}, wymagaj_commitu=False, freeze={"wersja": "pipeline-v10"})
+        self.assertTrue(any("potok" in x for x in pr))
+
+    def test_brak_pola(self):
+        d = dict(self.base)
+        del d["mde_pp_mies"]
+        pr = prereg_gate.problemy(self._plik(d), {"filtr": False}, wymagaj_commitu=False, freeze={"wersja": "pipeline-v9"})
+        self.assertTrue(any("mde_pp_mies" in x for x in pr))
+
+    def test_brak_pliku(self):
+        self.assertEqual(prereg_gate.problemy("/tmp/nie_ma_takiego.json", {}, wymagaj_commitu=False), ["brak pliku prereg"])

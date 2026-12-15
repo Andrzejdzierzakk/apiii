@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bm_test_20y as m  # noqa: E402
+import boot as bootmod  # noqa: E402
 import mde as mdemod  # noqa: E402
 
 ROOT = m.ROOT
@@ -72,7 +73,10 @@ def stats(series):
     ys = math.sqrt(sum((x - ym) ** 2 for x in yearly) / (len(yearly) - 1)) if len(yearly) > 1 else 0
     t_roczny = round(ym / (ys / math.sqrt(len(yearly))), 2) if ys > 0 else None
     prog = mdemod.t_crit_5pct(len(yearly) - 1) if len(yearly) > 1 else None
+    bt = bootmod.boot_mean(yearly, blok_lat=1)
     return {"miesiecy": len(flat), "lat": len(yearly), "srednia_mies_pp": round(mu * 100, 3),
+            "boot_p": bt["p_boot"] if bt else None, "boot_rozstrzygajace": bt["rozstrzygajace"] if bt else None,
+            "boot_ci95_pp_mies": [round(bt["ci95"][0] * 100, 3), round(bt["ci95"][1] * 100, 3)] if bt else None,
             "t_naiwny": round(mu / (sd / math.sqrt(len(flat))), 2) if sd > 0 else None,
             "t_roczny": t_roczny, "prog_t_5pct": prog,
             "istotne_5pct": (abs(t_roczny) > prog) if (t_roczny is not None and prog) else None,
