@@ -1,0 +1,324 @@
+{
+ "sesja": "2026-12-15",
+ "n": 1315,
+ "top25": [
+  {
+   "poz": 1,
+   "ticker": "CCSI",
+   "x": 0.962,
+   "ni_be": 6.1372,
+   "ope_be": 10.9082,
+   "fcf_me": 0.1865,
+   "resff3": 0.6751
+  },
+  {
+   "poz": 2,
+   "ticker": "FTNT",
+   "x": 0.958,
+   "ni_be": 1.4977,
+   "ope_be": 1.6846,
+   "fcf_me": null,
+   "resff3": 0.7795
+  },
+  {
+   "poz": 3,
+   "ticker": "NTAP",
+   "x": 0.933,
+   "ni_be": 1.1019,
+   "ope_be": 1.4456,
+   "fcf_me": 0.0956,
+   "resff3": 0.7455
+  },
+  {
+   "poz": 4,
+   "ticker": "LRCX",
+   "x": 0.924,
+   "ni_be": 0.7161,
+   "ope_be": 0.8082,
+   "fcf_me": null,
+   "resff3": 0.606
+  },
+  {
+   "poz": 5,
+   "ticker": "OGN",
+   "x": 0.923,
+   "ni_be": 0.2487,
+   "ope_be": null,
+   "fcf_me": 0.1546,
+   "resff3": 1.202
+  },
+  {
+   "poz": 6,
+   "ticker": "LNG",
+   "x": 0.921,
+   "ni_be": 0.8584,
+   "ope_be": 1.1512,
+   "fcf_me": null,
+   "resff3": 0.524
+  },
+  {
+   "poz": 7,
+   "ticker": "MAX",
+   "x": 0.919,
+   "ni_be": 6.1594,
+   "ope_be": 5.3173,
+   "fcf_me": null,
+   "resff3": 0.436
+  },
+  {
+   "poz": 8,
+   "ticker": "IRDM",
+   "x": 0.918,
+   "ni_be": 0.2472,
+   "ope_be": 0.5101,
+   "fcf_me": 0.1193,
+   "resff3": 1.532
+  },
+  {
+   "poz": 9,
+   "ticker": "IT",
+   "x": 0.913,
+   "ni_be": 2.2788,
+   "ope_be": 3.2063,
+   "fcf_me": null,
+   "resff3": 0.4169
+  },
+  {
+   "poz": 10,
+   "ticker": "LMT",
+   "x": 0.91,
+   "ni_be": 0.7465,
+   "ope_be": 1.1503,
+   "fcf_me": null,
+   "resff3": 0.4654
+  },
+  {
+   "poz": 11,
+   "ticker": "MTN",
+   "x": 0.91,
+   "ni_be": 0.9874,
+   "ope_be": 1.8553,
+   "fcf_me": null,
+   "resff3": 0.4362
+  },
+  {
+   "poz": 12,
+   "ticker": "MSGE",
+   "x": 0.909,
+   "ni_be": 1.0394,
+   "ope_be": 3.3902,
+   "fcf_me": null,
+   "resff3": 0.4116
+  },
+  {
+   "poz": 13,
+   "ticker": "CF",
+   "x": 0.902,
+   "ni_be": null,
+   "ope_be": 0.4754,
+   "fcf_me": 0.1258,
+   "resff3": 0.61
+  },
+  {
+   "poz": 14,
+   "ticker": "HALO",
+   "x": 0.9,
+   "ni_be": 6.4918,
+   "ope_be": 9.608,
+   "fcf_me": 0.0786,
+   "resff3": 0.4781
+  },
+  {
+   "poz": 15,
+   "ticker": "KFRC",
+   "x": 0.896,
+   "ni_be": 0.2795,
+   "ope_be": 0.4019,
+   "fcf_me": 0.0948,
+   "resff3": 1.0909
+  },
+  {
+   "poz": 16,
+   "ticker": "APA",
+   "x": 0.892,
+   "ni_be": 0.2354,
+   "ope_be": 0.5066,
+   "fcf_me": null,
+   "resff3": 0.9079
+  },
+  {
+   "poz": 17,
+   "ticker": "BLKB",
+   "x": 0.891,
+   "ni_be": 1.3521,
+   "ope_be": 2.2427,
+   "fcf_me": 0.1156,
+   "resff3": 0.2965
+  },
+  {
+   "poz": 18,
+   "ticker": "MUSA",
+   "x": 0.89,
+   "ni_be": 0.7548,
+   "ope_be": 1.1524,
+   "fcf_me": null,
+   "resff3": 0.3765
+  },
+  {
+   "poz": 19,
+   "ticker": "TNET",
+   "x": 0.886,
+   "ni_be": 2.8704,
+   "ope_be": null,
+   "fcf_me": 0.1299,
+   "resff3": 0.3683
+  },
+  {
+   "poz": 20,
+   "ticker": "CON",
+   "x": 0.886,
+   "ni_be": 0.4231,
+   "ope_be": 0.8492,
+   "fcf_me": 0.0691,
+   "resff3": null
+  },
+  {
+   "poz": 21,
+   "ticker": "CHH",
+   "x": 0.886,
+   "ni_be": 2.0411,
+   "ope_be": 2.4742,
+   "fcf_me": null,
+   "resff3": 0.3185
+  },
+  {
+   "poz": 22,
+   "ticker": "TDC",
+   "x": 0.886,
+   "ni_be": 0.5652,
+   "ope_be": 0.8913,
+   "fcf_me": 0.1088,
+   "resff3": 0.3673
+  },
+  {
+   "poz": 23,
+   "ticker": "MSI",
+   "x": 0.885,
+   "ni_be": 0.8938,
+   "ope_be": 1.2398,
+   "fcf_me": null,
+   "resff3": 0.3498
+  },
+  {
+   "poz": 24,
+   "ticker": "SAIC",
+   "x": 0.881,
+   "ni_be": 0.2387,
+   "ope_be": 0.3473,
+   "fcf_me": 0.14,
+   "resff3": 0.6847
+  },
+  {
+   "poz": 25,
+   "ticker": "QLYS",
+   "x": 0.881,
+   "ni_be": 0.3534,
+   "ope_be": 0.3955,
+   "fcf_me": 0.0923,
+   "resff3": 0.6354
+  }
+ ],
+ "dol10": [
+  {
+   "poz": 1306,
+   "ticker": "CELC",
+   "x": 0.043,
+   "ni_be": -1.7606,
+   "ope_be": -1.7124,
+   "fcf_me": -0.0278,
+   "resff3": -1.5777
+  },
+  {
+   "poz": 1307,
+   "ticker": "RETO",
+   "x": 0.037,
+   "ni_be": -0.5834,
+   "ope_be": -0.5517,
+   "fcf_me": null,
+   "resff3": -1.7602
+  },
+  {
+   "poz": 1308,
+   "ticker": "ALIT",
+   "x": 0.035,
+   "ni_be": -2.9665,
+   "ope_be": -2.9598,
+   "fcf_me": null,
+   "resff3": -0.5494
+  },
+  {
+   "poz": 1309,
+   "ticker": "NKTR",
+   "x": 0.035,
+   "ni_be": -1.8256,
+   "ope_be": -1.5596,
+   "fcf_me": -0.1011,
+   "resff3": -0.7093
+  },
+  {
+   "poz": 1310,
+   "ticker": "SRRK",
+   "x": 0.033,
+   "ni_be": -1.5398,
+   "ope_be": -1.5669,
+   "fcf_me": -0.0591,
+   "resff3": -1.4975
+  },
+  {
+   "poz": 1311,
+   "ticker": "AVTX",
+   "x": 0.027,
+   "ni_be": -0.9423,
+   "ope_be": -0.8781,
+   "fcf_me": null,
+   "resff3": -1.4855
+  },
+  {
+   "poz": 1312,
+   "ticker": "SNDX",
+   "x": 0.026,
+   "ni_be": -4.4159,
+   "ope_be": -4.2253,
+   "fcf_me": -0.1702,
+   "resff3": -0.6674
+  },
+  {
+   "poz": 1313,
+   "ticker": "RBLX",
+   "x": 0.02,
+   "ni_be": -2.7208,
+   "ope_be": -3.1278,
+   "fcf_me": null,
+   "resff3": -0.7524
+  },
+  {
+   "poz": 1314,
+   "ticker": "FCUV",
+   "x": 0.02,
+   "ni_be": -1.8609,
+   "ope_be": -1.902,
+   "fcf_me": -1.3864,
+   "resff3": -0.6996
+  },
+  {
+   "poz": 1315,
+   "ticker": "INBX",
+   "x": 0.015,
+   "ni_be": -17.5222,
+   "ope_be": -16.8929,
+   "fcf_me": -0.1322,
+   "resff3": null
+  }
+ ],
+ "uwaga": "Ranking v5 bez testu; składniki qmj pominięty; resff3 przybliżony. Nie rekomendacja transakcji."
+}
