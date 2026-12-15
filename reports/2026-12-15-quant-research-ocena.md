@@ -41,3 +41,6 @@ Używane w tej sesji przez narzędzie Skill: dopiero teraz `quant-research`. Wcz
 | issuance (prawda), cały | −0,08 | 0,57 | 0,01 |
 | momentum 12-1, cały | −0,25 | 0,49 | 0,00 |
 Poprzednia tabela (N=41, liczby wpisane ręcznie) jest zastąpiona. Wniosek bez zmian: żaden wynik nie przekracza szumu; B/M i issuance nierozstrzygnięte (MDE B/M 1,3–1,6 pp/mies. wobec obserwowanych 0,3–0,7). Uwaga: „t naiwny optymistyczny” nie zawsze (Q5-sr: 1,76 vs 1,86).
+
+
+## Aktualizacja 3 (pipeline-v6, filtr główny, N=44): patrz `reports/2026-12-15-filtr-glowny.md` (DSR: B/M 0,15; B/M 2020–2026 0,29; issuance 0,03; momentum 0,05). Tabele wyżej oparte na wariantach bez filtra są diagnostyczne.

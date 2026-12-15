@@ -1,4 +1,31 @@
 {
+ "_meta": {
+  "prereg": {
+   "prereg": "data/prereg/2026-12-15-bm_v3_filtr_glowny.json",
+   "sha256": "76fdf4a1257ba14b5564e3a4e8dcb80101b63b9a14fc253a4163976f6e7cd871",
+   "proba_nr": 43
+  },
+  "pipeline": "pipeline-v6",
+  "parametry": {
+   "test": "bm_v3",
+   "filtr_glowny": {
+    "cena_nominalna_min_usd": 5.0,
+    "plynnosc_percentyl_min": 20,
+    "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+    "kolejnosc": "cena_potem_plynnosc"
+   },
+   "warianty": [
+    "bez_filtra",
+    "filtr_glowny"
+   ],
+   "podokresy": [
+    "2009-2019",
+    "2020-2026"
+   ],
+   "kapital": "najwczesniej_zlozony_10K",
+   "akcje": "dei_okladka"
+  }
+ },
  "bez_filtra": {
   "2009-2019": {
    "Q5-Q1": {
@@ -122,126 +149,126 @@
    }
   }
  },
- "filtr_cena5_mcap100": {
+ "filtr_glowny": {
   "2009-2019": {
    "Q5-Q1": {
     "miesiecy": 120,
     "lat": 10,
-    "srednia_mies_pp": -0.23,
-    "boot_p": 0.4792,
+    "srednia_mies_pp": 0.068,
+    "boot_p": 0.8646,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
-     -0.859,
-     0.455
+     -0.748,
+     0.854
     ],
-    "t_naiwny": -0.49,
-    "t_roczny": -0.65,
+    "t_naiwny": 0.14,
+    "t_roczny": 0.16,
     "prog_t_5pct": 2.262,
     "istotne_5pct": false,
-    "mde_pp_mies_80pct": 1.09
+    "mde_pp_mies_80pct": 1.338
    },
    "Q5-sr": {
     "miesiecy": 120,
     "lat": 10,
-    "srednia_mies_pp": -0.042,
-    "boot_p": 0.8342,
+    "srednia_mies_pp": 0.267,
+    "boot_p": 0.2154,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
-     -0.494,
-     0.456
+     -0.162,
+     0.687
     ],
-    "t_naiwny": -0.16,
-    "t_roczny": -0.16,
+    "t_naiwny": 1.0,
+    "t_roczny": 1.17,
     "prog_t_5pct": 2.262,
     "istotne_5pct": false,
-    "mde_pp_mies_80pct": 0.788
+    "mde_pp_mies_80pct": 0.71
    },
    "n": {
-    "2010": 42,
-    "2011": 85,
-    "2012": 93,
-    "2013": 101,
-    "2014": 96,
-    "2015": 95,
-    "2016": 120,
-    "2017": 123,
-    "2018": 126,
-    "2019": 123
+    "2010": 33,
+    "2011": 73,
+    "2012": 84,
+    "2013": 88,
+    "2014": 87,
+    "2015": 85,
+    "2016": 105,
+    "2017": 106,
+    "2018": 111,
+    "2019": 112
    }
   },
   "2020-2026": {
    "Q5-Q1": {
     "miesiecy": 60,
     "lat": 5,
-    "srednia_mies_pp": 1.446,
-    "boot_p": 0.0386,
+    "srednia_mies_pp": 1.372,
+    "boot_p": 0.1116,
     "boot_rozstrzygajace": false,
     "boot_ci95_pp_mies": [
-     0.008,
-     3.5
+     -0.065,
+     3.306
     ],
-    "t_naiwny": 2.0,
-    "t_roczny": 1.44,
+    "t_naiwny": 1.96,
+    "t_roczny": 1.41,
     "prog_t_5pct": 2.776,
     "istotne_5pct": false,
-    "mde_pp_mies_80pct": 3.624
+    "mde_pp_mies_80pct": 3.509
    },
    "Q5-sr": {
     "miesiecy": 60,
     "lat": 5,
-    "srednia_mies_pp": 0.803,
-    "boot_p": 0.122,
+    "srednia_mies_pp": 0.844,
+    "boot_p": 0.0946,
     "boot_rozstrzygajace": false,
     "boot_ci95_pp_mies": [
-     -0.05,
-     1.9
+     -0.075,
+     2.14
     ],
-    "t_naiwny": 1.91,
-    "t_roczny": 1.37,
+    "t_naiwny": 2.03,
+    "t_roczny": 1.33,
     "prog_t_5pct": 2.776,
     "istotne_5pct": false,
-    "mde_pp_mies_80pct": 2.12
+    "mde_pp_mies_80pct": 2.295
    },
    "n": {
-    "2020": 154,
-    "2021": 155,
-    "2022": 164,
-    "2023": 161,
-    "2024": 172
+    "2020": 131,
+    "2021": 131,
+    "2022": 141,
+    "2023": 139,
+    "2024": 149
    }
   },
   "caly": {
    "Q5-Q1": {
     "miesiecy": 180,
     "lat": 15,
-    "srednia_mies_pp": 0.329,
-    "boot_p": 0.46,
+    "srednia_mies_pp": 0.502,
+    "boot_p": 0.2356,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
-     -0.416,
-     1.227
+     -0.291,
+     1.375
     ],
-    "t_naiwny": 0.83,
-    "t_roczny": 0.75,
+    "t_naiwny": 1.24,
+    "t_roczny": 1.13,
     "prog_t_5pct": 2.145,
     "istotne_5pct": false,
-    "mde_pp_mies_80pct": 1.312
+    "mde_pp_mies_80pct": 1.323
    },
    "Q5-sr": {
     "miesiecy": 180,
     "lat": 15,
-    "srednia_mies_pp": 0.24,
-    "boot_p": 0.3688,
+    "srednia_mies_pp": 0.459,
+    "boot_p": 0.04,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
-     -0.233,
-     0.778
+     0.015,
+     0.979
     ],
-    "t_naiwny": 1.05,
-    "t_roczny": 0.9,
+    "t_naiwny": 2.04,
+    "t_roczny": 1.79,
     "prog_t_5pct": 2.145,
     "istotne_5pct": false,
-    "mde_pp_mies_80pct": 0.8
+    "mde_pp_mies_80pct": 0.768
    }
   }
  }
