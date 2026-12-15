@@ -1,0 +1,722 @@
+{
+ "USA": {
+  "Mkt-RF": {
+   "pelny": {
+    "srednia_pct_mies": 0.597,
+    "t_NW": 3.6,
+    "MDE_pct_mies": 0.465,
+    "miesiecy": 760,
+    "od_do": [
+     196307,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.48,
+    "t_NW": 2.34,
+    "MDE_pct_mies": 0.574,
+    "miesiecy": 498,
+    "od_do": [
+     196307,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.82,
+    "t_NW": 2.98,
+    "MDE_pct_mies": 0.771,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 1.151,
+    "t_NW": 4.79,
+    "MDE_pct_mies": 0.673,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "SMB": {
+   "pelny": {
+    "srednia_pct_mies": 0.181,
+    "t_NW": 1.5,
+    "MDE_pct_mies": 0.34,
+    "miesiecy": 760,
+    "od_do": [
+     196307,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.297,
+    "t_NW": 1.79,
+    "MDE_pct_mies": 0.465,
+    "miesiecy": 498,
+    "od_do": [
+     196307,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": -0.038,
+    "t_NW": -0.26,
+    "MDE_pct_mies": 0.406,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": -0.102,
+    "t_NW": -0.56,
+    "MDE_pct_mies": 0.512,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "HML": {
+   "pelny": {
+    "srednia_pct_mies": 0.298,
+    "t_NW": 2.25,
+    "MDE_pct_mies": 0.372,
+    "miesiecy": 760,
+    "od_do": [
+     196307,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.461,
+    "t_NW": 2.92,
+    "MDE_pct_mies": 0.443,
+    "miesiecy": 498,
+    "od_do": [
+     196307,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": -0.012,
+    "t_NW": -0.06,
+    "MDE_pct_mies": 0.627,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": -0.066,
+    "t_NW": -0.24,
+    "MDE_pct_mies": 0.791,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "RMW": {
+   "pelny": {
+    "srednia_pct_mies": 0.244,
+    "t_NW": 2.49,
+    "MDE_pct_mies": 0.274,
+    "miesiecy": 760,
+    "od_do": [
+     196307,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.254,
+    "t_NW": 1.99,
+    "MDE_pct_mies": 0.359,
+    "miesiecy": 498,
+    "od_do": [
+     196307,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.223,
+    "t_NW": 1.54,
+    "MDE_pct_mies": 0.405,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.254,
+    "t_NW": 1.91,
+    "MDE_pct_mies": 0.371,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "CMA": {
+   "pelny": {
+    "srednia_pct_mies": 0.252,
+    "t_NW": 2.8,
+    "MDE_pct_mies": 0.252,
+    "miesiecy": 760,
+    "od_do": [
+     196307,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.363,
+    "t_NW": 3.25,
+    "MDE_pct_mies": 0.313,
+    "miesiecy": 498,
+    "od_do": [
+     196307,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.041,
+    "t_NW": 0.29,
+    "MDE_pct_mies": 0.386,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.049,
+    "t_NW": 0.27,
+    "MDE_pct_mies": 0.496,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "MOM": {
+   "pelny": {
+    "srednia_pct_mies": 0.61,
+    "t_NW": 4.82,
+    "MDE_pct_mies": 0.355,
+    "miesiecy": 1198,
+    "od_do": [
+     192701,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.747,
+    "t_NW": 5.51,
+    "MDE_pct_mies": 0.38,
+    "miesiecy": 936,
+    "od_do": [
+     192701,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.123,
+    "t_NW": 0.42,
+    "MDE_pct_mies": 0.822,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.169,
+    "t_NW": 0.81,
+    "MDE_pct_mies": 0.584,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  }
+ },
+ "Developed": {
+  "Mkt-RF": {
+   "pelny": {
+    "srednia_pct_mies": 0.554,
+    "t_NW": 2.54,
+    "MDE_pct_mies": 0.612,
+    "miesiecy": 436,
+    "od_do": [
+     199007,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.374,
+    "t_NW": 1.11,
+    "MDE_pct_mies": 0.941,
+    "miesiecy": 174,
+    "od_do": [
+     199007,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.674,
+    "t_NW": 2.37,
+    "MDE_pct_mies": 0.797,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.895,
+    "t_NW": 3.62,
+    "MDE_pct_mies": 0.692,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "SMB": {
+   "pelny": {
+    "srednia_pct_mies": 0.007,
+    "t_NW": 0.07,
+    "MDE_pct_mies": 0.291,
+    "miesiecy": 436,
+    "od_do": [
+     199007,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.145,
+    "t_NW": 0.76,
+    "MDE_pct_mies": 0.536,
+    "miesiecy": 174,
+    "od_do": [
+     199007,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": -0.085,
+    "t_NW": -0.77,
+    "MDE_pct_mies": 0.309,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": -0.156,
+    "t_NW": -1.23,
+    "MDE_pct_mies": 0.354,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "HML": {
+   "pelny": {
+    "srednia_pct_mies": 0.265,
+    "t_NW": 1.45,
+    "MDE_pct_mies": 0.512,
+    "miesiecy": 436,
+    "od_do": [
+     199007,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.56,
+    "t_NW": 1.64,
+    "MDE_pct_mies": 0.955,
+    "miesiecy": 174,
+    "od_do": [
+     199007,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.069,
+    "t_NW": 0.36,
+    "MDE_pct_mies": 0.531,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": -0.049,
+    "t_NW": -0.21,
+    "MDE_pct_mies": 0.662,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "RMW": {
+   "pelny": {
+    "srednia_pct_mies": 0.305,
+    "t_NW": 3.73,
+    "MDE_pct_mies": 0.229,
+    "miesiecy": 436,
+    "od_do": [
+     199007,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.389,
+    "t_NW": 2.46,
+    "MDE_pct_mies": 0.443,
+    "miesiecy": 174,
+    "od_do": [
+     199007,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.249,
+    "t_NW": 2.97,
+    "MDE_pct_mies": 0.235,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.296,
+    "t_NW": 3.58,
+    "MDE_pct_mies": 0.231,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "CMA": {
+   "pelny": {
+    "srednia_pct_mies": 0.21,
+    "t_NW": 1.56,
+    "MDE_pct_mies": 0.377,
+    "miesiecy": 436,
+    "od_do": [
+     199007,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.375,
+    "t_NW": 1.43,
+    "MDE_pct_mies": 0.736,
+    "miesiecy": 174,
+    "od_do": [
+     199007,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.1,
+    "t_NW": 0.74,
+    "MDE_pct_mies": 0.376,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.029,
+    "t_NW": 0.19,
+    "MDE_pct_mies": 0.422,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "MOM": {
+   "pelny": {
+    "srednia_pct_mies": 0.534,
+    "t_NW": 2.97,
+    "MDE_pct_mies": 0.504,
+    "miesiecy": 432,
+    "od_do": [
+     199011,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.769,
+    "t_NW": 2.61,
+    "MDE_pct_mies": 0.827,
+    "miesiecy": 170,
+    "od_do": [
+     199011,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.381,
+    "t_NW": 1.74,
+    "MDE_pct_mies": 0.616,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.43,
+    "t_NW": 2.78,
+    "MDE_pct_mies": 0.434,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  }
+ },
+ "Emerging": {
+  "Mkt-RF": {
+   "pelny": {
+    "srednia_pct_mies": 0.661,
+    "t_NW": 2.03,
+    "MDE_pct_mies": 0.912,
+    "miesiecy": 448,
+    "od_do": [
+     198907,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.609,
+    "t_NW": 1.12,
+    "MDE_pct_mies": 1.527,
+    "miesiecy": 186,
+    "od_do": [
+     198907,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.698,
+    "t_NW": 1.76,
+    "MDE_pct_mies": 1.108,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.566,
+    "t_NW": 1.74,
+    "MDE_pct_mies": 0.91,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "SMB": {
+   "pelny": {
+    "srednia_pct_mies": 0.12,
+    "t_NW": 0.93,
+    "MDE_pct_mies": 0.361,
+    "miesiecy": 448,
+    "od_do": [
+     198907,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.37,
+    "t_NW": 1.52,
+    "MDE_pct_mies": 0.683,
+    "miesiecy": 186,
+    "od_do": [
+     198907,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": -0.058,
+    "t_NW": -0.47,
+    "MDE_pct_mies": 0.347,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.046,
+    "t_NW": 0.42,
+    "MDE_pct_mies": 0.305,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "HML": {
+   "pelny": {
+    "srednia_pct_mies": 0.665,
+    "t_NW": 4.15,
+    "MDE_pct_mies": 0.449,
+    "miesiecy": 448,
+    "od_do": [
+     198907,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.895,
+    "t_NW": 3.03,
+    "MDE_pct_mies": 0.827,
+    "miesiecy": 186,
+    "od_do": [
+     198907,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.502,
+    "t_NW": 2.97,
+    "MDE_pct_mies": 0.474,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.427,
+    "t_NW": 1.96,
+    "MDE_pct_mies": 0.61,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "RMW": {
+   "pelny": {
+    "srednia_pct_mies": 0.227,
+    "t_NW": 2.36,
+    "MDE_pct_mies": 0.27,
+    "miesiecy": 424,
+    "od_do": [
+     198907,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.247,
+    "t_NW": 1.2,
+    "MDE_pct_mies": 0.578,
+    "miesiecy": 162,
+    "od_do": [
+     198907,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.215,
+    "t_NW": 2.41,
+    "MDE_pct_mies": 0.25,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.274,
+    "t_NW": 3.52,
+    "MDE_pct_mies": 0.218,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  },
+  "CMA": {
+   "pelny": {
+    "srednia_pct_mies": 0.244,
+    "t_NW": 2.18,
+    "MDE_pct_mies": 0.313,
+    "miesiecy": 412,
+    "od_do": [
+     198907,
+     202610
+    ]
+   },
+   "przed_2005": {
+    "srednia_pct_mies": 0.302,
+    "t_NW": 1.52,
+    "MDE_pct_mies": 0.556,
+    "miesiecy": 150,
+    "od_do": [
+     198907,
+     200412
+    ]
+   },
+   "2005_2026": {
+    "srednia_pct_mies": 0.211,
+    "t_NW": 1.59,
+    "MDE_pct_mies": 0.372,
+    "miesiecy": 262,
+    "od_do": [
+     200501,
+     202610
+    ]
+   },
+   "okno_BM_2009_2025": {
+    "srednia_pct_mies": 0.188,
+    "t_NW": 1.31,
+    "MDE_pct_mies": 0.401,
+    "miesiecy": 192,
+    "od_do": [
+     200907,
+     202506
+    ]
+   }
+  }
+ }
+}
