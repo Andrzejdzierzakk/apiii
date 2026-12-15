@@ -1,0 +1,18 @@
+{
+ "wersja": "pipeline-v1",
+ "data": "2026-12-15",
+ "git_head_przed_zamrozeniem": "c6e7bad70077b0c706369d6bdfcd5e4a2947b357",
+ "testy": "OK",
+ "pliki": {
+  "scripts/bm_test_20y.py": "81bbb10d51e99050c581bf93dfb2b244807ef3ef40ed41086222e8a5724fe7c9",
+  "scripts/bm_test_v2.py": "b33f1c8df16845fffb970a4d56a8c5e13d9408db8fe3f2484d090831852bfccc",
+  "scripts/bm_test_v3.py": "c882ac81d2b50629d1a1e604b2a7b420dde484e2529cf230f67ff861ce8c888e",
+  "scripts/issuance_test.py": "15691e164737a0963d7c16f955bdc0f1543ce9f643a4716af0f7ec6c43c3fbf8",
+  "scripts/audit_issuance.py": "33a429030433d03e074af1b9918f6cb6b585e3c3d2142f78b518bd97e8bc8d92",
+  "scripts/calibrate_momentum.py": "bd6581fc753acda7cfd69c004501b521a6e4c506117415c90a21eb7a6dc5903d",
+  "scripts/mde.py": "4f1c66d28dc548fa931ca5784c9ecc96345f07492da0ac5e8412545aa565872c",
+  "scripts/verify_quotes.py": "1ef88308a358fd746a3e99cd10748b34ab651f71a5e044915cdefd4c6980a7d6",
+  "scripts/trial_registry.py": "fe7d1770f3fc1ebebd2a7bf355698adac073d5e3f830daad277adedf6fce04fb",
+  "tests/test_pipeline.py": "163c9d9d2097f9180caad40aa1a13a89e2b73d2951162fff03d7db300156e9f6"
+ }
+}

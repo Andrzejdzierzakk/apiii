@@ -9,7 +9,8 @@
 ## Model (14.12.2026): BRAK potwierdzonego czynnika wyboru spółek
 - 37 prób na 3 uniwersach (70/241/495 spółek): 0 czynników przeszło Holma + `robust()`; najlepszy log_adv Holm=0,7875 [PRZETESTOWANE]. Uczciwy punkt odniesienia: „nie robić nic" i SMH. Bramki H1–H4 = flagi ryzyka; H5 = weto. Rankingi v3/v4 tylko archiwalnie.
 - Rekomendacja: koszyk zamiast pojedynczego wyboru; rotacja podatkowa chwilowo wstrzymana na prośbę użytkownika.
-- Anty-przeuczenie: `prereg.py` przed testem (licznik prób ≥37), Holm, holdout 2025+, spread vs ŚREDNIA, bootstrap blokami 2 kwartałów, `robust()` obowiązkowy.
+- Anty-przeuczenie: `prereg.py` przed testem (licznik prób: `data/trial_registry.json`, baza 37 + nowe; każdy wariant = nowa próba), Holm, holdout 2025+, spread vs ŚREDNIA, bootstrap blokami 2 kwartałów, `robust()` obowiązkowy.
+- Zamrożony potok (od 15.12.2026): przed testem `python3 -I scripts/pipeline_freeze.py --check`; prereg wymaga jawnego kryterium i MDE (`scripts/mde.py`); „brak efektu" wolno raportować tylko z MDE. Zmiana plików potoku = testy (`tests/`) + ponowne zamrożenie. Audyt: `reports/2026-12-15-audyt-metodyki.md`.
 - Historia, lista „Wyrzucone”, uzasadnienia: `reports/2026-12-14-stan-modelu.md`, `HANDOFF.md`.
 
 ## Token Guard (Web Bash & Context)

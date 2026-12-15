@@ -1,23 +1,42 @@
 #!/usr/bin/env python3
-"""Pre-rejestracja czynnika PRZED testem: zapis hipotezy, kierunku i kryterium sukcesu do data/prereg/.
-Użycie: python3 scripts/prereg.py <nazwa> "<definicja>" <kierunek +1|-1> "<źródło/literatura>"
-Plik nie może być nadpisany; zapisuje hash HEAD, żeby było widać, że powstał przed wynikiem."""
+"""Pre-rejestracja czynnika PRZED testem: zapis hipotezy, kierunku, DOKŁADNEGO kryterium i MDE do data/prereg/.
+
+Użycie:
+  python3 scripts/prereg.py <nazwa> "<definicja z filtrami, oknem, rebalansem, statystyką>" <kierunek +1|-1> "<źródło/literatura>" "<kryterium sukcesu>" <MDE_pp_mies>
+
+Wymagane: kryterium sukcesu (np. 't_roczny>=2,5 w podokresach 2009-2019 i 2020-2026, ten sam znak') i MDE (pp/mies. z scripts/mde.py;
+test o MDE wyższym niż spodziewany efekt z literatury jest oznaczany jako NIEROZSTRZYGAJĄCY).
+Przed zapisem: sprawdza zamrożony potok (data/pipeline_freeze.json); gdy pliki się zmieniły, odmawia.
+Numer próby pochodzi z rejestru data/trial_registry.json. Plik nie może być nadpisany.
+"""
 import json
 import subprocess
 import sys
 from datetime import datetime
 from pathlib import Path
 
-name, definicja, kierunek, zrodlo = sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4]
-f = Path(__file__).resolve().parent.parent / "data" / "prereg" / f"{datetime.now():%Y-%m-%d}-{name}.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pipeline_freeze  # noqa: E402
+import trial_registry  # noqa: E402
+
+if len(sys.argv) != 7:
+    sys.exit(__doc__)
+name, definicja, kierunek, zrodlo, kryterium, mde = sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4], sys.argv[5], float(sys.argv[6])
+ok, powody = pipeline_freeze.check()
+if not ok:
+    sys.exit("Potok zmieniony po zamrożeniu: " + "; ".join(powody) + ". Zamroź ponownie (scripts/pipeline_freeze.py) po testach.")
+root = Path(__file__).resolve().parent.parent
+f = root / "data" / "prereg" / f"{datetime.now():%Y-%m-%d}-{name}.json"
 if f.exists():
     sys.exit(f"{f.name} istnieje — pre-rejestracji się nie zmienia; nowa wersja = nowa nazwa (liczy się jako kolejna próba)")
 f.parent.mkdir(parents=True, exist_ok=True)
+nr = trial_registry.next_id()
 f.write_text(json.dumps({
     "czynnik": name, "definicja": definicja, "kierunek": kierunek, "zrodlo": zrodlo,
     "zapisano": datetime.now().isoformat(timespec="seconds"),
     "git_head": subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip(),
-    "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
-    "proba_nr": len([x for x in f.parent.glob("*.json") if "_wynik" not in x.name]) + 1 + 22,  # +22 czynników testu szerokiego
+    "kryterium": kryterium, "mde_pp_mies": mde, "pipeline": pipeline_freeze.load()["wersja"],
+    "proba_nr": nr,
 }, indent=1, ensure_ascii=False))
-print("zapisano", f.name)
+trial_registry.register(name, str(f.relative_to(root)))
+print(f"zapisano {f.name} jako próba #{nr}; MDE={mde} pp/mies.")

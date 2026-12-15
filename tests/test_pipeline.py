@@ -1,0 +1,113 @@
+"""Testy jednostkowe zamrożonego potoku: znane wyniki, znaki, skale, odporność na splity.
+Uruchomienie: python3 -I -m unittest discover -s tests -v
+"""
+import sys
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import audit_issuance as au  # noqa: E402
+import bm_test_20y as m  # noqa: E402
+import bm_test_v2 as v2  # noqa: E402
+import bm_test_v3 as v3  # noqa: E402
+import calibrate_momentum as cal  # noqa: E402
+import mde  # noqa: E402
+
+
+def ts(s):
+    return int(datetime.strptime(s, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp())
+
+
+class SplitFactor(unittest.TestCase):
+    def test_brak_splitow(self):
+        self.assertEqual(v2.split_factor_after([], 2020), 1.0)
+
+    def test_tylko_splity_po_dacie(self):
+        splits = [(ts("2019-06-01"), 2.0), (ts("2021-08-01"), 4.0)]
+        self.assertEqual(v2.split_factor_after(splits, 2020), 4.0)   # po 31.12.2020 tylko 4:1
+        self.assertEqual(v2.split_factor_after(splits, 2018), 8.0)   # po 31.12.2018 oba
+        self.assertEqual(v2.split_factor_after(splits, 2022), 1.0)
+
+
+class Kwintyle(unittest.TestCase):
+    def test_kwintyle_znana_kolejnosc(self):
+        vals = [(float(i), float(i)) for i in range(50)]  # sygnał = zwrot
+        q = m.quintile_stats(vals)
+        self.assertEqual(len(q), 5)
+        self.assertTrue(all(q[i] < q[i + 1] for i in range(4)))
+        self.assertAlmostEqual(q[0], 4.5)   # średnia 0..9
+        self.assertAlmostEqual(q[4], 44.5)  # średnia 40..49
+
+    def test_za_mala_probka(self):
+        self.assertIsNone(m.quintile_stats([(1.0, 1.0)] * 10))
+
+
+class Statystyki(unittest.TestCase):
+    def test_srednia_i_t(self):
+        series = [[0.01] * 12, [0.03] * 12]
+        s = v2.stats(series)
+        self.assertAlmostEqual(s["srednia_mies_pp"], 2.0, places=3)
+        self.assertEqual(s["lat"], 2)
+
+    def test_za_malo_danych(self):
+        self.assertIsNone(v2.stats([[0.01, 0.02]]))
+
+
+class Issuance(unittest.TestCase):
+    def test_znany_blad_starej_heurystyki(self):
+        # split 4:1 bez emisji: r=4 -> stara heurystyka daje +100% (błąd), prawda = 0
+        self.assertAlmostEqual(au.heur(4.0), 1.0)
+        self.assertAlmostEqual(4.0 / 4.0 - 1, 0.0)
+
+    def test_split_2_do_1_dziala(self):
+        self.assertAlmostEqual(au.heur(2.0), 0.0)
+        self.assertAlmostEqual(au.heur(10.0), 0.0)
+
+
+class KapitalizacjaV3(unittest.TestCase):
+    def test_bm_niezalezne_od_pozniejszego_splitu(self):
+        # bilans 31.12.2020: kapitał 100; okładka 10.02.2021: 10 akcji; cena z dnia okładki 20 USD (nominalna)
+        # później split 2:1 (sierpień 2021) => Yahoo close w lutym 2021 = 10 (skorygowany)
+        eq_rows = [{"end": "2020-12-31", "val": 100.0, "form": "10-K", "filed": "2021-02-10"}]
+        sh_rows = [{"end": "2021-02-10", "val": 10}]
+        d = {"mon": {(2021, 2): (10.0, 10.0)}, "splits": [(ts("2021-08-01"), 2.0)]}
+        out = v3.bm_by_year(eq_rows, sh_rows, d)
+        bm, mcap = out[2020]
+        self.assertAlmostEqual(mcap, 200.0)   # 20 USD * 10 akcji
+        self.assertAlmostEqual(bm, 0.5)
+
+    def test_bm_ten_sam_bez_splitu(self):
+        eq_rows = [{"end": "2020-12-31", "val": 100.0, "form": "10-K", "filed": "2021-02-10"}]
+        sh_rows = [{"end": "2021-02-10", "val": 10}]
+        d = {"mon": {(2021, 2): (20.0, 20.0)}, "splits": []}
+        self.assertAlmostEqual(v3.bm_by_year(eq_rows, sh_rows, d)[2020][0], 0.5)
+
+
+class Kalibracja(unittest.TestCase):
+    def test_wstrzykniety_efekt_ma_dodatni_znak(self):
+        rng = np.random.default_rng(1)
+        s = np.mean([cal.quint_spread(rng.random(500), rng.normal(0, 0.05, 500), delta=0.02) for _ in range(300)])
+        self.assertGreater(s, 0.015)   # spodziewane ~0.02
+        self.assertLess(s, 0.025)
+
+    def test_placebo_blisko_zera(self):
+        rng = np.random.default_rng(2)
+        s = [cal.quint_spread(rng.random(500), rng.normal(0, 0.05, 500)) for _ in range(500)]
+        self.assertLess(abs(np.mean(s)), 0.005)
+
+
+class MDE(unittest.TestCase):
+    def test_znana_wartosc(self):
+        # (1.96+0.8416)*sd/sqrt(n): sd=4, n=100 => 2.8016*4/10 = 1.1206
+        self.assertAlmostEqual(mde.mde_pp(4.0, 100), 1.1206, places=3)
+
+    def test_maleje_z_n(self):
+        self.assertGreater(mde.mde_pp(4.0, 50), mde.mde_pp(4.0, 200))
+
+
+if __name__ == "__main__":
+    unittest.main()

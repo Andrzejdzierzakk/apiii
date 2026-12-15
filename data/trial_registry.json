@@ -1,0 +1,41 @@
+{
+ "baza": 37,
+ "zrodlo_bazy": "CLAUDE.md i reports/2026-12-14-stan-modelu.md; nieodtwarzalna z plików (35 z plików + 2 bez śladu)",
+ "proby": [
+  {
+   "id": 38,
+   "nazwa": "bm_20y_podokresy (v1)",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-bm_20y_podokresy.json",
+   "uwaga": "WADLIWA (adjclose + akcje z bilansu, błąd splitów); liczona jako próba"
+  },
+  {
+   "id": 39,
+   "nazwa": "bm_test_v2",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-bm_20y_podokresy.json",
+   "uwaga": "wariant B/M; niespójne jednostki (akcje z ramek); liczony jako próba"
+  },
+  {
+   "id": 40,
+   "nazwa": "bm_test_v3",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-bm_20y_podokresy.json",
+   "uwaga": "wariant B/M; spójne jednostki (dei okładki); wynik wiążący"
+  },
+  {
+   "id": 41,
+   "nazwa": "issuance_splity_v2",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-issuance_splity_v2.json",
+   "uwaga": "powtórzenie issuance po naprawie splitów"
+  }
+ ],
+ "kalibracje_nie_liczone": [
+  {
+   "nazwa": "momentum_kalibracja",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-momentum_kalibracja.json"
+  }
+ ]
+}
