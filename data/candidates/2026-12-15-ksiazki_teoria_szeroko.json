@@ -1,0 +1,14 @@
+{"uwaga_ogolna":"CYTOWANE wg agenta = cytat z abstraktu OpenAlex lub fragmentu strony; dosłowność NIE potwierdzona bajt-w-bajt. Źródła pierwotne (JT 1993, Piotroski 2000, Greenblatt, Graham, CPV, Ang-Hodrick) NIEotwarte: hosty niedostępne (DNS).","kandydaci":[
+{"czynnik":"Betting Against Beta (niska beta)","zrodlo_url":"https://api.openalex.org/works?search=betting%20against%20beta&per-page=3","cytat":"We present a model with leverage and margin constraints that vary across investors and time.","kierunek":"+1","dosłowność":"abstrakt OpenAlex","tag":"CYTOWANE"},
+{"czynnik":"Quality minus Junk (QMJ)","zrodlo_url":"https://api.openalex.org/works?search=quality%20minus%20junk&per-page=3","cytat":"We define quality as characteristics that investors should be willing to pay a higher price for.","kierunek":"+1","dosłowność":"abstrakt OpenAlex","tag":"CYTOWANE"},
+{"czynnik":"Inwestycje (q-factor, ΔA/A)","zrodlo_url":"https://api.openalex.org/works?search=Returns%20on%20Investment%20Factors%20Hou%20Xue%20Zhang&per-page=3","cytat":"is described by its sensitivities to the market factor, a size factor,","kierunek":"-1","uwaga":"cytat z przeglądu, fragment dotyczy modelu, nie czynnika","dosłowność":"niepotwierdzona","tag":"CYTOWANE"},
+{"czynnik":"Rentowność ROE (q-factor)","zrodlo_url":"https://api.openalex.org/works?search=Returns%20on%20Investment%20Factors%20Hou%20Xue%20Zhang&per-page=3","cytat":"is described by its sensitivities to the market factor, a size factor,","kierunek":"+1","uwaga":"fragment ogólny","dosłowność":"niepotwierdzona","tag":"CYTOWANE"},
+{"czynnik":"Oczekiwany wzrost inwestycji (augmented q)","zrodlo_url":"https://api.openalex.org/works?search=Returns%20on%20Investment%20Factors%20Hou%20Xue%20Zhang&per-page=3","cytat":"In the investment theory, firms with high expected investment growth earn higher expected returns","kierunek":"+1","dosłowność":"abstrakt OpenAlex","tag":"CYTOWANE"},
+{"czynnik":"Momentum 12-1 (JT)","zrodlo_url":null,"cytat":null,"kierunek":"+1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"F-score Piotroski (9 sygnałów)","zrodlo_url":null,"cytat":null,"kierunek":"+1","uwaga":"oryginał nieotwarty","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Magic Formula (Greenblatt)","zrodlo_url":null,"cytat":null,"kierunek":"+1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Graham: E/P i P/B","zrodlo_url":null,"cytat":null,"kierunek":"+1","uwaga":"progi z pamięci","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Value spread ROE (CPV)","zrodlo_url":null,"cytat":null,"kierunek":"+1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Idiosyncratic volatility (Ang-Hodrick-Xing-Zhang)","zrodlo_url":null,"cytat":null,"kierunek":"-1","tag":"NIEZWERYFIKOWANE"},
+{"czynnik":"Low-risk (ryzyko całkowite)","zrodlo_url":null,"cytat":null,"kierunek":"+1","uwaga":"może dublować BAB","tag":"NIEZWERYFIKOWANE"}
+]}
