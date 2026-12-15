@@ -1,0 +1,48 @@
+{
+ "czynnik": "kompozyt-jkp-10-cech-v1",
+ "definicja": "Równoważony kompozyt 10 cech JKP (vw_cap, long-short, znak wg orientacji JKP: dodatni = oczekiwany premia), miesięczna średnia arytmetyczna 10 serii; region world_ex_us; okno 2005-01..2025-12; podokresy 2005-2014 i 2015-2025; brak wyboru cech (wszystkie 10 z listy). Cechy: o_score, z_score, kz_index, sale_gr1, sale_gr3, ebit_sale, niq_su, saleq_su, sale_me, ni_inc8q. Dane z data.jkpfactors.com (pobrane 15.12.2026, zakres do 2025-12-31). UWAGA: brak świeżego OOS w danych JKP; wynik to co najwyżej wstępny dowód kierunku, nie dowód OOS.",
+ "kierunek": 1,
+ "zrodlo": "Jensen, Kelly, Pedersen (2023) JF, dane JKP; orientacja znaków wg dokumentacji JKP [ZAŁOŻENIE: nie zweryfikowano w pełnym tekście]",
+ "zapisano": "2026-12-15T21:24:14",
+ "git_head": "e9d549cc2a8684fe4410f21f2da5bea0cf3aa7bb",
+ "kryterium": "Średnia miesięczna kompozytu > 0 ORAZ bootstrap blokowy po latach p < 0,05 ORAZ ten sam znak w obu podokresach ORAZ placebo: odsetek losowych przypisań znaków z |t| >= obserwowanemu < 0,05 (1000 losowań, seed 20261215). Inaczej NIEROZSTRZYGAJĄCE. Brak OOS: wynik nie jest dowodem, tylko kierunkiem do potwierdzenia w dzienniku.",
+ "mde_pp_mies": 0.16,
+ "parametry": {
+  "region": "world_ex_us",
+  "okno": [
+   "2005-01",
+   "2025-12"
+  ],
+  "podokresy": [
+   [
+    "2005-01",
+    "2014-12"
+   ],
+   [
+    "2015-01",
+    "2025-12"
+   ]
+  ],
+  "cechy": [
+   "o_score",
+   "z_score",
+   "kz_index",
+   "sale_gr1",
+   "sale_gr3",
+   "ebit_sale",
+   "niq_su",
+   "saleq_su",
+   "sale_me",
+   "ni_inc8q"
+  ],
+  "kompozyt": "srednia_rownowazona_10",
+  "placebo_losowe_znaki": 1000,
+  "seed": 20261215,
+  "blok_lat": 1,
+  "min_lat": 8,
+  "usa_informacyjnie": true,
+  "zbior": "JKP vw_cap monthly"
+ },
+ "pipeline": "pipeline-v18",
+ "proba_nr": 52
+}
