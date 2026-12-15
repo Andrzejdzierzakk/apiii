@@ -1,0 +1,24 @@
+{
+ "czynnik": "bm_v3_pit",
+ "definicja": "B/M v3 z kapitałem punktowym w czasie (najwcześniej złożony 10-K), akcje dei z okładki 10-K, cena nominalna z dnia okładki; kwintyle równe wagi, formowanie czerwiec t+1, trzymanie 12 mies., spółki z rokiem kalendarzowym z cache tech (584); warianty: bez filtra oraz cena>=5 USD i kapitalizacja>=100 mln USD; podokresy 2009-2019 i 2020-2026",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 1992 (ZAŁOŻENIE, źródło nieotwarte); odtworzenie v3 po poprawce look-ahead",
+ "zapisano": "2026-12-15T12:40:09",
+ "git_head": "6b284e9f3abd90340c0361ffceddfc12f322997e",
+ "kryterium": "Decyzja: t_roczny przekracza prog t(df) ORAZ boot_p<0,05 w całym okresie, ten sam znak w obu podokresach, wynik >= MDE; w przeciwnym razie NIEROZSTRZYGNIĘTE (nie odrzucone)",
+ "mde_pp_mies": 1.7,
+ "parametry": {
+  "filtr": [
+   false,
+   true
+  ],
+  "podokresy": [
+   "2009-2019",
+   "2020-2026"
+  ],
+  "kapital": "najwczesniej_zlozony_10K",
+  "akcje": "dei_okladka"
+ },
+ "pipeline": "pipeline-v3",
+ "proba_nr": 42
+}

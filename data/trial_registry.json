@@ -29,6 +29,13 @@
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-issuance_splity_v2.json",
    "uwaga": "powtórzenie issuance po naprawie splitów"
+  },
+  {
+   "id": 42,
+   "nazwa": "bm_v3_pit",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-bm_v3_pit.json",
+   "uwaga": ""
   }
  ],
  "kalibracje_nie_liczone": [
