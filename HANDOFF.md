@@ -6,7 +6,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Model: BRAK potwierdzonego czynnika wyboru spółek. Punkt odniesienia: „nie robić nic" i SMH; koszyk zamiast pojedynczej spółki.
 
 ## 2. Policzone i zacommitowane
-- Potok ZAMROŻONY `pipeline-v14` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 62 testy `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 48 (baza 37 nieodtwarzalna z plików).
+- Potok ZAMROŻONY `pipeline-v16` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 71 testów `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 49 (baza 37 nieodtwarzalna z plików).
 - Audyt: `reports/2026-12-15-audyt-metodyki.md` (+ ustalenia agenta Haiku zweryfikowane), `reports/2026-12-15-quant-research-ocena.md` (Deflated Sharpe N=41: B/M v3 0,21; issuance 0,01; momentum 0,00).
 - B/M: v1 (t≈3,4) i v2 BŁĘDNE (splity). B/M filtr główny (`data/bm_v3_results.json`, prereg #43): cały +0,50 pp/mies., t_rok 1,13, boot_p 0,24, MDE 1,32: NIEROZSTRZYGNIĘTE (`reports/2026-12-15-filtr-glowny.md`). Issuance (prereg #44, filtr główny): +0,105, t 0,22: nierozstrzygnięte. Stary czynnik issuance zanieczyszczony splitami (76% błędów w oknach splitu).
 - Kontrola dodatnia `reports/2026-12-15-kontrola-dodatnia.md`: wyrównanie OK; znak ujemny momentum = artefakt tanich akcji (z filtrem +0,2 pp/mies., t≈0,6). Jeden filtr główny w `scripts/filters.py` (od v6); moc kalibracji: 0,5 pp/mies. 60–63%, 1,0 pp 99,7%.
@@ -16,6 +16,9 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Szerokie uniwersum WYKONANE (prereg #46, `reports/2026-12-15-szerokie-uniwersum.md`, `data/broad_results.json`): B/M cały +0,07 pp/mies., t 0,18, podokresy −0,53 i +1,07: NIEROZSTRZYGNIĘTE; placebo OK; moc momentum 0,25 pp 81–84%. Cache `data/cache/2026-12-15/` (sec_meta 6855 CIK, ceny Yahoo 4266 plików, ramki dei/equity).
 
 - Momentum na całym rynku USA z finansami (prereg #48, `reports/2026-12-15-momentum-caly-rynek.md`): +0,18 pp/mies., t 0,57, MDE 0,91: NIEROZSTRZYGNIĘTE.
+
+- GP/A (rentowność) Fama-MacBeth (prereg #49, `reports/2026-12-15-czynnik-rentownosc.md`): filtr główny +0,35 pp/mies., t 1,07; bez filtra +1,10 (t 3,76): efekt koncentruje się w mikrokapach; NIEROZSTRZYGNIĘTE.
+- Walidacja French (`reports/2026-12-15-walidacja-french.md`), audyty (`reports/2026-12-15-audyt-metodyki.md`, sekcje 2 i 3).
 
 ## 3. Ślepe zaułki i niedziałające źródła
 - Bez kosztów, N_eff<30 (B/M ~15 lat), OOS 2025+ zużyty dla B/M/issuance/momentum: kończymy te czynniki na tym zbiorze (wniosek: nierozstrzygnięte).
