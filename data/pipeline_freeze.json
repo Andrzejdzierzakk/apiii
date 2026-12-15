@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v13",
+ "wersja": "pipeline-v14",
  "data": "2026-12-15",
  "zgodne_z": {
   "pipeline-v8": {
@@ -21,9 +21,14 @@
    "powod": "Dodano scripts/momentum_all.py do listy zamrożonych plików; bez zmiany kodu testu ani prereg #48",
    "od_wersji": "pipeline-v13",
    "data": "2026-12-15"
+  },
+  "pipeline-v13": {
+   "powod": "Poprawka po red-team: wstrzyknięcie w symulacji mocy (diagnostyka) na randze zamiast surowej wartości momentum; reguła decyzyjna, parametry i prereg #48 bez zmian",
+   "od_wersji": "pipeline-v14",
+   "data": "2026-12-15"
   }
  },
- "git_head_przed_zamrozeniem": "00cd7dcccf21174961cd42783dd79cd21c5a27ff",
+ "git_head_przed_zamrozeniem": "ae648f810930ff675fc866a8d4202abb3b940541",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -42,7 +47,7 @@
   "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
   "scripts/broad_test.py": "ddd2db643afc0d1d756d0801378d758dccb208cc5d7756ffea0332e75e4beec0",
   "scripts/fm_test.py": "0978c5b0b5864b6b1bb8b255cd302d563a098cd74e0af6c5402d44edcc7af6ff",
-  "scripts/momentum_all.py": "d57da6e1592bd57637c7c6449f723468532bc1de72b31422aa22144369599df0",
+  "scripts/momentum_all.py": "b192be6d91f8a7d528106f1deda5db4edb81d4f1a78cc0261418c27c11ef739f",
   "tests/test_pipeline.py": "270770ace865a90e3367564f1bddd44a1229673de8e0421a23e92252ac73a5a2"
  }
 }

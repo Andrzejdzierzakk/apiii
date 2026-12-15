@@ -56,7 +56,11 @@ def spread_seria(secs, sig_override=None, delta=0.0, rng=None):
     out = []
     for ym, mom, ret in secs:
         s = rng.permutation(mom) if sig_override == "perm" else mom
-        r = ret + delta * s if delta else ret
+        if delta:
+            rk = np.argsort(np.argsort(s)).astype(float) / (len(s) - 1) - 0.5   # ranga (-0,5..0,5]: spread kwintyli ok. 0,8*delta
+            r = ret + delta * rk
+        else:
+            r = ret
         out.append((ym, cal.quint_spread(s, r)))
     return out
 
