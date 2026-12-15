@@ -111,6 +111,11 @@
    "nazwa": "french_check",
    "data": "2026-12-15",
    "prereg": "docstring scripts/french_check.py (plan zacommitowany przed uruchomieniem); walidacja zewnętrzna, nie wybór spółek"
+  },
+  {
+   "nazwa": "jkp_check",
+   "data": "2026-12-15",
+   "prereg": "docstring scripts/jkp_check.py (plan zacommitowany przed uruchomieniem); walidacja zewnętrzna/prior, nie wybór spółek"
   }
  ]
 }
