@@ -1,0 +1,374 @@
+{
+ "wersja": "v4 (v3 + R1 przychody nie rosną, M1 marża spada; progi zero-tolerancyjne; NIE zwalidowane)",
+ "progi": {
+  "wzrost_przychodow_min": 0.0,
+  "marza_spadek_min_pp": 0.0
+ },
+ "opcja_nie_robic_nic": "zawsze w rankingu: brak sprzedaży",
+ "wyniki": [
+  {
+   "ticker": "000660.KS",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "R1_przychody_nie_rosna",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": null,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "AMAT",
+   "cik": 6951,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": false
+   },
+   "notatki": {
+    "V1": "brak ceny, liczby akcji lub zysku",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost 4.4% ; marża 28.9% -> 29.2% (FY2024->FY2025)"
+   }
+  },
+  {
+   "ticker": "AMZN",
+   "cik": 1018724,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": false
+   },
+   "notatki": {
+    "V1": "P/E=35.0 (FY2025, kap. 2717.9 mld USD)",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost 12.4% ; marża 10.8% -> 11.2% (FY2024->FY2025)"
+   }
+  },
+  {
+   "ticker": "ASM",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "R1_przychody_nie_rosna",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": null,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "ASML",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "R1_przychody_nie_rosna",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": null,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "AVGO",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "R1_przychody_nie_rosna",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": null,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "cik": 1652044,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "M1_marza_operacyjna_spada"
+   ],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": true
+   },
+   "notatki": {
+    "V1": "P/E=24.4 (FY2025, kap. 3222.5 mld USD)",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost 15.1% ; marża 32.1% -> 32.0% (FY2024->FY2025)"
+   }
+  },
+  {
+   "ticker": "LLY",
+   "cik": 59478,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "F4_przychody_spadek_i_strata_operacyjna",
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": null,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {
+    "V1": "brak ceny, liczby akcji lub zysku",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost przychodów 44.7% (FY2025); brak wyniku operacyjnego"
+   }
+  },
+  {
+   "ticker": "LRCX",
+   "cik": 707549,
+   "ostatni_rok_fy": 2026,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "F1_zysk_netto_ujemny_3lata",
+    "F3_kapital_wlasny_ujemny",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": null,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": null,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": false
+   },
+   "notatki": {
+    "V1": "P/E=30.0 (FY2026, kap. 218.3 mld USD)",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost 26.0% ; marża 32.0% -> 35.3% (FY2025->FY2026)"
+   }
+  },
+  {
+   "ticker": "MU",
+   "cik": 723125,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "V1_wycena_powyzej_50_pe"
+   ],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": true,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": false
+   },
+   "notatki": {
+    "V1": "P/E=97.5 (FY2025, kap. 832.8 mld USD)",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost 48.9% ; marża 5.2% -> 26.1% (FY2024->FY2025)"
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "cik": 1045810,
+   "ostatni_rok_fy": 2026,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "M1_marza_operacyjna_spada"
+   ],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": true
+   },
+   "notatki": {
+    "V1": "P/E=25.0 (FY2026, kap. 3004.5 mld USD)",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost 65.5% ; marża 62.4% -> 60.4% (FY2025->FY2026)"
+   }
+  },
+  {
+   "ticker": "TSM",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "R1_przychody_nie_rosna",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": null,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "UNH",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "R1_przychody_nie_rosna",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": null,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "V",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca",
+    "R1_przychody_nie_rosna",
+    "M1_marza_operacyjna_spada"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": null,
+    "M1_marza_operacyjna_spada": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "WDC",
+   "cik": 106040,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "V1_wycena_powyzej_50_pe"
+   ],
+   "nie_wiem": [
+    "F1_zysk_netto_ujemny_3lata",
+    "F3_kapital_wlasny_ujemny",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": null,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": null,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": true,
+    "I1_zarzad_sprzedaz_przewazajaca": null,
+    "R1_przychody_nie_rosna": false,
+    "M1_marza_operacyjna_spada": false
+   },
+   "notatki": {
+    "V1": "P/E=65.3 (FY2025, kap. 107.2 mld USD)",
+    "I1": "brak data/insider_form4.json",
+    "R1_M1": "wzrost 50.7% ; marża -6.4% -> 24.5% (FY2024->FY2025)"
+   }
+  }
+ ]
+}
