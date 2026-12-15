@@ -50,6 +50,13 @@
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-issuance_filtr_glowny.json",
    "uwaga": ""
+  },
+  {
+   "id": 45,
+   "nazwa": "bm_broad_filtr_glowny",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-bm_broad_filtr_glowny.json",
+   "uwaga": ""
   }
  ],
  "kalibracje_nie_liczone": [

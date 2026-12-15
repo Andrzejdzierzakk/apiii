@@ -1,0 +1,35 @@
+{
+ "czynnik": "bm_broad_filtr_glowny",
+ "definicja": "B/M na szerokim uniwersum (wszystkie sektory poza finansami SIC 6000-6999, notowane dziś, ceny Yahoo, ramki XBRL kapitału, akcje dei z okładki, cena nominalna z dnia okładki); kwintyle, formowanie czerwiec t+1, trzymanie 12 mies.; SPECYFIKACJA GŁÓWNA: filtr główny (cena nominalna>=5 USD, płynność>=20. percentyl); podokresy wg roku bilansu 2008-2018 i 2019-2024; min. przekrój 100; dodatkowo kontrola mocy (momentum + wstrzyknięty efekt)",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 1992 (ZAŁOŻENIE, źródło nieotwarte)",
+ "zapisano": "2026-12-15T12:50:42",
+ "git_head": "0d9cc1f43d37c4cf9a88d4beff9ca1594153626d",
+ "kryterium": "NIEROZSTRZYGNIĘTE, chyba że w obu podokresach ten sam znak ORAZ całość: t_roczny > próg t(df) i boot_p<0,05 i efekt >= MDE; brak efektu raportowany tylko z MDE; wynik bez filtra tylko diagnostycznie",
+ "mde_pp_mies": 1.0,
+ "parametry": {
+  "test": "bm_broad",
+  "filtr_glowny": {
+   "cena_nominalna_min_usd": 5.0,
+   "plynnosc_percentyl_min": 20,
+   "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+   "kolejnosc": "cena_potem_plynnosc"
+  },
+  "warianty": [
+   "bez_filtra",
+   "filtr_glowny"
+  ],
+  "wykluczenia": "finanse_SIC_6000_6999",
+  "uniwersum": "notowane_dzis_sec_meta_ceny_yahoo_cache",
+  "podokresy_rok_bilansu": [
+   "2008-2018",
+   "2019-2024"
+  ],
+  "min_przekroj": 100,
+  "kapital": "ramki_StockholdersEquity",
+  "akcje": "dei_okladka_ramki",
+  "moc": "momentum_wstrzykniecie_100_prob"
+ },
+ "pipeline": "pipeline-v7",
+ "proba_nr": 45
+}

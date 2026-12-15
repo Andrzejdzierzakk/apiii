@@ -294,5 +294,37 @@ class FiltrGlowny(unittest.TestCase):
         self.assertEqual(list(r["mon"].values())[0], (10.0, 9.5, 1234.0))
 
 
+import broad_test  # noqa: E402
+
+
+class SzerokiTest(unittest.TestCase):
+    def _panel(self, n=200, cena=20.0, wolumen=1e6):
+        panel = {}
+        for i in range(n):
+            bm = (i + 1) / n
+            mon = {}
+            p = cena
+            ym = (2011, 6)
+            for k in range(13):
+                mon[ym] = (p, p, wolumen)
+                p *= 1 + 0.02 * bm   # wyższe B/M => wyższy zwrot miesięczny
+                ym = m.next_month(ym[0], ym[1], 1)
+            panel[i] = ({"mon": mon, "splits": []}, {2010: bm})
+        return panel
+
+    def test_zakodowany_efekt_odzyskany(self):
+        r = broad_test.run_bm(self._panel(), True)
+        self.assertEqual(r["n_po_latach"], {2010: 200})
+        self.assertGreater(r["caly"]["Q5-Q1"]["srednia_mies_pp"], 0.8)   # ok. 0,02*(0,9-0,1)=1,6 pp
+
+    def test_filtr_odcina_tanie_akcje(self):
+        r = broad_test.run_bm(self._panel(cena=2.0), True)
+        self.assertEqual(r["n_po_latach"], {})   # wszystko <5 USD => brak przekroju
+        self.assertEqual(broad_test.run_bm(self._panel(cena=2.0), False)["n_po_latach"], {2010: 200})
+
+    def test_za_maly_przekroj_pomijany(self):
+        self.assertEqual(broad_test.run_bm(self._panel(n=50), False)["n_po_latach"], {})
+
+
 if __name__ == "__main__":
     unittest.main()
