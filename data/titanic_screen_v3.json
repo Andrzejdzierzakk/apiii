@@ -1,0 +1,318 @@
+{
+ "wersja": "v3 (v1 + wycena + zarząd; progi zapisane przed danymi Form 4; NIE zwalidowane)",
+ "progi": {
+  "pe_max": 50.0,
+  "insider_stosunek": 5.0,
+  "insider_min_sprzedaz_usd": 10000000
+ },
+ "opcja_nie_robic_nic": "zawsze w rankingu: brak sprzedaży",
+ "wyniki": [
+  {
+   "ticker": "000660.KS",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "AMAT",
+   "cik": 6951,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "brak ceny, liczby akcji lub zysku",
+    "I1": "brak data/insider_form4.json"
+   }
+  },
+  {
+   "ticker": "AMZN",
+   "cik": 1018724,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "P/E=35.0 (FY2025, kap. 2717.9 mld USD)",
+    "I1": "brak data/insider_form4.json"
+   }
+  },
+  {
+   "ticker": "ASM",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "ASML",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "AVGO",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "cik": 1652044,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "P/E=24.4 (FY2025, kap. 3222.5 mld USD)",
+    "I1": "brak data/insider_form4.json"
+   }
+  },
+  {
+   "ticker": "LLY",
+   "cik": 59478,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "F4_przychody_spadek_i_strata_operacyjna",
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": null,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "brak ceny, liczby akcji lub zysku",
+    "I1": "brak data/insider_form4.json"
+   }
+  },
+  {
+   "ticker": "LRCX",
+   "cik": 707549,
+   "ostatni_rok_fy": 2026,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "F1_zysk_netto_ujemny_3lata",
+    "F3_kapital_wlasny_ujemny",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": null,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": null,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "P/E=30.0 (FY2026, kap. 218.3 mld USD)",
+    "I1": "brak data/insider_form4.json"
+   }
+  },
+  {
+   "ticker": "MU",
+   "cik": 723125,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "V1_wycena_powyzej_50_pe"
+   ],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": true,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "P/E=97.5 (FY2025, kap. 832.8 mld USD)",
+    "I1": "brak data/insider_form4.json"
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "cik": 1045810,
+   "ostatni_rok_fy": 2026,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": false,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": false,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "P/E=25.0 (FY2026, kap. 3004.5 mld USD)",
+    "I1": "brak data/insider_form4.json"
+   }
+  },
+  {
+   "ticker": "TSM",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "UNH",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "V",
+   "cik": null,
+   "ostatni_rok_fy": null,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [],
+   "nie_wiem": [
+    "V1_wycena_powyzej_50_pe",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "V1_wycena_powyzej_50_pe": null,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {}
+  },
+  {
+   "ticker": "WDC",
+   "cik": 106040,
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
+   "przyjete": [
+    "V1_wycena_powyzej_50_pe"
+   ],
+   "nie_wiem": [
+    "F1_zysk_netto_ujemny_3lata",
+    "F3_kapital_wlasny_ujemny",
+    "I1_zarzad_sprzedaz_przewazajaca"
+   ],
+   "sygnaly": {
+    "F1_zysk_netto_ujemny_3lata": null,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": null,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
+    "P5_cena_ponizej_40pct_szczytu_12m": false,
+    "V1_wycena_powyzej_50_pe": true,
+    "I1_zarzad_sprzedaz_przewazajaca": null
+   },
+   "notatki": {
+    "V1": "P/E=65.3 (FY2025, kap. 107.2 mld USD)",
+    "I1": "brak data/insider_form4.json"
+   }
+  }
+ ]
+}
