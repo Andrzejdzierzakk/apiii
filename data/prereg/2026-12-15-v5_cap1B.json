@@ -1,0 +1,26 @@
+{
+ "czynnik": "v5_cap1B",
+ "definicja": "Ranking v5 (4 cechy: ni_be, ope_be, fcf_me, resff3; średnia rang, >=3 składniki) ograniczony do spółek o kapitalizacji >= 1 mld USD na dzień formowania (cena nominalna x akcje z okładki), z filtrem ceny >=5 USD i płynności jak w filtrach.py; formowanie FY2025 bilans, FM=2026-11. Obserwacja w forward-log, bez kapitału.",
+ "kierunek": 1,
+ "zrodlo": "Teza użytkownika (15.12.2026): próg kapitalizacji 1 mld USD ogranicza ryzyko manipulacji i błędów danych w małych spółkach; raport Master (Warstwa 2 pasmo 300 mln-10 mld; efekt MAX, CYTOWANE) jako kontekst ryzyka",
+ "zapisano": "2026-12-15T20:29:32",
+ "git_head": "5d13a2674e3bbd4be086d6a3ef2249735f7dcb2f",
+ "kryterium": "Dodatnia średnia 60-sesyjnego zwrotu górnego kwintyla rankingu v5_cap1B względem średniej uniwersum (po wpisach w forward-log, >=6 rozliczeń do werdyktu); wynik |efekt| < MDE = NIEROZSTRZYGNIĘTE",
+ "mde_pp_mies": 1.33,
+ "parametry": {
+  "prog_kapitalizacji_usd": 1000000000,
+  "cena_min_usd": 5,
+  "skladniki": [
+   "ni_be",
+   "ope_be",
+   "fcf_me",
+   "resff3"
+  ],
+  "min_skladnikow": 3,
+  "BS": 2025,
+  "FM": "2026-11",
+  "bazowy_wariant": "model_v5_today.json"
+ },
+ "pipeline": "pipeline-v18",
+ "proba_nr": 51
+}
