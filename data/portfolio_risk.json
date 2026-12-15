@@ -111,10 +111,39 @@
  "zysk_xtb_realizowany_pln": 0,
  "pula_strat_xtb_2026_pln": 21374,
  "belka_netto_pln": 0,
+ "przewalutowanie": {
+  "wolumen_pln": 0,
+  "koszt_pln": 0,
+  "stawka": 0.005,
+  "sprzedaz_wg_waluty_pln": {
+   "PLN": 0,
+   "EUR": 0,
+   "USD": 0
+  },
+  "kupno_wg_waluty_pln": {
+   "PLN": 0,
+   "EUR": 0,
+   "USD": 0
+  }
+ },
+ "ekspozycja_walutowa_pct": {
+  "obecna": {
+   "PLN": 0.0,
+   "EUR": 14.25,
+   "USD": 85.75
+  },
+  "cel": {
+   "PLN": 0.0,
+   "EUR": 14.25,
+   "USD": 85.75
+  }
+ },
  "zalozenia": [
   "[ZAŁOŻENIE] Lista dozwolonych sprzedaży = ocena użytkownika; kod nie ocenia perspektyw spółek.",
   "[ZAŁOŻENIE] Sprzedaż najpierw z IKE (0% Belki, poza pulą strat), potem z XTB proporcjonalnie.",
   "[ZAŁOŻENIE] Zyski/straty z 3 subkont XTB netowane przekrojowo w PLN (ten sam broker).",
-  "[ZAŁOŻENIE] Kowariancja z 60 miesięcy log-stóp, bez kurczenia; bez kosztów transakcyjnych i FX."
+  "[ZAŁOŻENIE] Kowariancja z 60 miesięcy log-stóp, bez kurczenia; bez kosztów transakcyjnych.",
+  "[ZAŁOŻENIE] Przewalutowanie: 0,5% XTB od min(nadwyżki, niedobory) walut; kupno w walucie notowania największej linii XTB; IKE poza FX.",
+  "[ZAŁOŻENIE] Koszt FX nie zmniejsza podstawy podatkowej (wariant konserwatywny; do potwierdzenia z księgowaniem XTB)."
  ]
 }

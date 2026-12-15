@@ -23,6 +23,7 @@ CACHE = R / "data/cache/2026-12-15/yahoo_monthly_ev"
 BELKA = 0.19
 MIESIECY = 60
 IKE = "BOS_IKE_USD"
+FX_XTB = 0.005  # przewalutowanie na XTB: 0,5% od kwoty (zalecenie użytkownika; do weryfikacji w cenniku XTB)
 
 
 def przelicz(p, pole, kursy):
@@ -85,7 +86,7 @@ def main():
         v = przelicz(p, "wartosc", kursy)
         z = przelicz(p, "zysk_niezrealizowany", kursy)
         a["wartosc"] += v
-        a["linie"].append({"konto": p["konto"], "wartosc": v, "zysk": z})
+        a["linie"].append({"konto": p["konto"], "wartosc": v, "zysk": z, "ccy": p["waluta_notowania"]})
     razem = sum(a["wartosc"] for a in agg.values())
 
     pokryte, brak, stopy = [], [], {}
@@ -113,6 +114,8 @@ def main():
     zmiana = (w_mv - w_obecne) * suma_pokr
     sprzedaz = []
     zysk_xtb_real = 0.0
+    sprzedaz_ccy = {"PLN": 0.0, "EUR": 0.0, "USD": 0.0}  # PLN; tylko subkonta XTB
+    kupno_ccy = {"PLN": 0.0, "EUR": 0.0, "USD": 0.0}
     for i, t in enumerate(pokryte):
         if zmiana[i] >= -1e-6:
             continue
@@ -131,7 +134,32 @@ def main():
             rozbicie.append({"konto": l["konto"], "sprzedaz_pln": round(ile), "zysk_pln": round(zysk)})
             if l["konto"] != IKE:
                 zysk_xtb_real += zysk
+                sprzedaz_ccy[l["ccy"]] += ile
         sprzedaz.append({"ticker": t, "sprzedaz_pln": round(do_sprzedania), "rozbicie": rozbicie})
+
+    # zakupy: waluta notowania linii XTB o największej wartości danego tickera
+    for i, t in enumerate(pokryte):
+        if zmiana[i] > 1e-6:
+            xtb = [l for l in agg[t]["linie"] if l["konto"] != IKE] or agg[t]["linie"]
+            ccy = max(xtb, key=lambda l: l["wartosc"])["ccy"]
+            kupno_ccy[ccy] += zmiana[i]
+    # przewalutowanie: 0,5% XTB od min(nadwyżki, niedobory) walut w PLN [ZAŁOŻENIE: wolumen = kwota zmieniana walutę]
+    nadwyzki = sum(max(sprzedaz_ccy[c] - kupno_ccy[c], 0) for c in sprzedaz_ccy)
+    niedobory = sum(max(kupno_ccy[c] - sprzedaz_ccy[c], 0) for c in sprzedaz_ccy)
+    wolumen_fx = min(nadwyzki, niedobory)
+    koszt_fx = wolumen_fx * FX_XTB
+
+    # ekspozycja walutowa portfela (obecna vs cel)
+    def ekspozycja(wagi):
+        e = {"PLN": 0.0, "EUR": 0.0, "USD": 0.0}
+        for i, t in enumerate(pokryte):
+            xtb = [l for l in agg[t]["linie"] if l["konto"] != IKE] or agg[t]["linie"]
+            ccy = max(xtb, key=lambda l: l["wartosc"])["ccy"]
+            e[ccy] += wagi[i]
+        return {c: round(100 * v, 2) for c, v in e.items()}
+
+    waluty_obecne = ekspozycja(w_obecne)
+    waluty_cel = ekspozycja(w_mv)
 
     # podatek: Belka 19% tylko od netto zysku XTB po odliczeniu puli strat 2026 (pula dostępna, nie przekracza zysku)
     netto_xtb = max(zysk_xtb_real - pula_xtb, 0.0) if zysk_xtb_real > 0 else 0.0
@@ -152,11 +180,15 @@ def main():
         "zysk_xtb_realizowany_pln": round(zysk_xtb_real),
         "pula_strat_xtb_2026_pln": round(pula_xtb),
         "belka_netto_pln": round(belka),
+        "przewalutowanie": {"wolumen_pln": round(wolumen_fx), "koszt_pln": round(koszt_fx), "stawka": FX_XTB, "sprzedaz_wg_waluty_pln": {c: round(v) for c, v in sprzedaz_ccy.items()}, "kupno_wg_waluty_pln": {c: round(v) for c, v in kupno_ccy.items()}},
+        "ekspozycja_walutowa_pct": {"obecna": waluty_obecne, "cel": waluty_cel},
         "zalozenia": [
             "[ZAŁOŻENIE] Lista dozwolonych sprzedaży = ocena użytkownika; kod nie ocenia perspektyw spółek.",
             "[ZAŁOŻENIE] Sprzedaż najpierw z IKE (0% Belki, poza pulą strat), potem z XTB proporcjonalnie.",
             "[ZAŁOŻENIE] Zyski/straty z 3 subkont XTB netowane przekrojowo w PLN (ten sam broker).",
-            "[ZAŁOŻENIE] Kowariancja z 60 miesięcy log-stóp, bez kurczenia; bez kosztów transakcyjnych i FX.",
+            "[ZAŁOŻENIE] Kowariancja z 60 miesięcy log-stóp, bez kurczenia; bez kosztów transakcyjnych.",
+            "[ZAŁOŻENIE] Przewalutowanie: 0,5% XTB od min(nadwyżki, niedobory) walut; kupno w walucie notowania największej linii XTB; IKE poza FX.",
+            "[ZAŁOŻENIE] Koszt FX nie zmniejsza podstawy podatkowej (wariant konserwatywny; do potwierdzenia z księgowaniem XTB).",
         ],
     }
     (R / "data/portfolio_risk.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
