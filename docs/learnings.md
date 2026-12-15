@@ -20,3 +20,9 @@
 - **Ceny zagraniczne działają bez crumb** [PRZETESTOWANE]: `query1.finance.yahoo.com/v8/finance/chart/<TICKER>.<GIEŁDA>?interval=1mo&events=div%7Csplit` (np. 2330.TW, SAP.DE: 265 mies. od 2005). Fundamentów spoza USA w dozwolonych źródłach brak (EDGAR = tylko emitenci SEC), więc zagranica tylko do czynników cenowych.
 - **forward_log bez yfinance (15.12)** [PRZETESTOWANE]: w nowym kontenerze brak `yfinance` (nie instalować bez zgody): `scripts/forward_log.py` ma teraz fallback przez Yahoo chart; rozliczenie liczy zwrot z jednej skorygowanej serii (start = pierwszy wiersz). Dane Yahoo kończą się na ostatniej zakończonej sesji, więc `sesja` wpisu musi być ostatnim dniem z cenami (15.12 o tej porze jeszcze bez słupka).
 - **JKP (15.12)** [PRZETESTOWANE]: publiczne pliki `https://data.jkpfactors.com/public/%5Bregion%5D_%5Bczynnik%5D_%5Bmonthly%5D_%5Bvw_cap%5D.parquet` (tylko parquet; csv zwraca 404; region np. usa, developed, emerging, world_ex_us; czynnik np. be_me, gp_at, at_gr1, chcsho_12m, ret_12_1, all_themes); kolumny: location, name, freq, weighting, direction, n_stocks, date, ret (long-short, znak wg literatury). `public/availability.json` wymienia dostępne kombinacje (duży plik, nie drukować). Do pandas.read_parquet potrzebny pyarrow (zainstalowany 15.12).
+
+## 15.12.2026 (compound): pułapki sesji
+- `forward_log.py save` dla ~1000–1300 tickerów trwa ~10 min (limit Yahoo, pobieranie cen startowych). Uruchamiać w tle, nie w jednej komendzie z timeoutem 120 s.
+- Ceny startowe brakuje dla kilku tickerów (DSGR, TECH, OGN, PSNL, DV, HZO): „possibly delisted". Nie traktować jako błąd danych bez sprawdzenia.
+- `filters.wybierz` zwraca ładunki przekazane w kandydatach (nie pary). Wcześniej błąd indeksowania.
+- Płynność liczona przed progiem kapitalizacji daje inne uniwersum niż odwrotnie: zapisywać kolejność w preregu.
