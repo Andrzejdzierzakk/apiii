@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf '%s\\n' 'Skille (CLAUDE.md): wywołuj SAMODZIELNIE narzędziem Skill, jedna linia \"Skill: <nazwa>\" przed pracą.' 'factor-lab/quant-research: nowy czynnik, prereg, test, ocena wiarygodności | red-team: przed testem na zamrożonym prereg i po zmianie potoku.' 'verify: przed nowymi liczbami/raportem | compound: po obejściu blokady API/pułapce danych | forward-log: nowy ranking.' 'tax-rotation: Belka/kosz strat | handoff: koniec etapu | token-hygiene: kontekst >150 tys. lub przed kosztowną pracą.' 'Agenci zawsze model haiku. Tagi: PRZETESTOWANE/CYTOWANE/ZAŁOŻENIE/NIEZWERYFIKOWANE. Nie pisz kup/sprzedaj; \"nie robić nic\" zawsze w rankingu.'"
+          }
+        ]
+      }
+    ]
+  }
+}
