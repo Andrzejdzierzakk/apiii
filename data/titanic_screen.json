@@ -20,19 +20,15 @@
   {
    "ticker": "AMAT",
    "cik": 6951,
-   "ostatni_rok_fy": 2026,
-   "status": "NIE WIEM (brakuje danych)",
+   "ostatni_rok_fy": 2025,
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
    "przyjete": [],
-   "nie_wiem": [
-    "F1_zysk_netto_ujemny_3lata",
-    "F2_CFO_ujemny_2lata",
-    "F4_przychody_spadek_i_strata_operacyjna"
-   ],
+   "nie_wiem": [],
    "sygnaly": {
-    "F1_zysk_netto_ujemny_3lata": null,
-    "F2_CFO_ujemny_2lata": null,
+    "F1_zysk_netto_ujemny_3lata": false,
+    "F2_CFO_ujemny_2lata": false,
     "F3_kapital_wlasny_ujemny": false,
-    "F4_przychody_spadek_i_strata_operacyjna": null,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
     "P5_cena_ponizej_40pct_szczytu_12m": false
    }
   },
@@ -40,7 +36,7 @@
    "ticker": "AMZN",
    "cik": 1018724,
    "ostatni_rok_fy": 2025,
-   "status": "NIE SPEŁNIA",
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
    "przyjete": [],
    "nie_wiem": [],
    "sygnaly": {
@@ -85,7 +81,7 @@
    "ticker": "GOOGL",
    "cik": 1652044,
    "ostatni_rok_fy": 2025,
-   "status": "NIE SPEŁNIA",
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
    "przyjete": [],
    "nie_wiem": [],
    "sygnaly": {
@@ -100,7 +96,7 @@
    "ticker": "LLY",
    "cik": 59478,
    "ostatni_rok_fy": 2025,
-   "status": "NIE SPEŁNIA",
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
    "przyjete": [],
    "nie_wiem": [
     "F4_przychody_spadek_i_strata_operacyjna"
@@ -117,7 +113,7 @@
    "ticker": "LRCX",
    "cik": 707549,
    "ostatni_rok_fy": 2026,
-   "status": "NIE SPEŁNIA",
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
    "przyjete": [],
    "nie_wiem": [
     "F1_zysk_netto_ujemny_3lata",
@@ -135,7 +131,7 @@
    "ticker": "MU",
    "cik": 723125,
    "ostatni_rok_fy": 2025,
-   "status": "NIE SPEŁNIA",
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
    "przyjete": [],
    "nie_wiem": [],
    "sygnaly": {
@@ -150,7 +146,7 @@
    "ticker": "NVDA",
    "cik": 1045810,
    "ostatni_rok_fy": 2026,
-   "status": "NIE SPEŁNIA",
+   "status": "BEZ SYGNAŁÓW (przy pełnych danych)",
    "przyjete": [],
    "nie_wiem": [],
    "sygnaly": {
@@ -194,19 +190,18 @@
   {
    "ticker": "WDC",
    "cik": 106040,
-   "ostatni_rok_fy": 2026,
-   "status": "NIE WIEM (brakuje danych)",
+   "ostatni_rok_fy": 2025,
+   "status": "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)",
    "przyjete": [],
    "nie_wiem": [
     "F1_zysk_netto_ujemny_3lata",
-    "F2_CFO_ujemny_2lata",
-    "F4_przychody_spadek_i_strata_operacyjna"
+    "F3_kapital_wlasny_ujemny"
    ],
    "sygnaly": {
     "F1_zysk_netto_ujemny_3lata": null,
-    "F2_CFO_ujemny_2lata": null,
-    "F3_kapital_wlasny_ujemny": false,
-    "F4_przychody_spadek_i_strata_operacyjna": null,
+    "F2_CFO_ujemny_2lata": false,
+    "F3_kapital_wlasny_ujemny": null,
+    "F4_przychody_spadek_i_strata_operacyjna": false,
     "P5_cena_ponizej_40pct_szczytu_12m": false
    }
   }

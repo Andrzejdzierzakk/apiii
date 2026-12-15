@@ -95,7 +95,8 @@ def ocen(ticker, cik):
         return {"ticker": ticker, "status": "NIE WIEM", "powod": "brak mapowania CIK (SEC)", "przyjete": [], "nie_wiem": ["wszystkie"], "sygnaly": {}}
 
     ni, cfo, eq, op, rev = serie("NetIncomeLoss", cik), serie("NetCashProvidedByUsedInOperatingActivities", cik), serie("StockholdersEquity", cik), serie("OperatingIncomeLoss", cik), przychody(cik)
-    lata = [max(s) for s in (ni, cfo, eq, op, rev) if s]
+    # rok FY wyznaczamy z przepływów (przychody, zysk, CFO, wynik operacyjny), NIE z kapitału własnego (wartość chwilowa)
+    lata = [max(s) for s in (ni, cfo, op, rev) if s]
     if not lata:
         return {"ticker": ticker, "cik": cik, "status": "NIE WIEM", "powod": "brak danych SEC", "przyjete": [], "nie_wiem": ["wszystkie"], "sygnaly": {}}
     ly = max(lata)
@@ -132,12 +133,10 @@ def ocen(ticker, cik):
     fund = [k for k in przyjete if k[:2] in ("F1", "F2", "F3", "F4")]
     if len(przyjete) >= MIN_PRZYJETYCH and fund:
         status = "KANDYDAT DO PRZEGLĄDU"
-    elif len(przyjete) + len(nie_wiem) < MIN_PRZYJETYCH:
-        status = "NIE SPEŁNIA"
-    elif nie_wiem and len(przyjete) < MIN_PRZYJETYCH:
-        status = "NIE WIEM (brakuje danych)"
+    elif nie_wiem:
+        status = "NIEPEŁNE DANE (nie oceniono w całości; NIE jest to wynik czysty)"
     else:
-        status = "NIE SPEŁNIA"
+        status = "BEZ SYGNAŁÓW (przy pełnych danych)"
     return {"ticker": ticker, "cik": cik, "ostatni_rok_fy": ly, "status": status, "przyjete": przyjete, "nie_wiem": nie_wiem, "sygnaly": sygnaly}
 
 
