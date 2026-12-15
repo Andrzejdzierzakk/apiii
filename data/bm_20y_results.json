@@ -1,0 +1,81 @@
+{
+ "2005-2008": {
+  "spread_Q5_Q1": null,
+  "Q5_minus_srednia": null,
+  "lata_formowania": []
+ },
+ "2009-2019": {
+  "spread_Q5_Q1": {
+   "miesiecy": 132,
+   "lat": 11,
+   "srednia_mies_pp": 0.651,
+   "rocznie_pp": 7.82,
+   "t_naiwny": 1.17,
+   "t_roczny": 1.26
+  },
+  "Q5_minus_srednia": {
+   "miesiecy": 132,
+   "lat": 11,
+   "srednia_mies_pp": 0.49,
+   "rocznie_pp": 5.88,
+   "t_naiwny": 1.84,
+   "t_roczny": 1.54
+  },
+  "lata_formowania": [
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ]
+ },
+ "2020-2026": {
+  "spread_Q5_Q1": {
+   "miesiecy": 60,
+   "lat": 5,
+   "srednia_mies_pp": 4.358,
+   "rocznie_pp": 52.3,
+   "t_naiwny": 3.89,
+   "t_roczny": 8.67
+  },
+  "Q5_minus_srednia": {
+   "miesiecy": 60,
+   "lat": 5,
+   "srednia_mies_pp": 2.158,
+   "rocznie_pp": 25.9,
+   "t_naiwny": 3.16,
+   "t_roczny": 4.43
+  },
+  "lata_formowania": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ]
+ },
+ "caly_okres": {
+  "spread_Q5_Q1": {
+   "miesiecy": 192,
+   "lat": 16,
+   "srednia_mies_pp": 1.81,
+   "rocznie_pp": 21.72,
+   "t_naiwny": 3.4,
+   "t_roczny": 3.1
+  },
+  "Q5_minus_srednia": {
+   "miesiecy": 192,
+   "lat": 16,
+   "srednia_mies_pp": 1.012,
+   "rocznie_pp": 12.14,
+   "t_naiwny": 3.55,
+   "t_roczny": 3.11
+  }
+ }
+}

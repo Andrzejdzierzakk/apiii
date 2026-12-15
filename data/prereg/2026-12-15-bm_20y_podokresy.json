@@ -1,0 +1,10 @@
+{
+ "czynnik": "bm_20y_podokresy",
+ "definicja": "B/M: kapitał własny (StockholdersEquity, koniec grudnia roku t) / (cena koniec czerwca t+1 x CommonStockSharesOutstanding z grudnia t). Kwintyle równe wagi, rebalans rocznie w czerwcu, holding 12 mies. Test: spread Q5-Q1 i Q5 minus średnia przekroju w podokresach 2005-2008, 2009-2019, 2020-2026. Obciążenie przeżywalnością: uniwersum dzisiejsze (zaznaczone).",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 1992 (ZAŁOŻENIE, nie otwarto źródła); test ponowny na dłuższej próbie",
+ "zapisano": "2026-12-15T10:15:37",
+ "git_head": "0dba1d2a72eb6b6afb79b393a4bc3e0c527aca3f",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 36
+}
