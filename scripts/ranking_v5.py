@@ -96,7 +96,8 @@ def rang(v):
     return out
 
 
-def main(sesja="2026-12-15"):
+def main(sesja="2026-12-15", prog_mcap="0", nazwa="v5-fund-resff3"):
+    prog = float(prog_mcap)
     uni = bt.universe()
     data = {cik: d for cik, d in ((c, v2.load_ev(u["ticker"])) for c, u in uni.items()) if d}
     cov = bt.cover_map()
@@ -120,7 +121,7 @@ def main(sesja="2026-12-15"):
             px = d["mon"].get((int(end[:4]), int(end[5:7])))
             if px:
                 mcap = px[0] * v2.split_factor_after(d["splits"], int(end[:4]), int(end[5:7]), int(end[8:10])) * sh
-        c = {}
+        c = {"mcap": mcap if mcap else float("nan")}
         if cik in eq and cik in ni:
             c["ni_be"] = ni[cik] / eq[cik]
         if cik in eq and cik in opi:
@@ -133,6 +134,8 @@ def main(sesja="2026-12-15"):
         cand.append((px_nom, dv, cik))
         feats[cik] = c
     wyb = filters.wybierz(cand)
+    if prog > 0:
+        wyb = [c for c in wyb if np.isfinite(feats[c].get("mcap", np.nan)) and feats[c]["mcap"] >= prog]
     if len(wyb) < 300:
         sys.exit(f"ZA MAŁO SPÓŁEK PO FILTRZE ({len(wyb)})")
     ciki = list(wyb)
@@ -150,12 +153,12 @@ def main(sesja="2026-12-15"):
     for k in COMP:
         print(f"  pokrycie {k}: {int(np.isfinite(wart[k]).sum())}")
     ranking = [{"t": tick[ciki[i]]} for i in kolej]
-    (m.ROOT / "data" / "model_v5_today.json").write_text(json.dumps(
-        {"sesja": sesja, "model": "v5-fund-resff3", "rezim": "ranking po bramce JKP v2 (bez kapitału; forward-log)", "ranking": ranking},
+    (m.ROOT / "data" / (f"model_{nazwa.replace('-','_')}_today.json")).write_text(json.dumps(
+        {"sesja": sesja, "model": nazwa, "rezim": "ranking po bramce JKP v2 (bez kapitału; forward-log)", "ranking": ranking},
         ensure_ascii=False, indent=1), encoding="utf-8")
     det = [{"poz": p + 1, "ticker": tick[ciki[i]], "x": round(float(x[i]), 3), **{k: (None if not np.isfinite(wart[k][i]) else round(float(wart[k][i]), 4)) for k in COMP}}
            for p, i in enumerate(kolej)]
-    (m.ROOT / "data" / f"ranking_v5_{sesja}.json").write_text(json.dumps({"sesja": sesja, "n": len(kolej), "top25": det[:25], "dol10": det[-10:],
+    (m.ROOT / "data" / f"ranking_{nazwa}_{sesja}.json").write_text(json.dumps({"sesja": sesja, "n": len(kolej), "top25": det[:25], "dol10": det[-10:],
         "uwaga": "Ranking v5 bez testu; składniki qmj pominięty; resff3 przybliżony. Nie rekomendacja transakcji."}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("top 12:", [r["ticker"] for r in det[:12]])
 
