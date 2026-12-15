@@ -14,7 +14,10 @@ podsumowanie:
   prog_koncentracji_ai_semi_pct: 100.0  # decyzja użytkownika 14.12.2026: dopuszczalne nawet 100% w AI/semi (D5 tylko informacyjnie)
   max_udzial_jednej_spolki_pct: 100.0   # decyzja użytkownika 14.12.2026: brak limitu na pojedynczą spółkę (wcześniej 15%)
   limit_ike_2026_wykorzystany: true
-  cel_strat_pln: 10526                 # strata do zebrania na XTB w 2026 (19% = ~2 000 PLN Belki); czyta scripts/tax_rotation.py
+  # Tylko spółki, które użytkownik ocenia jako "w czarnych barwach" (negatywna perspektywa). Lista wpisywana przez użytkownika;
+  # pusta = żadnej sprzedaży w modelu (tylko dokupienia). Nie jest wyliczana przez kod.
+  dozwolone_do_sprzedazy: []
+  cel_strat_pln: 10526                # strata do zebrania na XTB w 2026 (19% = ~2 000 PLN Belki); czyta scripts/tax_rotation.py
   cel_podatkowy_2026: "Zebranie ~10 526 PLN straty na XTB pod zbicie ~2 000 PLN podatku Belki za 2026 + rotacja w spółkę o najwyższym potencjale odbicia"
 
 pozycje:

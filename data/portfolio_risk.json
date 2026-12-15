@@ -1,0 +1,120 @@
+{
+ "uwaga": "Ryzyko, nie prognoza zwrotów. Optymalizacja tylko w obrębie dozwolonych sprzedaży; bez nowej gotówki.",
+ "wartosc_portfela_pln": 203739,
+ "dozwolone_do_sprzedazy": [],
+ "wykluczone_brak_danych": [
+  {
+   "ticker": "V",
+   "udzial_pct": 4.35
+  },
+  {
+   "ticker": "ASM",
+   "udzial_pct": 17.06
+  },
+  {
+   "ticker": "000660.KS",
+   "udzial_pct": 3.95
+  },
+  {
+   "ticker": "UNH",
+   "udzial_pct": 3.56
+  }
+ ],
+ "udzial_wykluczonych_pct": 28.93,
+ "okno_miesiecy": 60,
+ "zmiennosc_roczna": {
+  "obecne": 0.2968,
+  "min_wariancji_w_dozwolonych": 0.2968
+ },
+ "wagi": [
+  {
+   "ticker": "AMZN",
+   "obecna_pct": 5.76,
+   "cel_pct": 5.76,
+   "wklad_ryzyka_pct": 3.88,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "AVGO",
+   "obecna_pct": 8.39,
+   "cel_pct": 8.39,
+   "wklad_ryzyka_pct": 6.87,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "TSM",
+   "obecna_pct": 18.56,
+   "cel_pct": 18.56,
+   "wklad_ryzyka_pct": 19.87,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "WDC",
+   "obecna_pct": 1.73,
+   "cel_pct": 1.73,
+   "wklad_ryzyka_pct": 2.38,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "LRCX",
+   "obecna_pct": 4.16,
+   "cel_pct": 4.16,
+   "wklad_ryzyka_pct": 5.91,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "AMAT",
+   "obecna_pct": 4.56,
+   "cel_pct": 4.56,
+   "wklad_ryzyka_pct": 6.04,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "ASML",
+   "obecna_pct": 5.54,
+   "cel_pct": 5.54,
+   "wklad_ryzyka_pct": 6.53,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "MU",
+   "obecna_pct": 8.6,
+   "cel_pct": 8.6,
+   "wklad_ryzyka_pct": 13.06,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "GOOGL",
+   "obecna_pct": 9.58,
+   "cel_pct": 9.58,
+   "wklad_ryzyka_pct": 7.34,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "NVDA",
+   "obecna_pct": 17.43,
+   "cel_pct": 17.43,
+   "wklad_ryzyka_pct": 24.02,
+   "dozwolona_sprzedaz": false
+  },
+  {
+   "ticker": "LLY",
+   "obecna_pct": 15.69,
+   "cel_pct": 15.69,
+   "wklad_ryzyka_pct": 4.11,
+   "dozwolona_sprzedaz": false
+  }
+ ],
+ "udzial_semi_obecne_pct": 67.24,
+ "udzial_semi_cel_pct": 67.24,
+ "sprzedaze": [],
+ "zysk_xtb_realizowany_pln": 0,
+ "pula_strat_xtb_2026_pln": 21374,
+ "belka_netto_pln": 0,
+ "zalozenia": [
+  "[ZAŁOŻENIE] Lista dozwolonych sprzedaży = ocena użytkownika; kod nie ocenia perspektyw spółek.",
+  "[ZAŁOŻENIE] Sprzedaż najpierw z IKE (0% Belki, poza pulą strat), potem z XTB proporcjonalnie.",
+  "[ZAŁOŻENIE] Zyski/straty z 3 subkont XTB netowane przekrojowo w PLN (ten sam broker).",
+  "[ZAŁOŻENIE] Kowariancja z 60 miesięcy log-stóp, bez kurczenia; bez kosztów transakcyjnych i FX."
+ ]
+}
