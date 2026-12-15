@@ -1,0 +1,142 @@
+{
+ "bez_filtra": {
+  "2009-2019": {
+   "Q5-Q1": {
+    "miesiecy": 132,
+    "lat": 11,
+    "srednia_mies_pp": -0.373,
+    "t_naiwny": -0.73,
+    "t_roczny": -0.77
+   },
+   "Q5-sr": {
+    "miesiecy": 132,
+    "lat": 11,
+    "srednia_mies_pp": 0.014,
+    "t_naiwny": 0.04,
+    "t_roczny": 0.04
+   },
+   "n_spolek_po_latach": {
+    "2009": 43,
+    "2010": 120,
+    "2011": 162,
+    "2012": 169,
+    "2013": 178,
+    "2014": 188,
+    "2015": 198,
+    "2016": 210,
+    "2017": 215,
+    "2018": 226,
+    "2019": 235
+   }
+  },
+  "2020-2026": {
+   "Q5-Q1": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 1.007,
+    "t_naiwny": 1.12,
+    "t_roczny": 1.25
+   },
+   "Q5-sr": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.427,
+    "t_naiwny": 0.7,
+    "t_roczny": 1.49
+   },
+   "n_spolek_po_latach": {
+    "2020": 271,
+    "2021": 306,
+    "2022": 321,
+    "2023": 335,
+    "2024": 332
+   }
+  },
+  "caly": {
+   "Q5-Q1": {
+    "miesiecy": 192,
+    "lat": 16,
+    "srednia_mies_pp": 0.058,
+    "t_naiwny": 0.13,
+    "t_roczny": 0.13
+   },
+   "Q5-sr": {
+    "miesiecy": 192,
+    "lat": 16,
+    "srednia_mies_pp": 0.143,
+    "t_naiwny": 0.5,
+    "t_roczny": 0.53
+   }
+  }
+ },
+ "filtr_cena5_mcap100": {
+  "2009-2019": {
+   "Q5-Q1": {
+    "miesiecy": 132,
+    "lat": 11,
+    "srednia_mies_pp": -0.53,
+    "t_naiwny": -1.15,
+    "t_roczny": -1.16
+   },
+   "Q5-sr": {
+    "miesiecy": 132,
+    "lat": 11,
+    "srednia_mies_pp": -0.098,
+    "t_naiwny": -0.44,
+    "t_roczny": -0.37
+   },
+   "n_spolek_po_latach": {
+    "2009": 41,
+    "2010": 89,
+    "2011": 95,
+    "2012": 110,
+    "2013": 125,
+    "2014": 132,
+    "2015": 136,
+    "2016": 151,
+    "2017": 157,
+    "2018": 164,
+    "2019": 166
+   }
+  },
+  "2020-2026": {
+   "Q5-Q1": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.963,
+    "t_naiwny": 1.4,
+    "t_roczny": 1.55
+   },
+   "Q5-sr": {
+    "miesiecy": 60,
+    "lat": 5,
+    "srednia_mies_pp": 0.493,
+    "t_naiwny": 1.41,
+    "t_roczny": 2.41
+   },
+   "n_spolek_po_latach": {
+    "2020": 216,
+    "2021": 208,
+    "2022": 217,
+    "2023": 204,
+    "2024": 216
+   }
+  },
+  "caly": {
+   "Q5-Q1": {
+    "miesiecy": 192,
+    "lat": 16,
+    "srednia_mies_pp": -0.064,
+    "t_naiwny": -0.17,
+    "t_roczny": -0.16
+   },
+   "Q5-sr": {
+    "miesiecy": 192,
+    "lat": 16,
+    "srednia_mies_pp": 0.087,
+    "t_naiwny": 0.46,
+    "t_roczny": 0.43
+   }
+  }
+ }
+}
