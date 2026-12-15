@@ -11,7 +11,7 @@ Próba: 4573 spółki notowane dziś (SEC), 4187 z cenami Yahoo 2005–2026; po 
 | 2020–2026 | +0,59 | 1,57 | 0,007* | 1,04 | 7 |
 | cały | +0,18 | 0,57 | 0,52 | 0,91 | 21 |
 *7 lat: bootstrap oznaczony jako nierozstrzygający (<8 lat).
-**Werdykt maszynowy wg prereg: NIEROZSTRZYGNIĘTE** (znak ujemny w 2005–2012 z załamaniem 2009, t poniżej progu 2,09, efekt poniżej MDE 0,91). Deflated Sharpe (N=48): ok. 0,03.
+**Werdykt maszynowy wg prereg: NIEROZSTRZYGNIĘTE** (znak ujemny w 2005–2012 z załamaniem 2009, t poniżej progu 2,09, efekt poniżej MDE 0,91). Deflated Sharpe (N=48): 0,045.
 Placebo (permutacja sygnału, 100 prób): średnio +0,002 pp, t>1,96 w 7%. Moc z wstrzyknięciem w losowy sygnał (95% dla 0,25 pp) zawyża moc dla realnego czynnika (patrz `reports/2026-12-15-fama-macbeth.md`); wiarygodne jest MDE 0,91 pp/mies.
 
 Ograniczenia: przeżywalność (tylko notowane dziś), brak kosztów (miesięczny rebalans momentum ma wysoki obrót), ostatni słupek (grudzień 2026) częściowy na 15.12, wśród spółek z NYSE Arca mogą być trusty/ETF składające 10-K, tickers[0] jako stała tożsamość; brak spółek spoza USA.
