@@ -9,7 +9,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bm_test_20y as m  # noqa: E402
 
 REGIONY = ["usa", "developed", "emerging", "world_ex_us"]
-NAZWY = ["all_themes", "be_me", "gp_at", "at_gr1", "chcsho_12m", "ret_12_1", "qmj", "op_at", "ni_me", "ebitda_mev"]
+NAZWY = ["all_themes", "be_me", "gp_at", "at_gr1", "chcsho_12m", "ret_12_1", "qmj", "op_at", "ni_me", "ebitda_mev",
+          # kandydaci z Master Report/literatury, lista ustalona 15.12.2026 PRZED pobraniem (brakujące nazwy NIE są zastępowane):
+          "resff3_12_1", "prc_highprc_252d", "rmax1_21d", "fcf_me", "ocf_me", "f_score", "ni_be", "ope_be", "ret_6_1"]
 OUT = m.CACHE / "jkp"
 
 
