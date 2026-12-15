@@ -1,0 +1,25 @@
+
+== BEZ filtra ==
+rok | n | Q5-Q1 średnio miesięcznie (pp) | Q5 mediana B/M | Q1 mediana B/M
+2019 | 235 | -2.18 | 1.06 | 0.02
+2020 | 271 | 4.68 | 0.62 | 0.02
+2021 | 306 | 4.42 | 1.00 | 0.03
+2022 | 321 | 3.73 | 1.06 | 0.03
+2023 | 335 | 5.04 | 1.28 | 0.04
+2024 | 332 | 6.77 | 1.22 | 0.05
+łącznie: Q5-Q1 surowe 4.75 pp/mies., zwroty winsoryzowane 1/99% 4.29 pp/mies.
+top 5 w Q5 (ticker, rok, średni zwrot mies. pp): [('QXL', 2023, 154.7), ('ASTC', 2024, 114.5), ('QUBT', 2023, 70.2), ('RGTI', 2023, 46.8), ('AXTI', 2024, 38.8)]
+po wykluczeniu top 5 z Q5: 3.70 pp/mies.
+
+== FILTR cena>=5 USD, kapitalizacja>=100 mln ==
+rok | n | Q5-Q1 średnio miesięcznie (pp) | Q5 mediana B/M | Q1 mediana B/M
+2019 | 190 | -1.62 | 0.83 | 0.01
+2020 | 235 | 4.40 | 0.47 | 0.01
+2021 | 243 | 3.67 | 0.73 | 0.02
+2022 | 245 | 3.38 | 0.75 | 0.02
+2023 | 227 | 2.41 | 0.81 | 0.03
+2024 | 227 | 5.19 | 0.75 | 0.04
+łącznie: Q5-Q1 surowe 3.85 pp/mies., zwroty winsoryzowane 1/99% 3.97 pp/mies.
+top 5 w Q5 (ticker, rok, średni zwrot mies. pp): [('WDC', 2024, 22.6), ('INTC', 2024, 19.9), ('ICHR', 2024, 19.1), ('UCTT', 2024, 19.0), ('AAOI', 2023, 18.1)]
+po wykluczeniu top 5 z Q5: 3.52 pp/mies.
+mediana kapitału własnego (mln USD): Q5 186, Q1 108
