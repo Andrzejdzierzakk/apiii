@@ -158,6 +158,7 @@ def werdykt(wyn, prereg_json):
            "t_NW_ponad_prog_klastrow": abs(c["t_NW"]) > max(Z_ALFA, mdemod.t_crit_5pct(max(c["lat"] - 1, 1))),
            "boot_p_ponizej_0.05": bool(c["boot_p"] is not None and c["boot_p"] < 0.05 and c["boot_rozstrzygajace"]),
            "efekt_ponad_MDE_prereg": abs(c["srednia_mies_pp"]) >= mde}
+    war = {k: bool(v) for k, v in war.items()}
     return {"werdykt": "SPEŁNIA_KRYTERIUM" if all(war.values()) else "NIEROZSTRZYGNIĘTE", "warunki": war,
             "prog_t_klastrow": max(Z_ALFA, mdemod.t_crit_5pct(max(c["lat"] - 1, 1))),
             "MDE_prereg_pp_mies": mde, "MDE_zmierzone_pp_mies": c["MDE_pp_mies_80pct"],
@@ -239,7 +240,7 @@ def main():
     res["moc"] = moc(przek_glowny, prereg_json)
     res["przezywalnosc_scenariusze"] = scenariusze_przezywalnosci()
     meta = {"prereg": gate, "pipeline": pipeline_freeze.load()["wersja"], "parametry": PARAMS}
-    (m.ROOT / "data" / "fm_results.json").write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (m.ROOT / "data" / "fm_results.json").write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)), encoding="utf-8")
     for k in ("bez_filtra", "filtr_glowny"):
         print("==", k, "n po latach:", res[k]["n_po_latach"])
         for per in list(PODOKRESY) + ["caly"]:

@@ -1,14 +1,19 @@
 {
- "wersja": "pipeline-v10",
+ "wersja": "pipeline-v11",
  "data": "2026-12-15",
  "zgodne_z": {
   "pipeline-v8": {
    "powod": "Awaria ZeroDivisionError (adjclose=0) w calibrate_momentum przed zapisem jakichkolwiek wyników testu bm_broad; zmiana to wyłącznie ochrona przed dzieleniem przez zero (calibrate_momentum, broad_test), bez zmiany definicji testu, filtra, parametrów ani kryterium prereg #46",
    "od_wersji": "pipeline-v9",
    "data": "2026-12-15"
+  },
+  "pipeline-v10": {
+   "powod": "Awaria TypeError (numpy.bool_ nie serializuje się do JSON) przy zapisie wyników fm_test.py, przed jakimkolwiek wydrukiem lub zapisem wyników; zmiana wyłącznie rzutowanie typów i serializacja, bez zmiany definicji testu, parametrów ani kryterium prereg #47",
+   "od_wersji": "pipeline-v11",
+   "data": "2026-12-15"
   }
  },
- "git_head_przed_zamrozeniem": "1398d683ffc3bcd3ffa7dc2d105f7f4cb6ad0bbb",
+ "git_head_przed_zamrozeniem": "05df9a17d1dd8526b0e37da2b52c609e4b1fe00f",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -26,7 +31,7 @@
   "scripts/deflate.py": "d6dcd9a92970795df731e0efe152479b8c0629c2f4b41263d5252399b97f95a2",
   "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
   "scripts/broad_test.py": "539b732b911f7cfd182d52163ef8583a18256e0fbfe7dc4dcf5858f649626364",
-  "scripts/fm_test.py": "2c4ac11e8f477e9165908533ee89965cf392c55be85103afc7d51ea8fe4f16f2",
-  "tests/test_pipeline.py": "79cd2784b35332bcef17a32fdf9138b7eb1b2f4cd2d597f6f1ebbc7661625c7c"
+  "scripts/fm_test.py": "0978c5b0b5864b6b1bb8b255cd302d563a098cd74e0af6c5402d44edcc7af6ff",
+  "tests/test_pipeline.py": "270770ace865a90e3367564f1bddd44a1229673de8e0421a23e92252ac73a5a2"
  }
 }

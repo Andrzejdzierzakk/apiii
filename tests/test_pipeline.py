@@ -433,6 +433,12 @@ class FamaMacBeth(unittest.TestCase):
         self.assertAlmostEqual(mo["delta_0.50pp"]["srednia_estymata_pp"], 0.5, delta=0.2)
         self.assertGreaterEqual(mo["delta_0.50pp"]["wykrycia_t_NW"], mo["delta_0.25pp"]["wykrycia_t_NW"])
 
+    def test_wynik_serializowalny_do_json(self):
+        s = lambda mean: {"srednia_mies_pp": np.float64(mean), "t_NW": np.float64(3.0), "boot_p": 0.01, "boot_rozstrzygajace": True,
+                          "MDE_pp_mies_80pct": 0.4, "lat": 16}
+        w = fm_test.werdykt({"2008-2018": s(0.6), "2019-2024": s(0.7), "caly": s(0.65)}, {"kierunek": 1, "mde_pp_mies": 0.5})
+        json.dumps(w)   # nie może rzucić TypeError (np.bool_)
+
     def test_scenariusze_przezywalnosci(self):
         sc = fm_test.scenariusze_przezywalnosci()
         self.assertEqual(len(sc), 18)
