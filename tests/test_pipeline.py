@@ -658,5 +658,27 @@ class ForwardLog(unittest.TestCase):
         self.assertGreater(r["top_kwintyl"], r["dolny_kwintyl"])
 
 
+class ForwardLogBrakCenyStartowej(unittest.TestCase):
+    def test_settle_uwzglednia_spolke_bez_zapisanej_ceny_startowej(self):
+        import tempfile
+        d = Path(tempfile.mkdtemp())
+        ranking = [f"B{i}" for i in range(10)]
+        entry = {"sesja": "2026-12-14", "model": "t", "horyzont_sesji": 2, "rezim": None, "ranking": ranking,
+                 "ceny_start": {t: 10.0 for t in ranking[1:] + ["SMH"]}, "rozliczenie": None}   # B0 bez ceny startowej
+        (d / "e.json").write_text(json.dumps(entry))
+        dni = pd.date_range("2026-12-14", periods=4, freq="B")
+        ceny = pd.DataFrame({t: [10.0, 10.0, 12.0, 12.0] for t in ranking}, index=dni)
+        ceny["SMH"] = [10.0, 10.0, 10.0, 10.0]
+        old_log, old_px = fl.LOG, fl.px
+        fl.LOG, fl.px = d, lambda tickers, start: ceny
+        try:
+            fl.settle()
+        finally:
+            fl.LOG, fl.px = old_log, old_px
+        r = json.loads((d / "e.json").read_text())["rozliczenie"]
+        self.assertEqual(r["brak_ceny"], [])
+        self.assertAlmostEqual(r["top5"], 0.2)          # B0 liczona (12/10-1), nie pomijana
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v17",
+ "wersja": "pipeline-v18",
  "data": "2026-12-15",
  "zgodne_z": {
   "pipeline-v8": {
@@ -45,9 +45,20 @@
      "04089d233d0a89b3d7cacf8fe90604502c8f310151239793abb2f980a4dd9941"
     ]
    }
+  },
+  "pipeline-v17": {
+   "powod": "Zmieniono wyłącznie tests/test_pipeline.py (testy forward_log: parsowanie, rozliczenie ze spójną ceną startową, brak ceny startowej); żadnych zmian w kodzie testów statystycznych, filtrach, bootstrapie, MDE ani prereg #50",
+   "od_wersji": "pipeline-v18",
+   "data": "2026-12-15",
+   "zmienione_pliki": {
+    "tests/test_pipeline.py": [
+     "5f11247a0e037205739818df0680fb3146db698cd522c2838a34ad0714d4a67c",
+     "5ee8e8d2f76529485f79047c106111f31a167d4231d72279e6b5db1f658bb436"
+    ]
+   }
   }
  },
- "git_head_przed_zamrozeniem": "72e4feac2ddae7492f33020aceb2e7b6741e6f5a",
+ "git_head_przed_zamrozeniem": "b69990dcd8c866d981e8cda8258c2b3e1ba024f0",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -69,6 +80,6 @@
   "scripts/momentum_all.py": "1bdefb797184a307a16f07ff04e4818424762ce8ba0a2a69b1863d255bebc310",
   "scripts/gpa_test.py": "2b821edc45332bc2790f0ba2cdf94a7b1ca9985bc11c0e566f81501707ebfa6d",
   "scripts/kompozyt_test.py": "a22e43102cb56188d6a481a602c32ec44935ba9e0bb8e28750c1d03915fd1bdb",
-  "tests/test_pipeline.py": "5f11247a0e037205739818df0680fb3146db698cd522c2838a34ad0714d4a67c"
+  "tests/test_pipeline.py": "5ee8e8d2f76529485f79047c106111f31a167d4231d72279e6b5db1f658bb436"
  }
 }

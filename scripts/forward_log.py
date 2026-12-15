@@ -43,7 +43,7 @@ def parsuj_chart(body):
 
 def _pobierz(t, p1, p2, rate=4.0):
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?period1={p1}&period2={p2}&interval=1d&events=div%7Csplit"
-    for proba in range(3):
+    for proba in range(5):
         with _lock:
             wait = _last[0] + 1.0 / rate - time.time()
             if wait > 0:
@@ -98,7 +98,12 @@ def settle():
             continue
         end = p.iloc[e["horyzont_sesji"]]
         start = p.iloc[0]   # ta sama seria skorygowana co cena końcowa (dywidendy i splity po wpisie nie psują zwrotu); ceny_start w pliku = ślad audytowy
-        r = {t: float(end[t] / (start[t] if t in start and np.isfinite(start[t]) else e["ceny_start"][t]) - 1) for t in e["ceny_start"] if t in end and np.isfinite(end[t])}
+        def cena0(t):
+            if t in start and np.isfinite(start[t]):
+                return float(start[t])
+            return e["ceny_start"].get(t)
+        # wszystkie spółki z rankingu (i SMH), także te bez zapisanej ceny startowej (brak z powodu limitów przy zapisie)
+        r = {t: float(end[t] / cena0(t) - 1) for t in e["ranking"] + ["SMH"] if t in end and np.isfinite(end[t]) and cena0(t)}
         uni = [r[t] for t in e["ranking"] if t in r]
         top = lambda k: float(np.mean([r[t] for t in e["ranking"][:k] if t in r]))  # noqa: E731
         e["rozliczenie"] = {"data_konca": str(p.index[e["horyzont_sesji"]].date()), "top5": top(5), "top10": top(10), "top_kwintyl": top(max(1, round(len(e["ranking"]) * 0.2))),
