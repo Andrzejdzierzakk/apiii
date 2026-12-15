@@ -43,6 +43,11 @@
    "nazwa": "momentum_kalibracja",
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-momentum_kalibracja.json"
+  },
+  {
+   "nazwa": "positive_control_momentum",
+   "data": "2026-12-15",
+   "prereg": "docstring scripts/positive_control.py (plan zacommitowany przed uruchomieniem)"
   }
  ]
 }
