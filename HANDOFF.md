@@ -19,6 +19,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 
 - GP/A (rentowność) Fama-MacBeth (prereg #49, `reports/2026-12-15-czynnik-rentownosc.md`): filtr główny +0,35 pp/mies., t 1,07; bez filtra +1,10 (t 3,76): efekt koncentruje się w mikrokapach; NIEROZSTRZYGNIĘTE.
 - KOMPOZYT fundamentalny z wagami czasowymi 1,0/0,6/0,3 (prereg #50, `reports/2026-12-15-kompozyt-fundamentalny.md`): +0,44 pp/mies., t 0,99, NIEROZSTRZYGNIĘTE; 4 z 5 składników ze znakiem z literatury; bayes +0,26..+0,38 pp/mies. (prior French, założenie). Zapisano w forward-logu: `data/forward_log/2026-12-14-kompozyt-v17.json` (1396 spółek, rozliczenie ok. połowy marca 2027: `python3 -I scripts/forward_log.py settle`), raport `reports/2026-12-15-koszyk-kompozyt-forward.md`. Wpisy forward: v3 (2026-12-11), v4 (2026-12-11), kompozyt (2026-12-14). `forward_log.py` działa bez yfinance (fallback Yahoo chart).
+- Walidacja JKP (`reports/2026-12-15-walidacja-jkp.md`, `data/jkp_check.json`): kompozyt 5 czynników +0,22..+0,23%/mies. (t 4,3..5,3) na rynkach rozwiniętych/wschodzących/świat bez USA w 2005-2025; USA +0,15% (t 1,57). Dane: `data.jkpfactors.com` (parquet `[region]_[czynnik]_[monthly]_[vw_cap]`), `scripts/fetch_jkp.py`.
 - Walidacja French (`reports/2026-12-15-walidacja-french.md`), audyty (`reports/2026-12-15-audyt-metodyki.md`, sekcje 2 i 3).
 
 ## 3. Ślepe zaułki i niedziałające źródła

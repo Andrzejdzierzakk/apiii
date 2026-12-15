@@ -1,0 +1,1498 @@
+{
+ "usa": {
+  "be_me": {
+   "pelne": {
+    "od": "1951-11-30",
+    "do": "2025-12-31",
+    "miesiecy": 890,
+    "srednia_pct_mies": 0.2,
+    "t_NW": 1.47,
+    "MDE_pct_mies": 0.381,
+    "srednia_wazona_pct_mies": 0.2104,
+    "t_NW_wazone": 1.35
+   },
+   "do_2004": {
+    "od": "1951-11-30",
+    "do": "2004-12-31",
+    "miesiecy": 638,
+    "srednia_pct_mies": 0.299,
+    "t_NW": 1.83,
+    "MDE_pct_mies": 0.459,
+    "srednia_wazona_pct_mies": 0.2994,
+    "t_NW_wazone": 1.83
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": -0.052,
+    "t_NW": -0.22,
+    "MDE_pct_mies": 0.652,
+    "srednia_wazona_pct_mies": 0.0855,
+    "t_NW_wazone": 0.29
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": -0.108,
+    "t_NW": -0.41,
+    "MDE_pct_mies": 0.749,
+    "srednia_wazona_pct_mies": 0.0329,
+    "t_NW_wazone": 0.09
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.019,
+    "t_NW": 0.05,
+    "MDE_pct_mies": 1.144,
+    "srednia_wazona_pct_mies": 0.1772,
+    "t_NW_wazone": 0.44
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.656,
+    "t_NW": 1.28,
+    "MDE_pct_mies": 1.44,
+    "srednia_wazona_pct_mies": 0.656,
+    "t_NW_wazone": 1.28
+   }
+  },
+  "gp_at": {
+   "pelne": {
+    "od": "1951-11-30",
+    "do": "2025-12-31",
+    "miesiecy": 890,
+    "srednia_pct_mies": 0.312,
+    "t_NW": 3.79,
+    "MDE_pct_mies": 0.231,
+    "srednia_wazona_pct_mies": 0.2722,
+    "t_NW_wazone": 2.76
+   },
+   "do_2004": {
+    "od": "1951-11-30",
+    "do": "2004-12-31",
+    "miesiecy": 638,
+    "srednia_pct_mies": 0.312,
+    "t_NW": 3.15,
+    "MDE_pct_mies": 0.277,
+    "srednia_wazona_pct_mies": 0.3117,
+    "t_NW_wazone": 3.15
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.312,
+    "t_NW": 2.11,
+    "MDE_pct_mies": 0.414,
+    "srednia_wazona_pct_mies": 0.2168,
+    "t_NW_wazone": 1.14
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.323,
+    "t_NW": 1.91,
+    "MDE_pct_mies": 0.474,
+    "srednia_wazona_pct_mies": 0.2516,
+    "t_NW_wazone": 1.21
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.253,
+    "t_NW": 0.95,
+    "MDE_pct_mies": 0.746,
+    "srednia_wazona_pct_mies": 0.1483,
+    "t_NW_wazone": 0.57
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": -0.151,
+    "t_NW": -0.48,
+    "MDE_pct_mies": 0.886,
+    "srednia_wazona_pct_mies": -0.151,
+    "t_NW_wazone": -0.48
+   }
+  },
+  "at_gr1": {
+   "pelne": {
+    "od": "1951-11-30",
+    "do": "2025-12-31",
+    "miesiecy": 890,
+    "srednia_pct_mies": 0.224,
+    "t_NW": 2.06,
+    "MDE_pct_mies": 0.305,
+    "srednia_wazona_pct_mies": 0.2268,
+    "t_NW_wazone": 1.73
+   },
+   "do_2004": {
+    "od": "1951-11-30",
+    "do": "2004-12-31",
+    "miesiecy": 638,
+    "srednia_pct_mies": 0.278,
+    "t_NW": 2.08,
+    "MDE_pct_mies": 0.376,
+    "srednia_wazona_pct_mies": 0.2782,
+    "t_NW_wazone": 2.08
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.086,
+    "t_NW": 0.49,
+    "MDE_pct_mies": 0.491,
+    "srednia_wazona_pct_mies": 0.1545,
+    "t_NW_wazone": 0.61
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.11,
+    "t_NW": 0.52,
+    "MDE_pct_mies": 0.593,
+    "srednia_wazona_pct_mies": 0.1639,
+    "t_NW_wazone": 0.55
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.076,
+    "t_NW": 0.24,
+    "MDE_pct_mies": 0.899,
+    "srednia_wazona_pct_mies": 0.1835,
+    "t_NW_wazone": 0.52
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.528,
+    "t_NW": 1.04,
+    "MDE_pct_mies": 1.421,
+    "srednia_wazona_pct_mies": 0.5278,
+    "t_NW_wazone": 1.04
+   }
+  },
+  "chcsho_12m": {
+   "pelne": {
+    "od": "1951-11-30",
+    "do": "2025-12-31",
+    "miesiecy": 890,
+    "srednia_pct_mies": 0.319,
+    "t_NW": 3.2,
+    "MDE_pct_mies": 0.279,
+    "srednia_wazona_pct_mies": 0.3235,
+    "t_NW_wazone": 2.29
+   },
+   "do_2004": {
+    "od": "1951-11-30",
+    "do": "2004-12-31",
+    "miesiecy": 638,
+    "srednia_pct_mies": 0.363,
+    "t_NW": 3.13,
+    "MDE_pct_mies": 0.325,
+    "srednia_wazona_pct_mies": 0.3631,
+    "t_NW_wazone": 3.13
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.208,
+    "t_NW": 1.09,
+    "MDE_pct_mies": 0.536,
+    "srednia_wazona_pct_mies": 0.2679,
+    "t_NW_wazone": 0.9
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.236,
+    "t_NW": 1.02,
+    "MDE_pct_mies": 0.647,
+    "srednia_wazona_pct_mies": 0.331,
+    "t_NW_wazone": 0.99
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.166,
+    "t_NW": 0.44,
+    "MDE_pct_mies": 1.046,
+    "srednia_wazona_pct_mies": 0.2781,
+    "t_NW_wazone": 0.67
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.651,
+    "t_NW": 1.07,
+    "MDE_pct_mies": 1.707,
+    "srednia_wazona_pct_mies": 0.6505,
+    "t_NW_wazone": 1.07
+   }
+  },
+  "ret_12_1": {
+   "pelne": {
+    "od": "1951-11-30",
+    "do": "2025-12-31",
+    "miesiecy": 890,
+    "srednia_pct_mies": 0.626,
+    "t_NW": 5.02,
+    "MDE_pct_mies": 0.35,
+    "srednia_wazona_pct_mies": 0.5528,
+    "t_NW_wazone": 4.09
+   },
+   "do_2004": {
+    "od": "1951-11-30",
+    "do": "2004-12-31",
+    "miesiecy": 638,
+    "srednia_pct_mies": 0.798,
+    "t_NW": 6.1,
+    "MDE_pct_mies": 0.367,
+    "srednia_wazona_pct_mies": 0.7983,
+    "t_NW_wazone": 6.1
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.191,
+    "t_NW": 0.72,
+    "MDE_pct_mies": 0.746,
+    "srednia_wazona_pct_mies": 0.208,
+    "t_NW_wazone": 0.82
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.235,
+    "t_NW": 1.13,
+    "MDE_pct_mies": 0.583,
+    "srednia_wazona_pct_mies": 0.2443,
+    "t_NW_wazone": 0.92
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.141,
+    "t_NW": 0.47,
+    "MDE_pct_mies": 0.841,
+    "srednia_wazona_pct_mies": 0.1865,
+    "t_NW_wazone": 0.59
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.366,
+    "t_NW": 0.96,
+    "MDE_pct_mies": 1.066,
+    "srednia_wazona_pct_mies": 0.3663,
+    "t_NW_wazone": 0.96
+   }
+  },
+  "JKP_kompozyt": {
+   "pelne": {
+    "od": "1951-11-30",
+    "do": "2025-12-31",
+    "miesiecy": 890,
+    "srednia_pct_mies": 0.336,
+    "t_NW": 6.0,
+    "MDE_pct_mies": 0.157,
+    "srednia_wazona_pct_mies": 0.3171,
+    "t_NW_wazone": 4.21
+   },
+   "do_2004": {
+    "od": "1951-11-30",
+    "do": "2004-12-31",
+    "miesiecy": 638,
+    "srednia_pct_mies": 0.41,
+    "t_NW": 6.24,
+    "MDE_pct_mies": 0.184,
+    "srednia_wazona_pct_mies": 0.4101,
+    "t_NW_wazone": 6.24
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.149,
+    "t_NW": 1.57,
+    "MDE_pct_mies": 0.266,
+    "srednia_wazona_pct_mies": 0.1866,
+    "t_NW_wazone": 1.21
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.159,
+    "t_NW": 1.35,
+    "MDE_pct_mies": 0.331,
+    "srednia_wazona_pct_mies": 0.2047,
+    "t_NW_wazone": 1.14
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.131,
+    "t_NW": 0.7,
+    "MDE_pct_mies": 0.525,
+    "srednia_wazona_pct_mies": 0.1947,
+    "t_NW_wazone": 0.9
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.41,
+    "t_NW": 1.29,
+    "MDE_pct_mies": 0.887,
+    "srednia_wazona_pct_mies": 0.4099,
+    "t_NW_wazone": 1.29
+   }
+  }
+ },
+ "developed": {
+  "be_me": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.404,
+    "t_NW": 2.45,
+    "MDE_pct_mies": 0.462,
+    "srednia_wazona_pct_mies": 0.4444,
+    "t_NW_wazone": 2.67
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.687,
+    "t_NW": 2.55,
+    "MDE_pct_mies": 0.755,
+    "srednia_wazona_pct_mies": 0.6874,
+    "t_NW_wazone": 2.55
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.162,
+    "t_NW": 0.89,
+    "MDE_pct_mies": 0.51,
+    "srednia_wazona_pct_mies": 0.3289,
+    "t_NW_wazone": 1.56
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.075,
+    "t_NW": 0.37,
+    "MDE_pct_mies": 0.564,
+    "srednia_wazona_pct_mies": 0.2615,
+    "t_NW_wazone": 1.09
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.281,
+    "t_NW": 0.92,
+    "MDE_pct_mies": 0.86,
+    "srednia_wazona_pct_mies": 0.4469,
+    "t_NW_wazone": 1.62
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.978,
+    "t_NW": 4.6,
+    "MDE_pct_mies": 0.596,
+    "srednia_wazona_pct_mies": 0.9782,
+    "t_NW_wazone": 4.6
+   }
+  },
+  "gp_at": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.102,
+    "t_NW": 1.11,
+    "MDE_pct_mies": 0.257,
+    "srednia_wazona_pct_mies": 0.0633,
+    "t_NW_wazone": 0.72
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": -0.015,
+    "t_NW": -0.09,
+    "MDE_pct_mies": 0.454,
+    "srednia_wazona_pct_mies": -0.0152,
+    "t_NW_wazone": -0.09
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.203,
+    "t_NW": 2.15,
+    "MDE_pct_mies": 0.264,
+    "srednia_wazona_pct_mies": 0.1006,
+    "t_NW_wazone": 0.94
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.318,
+    "t_NW": 3.39,
+    "MDE_pct_mies": 0.263,
+    "srednia_wazona_pct_mies": 0.1907,
+    "t_NW_wazone": 1.88
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.084,
+    "t_NW": 0.62,
+    "MDE_pct_mies": 0.379,
+    "srednia_wazona_pct_mies": 0.0129,
+    "t_NW_wazone": 0.1
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": -0.178,
+    "t_NW": -1.11,
+    "MDE_pct_mies": 0.449,
+    "srednia_wazona_pct_mies": -0.1784,
+    "t_NW_wazone": -1.11
+   }
+  },
+  "at_gr1": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.054,
+    "t_NW": 0.46,
+    "MDE_pct_mies": 0.325,
+    "srednia_wazona_pct_mies": 0.0891,
+    "t_NW_wazone": 0.74
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.023,
+    "t_NW": 0.11,
+    "MDE_pct_mies": 0.595,
+    "srednia_wazona_pct_mies": 0.0233,
+    "t_NW_wazone": 0.11
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.079,
+    "t_NW": 0.69,
+    "MDE_pct_mies": 0.323,
+    "srednia_wazona_pct_mies": 0.1203,
+    "t_NW_wazone": 0.83
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.048,
+    "t_NW": 0.37,
+    "MDE_pct_mies": 0.358,
+    "srednia_wazona_pct_mies": 0.1138,
+    "t_NW_wazone": 0.68
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.099,
+    "t_NW": 0.49,
+    "MDE_pct_mies": 0.561,
+    "srednia_wazona_pct_mies": 0.1477,
+    "t_NW_wazone": 0.74
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.302,
+    "t_NW": 1.17,
+    "MDE_pct_mies": 0.72,
+    "srednia_wazona_pct_mies": 0.3018,
+    "t_NW_wazone": 1.17
+   }
+  },
+  "chcsho_12m": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.241,
+    "t_NW": 2.66,
+    "MDE_pct_mies": 0.254,
+    "srednia_wazona_pct_mies": 0.2604,
+    "t_NW_wazone": 2.96
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.307,
+    "t_NW": 1.81,
+    "MDE_pct_mies": 0.476,
+    "srednia_wazona_pct_mies": 0.3071,
+    "t_NW_wazone": 1.81
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.184,
+    "t_NW": 2.2,
+    "MDE_pct_mies": 0.234,
+    "srednia_wazona_pct_mies": 0.2382,
+    "t_NW_wazone": 2.32
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.205,
+    "t_NW": 2.19,
+    "MDE_pct_mies": 0.262,
+    "srednia_wazona_pct_mies": 0.2625,
+    "t_NW_wazone": 2.25
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.197,
+    "t_NW": 1.37,
+    "MDE_pct_mies": 0.404,
+    "srednia_wazona_pct_mies": 0.2661,
+    "t_NW_wazone": 1.93
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.485,
+    "t_NW": 3.67,
+    "MDE_pct_mies": 0.371,
+    "srednia_wazona_pct_mies": 0.4855,
+    "t_NW_wazone": 3.67
+   }
+  },
+  "ret_12_1": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.483,
+    "t_NW": 3.08,
+    "MDE_pct_mies": 0.439,
+    "srednia_wazona_pct_mies": 0.4846,
+    "t_NW_wazone": 3.62
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.473,
+    "t_NW": 1.89,
+    "MDE_pct_mies": 0.703,
+    "srednia_wazona_pct_mies": 0.4732,
+    "t_NW_wazone": 1.89
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.491,
+    "t_NW": 2.51,
+    "MDE_pct_mies": 0.549,
+    "srednia_wazona_pct_mies": 0.49,
+    "t_NW_wazone": 3.11
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.525,
+    "t_NW": 3.59,
+    "MDE_pct_mies": 0.41,
+    "srednia_wazona_pct_mies": 0.4909,
+    "t_NW_wazone": 3.25
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.436,
+    "t_NW": 2.37,
+    "MDE_pct_mies": 0.516,
+    "srednia_wazona_pct_mies": 0.4612,
+    "t_NW_wazone": 2.61
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.513,
+    "t_NW": 2.36,
+    "MDE_pct_mies": 0.608,
+    "srednia_wazona_pct_mies": 0.5134,
+    "t_NW_wazone": 2.36
+   }
+  },
+  "JKP_kompozyt": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.257,
+    "t_NW": 4.36,
+    "MDE_pct_mies": 0.165,
+    "srednia_wazona_pct_mies": 0.2684,
+    "t_NW_wazone": 4.71
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.295,
+    "t_NW": 2.66,
+    "MDE_pct_mies": 0.311,
+    "srednia_wazona_pct_mies": 0.2952,
+    "t_NW_wazone": 2.66
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.224,
+    "t_NW": 4.27,
+    "MDE_pct_mies": 0.147,
+    "srednia_wazona_pct_mies": 0.2556,
+    "t_NW_wazone": 3.88
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.234,
+    "t_NW": 3.95,
+    "MDE_pct_mies": 0.166,
+    "srednia_wazona_pct_mies": 0.2639,
+    "t_NW_wazone": 3.47
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.22,
+    "t_NW": 2.44,
+    "MDE_pct_mies": 0.252,
+    "srednia_wazona_pct_mies": 0.267,
+    "t_NW_wazone": 2.99
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.42,
+    "t_NW": 4.59,
+    "MDE_pct_mies": 0.256,
+    "srednia_wazona_pct_mies": 0.4201,
+    "t_NW_wazone": 4.59
+   }
+  }
+ },
+ "emerging": {
+  "be_me": {
+   "pelne": {
+    "od": "1993-06-30",
+    "do": "2025-12-31",
+    "miesiecy": 391,
+    "srednia_pct_mies": 0.359,
+    "t_NW": 2.16,
+    "MDE_pct_mies": 0.467,
+    "srednia_wazona_pct_mies": 0.3959,
+    "t_NW_wazone": 2.28
+   },
+   "do_2004": {
+    "od": "1993-06-30",
+    "do": "2004-12-31",
+    "miesiecy": 139,
+    "srednia_pct_mies": 0.421,
+    "t_NW": 1.26,
+    "MDE_pct_mies": 0.938,
+    "srednia_wazona_pct_mies": 0.4213,
+    "t_NW_wazone": 1.26
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.325,
+    "t_NW": 1.8,
+    "MDE_pct_mies": 0.505,
+    "srednia_wazona_pct_mies": 0.3882,
+    "t_NW_wazone": 1.92
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.22,
+    "t_NW": 1.07,
+    "MDE_pct_mies": 0.575,
+    "srednia_wazona_pct_mies": 0.3848,
+    "t_NW_wazone": 1.69
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.355,
+    "t_NW": 1.16,
+    "MDE_pct_mies": 0.859,
+    "srednia_wazona_pct_mies": 0.4219,
+    "t_NW_wazone": 1.54
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.693,
+    "t_NW": 2.61,
+    "MDE_pct_mies": 0.745,
+    "srednia_wazona_pct_mies": 0.6931,
+    "t_NW_wazone": 2.61
+   }
+  },
+  "gp_at": {
+   "pelne": {
+    "od": "1993-06-30",
+    "do": "2025-12-31",
+    "miesiecy": 391,
+    "srednia_pct_mies": 0.413,
+    "t_NW": 2.83,
+    "MDE_pct_mies": 0.409,
+    "srednia_wazona_pct_mies": 0.2168,
+    "t_NW_wazone": 1.26
+   },
+   "do_2004": {
+    "od": "1993-06-30",
+    "do": "2004-12-31",
+    "miesiecy": 139,
+    "srednia_pct_mies": 0.765,
+    "t_NW": 3.1,
+    "MDE_pct_mies": 0.691,
+    "srednia_wazona_pct_mies": 0.7645,
+    "t_NW_wazone": 3.1
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.218,
+    "t_NW": 1.31,
+    "MDE_pct_mies": 0.467,
+    "srednia_wazona_pct_mies": 0.0492,
+    "t_NW_wazone": 0.26
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.32,
+    "t_NW": 1.67,
+    "MDE_pct_mies": 0.539,
+    "srednia_wazona_pct_mies": 0.0747,
+    "t_NW_wazone": 0.33
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.017,
+    "t_NW": 0.07,
+    "MDE_pct_mies": 0.693,
+    "srednia_wazona_pct_mies": -0.095,
+    "t_NW_wazone": -0.39
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": -0.446,
+    "t_NW": -1.69,
+    "MDE_pct_mies": 0.738,
+    "srednia_wazona_pct_mies": -0.4464,
+    "t_NW_wazone": -1.69
+   }
+  },
+  "at_gr1": {
+   "pelne": {
+    "od": "1993-06-30",
+    "do": "2025-12-31",
+    "miesiecy": 391,
+    "srednia_pct_mies": 0.108,
+    "t_NW": 1.09,
+    "MDE_pct_mies": 0.277,
+    "srednia_wazona_pct_mies": 0.0959,
+    "t_NW_wazone": 0.91
+   },
+   "do_2004": {
+    "od": "1993-06-30",
+    "do": "2004-12-31",
+    "miesiecy": 139,
+    "srednia_pct_mies": 0.288,
+    "t_NW": 1.56,
+    "MDE_pct_mies": 0.516,
+    "srednia_wazona_pct_mies": 0.288,
+    "t_NW_wazone": 1.56
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.008,
+    "t_NW": 0.08,
+    "MDE_pct_mies": 0.297,
+    "srednia_wazona_pct_mies": 0.0372,
+    "t_NW_wazone": 0.3
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.043,
+    "t_NW": 0.42,
+    "MDE_pct_mies": 0.291,
+    "srednia_wazona_pct_mies": 0.0948,
+    "t_NW_wazone": 0.76
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.02,
+    "t_NW": 0.12,
+    "MDE_pct_mies": 0.474,
+    "srednia_wazona_pct_mies": 0.0517,
+    "t_NW_wazone": 0.31
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.175,
+    "t_NW": 0.88,
+    "MDE_pct_mies": 0.557,
+    "srednia_wazona_pct_mies": 0.1753,
+    "t_NW_wazone": 0.88
+   }
+  },
+  "chcsho_12m": {
+   "pelne": {
+    "od": "1993-06-30",
+    "do": "2025-12-31",
+    "miesiecy": 391,
+    "srednia_pct_mies": 0.193,
+    "t_NW": 2.88,
+    "MDE_pct_mies": 0.187,
+    "srednia_wazona_pct_mies": 0.1613,
+    "t_NW_wazone": 2.66
+   },
+   "do_2004": {
+    "od": "1993-06-30",
+    "do": "2004-12-31",
+    "miesiecy": 139,
+    "srednia_pct_mies": 0.271,
+    "t_NW": 2.22,
+    "MDE_pct_mies": 0.342,
+    "srednia_wazona_pct_mies": 0.2706,
+    "t_NW_wazone": 2.22
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.15,
+    "t_NW": 1.9,
+    "MDE_pct_mies": 0.221,
+    "srednia_wazona_pct_mies": 0.1278,
+    "t_NW_wazone": 1.88
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.122,
+    "t_NW": 1.55,
+    "MDE_pct_mies": 0.221,
+    "srednia_wazona_pct_mies": 0.1125,
+    "t_NW_wazone": 1.56
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.182,
+    "t_NW": 2.27,
+    "MDE_pct_mies": 0.225,
+    "srednia_wazona_pct_mies": 0.132,
+    "t_NW_wazone": 1.65
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": -0.005,
+    "t_NW": -0.06,
+    "MDE_pct_mies": 0.225,
+    "srednia_wazona_pct_mies": -0.0048,
+    "t_NW_wazone": -0.06
+   }
+  },
+  "ret_12_1": {
+   "pelne": {
+    "od": "1993-06-30",
+    "do": "2025-12-31",
+    "miesiecy": 391,
+    "srednia_pct_mies": 0.512,
+    "t_NW": 3.28,
+    "MDE_pct_mies": 0.437,
+    "srednia_wazona_pct_mies": 0.5578,
+    "t_NW_wazone": 3.95
+   },
+   "do_2004": {
+    "od": "1993-06-30",
+    "do": "2004-12-31",
+    "miesiecy": 139,
+    "srednia_pct_mies": 0.666,
+    "t_NW": 3.36,
+    "MDE_pct_mies": 0.556,
+    "srednia_wazona_pct_mies": 0.6661,
+    "t_NW_wazone": 3.36
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.427,
+    "t_NW": 2.01,
+    "MDE_pct_mies": 0.596,
+    "srednia_wazona_pct_mies": 0.5246,
+    "t_NW_wazone": 3.01
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.577,
+    "t_NW": 3.53,
+    "MDE_pct_mies": 0.458,
+    "srednia_wazona_pct_mies": 0.5863,
+    "t_NW_wazone": 3.44
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.637,
+    "t_NW": 3.35,
+    "MDE_pct_mies": 0.532,
+    "srednia_wazona_pct_mies": 0.6472,
+    "t_NW_wazone": 3.45
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.588,
+    "t_NW": 2.69,
+    "MDE_pct_mies": 0.613,
+    "srednia_wazona_pct_mies": 0.5878,
+    "t_NW_wazone": 2.69
+   }
+  },
+  "JKP_kompozyt": {
+   "pelne": {
+    "od": "1993-06-30",
+    "do": "2025-12-31",
+    "miesiecy": 391,
+    "srednia_pct_mies": 0.317,
+    "t_NW": 7.15,
+    "MDE_pct_mies": 0.124,
+    "srednia_wazona_pct_mies": 0.2855,
+    "t_NW_wazone": 6.5
+   },
+   "do_2004": {
+    "od": "1993-06-30",
+    "do": "2004-12-31",
+    "miesiecy": 139,
+    "srednia_pct_mies": 0.482,
+    "t_NW": 6.97,
+    "MDE_pct_mies": 0.194,
+    "srednia_wazona_pct_mies": 0.4821,
+    "t_NW_wazone": 6.97
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.226,
+    "t_NW": 4.84,
+    "MDE_pct_mies": 0.131,
+    "srednia_wazona_pct_mies": 0.2254,
+    "t_NW_wazone": 4.73
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.257,
+    "t_NW": 6.08,
+    "MDE_pct_mies": 0.118,
+    "srednia_wazona_pct_mies": 0.2506,
+    "t_NW_wazone": 5.41
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.242,
+    "t_NW": 4.21,
+    "MDE_pct_mies": 0.161,
+    "srednia_wazona_pct_mies": 0.2316,
+    "t_NW_wazone": 3.82
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.201,
+    "t_NW": 2.39,
+    "MDE_pct_mies": 0.236,
+    "srednia_wazona_pct_mies": 0.201,
+    "t_NW_wazone": 2.39
+   }
+  }
+ },
+ "world_ex_us": {
+  "be_me": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.425,
+    "t_NW": 2.71,
+    "MDE_pct_mies": 0.439,
+    "srednia_wazona_pct_mies": 0.4479,
+    "t_NW_wazone": 2.89
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.671,
+    "t_NW": 2.59,
+    "MDE_pct_mies": 0.726,
+    "srednia_wazona_pct_mies": 0.6713,
+    "t_NW_wazone": 2.59
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.213,
+    "t_NW": 1.23,
+    "MDE_pct_mies": 0.485,
+    "srednia_wazona_pct_mies": 0.3417,
+    "t_NW_wazone": 1.76
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.127,
+    "t_NW": 0.65,
+    "MDE_pct_mies": 0.546,
+    "srednia_wazona_pct_mies": 0.3084,
+    "t_NW_wazone": 1.36
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.307,
+    "t_NW": 1.06,
+    "MDE_pct_mies": 0.808,
+    "srednia_wazona_pct_mies": 0.4314,
+    "t_NW_wazone": 1.69
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.855,
+    "t_NW": 4.28,
+    "MDE_pct_mies": 0.559,
+    "srednia_wazona_pct_mies": 0.8546,
+    "t_NW_wazone": 4.28
+   }
+  },
+  "gp_at": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.121,
+    "t_NW": 1.23,
+    "MDE_pct_mies": 0.275,
+    "srednia_wazona_pct_mies": 0.0575,
+    "t_NW_wazone": 0.58
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.008,
+    "t_NW": 0.05,
+    "MDE_pct_mies": 0.457,
+    "srednia_wazona_pct_mies": 0.0078,
+    "t_NW_wazone": 0.05
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.218,
+    "t_NW": 1.91,
+    "MDE_pct_mies": 0.32,
+    "srednia_wazona_pct_mies": 0.0811,
+    "t_NW_wazone": 0.65
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.313,
+    "t_NW": 2.43,
+    "MDE_pct_mies": 0.36,
+    "srednia_wazona_pct_mies": 0.1344,
+    "t_NW_wazone": 0.94
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.048,
+    "t_NW": 0.3,
+    "MDE_pct_mies": 0.458,
+    "srednia_wazona_pct_mies": -0.039,
+    "t_NW_wazone": -0.26
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": -0.293,
+    "t_NW": -2.18,
+    "MDE_pct_mies": 0.377,
+    "srednia_wazona_pct_mies": -0.2935,
+    "t_NW_wazone": -2.18
+   }
+  },
+  "at_gr1": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.038,
+    "t_NW": 0.35,
+    "MDE_pct_mies": 0.307,
+    "srednia_wazona_pct_mies": 0.0639,
+    "t_NW_wazone": 0.59
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.013,
+    "t_NW": 0.06,
+    "MDE_pct_mies": 0.567,
+    "srednia_wazona_pct_mies": 0.0127,
+    "t_NW_wazone": 0.06
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.06,
+    "t_NW": 0.56,
+    "MDE_pct_mies": 0.296,
+    "srednia_wazona_pct_mies": 0.0883,
+    "t_NW_wazone": 0.7
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.038,
+    "t_NW": 0.35,
+    "MDE_pct_mies": 0.304,
+    "srednia_wazona_pct_mies": 0.1004,
+    "t_NW_wazone": 0.74
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.061,
+    "t_NW": 0.35,
+    "MDE_pct_mies": 0.493,
+    "srednia_wazona_pct_mies": 0.1023,
+    "t_NW_wazone": 0.6
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.242,
+    "t_NW": 1.18,
+    "MDE_pct_mies": 0.572,
+    "srednia_wazona_pct_mies": 0.2415,
+    "t_NW_wazone": 1.18
+   }
+  },
+  "chcsho_12m": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.227,
+    "t_NW": 2.77,
+    "MDE_pct_mies": 0.23,
+    "srednia_wazona_pct_mies": 0.2228,
+    "t_NW_wazone": 3.51
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.305,
+    "t_NW": 1.84,
+    "MDE_pct_mies": 0.465,
+    "srednia_wazona_pct_mies": 0.3051,
+    "t_NW_wazone": 1.84
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.16,
+    "t_NW": 3.04,
+    "MDE_pct_mies": 0.148,
+    "srednia_wazona_pct_mies": 0.1836,
+    "t_NW_wazone": 3.6
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.17,
+    "t_NW": 3.85,
+    "MDE_pct_mies": 0.123,
+    "srednia_wazona_pct_mies": 0.1964,
+    "t_NW_wazone": 3.75
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.182,
+    "t_NW": 2.89,
+    "MDE_pct_mies": 0.176,
+    "srednia_wazona_pct_mies": 0.2023,
+    "t_NW_wazone": 3.23
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.276,
+    "t_NW": 3.65,
+    "MDE_pct_mies": 0.212,
+    "srednia_wazona_pct_mies": 0.2756,
+    "t_NW_wazone": 3.65
+   }
+  },
+  "ret_12_1": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.483,
+    "t_NW": 3.28,
+    "MDE_pct_mies": 0.412,
+    "srednia_wazona_pct_mies": 0.5059,
+    "t_NW_wazone": 4.23
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.472,
+    "t_NW": 2.05,
+    "MDE_pct_mies": 0.645,
+    "srednia_wazona_pct_mies": 0.4718,
+    "t_NW_wazone": 2.05
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.492,
+    "t_NW": 2.61,
+    "MDE_pct_mies": 0.529,
+    "srednia_wazona_pct_mies": 0.5221,
+    "t_NW_wazone": 3.77
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.557,
+    "t_NW": 4.32,
+    "MDE_pct_mies": 0.361,
+    "srednia_wazona_pct_mies": 0.537,
+    "t_NW_wazone": 4.43
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.524,
+    "t_NW": 3.44,
+    "MDE_pct_mies": 0.427,
+    "srednia_wazona_pct_mies": 0.5426,
+    "t_NW_wazone": 3.86
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.548,
+    "t_NW": 3.24,
+    "MDE_pct_mies": 0.474,
+    "srednia_wazona_pct_mies": 0.5476,
+    "t_NW_wazone": 3.24
+   }
+  },
+  "JKP_kompozyt": {
+   "pelne": {
+    "od": "1987-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 468,
+    "srednia_pct_mies": 0.259,
+    "t_NW": 4.86,
+    "MDE_pct_mies": 0.149,
+    "srednia_wazona_pct_mies": 0.2596,
+    "t_NW_wazone": 5.67
+   },
+   "do_2004": {
+    "od": "1987-01-31",
+    "do": "2004-12-31",
+    "miesiecy": 216,
+    "srednia_pct_mies": 0.294,
+    "t_NW": 2.85,
+    "MDE_pct_mies": 0.289,
+    "srednia_wazona_pct_mies": 0.2937,
+    "t_NW_wazone": 2.85
+   },
+   "2005_2025": {
+    "od": "2005-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 252,
+    "srednia_pct_mies": 0.229,
+    "t_NW": 5.32,
+    "MDE_pct_mies": 0.12,
+    "srednia_wazona_pct_mies": 0.2434,
+    "t_NW_wazone": 5.24
+   },
+   "okno_BM_2009_2025": {
+    "od": "2009-07-31",
+    "do": "2025-06-30",
+    "miesiecy": 192,
+    "srednia_pct_mies": 0.241,
+    "t_NW": 5.73,
+    "MDE_pct_mies": 0.118,
+    "srednia_wazona_pct_mies": 0.2553,
+    "t_NW_wazone": 5.11
+   },
+   "ostatnie_10_lat": {
+    "od": "2016-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.224,
+    "t_NW": 3.7,
+    "MDE_pct_mies": 0.17,
+    "srednia_wazona_pct_mies": 0.2479,
+    "t_NW_wazone": 4.09
+   },
+   "ostatnie_5_lat": {
+    "od": "2021-01-31",
+    "do": "2025-12-31",
+    "miesiecy": 60,
+    "srednia_pct_mies": 0.325,
+    "t_NW": 4.6,
+    "MDE_pct_mies": 0.198,
+    "srednia_wazona_pct_mies": 0.3252,
+    "t_NW_wazone": 4.6
+   }
+  }
+ }
+}
