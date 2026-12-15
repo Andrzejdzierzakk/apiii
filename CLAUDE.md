@@ -17,4 +17,17 @@
 - `pip install` zawsze z `-q`.
 - Skrypty/testy/curl: pełny wynik do osobnego logu (np. `/tmp/run.log`), w czacie tylko `tail -n 25` lub podsumowanie błędów. Zakaz drukowania surowego HTML/JSON.
 - Nie czytaj ponownie całego `matryca.txt` — `grep` lub `sed -n 'A,Bp'`.
-- Narzędzia: `forward_log.py save|settle` (rozliczenie po 60 sesjach; 1. wpis 2026-12-11 → 2027-03-11), `prereg.py`, `tax_rotation.py`, agent `h5-analyst`. Skille w `.claude/skills/` (auto-wywołanie wg opisu): factor-lab, forward-log, tax-rotation, red-team, verify, handoff, compound (→ `docs/learnings.md`), ponytail, token-hygiene, quant-research.
+- Narzędzia: `forward_log.py save|settle` (rozliczenie po 60 sesjach; 1. wpis 2026-12-11 → 2027-03-11), `prereg.py`, `tax_rotation.py`, agent `h5-analyst`. Skille w `.claude/skills/`: factor-lab, forward-log, tax-rotation, red-team, verify, handoff, compound (→ `docs/learnings.md`), ponytail, token-hygiene, quant-research.
+
+## Skille: wywołuj SAMODZIELNIE narzędziem Skill, bez prośby użytkownika
+Skille nie uruchamiają się „same": uruchamia je model. Gdy sytuacja pasuje, wywołaj skill PRZED pracą ręczną i napisz jedną linię „Skill: <nazwa>". Pominięcie pasującego skilla to błąd procesu.
+| Sytuacja | Skill |
+|---|---|
+| nowy czynnik/filtr/zmiana modelu, prereg, test | `factor-lab`; ocena wiarygodności wyniku przed werdyktem: `quant-research` |
+| przed uruchomieniem testu na zamrożonym prereg (bez wyników) i po zmianie potoku | `red-team` (izolowany subagent) |
+| przed podaniem nowych liczb/raportu, gdy użytkownik wątpi w liczbę | `verify` |
+| obejście blokady API, pułapka danych, naprawa skryptu | `compound` |
+| nowy ranking modelu | `forward-log` |
+| rotacja podatkowa, Belka, kosz strat | `tax-rotation` |
+| koniec etapu lub bardzo długi wątek | `handoff` |
+| kontekst > ok. 150 tys. tokenów lub przed kosztowną pracą | `token-hygiene` |
