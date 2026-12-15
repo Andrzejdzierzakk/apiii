@@ -22,7 +22,7 @@ import titanic_screen_v3 as v3  # noqa: E402
 
 R = Path(__file__).resolve().parent.parent
 CACHE = R / "data/cache/2026-12-15"
-PROG = {"wzrost_przychodow_min": 0.0, "marza_spadek_min_pp": 0.0}
+PROG = {"wzrost_przychodow_min": 0.0, "marza_spadek_wzgledny_min": 0.10}  # M1: marża < 90% poprzedniej (np. 60% -> poniżej 54%)
 
 
 def r1_m1(cik):
@@ -42,8 +42,11 @@ def r1_m1(cik):
         return r1, None, f"wzrost przychodów {wzrost * 100:.1f}% (FY{ly}); brak wyniku operacyjnego"
     m_ly = op[ly] / rev[ly]
     m_py = op[py] / rev[py]
-    m1 = (m_ly - m_py) * 100 < -PROG["marza_spadek_min_pp"]
-    return r1, m1, f"wzrost {wzrost * 100:.1f}% ; marża {m_py * 100:.1f}% -> {m_ly * 100:.1f}% (FY{py}->FY{ly})"
+    nota = f"wzrost {wzrost * 100:.1f}% ; marża {m_py * 100:.1f}% -> {m_ly * 100:.1f}% (FY{py}->FY{ly}); próg M1: poniżej {m_py * (1 - PROG['marza_spadek_wzgledny_min']) * 100:.1f}%"
+    if m_py <= 0:
+        return r1, None, nota + "; marża poprzednia <= 0, spadek względny nieokreślony"
+    m1 = m_ly < m_py * (1 - PROG["marza_spadek_wzgledny_min"])
+    return r1, m1, nota
 
 
 def ocen(ticker, cik):
