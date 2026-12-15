@@ -1,22 +1,23 @@
 {
- "wersja": "pipeline-v5",
+ "wersja": "pipeline-v6",
  "data": "2026-12-15",
- "git_head_przed_zamrozeniem": "acf0fe6fe946ebc771fe376b5e9bbfbc3bd379c5",
+ "git_head_przed_zamrozeniem": "c1f3ffa4bbbadcf6f08c04989d4a68d573c194b8",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
-  "scripts/bm_test_v2.py": "31d5d95815385717ef8057cfe579f14d77a1fa893b9b672c73d5481a22b0f03d",
-  "scripts/bm_test_v3.py": "377f2236428041233da4b7ab6967494992047060af1fffb8a83958f1c41d4223",
-  "scripts/issuance_test.py": "15691e164737a0963d7c16f955bdc0f1543ce9f643a4716af0f7ec6c43c3fbf8",
+  "scripts/bm_test_v2.py": "d8561e00951aec0c9494a84747295f5afd8fd4edae9563d817bd61a8bc42d04b",
+  "scripts/bm_test_v3.py": "177ebf6cd435ef2b4f63a570fad15b4cd8b6ada6acf322a1c03d7499df4b857b",
+  "scripts/issuance_test.py": "b9c6797b0986fe525e52f85083f30e1a60c36546566ca27a5decd73bda208176",
   "scripts/audit_issuance.py": "33a429030433d03e074af1b9918f6cb6b585e3c3d2142f78b518bd97e8bc8d92",
-  "scripts/calibrate_momentum.py": "bd6581fc753acda7cfd69c004501b521a6e4c506117415c90a21eb7a6dc5903d",
+  "scripts/calibrate_momentum.py": "73a3bb1ea55cfb1b11f25fa5bc89b3a1dbe980aeaeb2b635e05a8d3aed1e3761",
   "scripts/mde.py": "eb83a7935c897d33fe16c5077f411153afde7bf6161304cb7436d2e473dfcdee",
   "scripts/verify_quotes.py": "1ef88308a358fd746a3e99cd10748b34ab651f71a5e044915cdefd4c6980a7d6",
   "scripts/trial_registry.py": "fe7d1770f3fc1ebebd2a7bf355698adac073d5e3f830daad277adedf6fce04fb",
   "scripts/boot.py": "3d92336ec0e5f766690425796879b038329400cf3d935289ce07c5369e759eb4",
   "scripts/prereg_gate.py": "3cc244b8f1f82eec3732c5f05bec09ba82401262bec1bfcccca38e9718b02a1c",
   "scripts/prereg.py": "4a78b5acee08c72035ba45414a1695d9856db7b747512a300f7582c03ca377ac",
-  "scripts/deflate.py": "340ac338d7113b312808a00b846eeb14e2ee359357d276ba628e863fa08c9917",
-  "tests/test_pipeline.py": "a9aff6453f0f4c1a9f73cb6be41eb9e39807074e9f1532677c149d0402affed2"
+  "scripts/deflate.py": "d6dcd9a92970795df731e0efe152479b8c0629c2f4b41263d5252399b97f95a2",
+  "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
+  "tests/test_pipeline.py": "ba84c67dbe45b977105768711736e65eff50331bcb856f41fc108e62d39356ce"
  }
 }

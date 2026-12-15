@@ -15,9 +15,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bm_test_20y as m  # noqa: E402
 import bm_test_v2 as v2  # noqa: E402
+import filters  # noqa: E402
+import prereg_gate  # noqa: E402
+import pipeline_freeze  # noqa: E402
 
 OLD = m.ROOT / "data" / "cache" / "2026-12-14"
-MIN_PRICE, MIN_MCAP = 5.0, 100e6
+PARAMS = {"test": "bm_v3", "filtr_glowny": filters.FILTR_GLOWNY, "warianty": ["bez_filtra", "filtr_glowny"],
+          "podokresy": ["2009-2019", "2020-2026"], "kapital": "najwczesniej_zlozony_10K", "akcje": "dei_okladka"}
 
 
 def d2ts(s):
@@ -63,6 +67,12 @@ def bm_by_year(eq_rows, sh_rows, d):
 
 
 def main():
+    if "--print-params" in sys.argv:
+        print(json.dumps(PARAMS, ensure_ascii=False))
+        return
+    if len(sys.argv) < 2:
+        sys.exit("wymagany prereg: python3 -I scripts/bm_test_v3.py <data/prereg/...json>")
+    gate = prereg_gate.require(sys.argv[1], PARAMS)
     cik_map = m.cik_to_ticker()
     panel = {}
     used = 0
@@ -83,7 +93,7 @@ def main():
             if y + 2 > 2026:
                 continue
             fy, fm = y + 1, 6
-            rows = []
+            cand = []
             for cik, (d, b) in panel.items():
                 if y not in b:
                     continue
@@ -92,14 +102,14 @@ def main():
                 if not cur:
                     continue
                 px_nom = cur[0] * v2.split_factor_after(d["splits"], fy, 6, 30)
-                if filtr and (px_nom < MIN_PRICE or mcap < MIN_MCAP):
-                    continue
+                dv = cur[0] * cur[2] if len(cur) > 2 else 0.0
                 rets = []
                 for k in range(1, 13):
                     a = d["mon"].get(m.next_month(fy, fm, k))
                     p = d["mon"].get(m.next_month(fy, fm, k - 1))
                     rets.append(a[1] / p[1] - 1 if a and p else None)
-                rows.append((bm, rets))
+                cand.append((px_nom, dv, (bm, rets)))
+            rows = filters.wybierz(cand) if filtr else [c[2] for c in cand]
             if len(rows) < 25:
                 continue
             sp, vs = [], []
@@ -120,8 +130,9 @@ def main():
         out["caly"] = {"Q5-Q1": v2.stats([r["spread"] for r in years]), "Q5-sr": v2.stats([r["vs_avg"] for r in years])}
         return out
 
-    res = {"bez_filtra": run(False), "filtr_cena5_mcap100": run(True)}
-    (m.ROOT / "data" / "bm_v3_results.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    res = {"bez_filtra": run(False), "filtr_glowny": run(True)}
+    meta = {"prereg": gate, "pipeline": pipeline_freeze.load()["wersja"], "parametry": PARAMS}
+    (m.ROOT / "data" / "bm_v3_results.json").write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1), encoding="utf-8")
     for tryb, r in res.items():
         print("==", tryb)
         for per, v in r.items():

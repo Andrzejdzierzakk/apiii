@@ -36,6 +36,7 @@ def load_ev(ticker):
         ts = r["timestamp"]
         close = r["indicators"]["quote"][0]["close"]
         adj = r["indicators"]["adjclose"][0]["adjclose"]
+        vol = r["indicators"]["quote"][0]["volume"]
     except (KeyError, IndexError, TypeError, json.JSONDecodeError):
         return None
     splits = []
@@ -45,11 +46,11 @@ def load_ev(ticker):
         except (KeyError, ValueError, ZeroDivisionError):
             continue
     mon = {}
-    for t, c, a in zip(ts, close, adj):
+    for t, c, a, vv in zip(ts, close, adj, vol):
         if c is None or a is None:
             continue
         dt = datetime.fromtimestamp(t, tz=timezone.utc)
-        mon[(dt.year, dt.month)] = (float(c), float(a))
+        mon[(dt.year, dt.month)] = (float(c), float(a), float(vv or 0))
     return {"mon": mon, "splits": sorted(splits)}
 
 

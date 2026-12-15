@@ -1,0 +1,31 @@
+{
+ "czynnik": "bm_v3_filtr_glowny",
+ "definicja": "B/M (kapitał punktowy w czasie, akcje dei z okładki, cena nominalna z dnia okładki), kwintyle, formowanie czerwiec t+1, trzymanie 12 mies.; SPECYFIKACJA GŁÓWNA: filtr główny (cena nominalna>=5 USD, płynność>=20. percentyl dolarowego wolumenu miesiąca formowania); bez filtra tylko diagnostycznie",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 1992 (ZAŁOŻENIE, źródło nieotwarte)",
+ "zapisano": "2026-12-15T12:47:54",
+ "git_head": "c1f3ffa4bbbadcf6f08c04989d4a68d573c194b8",
+ "kryterium": "NIEROZSTRZYGNIĘTE, chyba że w obu podokresach 2009-2019 i 2020-2026 ten sam znak ORAZ całość: t_roczny > próg t(df) i boot_p<0,05 i |efekt| >= MDE; brak efektu raportowany tylko z MDE",
+ "mde_pp_mies": 1.4,
+ "parametry": {
+  "test": "bm_v3",
+  "filtr_glowny": {
+   "cena_nominalna_min_usd": 5.0,
+   "plynnosc_percentyl_min": 20,
+   "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+   "kolejnosc": "cena_potem_plynnosc"
+  },
+  "warianty": [
+   "bez_filtra",
+   "filtr_glowny"
+  ],
+  "podokresy": [
+   "2009-2019",
+   "2020-2026"
+  ],
+  "kapital": "najwczesniej_zlozony_10K",
+  "akcje": "dei_okladka"
+ },
+ "pipeline": "pipeline-v6",
+ "proba_nr": 43
+}

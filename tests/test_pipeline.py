@@ -242,9 +242,14 @@ class DeflatedSharpe(unittest.TestCase):
         self.assertLess(deflate.deflate(-1.0, 120, 41)["DSR_prawdopodobienstwo"], d["DSR_prawdopodobienstwo"])
 
     def test_wiersze_z_plikow(self):
-        w = deflate.wiersze()
-        self.assertEqual(len(w), 5)
-        self.assertTrue(all(isinstance(t, float) and n > 0 for t, n in w.values()))
+        import tempfile
+        d = Path(tempfile.mkdtemp())
+        st = lambda t, n: {"t_naiwny": t, "miesiecy": n}
+        (d / "bm_v3_results.json").write_text(json.dumps({"filtr_glowny": {"caly": {"Q5-Q1": st(1.0, 180)}, "2020-2026": {"Q5-Q1": st(2.0, 60)}}}))
+        (d / "issuance_results.json").write_text(json.dumps({"prawda_glowny": {"caly": {"Q1-Q5": st(-0.5, 180)}}}))
+        (d / "calibration_momentum.json").write_text(json.dumps({"momentum": {"cały": st(0.6, 251)}}))
+        w = deflate.wiersze(d)
+        self.assertEqual(sorted(w.values()), sorted([(1.0, 180), (2.0, 60), (-0.5, 180), (0.6, 251)]))
 
 
 class RejestrProb(unittest.TestCase):
@@ -253,6 +258,40 @@ class RejestrProb(unittest.TestCase):
         ids = [p["id"] for p in reg["proby"]]
         self.assertEqual(ids, list(range(reg["baza"] + 1, reg["baza"] + 1 + len(ids))))
         self.assertGreaterEqual(reg["baza"] + len(ids), 42)   # nigdy poniżej stanu z 15.12.2026
+
+
+import filters  # noqa: E402
+
+
+class FiltrGlowny(unittest.TestCase):
+    def test_cena_potem_plynnosc(self):
+        # 10 akcji: ceny 1..10, wolumeny rosnące; cena>=5 zostawia 6 (5..10); 20. percentyl wolumenu tych 6 odcina najmniej płynną
+        kand = [(float(i), float(i * 100), i) for i in range(1, 11)]
+        wyb = filters.wybierz(kand)
+        self.assertNotIn(1, wyb)
+        self.assertNotIn(4, wyb)    # cena < 5
+        self.assertNotIn(5, wyb)    # najniższy dolarowy wolumen wśród cen >=5 (poniżej 20. percentyla)
+        self.assertIn(10, wyb)
+
+    def test_pusty_wynik_gdy_wszystko_tanie(self):
+        self.assertEqual(filters.wybierz([(1.0, 100.0, 1), (4.9, 100.0, 2)]), [])
+
+    def test_prog_dokladnie_5(self):
+        self.assertIn(7, filters.wybierz([(5.0, 10.0, 7), (50.0, 10.0, 8), (60.0, 10.0, 9)]))
+
+    def test_load_ev_ma_wolumen_trzeci(self):
+        import tempfile
+        d = Path(tempfile.mkdtemp())
+        f = d / "ZZZ.json"
+        f.write_text(json.dumps({"chart": {"result": [{"timestamp": [1609459200], "indicators": {
+            "quote": [{"close": [10.0], "volume": [1234.0]}], "adjclose": [{"adjclose": [9.5]}]}}]}}))
+        old = v2.EV_DIR
+        v2.EV_DIR = d
+        try:
+            r = v2.load_ev("ZZZ")
+        finally:
+            v2.EV_DIR = old
+        self.assertEqual(list(r["mon"].values())[0], (10.0, 9.5, 1234.0))
 
 
 if __name__ == "__main__":

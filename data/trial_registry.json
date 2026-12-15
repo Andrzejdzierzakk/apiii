@@ -36,6 +36,20 @@
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-bm_v3_pit.json",
    "uwaga": ""
+  },
+  {
+   "id": 43,
+   "nazwa": "bm_v3_filtr_glowny",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-bm_v3_filtr_glowny.json",
+   "uwaga": ""
+  },
+  {
+   "id": 44,
+   "nazwa": "issuance_filtr_glowny",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-issuance_filtr_glowny.json",
+   "uwaga": ""
   }
  ],
  "kalibracje_nie_liczone": [

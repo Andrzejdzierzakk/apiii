@@ -40,19 +40,19 @@ def deflate(t_naiwny, n_mies, n_prob):
             "DSR_prawdopodobienstwo": round(PHI((sr - e) / se), 3), "lat": round(lat, 1), "N": n_prob}
 
 
-def wiersze():
+def wiersze(data_dir=None):
     """Pary (opis, t_naiwny, n_miesiecy) czytane Z PLIKÓW wyników (bez wpisywania ręcznego)."""
-    L = lambda f: json.loads((ROOT / "data" / f).read_text(encoding="utf-8"))
+    base = Path(data_dir) if data_dir else ROOT / "data"
+    L = lambda f: json.loads((base / f).read_text(encoding="utf-8"))
     b3, iss, cal = L("bm_v3_results.json"), L("issuance_results.json"), L("calibration_momentum.json")
     out = {}
-    for opis, blok, per, klucz in [("B/M v3 bez filtra, cały", b3["bez_filtra"], "caly", "Q5-Q1"),
-                                    ("B/M v3 filtr cena/mcap, cały", b3["filtr_cena5_mcap100"], "caly", "Q5-Q1"),
-                                    ("B/M v3 bez filtra 2020-2026", b3["bez_filtra"], "2020-2026", "Q5-Q1"),
-                                    ("issuance (prawda) bez filtra, cały", iss["prawda_bez"], "caly", "Q1-Q5")]:
+    for opis, blok, per, klucz in [("B/M filtr główny, cały", b3["filtr_glowny"], "caly", "Q5-Q1"),
+                                    ("B/M filtr główny 2020-2026", b3["filtr_glowny"], "2020-2026", "Q5-Q1"),
+                                    ("issuance (prawda) filtr główny, cały", iss["prawda_glowny"], "caly", "Q1-Q5")]:
         st = blok[per][klucz]
         out[opis] = (st["t_naiwny"], st["miesiecy"])
     m = cal["momentum"]["cały"]
-    out["momentum 12-1, cały"] = (m["t_naiwny"], m["miesiecy"])
+    out["momentum 12-1 filtr główny, cały"] = (m["t_naiwny"], m["miesiecy"])
     return out
 
 

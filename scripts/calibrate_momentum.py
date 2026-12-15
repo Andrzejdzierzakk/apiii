@@ -17,6 +17,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bm_test_20y as m  # noqa: E402
 import bm_test_v2 as v2  # noqa: E402
+import filters  # noqa: E402
 
 RNG = np.random.default_rng(20261215)
 
@@ -29,25 +30,28 @@ def months(first=(2005, 7), last=(2026, 11)):
     return out
 
 
-def build_cross_sections():
+def build_cross_sections(filtr=True):
     cik_map = m.cik_to_ticker()
     data = {}
     for cik, tic in cik_map.items():
         d = v2.load_ev(tic)
         if d:
-            data[cik] = d["mon"]
+            data[cik] = d
     secs = []
     for (y, mo) in months():
-        mom, ret = [], []
-        for mon in data.values():
+        cand = []
+        for d in data.values():
+            mon = d["mon"]
             a = mon.get(m.next_month(y, mo, -1))
             b = mon.get(m.next_month(y, mo, -12))
             c0, c1 = mon.get((y, mo)), mon.get(m.next_month(y, mo, 1))
             if a and b and c0 and c1:
-                mom.append(a[1] / b[1] - 1)
-                ret.append(c1[1] / c0[1] - 1)
-        if len(mom) >= 25:
-            secs.append(((y, mo), np.array(mom), np.array(ret)))
+                px_nom = c0[0] * v2.split_factor_after(d["splits"], y, mo, 28)
+                dv = c0[0] * c0[2] if len(c0) > 2 else 0.0
+                cand.append((px_nom, dv, (a[1] / b[1] - 1, c1[1] / c0[1] - 1)))
+        rows = filters.wybierz(cand) if filtr else [c[2] for c in cand]
+        if len(rows) >= 25:
+            secs.append(((y, mo), np.array([r[0] for r in rows]), np.array([r[1] for r in rows])))
     return secs
 
 
@@ -77,10 +81,13 @@ def summarize(spreads_by_ym):
 
 
 def main():
-    secs = build_cross_sections()
+    secs = build_cross_sections(True)
+    secs_u = build_cross_sections(False)
     print(f"przekrojów miesięcznych: {len(secs)} | spółek w przekroju (mediana): {int(np.median([len(s[1]) for s in secs]))}")
     periods = {"2006-2008": (2006, 2008), "2009-2019": (2009, 2019), "2020-2026": (2020, 2026), "cały": (2000, 2030)}
-    result = {"momentum": {}, "placebo": {}, "moc": {}}
+    result = {"_filtr": filters.FILTR_GLOWNY, "momentum": {}, "momentum_bez_filtra": {}, "placebo": {}, "moc": {}}
+    mu_u, tn_u, ty_u, n_u = summarize({ym: quint_spread(mom, ret) for ym, mom, ret in secs_u})
+    result["momentum_bez_filtra"]["cały"] = {"Q5-Q1_pp_mies": round(mu_u, 3), "t_naiwny": round(tn_u, 2), "t_roczny": round(ty_u, 2), "miesiecy": n_u}
     for name, (a, b) in periods.items():
         sub = {ym: quint_spread(mom, ret) for ym, mom, ret in secs if a <= ym[0] <= b}
         if len(sub) >= 12:
