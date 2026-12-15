@@ -52,11 +52,11 @@ def source_tier(url, work=None):
         return "T2"
     if work is not None:
         typ = (work.get("type") or "").lower()
-        if typ == "journal-article":
+        if typ in ("article", "journal-article"):
             return "T1"
-        if typ in ("book", "book-chapter", "review"):
+        if typ in ("book", "book-chapter", "review", "reference-entry"):
             return "T3"
-        if typ in ("preprint", "dissertation", "posted-content"):
+        if typ in ("preprint", "dissertation", "posted-content", "other"):
             return "T2"
         if typ:
             return "T3?"
