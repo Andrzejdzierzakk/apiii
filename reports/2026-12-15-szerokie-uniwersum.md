@@ -23,3 +23,6 @@ Deflated Sharpe (N=46): cały 0,02; 2008–2018 0,00; 2019–2024 0,34 (5–6 la
 1. B/M na szerokim uniwersum: nierozstrzygnięte. Znak ujemny w latach 2008–2018 i dodatni w 2019–2024 zgadza się z opisywanym w literaturze okresem słabości wartości w latach 2010., ale to [NIEZWERYFIKOWANE] i nie wnosi dowodu.
 2. Aby podnieść moc dla czynników wolnozmiennych (B/M, jakość), standardem jest **regresja Fama-MacBetha** (miesięczne przekroje z ciągłym regresorem, błąd standardowy z szeregu 190+ miesięcznych nachyleń, korekta Newey-West) zamiast rocznych kwintyli; wymaga osobnego prereg i testów jednostkowych (nowa próba).
 3. Przeżywalność, koszty transakcyjne i OOS (formowania do 2024 sięgają 2026) pozostają otwarte; potwierdzenie możliwe tylko przez forward-log.
+
+
+> KOREKTA (Fama-MacBeth, `reports/2026-12-15-fama-macbeth.md`): moc „0,25 pp w 81–84%” dotyczy losowego sygnału z wstrzykniętym efektem i nie przenosi się na realny B/M; zmierzone MDE B/M to 1,1 pp/mies. i Fama-MacBeth go nie obniża.

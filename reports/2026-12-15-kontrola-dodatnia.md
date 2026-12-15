@@ -25,3 +25,6 @@ Bez filtra przegrani (Q1) „wygrywają” o 11 pp miesięcznie w szerokim uniwe
 3. **Wyniki „bez filtra” są niewiarygodne** (dominują wartości skrajne i błędy danych). Dotyczy to też wcześniejszych wariantów B/M i issuance „bez filtra”: wiążące są warianty z filtrem (B/M +0,33 pp/mies., t 0,75, MDE 1,3; issuance +0,14, t 0,31), oba nierozstrzygnięte.
 4. **Reguła od teraz:** specyfikacja główna musi mieć filtr ceny nominalnej ≥5 USD i płynności (oraz kontrolę zwrotów skrajnych); warianty bez filtra tylko jako diagnostyka. Zasada wpisana do CLAUDE.md.
 5. Dwa różne filtry w kodzie (B/M: cena ≥5 USD i kapitalizacja ≥100 mln USD; kontrola: cena ≥5 USD i płynność) to niespójność do ujednolicenia w kolejnej wersji potoku (jedna definicja w pliku konfiguracyjnym i w prereg).
+
+
+> KOREKTA: tabela mocy w tym i następnych raportach opisuje losowy sygnał; patrz `reports/2026-12-15-fama-macbeth.md`.

@@ -42,3 +42,6 @@ Filtr usuwa szum ze skrajnych zwrotów, więc moc rośnie kilkukrotnie dla schem
 1. B/M i issuance: nierozstrzygnięte; test nie ma mocy dla realistycznych premii przy 15 latach rocznego formowania. To NIE jest dowód braku efektu.
 2. Szerszy rynek (więcej spółek) i miesięczne rebalansowanie podnoszą moc; sam czas (lata) jest ograniczeniem, którego nie usuniemy bez starszych danych.
 3. Przeżywalność i koszty nadal nieuwzględnione.
+
+
+> KOREKTA (Fama-MacBeth, `reports/2026-12-15-fama-macbeth.md`): wykrywalności ze wstrzykniętym efektem w losowy sygnał (tabela mocy kalibracji) zawyżają moc dla realnych czynników; wiarygodne jest MDE z błędu standardowego rzeczywistego szeregu (B/M ok. 1,1–1,4 pp/mies.).
