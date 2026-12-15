@@ -30,3 +30,14 @@ Tagi: [PRZETESTOWANE] policzone, [ZAŁOŻENIE], [NIEZWERYFIKOWANE].
 
 ## Skille w projekcie
 Używane w tej sesji przez narzędzie Skill: dopiero teraz `quant-research`. Wcześniej te same czynności robiłem ręcznie (audyt przez agenta Haiku zamiast `red-team`, wpisy do `docs/learnings.md` zamiast `compound`, ręczna weryfikacja zamiast `verify`).
+
+
+## Aktualizacja po audycie 2 (N=42, B/M v3 odtworzony, `scripts/deflate.py` czyta pliki wyników) [PRZETESTOWANE]
+| Wynik | SR roczny | E[max SR] | DSR |
+|---|---|---|---|
+| B/M v3 bez filtra, cały | 0,37 | 0,59 | 0,21 |
+| B/M v3 filtr cena/mcap, cały | 0,21 | 0,58 | 0,08 |
+| B/M v3 bez filtra 2020–2026 (formowania 2020–2024) | 0,83 | 1,15 | 0,27 |
+| issuance (prawda), cały | −0,08 | 0,57 | 0,01 |
+| momentum 12-1, cały | −0,25 | 0,49 | 0,00 |
+Poprzednia tabela (N=41, liczby wpisane ręcznie) jest zastąpiona. Wniosek bez zmian: żaden wynik nie przekracza szumu; B/M i issuance nierozstrzygnięte (MDE B/M 1,3–1,6 pp/mies. wobec obserwowanych 0,3–0,7). Uwaga: „t naiwny optymistyczny” nie zawsze (Q5-sr: 1,76 vs 1,86).

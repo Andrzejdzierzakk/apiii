@@ -6,11 +6,11 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Model: BRAK potwierdzonego czynnika wyboru spółek. Punkt odniesienia: „nie robić nic" i SMH; koszyk zamiast pojedynczej spółki.
 
 ## 2. Policzone i zacommitowane
-- Potok ZAMROŻONY `pipeline-v3` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 27 testów `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 41 (baza 37 nieodtwarzalna z plików).
+- Potok ZAMROŻONY `pipeline-v5` (`data/pipeline_freeze.json`; sprawdź `python3 -I scripts/pipeline_freeze.py --check`). 36 testów `tests/test_pipeline.py`. Moduły: `mde.py`, `boot.py` (bootstrap po latach), `prereg_gate.py` (parametry/commit/wersja), `prereg.py` (7 argumentów: kryterium, MDE, parametry JSON), `trial_registry.py` → licznik prób 42 (baza 37 nieodtwarzalna z plików).
 - Audyt: `reports/2026-12-15-audyt-metodyki.md` (+ ustalenia agenta Haiku zweryfikowane), `reports/2026-12-15-quant-research-ocena.md` (Deflated Sharpe N=41: B/M v3 0,21; issuance 0,01; momentum 0,00).
 - B/M: v1 (t≈3,4) i v2 BŁĘDNE (splity). v3 `data/bm_v3_results.json`: cały +0,72 pp/mies., t_rok 1,3; z filtrem +0,33. Issuance `data/issuance_results.json`: t<1. Stary czynnik issuance zanieczyszczony splitami (76% błędów w oknach splitu).
 - Kalibracja momentum `data/calibration_momentum.json`: Q5−Q1 −0,61 pp/mies. (znak odwrotny do literatury; przeżywalność?); moc: efekt 0,5 pp wykrywany w 22–25%, 1,0 pp w 62%.
-- Kandydaci czynników: `data/candidates/*.json` (7 klastrów); `data/candidates/quote_check_2026-12-15.json` (118 cytatów: 30 A/T1, 7 A*, 75 C). `scripts/verify_quotes.py`.
+- Kandydaci czynników: `data/candidates/*.json` (7 klastrów); `data/candidates/quote_check_2026-12-15.json` (118 cytatów: 30 A/T1, 4 A/T2, 1 A/T3, 7 A*, 1 B, 75 C); `data/candidates/dopuszczeni_do_prereg.json` = 41 dopuszczonych. `scripts/verify_quotes.py`.
 - `docs/learnings.md` (pułapki: adjclose+akcje, ramki XBRL, blokady).
 - Szerokie uniwersum (W TOKU): `scripts/fetch_universe_all.py meta|dei|prices`; cache `data/cache/2026-12-15/` (sec_meta 6855 CIK, 4573 notowanych; ramki dei; ceny Yahoo ~3200/4650). `scripts/broad_test.py` napisany, NIEURUCHOMIONY.
 

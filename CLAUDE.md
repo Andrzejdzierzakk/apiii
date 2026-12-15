@@ -7,9 +7,9 @@
 - Rygor: styl polski, zero wstępów. Każdą liczbę/twierdzenie oznaczaj tagiem: `[PRZETESTOWANE]`, `[CYTOWANE]`, `[ZAŁOŻENIE]`, `[NIEZWERYFIKOWANE]`. Brak danej = „nie wiem” = bramka NIE PRZECHODZI. Ignoruj wadliwe endpointy Alpha Vantage (`REALTIME_BULK_QUOTES`, `COMPANY_OVERVIEW`, `TIME_SERIES_DAILY_ADJUSTED`). Nie pisz „kup” ani „sprzedaj”. Opcja „nie robić nic” jest zawsze w rankingu.
 
 ## Model (14.12.2026): BRAK potwierdzonego czynnika wyboru spółek
-- 37 prób na 3 uniwersach (70/241/495 spółek): 0 czynników przeszło Holma + `robust()`; najlepszy log_adv Holm=0,7875 [PRZETESTOWANE]. Uczciwy punkt odniesienia: „nie robić nic" i SMH. Bramki H1–H4 = flagi ryzyka; H5 = weto. Rankingi v3/v4 tylko archiwalnie.
+- 37 prób na 3 uniwersach (70/241/495 spółek): 0 czynników przeszło Holma + `robust()`; najlepszy log_adv p=0,0315, Holm=0,7875 liczony z m=25 na uniwersum (przy m=72 całej rodziny wychodzi 1,0) [PRZETESTOWANE]. Uczciwy punkt odniesienia: „nie robić nic" i SMH. Bramki H1–H4 = flagi ryzyka; H5 = weto. Rankingi v3/v4 tylko archiwalnie.
 - Rekomendacja: koszyk zamiast pojedynczego wyboru; rotacja podatkowa chwilowo wstrzymana na prośbę użytkownika.
-- Anty-przeuczenie: `prereg.py` przed testem (licznik prób: `data/trial_registry.json`, baza 37 + nowe; każdy wariant = nowa próba), Holm, holdout 2025+, spread vs ŚREDNIA, bootstrap blokami 2 kwartałów, `robust()` obowiązkowy.
+- Anty-przeuczenie: `prereg.py` przed testem (licznik prób: `data/trial_registry.json`, baza 37 + nowe; każdy wariant = nowa próba), Holm, holdout 2025+, spread vs ŚREDNIA, bootstrap blokami rocznymi po latach (`scripts/boot.py`; stary kod: bloki 2 kwartałów), `robust()` obowiązkowy.
 - Zamrożony potok (od 15.12.2026): przed testem `python3 -I scripts/pipeline_freeze.py --check`; prereg wymaga jawnego kryterium i MDE (`scripts/mde.py`); „brak efektu" wolno raportować tylko z MDE. Zmiana plików potoku = testy (`tests/`) + ponowne zamrożenie. Audyt: `reports/2026-12-15-audyt-metodyki.md`.
 - Historia, lista „Wyrzucone”, uzasadnienia: `reports/2026-12-14-stan-modelu.md`, `HANDOFF.md`.
 

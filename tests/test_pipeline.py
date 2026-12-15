@@ -196,5 +196,64 @@ class BramkaPrereg(unittest.TestCase):
         self.assertEqual(prereg_gate.problemy("/tmp/nie_ma_takiego.json", {}, wymagaj_commitu=False), ["brak pliku prereg"])
 
 
+import json  # noqa: E402
+import math  # noqa: E402
+import deflate  # noqa: E402
+
+
+def _t_dwustronny_ogon(df, x, n=20000):
+    """P(|T|>x) przez całkowanie numeryczne gęstości t (Simpson) — niezależnie od tablicy w mde.py."""
+    c = math.gamma((df + 1) / 2) / (math.sqrt(df * math.pi) * math.gamma(df / 2))
+    pdf = lambda t: c * (1 + t * t / df) ** (-(df + 1) / 2)
+    h = x / n
+    s = pdf(0) + pdf(x) + sum((4 if i % 2 else 2) * pdf(i * h) for i in range(1, n))
+    return 1 - 2 * s * h / 3
+
+
+class ProgiTNiezaleznie(unittest.TestCase):
+    def test_tablica_zgodna_z_calkowaniem(self):
+        for df in (1, 2, 4, 10, 20, 30, 60):
+            self.assertAlmostEqual(_t_dwustronny_ogon(df, mde.T5[df]), 0.05, delta=0.002, msg=f"df={df}")
+
+
+class MDERoczny(unittest.TestCase):
+    def test_znana_wartosc(self):
+        # df=9 -> 2.262; z_power=0.8416; sd=2, n=10: (2.262+0.8416)*2/sqrt(10)=1.9629
+        self.assertAlmostEqual(mde.mde_roczny(2.0, 10), 1.9629, places=3)
+
+    def test_rosnie_z_sd_maleje_z_n(self):
+        self.assertGreater(mde.mde_roczny(3.0, 10), mde.mde_roczny(2.0, 10))
+        self.assertGreater(mde.mde_roczny(2.0, 8), mde.mde_roczny(2.0, 20))
+
+
+class DeflatedSharpe(unittest.TestCase):
+    def test_brak_selekcji(self):
+        self.assertEqual(deflate.emax(0.3, 1), 0.0)
+
+    def test_rosnie_z_liczba_prob(self):
+        self.assertLess(deflate.emax(0.3, 10), deflate.emax(0.3, 100))
+
+    def test_znana_wartosc(self):
+        self.assertAlmostEqual(deflate.emax(0.267, 41), 0.587, places=2)
+
+    def test_dsr_w_zakresie_i_znak(self):
+        d = deflate.deflate(2.0, 120, 41)
+        self.assertTrue(0.0 <= d["DSR_prawdopodobienstwo"] <= 1.0)
+        self.assertLess(deflate.deflate(-1.0, 120, 41)["DSR_prawdopodobienstwo"], d["DSR_prawdopodobienstwo"])
+
+    def test_wiersze_z_plikow(self):
+        w = deflate.wiersze()
+        self.assertEqual(len(w), 5)
+        self.assertTrue(all(isinstance(t, float) and n > 0 for t, n in w.values()))
+
+
+class RejestrProb(unittest.TestCase):
+    def test_numeracja_ciagla_i_licznik(self):
+        reg = json.loads((ROOT / "data" / "trial_registry.json").read_text(encoding="utf-8"))
+        ids = [p["id"] for p in reg["proby"]]
+        self.assertEqual(ids, list(range(reg["baza"] + 1, reg["baza"] + 1 + len(ids))))
+        self.assertGreaterEqual(reg["baza"] + len(ids), 42)   # nigdy poniżej stanu z 15.12.2026
+
+
 if __name__ == "__main__":
     unittest.main()

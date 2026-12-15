@@ -56,3 +56,20 @@ Niezależny audyt agenta Haiku (38 punktów, wszystkie tagowane jako ustalenia a
 **Korekta moich wcześniejszych słów:** po naprawie splitów `issuance` ma t<1, ale przy mocy testu rzędu 20–60% dla realistycznych premii status to „nierozstrzygnięte”, a nie „odrzucone”. To samo dotyczy B/M.
 
 **Nie przyjęte bez dowodu:** tezy agenta dotyczące plików, których nie czytał (np. robust(), forward_log.py, power_analysis.txt, kod testu odreagowania) pozostają niesprawdzone.
+
+
+## Audyt 2 (skille red-team + verify + 3 niezależnych red-teamerów Haiku), 15.12.2026
+Skill `verify`: 14 twierdzeń liczbowych z raportów POTWIERDZONYCH w plikach wyników [PRZETESTOWANE]; wykryto błąd pochodzenia: `bm_v3_results.json` powstał PRZED zmianą kodu (kapitał punktowy w czasie), więc nie odpowiadał zamrożonemu potokowi.
+
+**Potwierdzone i naprawione (pipeline-v5, 36 testów):**
+1. Wyniki B/M v3 odtworzone pod zamrożonym kodem jako próba #42 z własnym prereg (`data/prereg/2026-12-15-bm_v3_pit.json`, MDE 1,7 pp/mies.): cały +0,715 pp/mies., t_roczny 1,30 (próg t(14)=2,145), boot_p 0,17, CI95 [−0,28; +1,82] pp, MDE 1,64 pp/mies.; z filtrem +0,329, boot_p 0,46, MDE 1,31 [PRZETESTOWANE]. Werdykt wg prereg: NIEROZSTRZYGNIĘTE (efekt < MDE).
+2. Testy za `if __name__` nie uruchamiały się bezpośrednio: naprawione (36 testów w obu trybach).
+3. Test progów t porównywał tablicę samą ze sobą: dodany niezależny test przez całkowanie gęstości t (zgodność do 0,002).
+4. `deflate.py` miał liczby wpisane ręcznie: teraz czyta pliki wyników; dodany do zamrożenia. Nowe testy: MDE roczny, Deflated Sharpe, rejestr prób.
+5. Data cache przypięta także w `fetch_universe_all.py`.
+6. CLAUDE.md: Holm 0,7875 liczony z m=25 (przy m=72: 1,0) i bootstrap blokami rocznymi.
+7. Tag agenta „CYTOWANE” (63 kandydatów) nie był uzgodniony z weryfikacją: 21 z nich nie ma A/A*. Utworzono `data/candidates/dopuszczeni_do_prereg.json`: 41 z 118 (A/A* i T1/T1-dane/T2); tylko oni mogą wejść do prereg, i to na poziomie abstraktu.
+
+**Twierdzenia agentów odrzucone lub skorygowane:** (a) `log_adv` bez błędu splitów: iloczyn ceny i wolumenu jest ciągły przez splity NVDA 10:1, AAPL 4:1, TSLA 3:1, więc wolumen z Yahoo jest przeliczony [PRZETESTOWANE]; (b) „ramki zwracają wartości z pierwszego zgłoszenia” jest błędne: ramki dają ostatnio złożony fakt; (c) „deflate.py bez ścieżki” błędne, plik istnieje; (d) „N_eff momentum <30” myli lata z obserwacjami (251 miesięcy); (e) HANDOFF „30+7+75=112 z 118” był skrótem pomijającym A/T2 (4), A/T3 (1), B (1); (f) „t naiwny zawsze optymistyczny” zbyt mocne: dla Q5-sr t naiwny 1,76 < t roczny 1,86.
+
+**Otwarte, krytyczne:** (1) KONTROLA DODATNIA: momentum ma znak przeciwny do literatury; dopóki nie wyjaśnimy (przeżywalność czy błąd), potok jest niezwalidowany i wyniki B/M/issuance warunkowe; warunek unieważnienia: jeśli po uwzględnieniu przeżywalności znak nadal jest odwrócony, potok jest wadliwy. (2) przeżywalność (brak cen zdelistowanych); (3) brak kosztów; (4) OOS 2025+ zużyty; (5) kryterium prereg jako wolny tekst, MDE wpisywane ręcznie (nie egzekwowane maszynowo); (6) kompletność splitów Yahoo i `tickers[0]` jako stała tożsamość nie sprawdzone; (7) filtr ujemnego kapitału usuwa najniższe B/M; (8) etykieta „2020–2026” oznacza formowania 2020–2024.

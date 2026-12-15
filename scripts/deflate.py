@@ -40,19 +40,28 @@ def deflate(t_naiwny, n_mies, n_prob):
             "DSR_prawdopodobienstwo": round(PHI((sr - e) / se), 3), "lat": round(lat, 1), "N": n_prob}
 
 
+def wiersze():
+    """Pary (opis, t_naiwny, n_miesiecy) czytane Z PLIKÓW wyników (bez wpisywania ręcznego)."""
+    L = lambda f: json.loads((ROOT / "data" / f).read_text(encoding="utf-8"))
+    b3, iss, cal = L("bm_v3_results.json"), L("issuance_results.json"), L("calibration_momentum.json")
+    out = {}
+    for opis, blok, per, klucz in [("B/M v3 bez filtra, cały", b3["bez_filtra"], "caly", "Q5-Q1"),
+                                    ("B/M v3 filtr cena/mcap, cały", b3["filtr_cena5_mcap100"], "caly", "Q5-Q1"),
+                                    ("B/M v3 bez filtra 2020-2026", b3["bez_filtra"], "2020-2026", "Q5-Q1"),
+                                    ("issuance (prawda) bez filtra, cały", iss["prawda_bez"], "caly", "Q1-Q5")]:
+        st = blok[per][klucz]
+        out[opis] = (st["t_naiwny"], st["miesiecy"])
+    m = cal["momentum"]["cały"]
+    out["momentum 12-1, cały"] = (m["t_naiwny"], m["miesiecy"])
+    return out
+
+
 def main():
     reg = json.loads((ROOT / "data" / "trial_registry.json").read_text(encoding="utf-8"))
     N = reg["baza"] + len(reg["proby"])
     print(f"N prób (rejestr): {N}")
-    rows = {
-        "B/M v3 bez filtra, cały (180 mies.)": (1.45, 180),
-        "B/M v3 filtr cena/mcap, cały (180 mies.)": (0.82, 180),
-        "B/M v3 bez filtra 2020-2026 (60 mies.)": (2.03, 60),
-        "issuance prawda bez filtra, cały": (-0.30, 180),
-        "momentum 12-1 cały (251 mies.)": (-1.12, 251),
-    }
-    for k, (t, n) in rows.items():
-        print(k, "->", deflate(t, n, N))
+    for opis, (t, n) in wiersze().items():
+        print(opis, "->", deflate(t, n, N))
 
 
 if __name__ == "__main__":
