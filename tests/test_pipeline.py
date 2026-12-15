@@ -370,5 +370,91 @@ class ZgodnoscWersji(unittest.TestCase):
         self.assertTrue(any("potok" in x for x in prereg_gate.problemy(f, {"filtr": False}, wymagaj_commitu=False, freeze=fr)))
 
 
+import fm_test  # noqa: E402
+
+
+class FamaMacBeth(unittest.TestCase):
+    def test_ranga(self):
+        np.testing.assert_allclose(fm_test.ranga(np.array([10.0, 30.0, 20.0])), [-0.5, 0.5, 0.0])
+
+    def test_nachylenie_dokladne_bez_szumu(self):
+        x = fm_test.ranga(np.arange(100.0))
+        R = np.column_stack([0.01 + 0.03 * x, -0.02 + 0.05 * x])
+        np.testing.assert_allclose(fm_test.nachylenia(x, R), [0.03, 0.05], atol=1e-10)
+
+    def test_nachylenie_pomija_brakujace(self):
+        x = fm_test.ranga(np.arange(50.0))
+        R = (0.02 * x)[:, None].copy()
+        R[::5, 0] = np.nan
+        self.assertAlmostEqual(float(fm_test.nachylenia(x, R)[0]), 0.02, places=9)
+
+    def test_winsoryzacja(self):
+        R = np.array([[v] for v in list(np.linspace(0, 1, 998)) + [1000.0, -1000.0]], dtype=float)
+        W = fm_test.winsoryzuj(R)
+        self.assertLess(W.max(), 2.0)
+        self.assertGreater(W.min(), -2.0)
+
+    def test_nw_iid_bliskie_klasycznemu(self):
+        rng = np.random.default_rng(3)
+        b = rng.normal(0.01, 0.05, 600)
+        st = fm_test.nw(b, lag=6)
+        klas = b.mean() / (b.std(ddof=1) / math.sqrt(len(b)))
+        self.assertAlmostEqual(st["t"], klas, delta=0.4)
+
+    def test_nw_autokorelacja_zwieksza_blad(self):
+        rng = np.random.default_rng(4)
+        e = rng.normal(0, 1, 800)
+        b = np.zeros(800)
+        for i in range(1, 800):
+            b[i] = 0.8 * b[i - 1] + e[i]
+        st = fm_test.nw(b, lag=12)
+        naiwny_se = b.std(ddof=1) / math.sqrt(len(b))
+        self.assertGreater(st["se"], 1.5 * naiwny_se)
+
+    def test_przekroj_i_seria_odzyskuja_efekt(self):
+        panel = SzerokiTest()._panel(n=200)
+        przek = fm_test.przekroje(panel, True)
+        self.assertEqual(list(przek), [2010])
+        x, R = przek[2010]
+        self.assertEqual(R.shape, (200, 12))
+        s = [v for _, v in fm_test.szereg(przek)]
+        self.assertTrue(all(0.01 < v < 0.03 for v in s))   # wbudowane ok. 0,02 na jednostkę rangi
+
+    def test_placebo_bez_efektu_i_moc_ze_znakiem(self):
+        rng = np.random.default_rng(5)
+        przek = {}
+        for y in range(2008, 2024):
+            x = fm_test.ranga(rng.random(300))
+            przek[y] = (x, rng.normal(0, 0.1, (300, 12)))
+        pj = {"kierunek": 1, "mde_pp_mies": 0.5}
+        p = fm_test.placebo(przek, pj, n=10)
+        self.assertLess(abs(p["srednia_pp"]), 0.5)
+        mo = fm_test.moc(przek, pj, n=10)
+        self.assertAlmostEqual(mo["delta_0.50pp"]["srednia_estymata_pp"], 0.5, delta=0.2)
+        self.assertGreaterEqual(mo["delta_0.50pp"]["wykrycia_t_NW"], mo["delta_0.25pp"]["wykrycia_t_NW"])
+
+    def test_scenariusze_przezywalnosci(self):
+        sc = fm_test.scenariusze_przezywalnosci()
+        self.assertEqual(len(sc), 18)
+        self.assertTrue(all(x["zawyzenie_pp_mies"] > 0 for x in sc))
+        sred = [x for x in sc if (x["k"], x["f"], x["L"]) == (2, 0.5, 1.0)][0]
+        self.assertAlmostEqual(sred["zawyzenie_pp_mies"], 0.0839 * 1 * 0.5 * 1.0 / 12 * 100, places=3)
+
+    def test_werdykt_prog_klastrow(self):
+        s = lambda mean, t, lat: {"srednia_mies_pp": mean, "t_NW": t, "boot_p": 0.01, "boot_rozstrzygajace": True, "MDE_pp_mies_80pct": 0.4, "lat": lat}
+        # t=2.0 przekracza 1,96, ale przy 6 klastrach próg t(5)=2,57 => NIEROZSTRZYGNIĘTE
+        r = {"2008-2018": s(0.6, 3, 10), "2019-2024": s(0.7, 3, 6), "caly": s(0.65, 2.0, 6)}
+        self.assertEqual(fm_test.werdykt(r, {"kierunek": 1, "mde_pp_mies": 0.5})["werdykt"], "NIEROZSTRZYGNIĘTE")
+
+    def test_werdykt(self):
+        s = lambda mean, t=3.0, p=0.01: {"srednia_mies_pp": mean, "t_NW": t, "boot_p": p, "boot_rozstrzygajace": True, "MDE_pp_mies_80pct": 0.4, "lat": 16}
+        ok = {"2008-2018": s(0.6), "2019-2024": s(0.7), "caly": s(0.65)}
+        self.assertEqual(fm_test.werdykt(ok, {"kierunek": 1, "mde_pp_mies": 0.5})["werdykt"], "SPEŁNIA_KRYTERIUM")
+        zly = {"2008-2018": s(-0.6), "2019-2024": s(0.7), "caly": s(0.65)}
+        self.assertEqual(fm_test.werdykt(zly, {"kierunek": 1, "mde_pp_mies": 0.5})["werdykt"], "NIEROZSTRZYGNIĘTE")
+        slaby = {"2008-2018": s(0.1), "2019-2024": s(0.1), "caly": s(0.1, t=1.0, p=0.4)}
+        self.assertEqual(fm_test.werdykt(slaby, {"kierunek": 1, "mde_pp_mies": 0.5})["werdykt"], "NIEROZSTRZYGNIĘTE")
+
+
 if __name__ == "__main__":
     unittest.main()

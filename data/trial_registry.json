@@ -64,6 +64,13 @@
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-bm_broad_filtr_glowny_v2.json",
    "uwaga": ""
+  },
+  {
+   "id": 47,
+   "nazwa": "fm_bm_broad_filtr_glowny",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-fm_bm_broad_filtr_glowny.json",
+   "uwaga": ""
   }
  ],
  "kalibracje_nie_liczone": [

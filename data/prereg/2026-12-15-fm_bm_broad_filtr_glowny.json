@@ -1,0 +1,37 @@
+{
+ "czynnik": "fm_bm_broad_filtr_glowny",
+ "definicja": "Fama-MacBeth: miesięczne regresje przekrojowe zwrotu (adjclose, winsoryzowane 1/99% w przekroju miesiąca) na randze B/M w przekroju (-0,5; 0,5]; szerokie uniwersum bez finansów (SIC 6000-6999), notowane dziś; B/M = kapitał z ramek XBRL / (cena nominalna z miesiąca okładki x akcje dei z okładki); próba po filtrze głównym (cena nominalna>=5 USD, płynność>=20. percentyl) ustalona w czerwcu t+1 i stała 12 miesięcy; podokresy wg roku bilansu 2008-2018 i 2019-2024; holdout NIE wydzielony (potwierdzenie tylko przez forward-log); przeżywalność i brak kosztów jawnie nieuwzględnione (tabela scenariuszy w wynikach)",
+ "kierunek": 1,
+ "zrodlo": "Fama-French 1992; Fama-MacBeth 1973 (ZAŁOŻENIE, źródła nieotwarte w tej sesji)",
+ "zapisano": "2026-12-15T13:02:13",
+ "git_head": "1398d683ffc3bcd3ffa7dc2d105f7f4cb6ad0bbb",
+ "kryterium": "SPEŁNIA_KRYTERIUM tylko gdy: ten sam znak dodatni w obu podokresach i całości, |t Newey-West(12)| > max(1,96; t_krytyczne(lat-1)), bootstrap roczny boot_p<0,05 (>=8 lat), efekt >= MDE 0,5 pp/mies.; w przeciwnym razie NIEROZSTRZYGNIĘTE; brak efektu raportowany tylko z MDE zmierzonym; nawet SPEŁNIA nie jest potwierdzeniem (przeżywalność)",
+ "mde_pp_mies": 0.5,
+ "parametry": {
+  "test": "fm_bm_broad",
+  "filtr_glowny": {
+   "cena_nominalna_min_usd": 5.0,
+   "plynnosc_percentyl_min": 20,
+   "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+   "kolejnosc": "cena_potem_plynnosc"
+  },
+  "regresor": "ranga_przekroju_BM_(-0.5,0.5]",
+  "zwroty": "adjclose_winsoryzowane_1_99_w_przekroju_miesiaca",
+  "nw_lag": 12,
+  "min_przekroj": 100,
+  "podokresy_rok_bilansu": [
+   "2008-2018",
+   "2019-2024"
+  ],
+  "warianty": [
+   "bez_filtra",
+   "filtr_glowny"
+  ],
+  "placebo": "permutacja_rang_100_pelna_regula",
+  "moc": "wstrzykniecie_0.25_0.5pp_100_prob_pelna_regula",
+  "prog_t": "max(1.96,t_crit(lat-1))",
+  "decyzja": "znak_obu_podokresow_i_calosci_NWt_ponad_prog_klastrow_boot_roczny_p_ponizej_0.05_efekt_ponad_MDE"
+ },
+ "pipeline": "pipeline-v10",
+ "proba_nr": 47
+}
