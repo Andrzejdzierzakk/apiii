@@ -1,0 +1,600 @@
+{
+ "kryteria": {
+  "selekcja": [
+   "2005-01-01",
+   "2015-12-31"
+  ],
+  "walidacja": [
+   "2016-01-01",
+   "2025-12-31"
+  ],
+  "prog_t": 3.0,
+  "min_cech": 3
+ },
+ "cechy": [
+  {
+   "cecha": "be_me",
+   "juz_widziane": true,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.128,
+    "t_NW": 0.64
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.307,
+    "t_NW": 1.06
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.019,
+    "t_NW": 0.05
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.281,
+    "t_NW": 0.92
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": -0.115,
+    "t_NW": -0.45
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "gp_at",
+   "juz_widziane": true,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.372,
+    "t_NW": 2.56
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.048,
+    "t_NW": 0.3
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.253,
+    "t_NW": 0.95
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.084,
+    "t_NW": 0.62
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.365,
+    "t_NW": 2.47
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "at_gr1",
+   "juz_widziane": true,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.058,
+    "t_NW": 0.46
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.061,
+    "t_NW": 0.35
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.076,
+    "t_NW": 0.24
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.099,
+    "t_NW": 0.49
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.095,
+    "t_NW": 0.57
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "chcsho_12m",
+   "juz_widziane": true,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.141,
+    "t_NW": 1.71
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.182,
+    "t_NW": 2.89
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.166,
+    "t_NW": 0.44
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.197,
+    "t_NW": 1.37
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.247,
+    "t_NW": 1.86
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "ret_12_1",
+   "juz_widziane": true,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.463,
+    "t_NW": 1.39
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.524,
+    "t_NW": 3.44
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.141,
+    "t_NW": 0.47
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.436,
+    "t_NW": 2.37
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.237,
+    "t_NW": 0.54
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "qmj",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.448,
+    "t_NW": 3.25
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.212,
+    "t_NW": 1.54
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.085,
+    "t_NW": 0.39
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.232,
+    "t_NW": 1.67
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.344,
+    "t_NW": 1.5
+   },
+   "przeszla_selekcje": true,
+   "przeszla_walidacje": true,
+   "wynik": "DOPUSZCZONA"
+  },
+  {
+   "cecha": "op_at",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.299,
+    "t_NW": 2.6
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.081,
+    "t_NW": 0.51
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.253,
+    "t_NW": 0.93
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.036,
+    "t_NW": 0.21
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.409,
+    "t_NW": 2.36
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "ni_me",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.378,
+    "t_NW": 2.89
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.283,
+    "t_NW": 1.16
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": -0.029,
+    "t_NW": -0.06
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.308,
+    "t_NW": 1.02
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.19,
+    "t_NW": 1.3
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": false,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "ebitda_mev",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.364,
+    "t_NW": 2.29
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.362,
+    "t_NW": 1.71
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.173,
+    "t_NW": 0.33
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.381,
+    "t_NW": 1.58
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.377,
+    "t_NW": 1.78
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "resff3_12_1",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.379,
+    "t_NW": 3.01
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.442,
+    "t_NW": 7.57
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.137,
+    "t_NW": 0.91
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.39,
+    "t_NW": 5.24
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": -0.055,
+    "t_NW": -0.27
+   },
+   "przeszla_selekcje": true,
+   "przeszla_walidacje": true,
+   "wynik": "DOPUSZCZONA"
+  },
+  {
+   "cecha": "prc_highprc_252d",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.319,
+    "t_NW": 0.85
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.45,
+    "t_NW": 3.31
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.329,
+    "t_NW": 0.83
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.399,
+    "t_NW": 2.18
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.268,
+    "t_NW": 0.53
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "rmax1_21d",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.208,
+    "t_NW": 1.19
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.179,
+    "t_NW": 1.0
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.1,
+    "t_NW": 0.23
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.154,
+    "t_NW": 0.72
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.239,
+    "t_NW": 0.81
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "fcf_me",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.501,
+    "t_NW": 5.68
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.304,
+    "t_NW": 2.01
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.294,
+    "t_NW": 0.75
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.384,
+    "t_NW": 1.66
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.438,
+    "t_NW": 2.23
+   },
+   "przeszla_selekcje": true,
+   "przeszla_walidacje": true,
+   "wynik": "DOPUSZCZONA"
+  },
+  {
+   "cecha": "ocf_me",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.394,
+    "t_NW": 2.77
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.442,
+    "t_NW": 1.97
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.305,
+    "t_NW": 0.56
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.428,
+    "t_NW": 1.5
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.24,
+    "t_NW": 1.14
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "f_score",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.294,
+    "t_NW": 5.13
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.255,
+    "t_NW": 2.14
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": -0.018,
+    "t_NW": -0.06
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.221,
+    "t_NW": 1.3
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.077,
+    "t_NW": 0.49
+   },
+   "przeszla_selekcje": true,
+   "przeszla_walidacje": false,
+   "wynik": "ODRZUCONA"
+  },
+  {
+   "cecha": "ni_be",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.324,
+    "t_NW": 3.54
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.126,
+    "t_NW": 0.97
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.128,
+    "t_NW": 0.38
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.17,
+    "t_NW": 1.29
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.202,
+    "t_NW": 1.3
+   },
+   "przeszla_selekcje": true,
+   "przeszla_walidacje": true,
+   "wynik": "DOPUSZCZONA"
+  },
+  {
+   "cecha": "ope_be",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.266,
+    "t_NW": 3.24
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.151,
+    "t_NW": 1.56
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.236,
+    "t_NW": 0.69
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.121,
+    "t_NW": 1.27
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.302,
+    "t_NW": 2.54
+   },
+   "przeszla_selekcje": true,
+   "przeszla_walidacje": true,
+   "wynik": "DOPUSZCZONA"
+  },
+  {
+   "cecha": "ret_6_1",
+   "juz_widziane": false,
+   "selekcja_world_ex_us": {
+    "miesiecy": 132,
+    "srednia_pct_mies": 0.253,
+    "t_NW": 1.16
+   },
+   "walidacja_world_ex_us": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.43,
+    "t_NW": 3.27
+   },
+   "walidacja_usa": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.376,
+    "t_NW": 2.23
+   },
+   "walidacja_developed_info": {
+    "miesiecy": 120,
+    "srednia_pct_mies": 0.401,
+    "t_NW": 3.0
+   },
+   "usa_2005_2015_info": {
+    "miesiecy": 132,
+    "srednia_pct_mies": -0.012,
+    "t_NW": -0.03
+   },
+   "przeszla_selekcje": false,
+   "przeszla_walidacje": true,
+   "wynik": "ODRZUCONA"
+  }
+ ],
+ "dopuszczone": [
+  "qmj",
+  "resff3_12_1",
+  "fcf_me",
+  "ni_be",
+  "ope_be"
+ ],
+ "decyzja_B": "kompozyt v2 mozliwy"
+}

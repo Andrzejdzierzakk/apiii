@@ -35,6 +35,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Zostało z audytu: test czytający prereg we wszystkich skryptach, kontrola dodatnia, próg pokrycia, holdout, Holm po rodzinie, SIC point-in-time.
 
 ## 5. Pierwszy krok w nowej sesji
+0a. BRAMKA JKP v2 WYKONANA (`reports/2026-12-15-bramka-jkp-v2.md`): dopuszczone qmj, resff3_12_1, fcf_me, ni_be, ope_be; reguła B dla slotu NIE spełniona (dolna 80% netto < 0) → SMH/nie robić nic; następny krok: ranking v5 do forward-log (bez kapitału).
 0. PLAN NA NAJBLIŻSZE DNI: `reports/2026-12-15-plan-5-dni.md` (model v5: bramka dowodowa JKP, koszty netto, kompozyt v2 + posterior, ranking v5, automat miesięczny). Zacznij od Dnia 1, chyba że użytkownik zdecyduje inaczej.
 1. `git log -3`; `python3 -I scripts/pipeline_freeze.py --check`; `python3 -I -m unittest discover -s tests`.
 2. Dokończ ceny: `nohup python3 -I scripts/fetch_universe_all.py prices > /tmp/u_prices.log 2>&1 &` (pomija istniejące), potem commit cache.

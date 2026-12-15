@@ -1,0 +1,102 @@
+{
+ "dopuszczone": [
+  "qmj",
+  "resff3_12_1",
+  "fcf_me",
+  "ni_be",
+  "ope_be"
+ ],
+ "korelacje_wal_world_ex_us": {
+  "qmj": {
+   "qmj": 1.0,
+   "resff3_12_1": 0.3,
+   "fcf_me": -0.28,
+   "ni_be": 0.87,
+   "ope_be": 0.81
+  },
+  "resff3_12_1": {
+   "qmj": 0.3,
+   "resff3_12_1": 1.0,
+   "fcf_me": -0.25,
+   "ni_be": 0.14,
+   "ope_be": 0.1
+  },
+  "fcf_me": {
+   "qmj": -0.28,
+   "resff3_12_1": -0.25,
+   "fcf_me": 1.0,
+   "ni_be": -0.16,
+   "ope_be": -0.06
+  },
+  "ni_be": {
+   "qmj": 0.87,
+   "resff3_12_1": 0.14,
+   "fcf_me": -0.16,
+   "ni_be": 1.0,
+   "ope_be": 0.91
+  },
+  "ope_be": {
+   "qmj": 0.81,
+   "resff3_12_1": 0.1,
+   "fcf_me": -0.06,
+   "ni_be": 0.91,
+   "ope_be": 1.0
+  }
+ },
+ "kompozyt": {
+  "world_ex_us_sel": {
+   "srednia_pct_mies": 0.384,
+   "t_NW": 5.71,
+   "se_pct": 0.067,
+   "T": 132
+  },
+  "world_ex_us_wal": {
+   "srednia_pct_mies": 0.247,
+   "t_NW": 4.25,
+   "se_pct": 0.058,
+   "T": 120
+  },
+  "developed_sel": {
+   "srednia_pct_mies": 0.388,
+   "t_NW": 6.79,
+   "se_pct": 0.057,
+   "T": 132
+  },
+  "developed_wal": {
+   "srednia_pct_mies": 0.259,
+   "t_NW": 4.01,
+   "se_pct": 0.065,
+   "T": 120
+  },
+  "usa_sel": {
+   "srednia_pct_mies": 0.246,
+   "t_NW": 2.04,
+   "se_pct": 0.121,
+   "T": 132
+  },
+  "usa_wal": {
+   "srednia_pct_mies": 0.176,
+   "t_NW": 0.76,
+   "se_pct": 0.233,
+   "T": 120
+  }
+ },
+ "posterior": {
+  "prior_mean": 0.1235,
+  "prior_sd": 0.058,
+  "dane_usa_mean": 0.176,
+  "dane_usa_se": 0.233,
+  "post_mean_pct_mies": 0.127,
+  "post_sd": 0.056,
+  "P_gt0": 0.988,
+  "przedzial80": [
+   0.054,
+   0.199
+  ],
+  "netto_pp_rok_przed_podatkiem": [
+   0.65,
+   1.52,
+   2.38
+  ]
+ }
+}
