@@ -26,10 +26,10 @@ def next_id():
     return count() + 1
 
 
-def register(nazwa, prereg, uwaga=""):
+def register(nazwa, prereg, uwaga="", sha256=None):
     r = load()
     r["proby"].append({"id": r["baza"] + len(r["proby"]) + 1, "nazwa": nazwa, "data": date.today().isoformat(),
-                       "prereg": prereg, "uwaga": uwaga})
+                       "prereg": prereg, "uwaga": uwaga, "sha256": sha256})
     REG.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     return r["proby"][-1]["id"]
 

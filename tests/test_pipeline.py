@@ -462,5 +462,29 @@ class FamaMacBeth(unittest.TestCase):
         self.assertEqual(fm_test.werdykt(slaby, {"kierunek": 1, "mde_pp_mies": 0.5})["werdykt"], "NIEROZSTRZYGNIĘTE")
 
 
+class PoprawkiAudytu3(unittest.TestCase):
+    def test_sha_prereg_z_rejestru(self):
+        reg = {"proby": [{"prereg": "data/prereg/x.json", "sha256": "abc"}, {"prereg": "data/prereg/y.json"}]}
+        self.assertTrue(prereg_gate.sha_zgodne("data/prereg/x.json", "abc", reg))
+        self.assertFalse(prereg_gate.sha_zgodne("data/prereg/x.json", "zmieniony", reg))
+        self.assertIsNone(prereg_gate.sha_zgodne("data/prereg/y.json", "cokolwiek", reg))   # starszy wpis bez sumy
+        self.assertIsNone(prereg_gate.sha_zgodne("data/prereg/brak.json", "abc", reg))
+
+    def test_mde_t_wspolna_funkcja(self):
+        self.assertAlmostEqual(mde.mde_t(1.0, 10), 2.228 + 0.8416, places=3)
+        self.assertGreater(mde.mde_t(1.0, 5), mde.mde_t(1.0, 30))
+
+    def test_flaga_mocy_w_werdykcie_fm(self):
+        s = lambda mean, mde_: {"srednia_mies_pp": mean, "t_NW": 0.5, "boot_p": 0.5, "boot_rozstrzygajace": True, "MDE_pp_mies_80pct": mde_, "lat": 16}
+        w = fm_test.werdykt({"2008-2018": s(0.1, 1.1), "2019-2024": s(0.1, 1.1), "caly": s(0.1, 1.1)}, {"kierunek": 1, "mde_pp_mies": 0.5})
+        self.assertEqual(w["werdykt"], "NIEROZSTRZYGNIĘTE")
+        self.assertFalse(w["moc_wystarczajaca"])
+
+    def test_rdzen_potoku_zdefiniowany(self):
+        import pipeline_freeze
+        self.assertIn("scripts/filters.py", pipeline_freeze.RDZEN)
+        self.assertTrue(pipeline_freeze.RDZEN <= set(pipeline_freeze.FROZEN) | {"scripts/pipeline_freeze.py"})
+
+
 if __name__ == "__main__":
     unittest.main()

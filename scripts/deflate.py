@@ -3,7 +3,7 @@
 
 SR_roczny = t_naiwny * sqrt(12 / n_miesiecy);  SE(S) = sqrt((1 + S^2/2) / T), T = n/12 lat;
 E[max SR | N prób, zero efektu] = SE * ((1-g)*Z(1-1/N) + g*Z(1-1/(N*e))), g=0.5772.
-DSR = Phi((SR - E[max]) / SE): prawdopodobieństwo, że prawdziwy Sharpe > 0 po odjęciu efektu selekcji (N z data/trial_registry.json).
+DSR = Phi((SR - E[max]) / SE): prawdopodobieństwo, że prawdziwy Sharpe przewyższa oczekiwane maksimum z N prób bez efektu (istotność po selekcji; N z data/trial_registry.json), a nie P(SR>0).
 Uwaga: SR liczony z t naiwnego (miesięcznego); dla okresów trzymania 12 mies. efektywne N to liczba lat, więc SR jest optymistyczny.
 """
 import json

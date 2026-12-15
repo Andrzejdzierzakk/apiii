@@ -73,3 +73,30 @@ Skill `verify`: 14 twierdzeń liczbowych z raportów POTWIERDZONYCH w plikach wy
 **Twierdzenia agentów odrzucone lub skorygowane:** (a) `log_adv` bez błędu splitów: iloczyn ceny i wolumenu jest ciągły przez splity NVDA 10:1, AAPL 4:1, TSLA 3:1, więc wolumen z Yahoo jest przeliczony [PRZETESTOWANE]; (b) „ramki zwracają wartości z pierwszego zgłoszenia” jest błędne: ramki dają ostatnio złożony fakt; (c) „deflate.py bez ścieżki” błędne, plik istnieje; (d) „N_eff momentum <30” myli lata z obserwacjami (251 miesięcy); (e) HANDOFF „30+7+75=112 z 118” był skrótem pomijającym A/T2 (4), A/T3 (1), B (1); (f) „t naiwny zawsze optymistyczny” zbyt mocne: dla Q5-sr t naiwny 1,76 < t roczny 1,86.
 
 **Otwarte, krytyczne:** (1) KONTROLA DODATNIA: momentum ma znak przeciwny do literatury; dopóki nie wyjaśnimy (przeżywalność czy błąd), potok jest niezwalidowany i wyniki B/M/issuance warunkowe; warunek unieważnienia: jeśli po uwzględnieniu przeżywalności znak nadal jest odwrócony, potok jest wadliwy. (2) przeżywalność (brak cen zdelistowanych); (3) brak kosztów; (4) OOS 2025+ zużyty; (5) kryterium prereg jako wolny tekst, MDE wpisywane ręcznie (nie egzekwowane maszynowo); (6) kompletność splitów Yahoo i `tickers[0]` jako stała tożsamość nie sprawdzone; (7) filtr ujemnego kapitału usuwa najniższe B/M; (8) etykieta „2020–2026” oznacza formowania 2020–2024.
+
+## Audyt 3 (15.12.2026): niezależny red-team całości + źródła danych
+Arytmetyka raportów potwierdzona przez audytora (średnie ważone podokresów, MDE↔t, DSR, Holm) [PRZETESTOWANE przez agenta].
+
+**Naprawione w pipeline-v15 (66 testów):**
+1. Prereg mógł zostać zmieniony i ponownie zacommitowany po wyniku: rejestr prób zapisuje teraz sumę SHA-256 przy rejestracji, a bramka odrzuca prereg o innej sumie.
+2. `--zgodna-z` z dowolnym powodem pozwalał zachować prereg po dowolnej zmianie: teraz zmiana plików rdzenia (filtr, bootstrap, MDE, bramka, prereg, rejestr, zamrożenie) zakazuje zgodności, a każdy wpis zgodności zawiera automatyczną listę zmienionych plików z sumami przed/po.
+3. MDE liczone raz z z=1,96, raz z t(df): jedna funkcja `mde.mde_t(se, df)` z progiem t(df) we wszystkich testach; werdykty mają flagę `moc_wystarczajaca` (MDE zmierzone ≤ MDE z prereg), więc brak efektu przy za małej mocy jest jawnie opisany.
+4. Wyniki kolejnych prób nadpisywały ten sam plik (wynik #42 nadpisany przez #43): każdy prereg ma teraz osobny plik `data/results/<prereg>.json`.
+5. Etykiety mocy w `momentum_all.py` (nachylenie rangi vs spread kwintyli, losowy sygnał) i opis Deflated Sharpe (to nie P(SR>0)) poprawione.
+
+**Krzywa specyfikacji B/M (wszystkie warianty policzone 15.12; Q5−Q1 lub nachylenie, pp/mies.):**
+| Wariant | Efekt | t | Uwagi |
+|---|---|---|---|
+| v1 tech (błąd splitów) | +2,04 | 3,35 (roczny) | wadliwy |
+| v2 tech (niespójne jednostki) | +0,06 | 0,13 | wadliwy |
+| v3 tech bez filtra | +0,72 | 1,30 | kapitał najpóźniej złożony |
+| v3 tech cena≥5 + mcap≥100 mln | +0,33 | 0,74 | |
+| v3 PIT (#42) bez filtra / z filtrem cena+mcap | +0,715 / +0,33 | 1,30 / 0,75 | |
+| v3 filtr główny (#43) | +0,50 | 1,13 | |
+| szerokie kwintyle filtr główny (#46) | +0,07 | 0,18 | bez filtra −8,9 (artefakt) |
+| Fama-MacBeth filtr główny (#47) | +0,007 | 0,02 | bez filtra +0,17 |
+| French HML 2009-07..2025-06 (referencja) | −0,07% | −0,24 | ważony kapitalizacją 2x3 |
+Żaden poprawny wariant nie przekracza progu; rozrzut poprawnych wariantów +0,007 do +0,72 pp mieści się w ich MDE (1,1–1,6). Wniosek „nierozstrzygnięte” nie zależy od wyboru specyfikacji.
+
+**Przyjęte, nienaprawione (otwarte):** filtr główny przyjęty po diagnostyce kontroli dodatniej (ryzyko doboru po wyniku; cena ≥5 USD to standard z literatury [ZAŁOŻENIE]); kapitał z ramek XBRL w szerokich testach to wartość najnowsza (wpływ zmierzony tylko na podzbiorze tech: +0,722 → +0,715); spółki wieloklasowe w ramkach dei mogą mieć niepełną liczbę akcji [NIEZWERYFIKOWANE]; Holm na całej rodzinie i `robust()` nie są w bramce (zastępczo Deflated Sharpe z N z rejestru); kalibracje (kontrola dodatnia, French) nie są liczone jako próby, bo nie testują wyboru spółek; przeżywalność i koszty.
+**Odrzucone po sprawdzeniu:** wolumen Yahoo nieskorygowany o splity (test na NVDA/AAPL/TSLA); `main()` bez sprawdzenia zamrożenia (robi to bramka).

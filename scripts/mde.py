@@ -32,6 +32,11 @@ def mde_roczny(sd_roczny: float, n_lat: int, power: float = 0.8) -> float:
     return (t_crit_5pct(n_lat - 1) + z_power) * sd_roczny / math.sqrt(n_lat)
 
 
+def mde_t(se: float, df: int, power: float = 0.8) -> float:
+    """MDE dla testu z progiem t(df) i mocą power: (t_crit(df) + z_power) * SE (jednostki jak SE). Wspólne dla wszystkich testów."""
+    return (t_crit_5pct(max(int(df), 1)) + NormalDist().inv_cdf(power)) * se
+
+
 def mde_pp(sd_mies: float, n_mies: int, alpha: float = 0.05, power: float = 0.8) -> float:
     if n_mies < 2 or sd_mies <= 0:
         raise ValueError("potrzeba n>=2 i sd>0")

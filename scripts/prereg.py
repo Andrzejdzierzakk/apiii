@@ -10,6 +10,7 @@ test o MDE wyższym niż spodziewany efekt z literatury jest oznaczany jako NIER
 Przed zapisem: sprawdza zamrożony potok (data/pipeline_freeze.json); gdy pliki się zmieniły, odmawia.
 Numer próby pochodzi z rejestru data/trial_registry.json. Plik nie może być nadpisany.
 """
+import hashlib
 import json
 import subprocess
 import sys
@@ -40,5 +41,5 @@ f.write_text(json.dumps({
     "kryterium": kryterium, "mde_pp_mies": mde, "parametry": parametry, "pipeline": pipeline_freeze.load()["wersja"],
     "proba_nr": nr,
 }, indent=1, ensure_ascii=False))
-trial_registry.register(name, str(f.relative_to(root)))
+trial_registry.register(name, str(f.relative_to(root)), sha256=hashlib.sha256(f.read_bytes()).hexdigest())
 print(f"zapisano {f.name} jako próba #{nr}; MDE={mde} pp/mies.")

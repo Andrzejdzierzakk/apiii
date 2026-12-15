@@ -16,8 +16,24 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pipeline_freeze  # noqa: E402
+import trial_registry  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+def sha_zgodne(rel, sha, reg):
+    """True/False gdy rejestr zna sumę dla tego pliku prereg; None gdy brak wpisu lub sumy (starsze wpisy)."""
+    for p in reg.get("proby", []):
+        if p.get("prereg") == rel and p.get("sha256"):
+            return p["sha256"] == sha
+    return None
+
+
+def sciezka_wyniku(prereg_path):
+    """Osobny plik wyniku dla każdego prereg (bez nadpisywania wyników innych prób)."""
+    out = ROOT / "data" / "results" / (Path(prereg_path).stem + ".json")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    return out
+
+
 POLA = ["czynnik", "definicja", "kierunek", "kryterium", "mde_pp_mies", "parametry", "pipeline", "proba_nr"]
 
 
@@ -38,6 +54,13 @@ def problemy(prereg_path, parametry, wymagaj_commitu=True, freeze=None):
         pr += pow_ if not ok else []
     if d["parametry"] != parametry:
         pr.append(f"parametry testu różnią się od prereg: test={parametry} prereg={d['parametry']}")
+    try:
+        rel_r = str(p.resolve().relative_to(ROOT))
+        z = sha_zgodne(rel_r, hashlib.sha256(p.read_bytes()).hexdigest(), trial_registry.load())
+        if z is False:
+            pr.append("prereg zmieniony po rejestracji (suma kontrolna niezgodna z rejestrem prób)")
+    except ValueError:
+        pass
     if wymagaj_commitu:
         rel = str(p.resolve().relative_to(ROOT))
         tracked = subprocess.run(["git", "ls-files", "--error-unmatch", rel], cwd=ROOT, capture_output=True).returncode == 0

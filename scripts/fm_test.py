@@ -138,7 +138,7 @@ def statystyki(seria, a, b):
     roczne = [float(np.mean(v)) for _, v in sorted(lata.items())]
     bt_ = bootmod.boot_mean(roczne, blok_lat=1)
     return {"srednia_mies_pp": round(st["srednia"] * 100, 4), "t_NW": round(st["t"], 2), "se_NW_pp": round(st["se"] * 100, 4),
-            "MDE_pp_mies_80pct": round((Z_ALFA + Z_MOC) * st["se"] * 100, 4), "miesiecy": st["T"], "lat": len(roczne),
+            "MDE_pp_mies_80pct": round(mdemod.mde_t(st["se"], max(len(roczne) - 1, 1)) * 100, 4), "miesiecy": st["T"], "lat": len(roczne),
             "boot_p": bt_["p_boot"] if bt_ else None, "boot_ci95_pp": [round(bt_["ci95"][0] * 100, 4), round(bt_["ci95"][1] * 100, 4)] if bt_ else None,
             "boot_rozstrzygajace": bt_["rozstrzygajace"] if bt_ else None}
 
@@ -162,6 +162,7 @@ def werdykt(wyn, prereg_json):
     return {"werdykt": "SPEŁNIA_KRYTERIUM" if all(war.values()) else "NIEROZSTRZYGNIĘTE", "warunki": war,
             "prog_t_klastrow": max(Z_ALFA, mdemod.t_crit_5pct(max(c["lat"] - 1, 1))),
             "MDE_prereg_pp_mies": mde, "MDE_zmierzone_pp_mies": c["MDE_pp_mies_80pct"],
+            "moc_wystarczajaca": bool(c["MDE_pp_mies_80pct"] <= mde),
             "uwaga": "przeżywalność (brak spółek zdelistowanych) może zawyżać dodatni efekt; wynik nigdy nie jest potwierdzający bez forward-log"}
 
 
@@ -241,6 +242,7 @@ def main():
     res["przezywalnosc_scenariusze"] = scenariusze_przezywalnosci()
     meta = {"prereg": gate, "pipeline": pipeline_freeze.load()["wersja"], "parametry": PARAMS}
     (m.ROOT / "data" / "fm_results.json").write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)), encoding="utf-8")
+    prereg_gate.sciezka_wyniku(sys.argv[1]).write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)), encoding="utf-8")
     for k in ("bez_filtra", "filtr_glowny"):
         print("==", k, "n po latach:", res[k]["n_po_latach"])
         for per in list(PODOKRESY) + ["caly"]:

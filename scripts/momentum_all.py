@@ -81,7 +81,7 @@ def stat(seria, a, b):
         lata.setdefault(ym[0], []).append(v)
     roczne = [float(np.mean(x)) for _, x in sorted(lata.items())]
     bt_ = bootmod.boot_mean(roczne, blok_lat=1)
-    return {"srednia_mies_pp": round(mu * 100, 4), "t_NW": round(mu / se, 2), "MDE_pp_mies_80pct": round((Z + 0.8416) * se * 100, 4),
+    return {"srednia_mies_pp": round(mu * 100, 4), "t_NW": round(mu / se, 2), "MDE_pp_mies_80pct": round(mdemod.mde_t(se, max(len(roczne) - 1, 1)) * 100, 4),
             "miesiecy": len(vals), "lat": len(roczne), "boot_p": bt_["p_boot"] if bt_ else None,
             "boot_rozstrzygajace": bt_["rozstrzygajace"] if bt_ else None}
 
@@ -97,7 +97,7 @@ def werdykt(wyn, prereg):
            "boot_p_ponizej_0.05": bool(c["boot_p"] is not None and c["boot_p"] < 0.05 and c["boot_rozstrzygajace"]),
            "efekt_ponad_MDE": bool(abs(c["srednia_mies_pp"]) >= mde)}
     return {"werdykt": "SPEŁNIA_KRYTERIUM" if all(war.values()) else "NIEROZSTRZYGNIĘTE", "warunki": war,
-            "prog_t_klastrow": round(prog, 3), "MDE_zmierzone_pp_mies": c["MDE_pp_mies_80pct"]}
+            "prog_t_klastrow": round(prog, 3), "MDE_zmierzone_pp_mies": c["MDE_pp_mies_80pct"], "moc_wystarczajaca": bool(c["MDE_pp_mies_80pct"] <= mde)}
 
 
 def main():
@@ -126,13 +126,14 @@ def main():
             st = stat(spread_seria(secs, "perm", delta, rng), 2000, 2100)
             if st:
                 det.append(abs(st["t_NW"]) > Z)
-        moc[f"delta_{delta*100:.2f}"] = round(float(np.mean(det)), 3)
+        moc[f"nachylenie_rangi_{delta*100:.2f}pp_spread_kwintyli_ok_{0.8*delta*100:.2f}pp_LOSOWY_SYGNAL"] = round(float(np.mean(det)), 3)
     res = {"_meta": {"prereg": gate, "pipeline": pipeline_freeze.load()["wersja"], "parametry": PARAMS},
            "wyniki": wyn, "werdykt": werdykt(wyn, prereg),
            "placebo": {"prob": len(plac), "srednia_pp": round(float(np.mean([p["srednia_mies_pp"] for p in plac])), 4),
                        "odsetek_t_ponad_1.96": round(float(np.mean([abs(p["t_NW"]) > Z for p in plac])), 3)},
            "moc_wykrycia_t_NW": moc}
     (m.ROOT / "data" / "momentum_all_results.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)), encoding="utf-8")
+    prereg_gate.sciezka_wyniku(sys.argv[1]).write_text(json.dumps(res, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)), encoding="utf-8")
     for k, v in wyn.items():
         print(k, v)
     print("WERDYKT:", json.dumps(res["werdykt"], ensure_ascii=False))

@@ -198,7 +198,8 @@ def werdykt(res_filtr, prereg_json):
            "boot_p_ponizej_0.05": bool(c["boot_p"] is not None and c["boot_p"] < 0.05 and c["boot_rozstrzygajace"]),
            "efekt_ponad_MDE": abs(c["srednia_mies_pp"]) >= mde}
     return {"werdykt": "SPEŁNIA_KRYTERIUM" if all(war.values()) else "NIEROZSTRZYGNIĘTE", "warunki": war,
-            "MDE_prereg_pp_mies": mde, "MDE_zmierzone_pp_mies": c["mde_pp_mies_80pct"]}
+            "MDE_prereg_pp_mies": mde, "MDE_zmierzone_pp_mies": c["mde_pp_mies_80pct"],
+            "moc_wystarczajaca": bool(c["mde_pp_mies_80pct"] is not None and c["mde_pp_mies_80pct"] <= mde)}
 
 
 def sprawdz_dane():
@@ -235,6 +236,7 @@ def main():
     res["moc_momentum"] = moc_momentum(uni)
     meta = {"prereg": gate, "pipeline": pipeline_freeze.load()["wersja"], "parametry": PARAMS}
     (m.ROOT / "data" / "broad_results.json").write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1), encoding="utf-8")
+    prereg_gate.sciezka_wyniku(sys.argv[1]).write_text(json.dumps({"_meta": meta, **res}, ensure_ascii=False, indent=1), encoding="utf-8")
     for k in ("bez_filtra", "filtr_glowny"):
         print("==", k, "n po latach:", res[k]["n_po_latach"])
         for per in list(PODOKRESY) + ["caly"]:
