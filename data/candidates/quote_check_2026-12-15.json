@@ -1,0 +1,1182 @@
+[
+ {
+  "plik": "2026-12-15-insiderzy_flow.json",
+  "czynnik": "Informatywność transakcji insiderów CEO zależna od statusu (star vs non-star)",
+  "cytat": "we find that trades non‐star predict future abnormal returns and earnings innovations do not",
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://doi.org/10.1111/jbfa.12412",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Zakupy insiderów (kod P) vs odległość od 52T high",
+  "cytat": "followed by a first-day abnormal return that rises steeply with the stock's distance below its 52-week high.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2602.06198",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.48550/arxiv.2602.06198"
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Klasyfikator ML zakupów insiderów (AUC)",
+  "cytat": "A gradient-boosting classifier (test AUC 0.676) is indistinguishable from logistic regression.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2602.06198",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.48550/arxiv.2602.06198"
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Opóźnienie Form 144 vs Form 4 (sprzedaż)",
+  "cytat": "where trade execution (Form 4) frequently precedes the public notice of intent (Form 144).",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2602.17890",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Zbiór danych SEC Insider Transactions (źródło, nie czynnik)",
+  "cytat": "extracted from the eXtensible Markup Language (XML) based fillable portion of Forms 3, 4 and 5.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Sprzedaż w planie 10b5-1 (flaga)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.sec.gov/investment/insider-trading-arrangements-and-related-disclosures",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Short interest agregat rynku (Rapach-Ringgenberg-Zhou 2016)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/pdf/2604.07870",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Skup akcji: reakcja cenowa (wielkość programu)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2209.12863",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Emisja akcji (net share issuance)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/html/2212.10317v6",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Imbalans kwartalny 13F",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2209.08825",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Przepływ instytucjonalny TAQ/13F (Campbell 2009)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2209.08825",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Nowa pozycja 13F menedżera dyskrecjonalnego",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/pdf/2610.17231",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Zakupy senatorów (benchmark insider polityczny)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=insider%20trading%20purchases%20abnormal%20returns&per-page=10",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Lazy Prices: zmiana języka 10-K (cosine)",
+  "cytat": "Changes to the language and construction of financial reports also have strong implications for firms' future returns",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Lazy%20Prices%2010-K%20changes%20returns&per-page=8",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Zmiany języka raportów i rozmów wynikowych",
+  "cytat": "Changes to the language and construction of financial reports are indicative of firms' future returns and operations.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Lazy%20Prices%2010-K%20changes%20returns&per-page=8",
+  "stopien": "B",
+  "dopasowanie": "partial_60",
+  "doi": "https://doi.org/10.1111/jofi.12885"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Accruals Sloan (TA/aktywa)",
+  "cytat": "The accrual anomaly (Sloan, 1996) posits that cash flows have greater persistence for future earnings than accruals",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=accrual%20anomaly%20cash%20flow%20persistence%20Richardson&per-page=8",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Accrual quality (Dechow-Dichev)",
+  "cytat": "The objective of this study is to examine the effect of accruals quality toward",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Do%20Accruals%20Reflect%20Future%20Cash%20Flows%20Dechow%20Dichev&per-page=5",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Beneish M-score",
+  "cytat": "Earnings manipulators are identified using the Beneish M-Score.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=M-score%20earnings%20manipulation%20Beneish&per-page=8",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1080/23311975.2025.2502542"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Restatements: liczba korekt (8-K Item 4.02)",
+  "cytat": "These accounting scandals have resulted in massive restatements of corporate earnings and market value losses to investors.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=restatement%20prediction%20earnings%20quality&per-page=8",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Restatements: konsekwencje dla CEO",
+  "cytat": "past chief executive officers (CEOs) forced to restate their firms' earnings.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=restatement%20prediction%20earnings%20quality&per-page=8",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1108/01409171011030417"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Asymetryczna trwałość accruals",
+  "cytat": "We investigate whether stock prices reflect the asymmetric persistence of accruals",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=accrual%20anomaly%20cash%20flow%20persistence%20Richardson&per-page=8",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/abac.12072"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Accruals: DA vs non-DA w reakcji na ogłoszenia",
+  "cytat": "Contrary to the annual-level finding of Xie (2001) that the anomaly is concentrated in discretionary accruals",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Sloan%20reading%20earnings%20management%20accrual%20anomaly%201996&per-page=5",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Analitycy: prognozy CFO vs zysk",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=accrual%20anomaly%20cash%20flow%20persistence%20Richardson&per-page=8",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Accruals a przyszłe CFO (składniki)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Do%20Accruals%20Reflect%20Future%20Cash%20Flows%20Dechow%20Dichev&per-page=5",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Miller Ratio",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Sloan%20reading%20earnings%20management%20accrual%20anomaly%201996&per-page=5",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Przegląd proxy jakości zysku (Dechow-Ge-Schrand 2010)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=restatement%20prediction%20earnings%20quality&per-page=8",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Jakość zysku a analitycy (2024)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=restatement%20prediction%20earnings%20quality&per-page=8",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Zmiana tonu kierownictwa vs accruals",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Sloan%20reading%20earnings%20management%20accrual%20anomaly%201996&per-page=5",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Betting Against Beta (niska beta)",
+  "cytat": "We present a model with leverage and margin constraints that vary across investors and time.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=betting%20against%20beta&per-page=3",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1016/j.jfineco.2013.10.005"
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Quality minus Junk (QMJ)",
+  "cytat": "We define quality as characteristics that investors should be willing to pay a higher price for.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=quality%20minus%20junk&per-page=3",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1007/s11142-018-9470-2"
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Inwestycje (q-factor, ΔA/A)",
+  "cytat": "is described by its sensitivities to the market factor, a size factor,",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Returns%20on%20Investment%20Factors%20Hou%20Xue%20Zhang&per-page=3",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Rentowność ROE (q-factor)",
+  "cytat": "is described by its sensitivities to the market factor, a size factor,",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Returns%20on%20Investment%20Factors%20Hou%20Xue%20Zhang&per-page=3",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Oczekiwany wzrost inwestycji (augmented q)",
+  "cytat": "In the investment theory, firms with high expected investment growth earn higher expected returns",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=Returns%20on%20Investment%20Factors%20Hou%20Xue%20Zhang&per-page=3",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1093/rof/rfaa004"
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Momentum 12-1 (JT)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "F-score Piotroski (9 sygnałów)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Magic Formula (Greenblatt)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Graham: E/P i P/B",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Value spread ROE (CPV)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Idiosyncratic volatility (Ang-Hodrick-Xing-Zhang)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Low-risk (ryzyko całkowite)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "Price momentum 12-1",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "Industry momentum",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "Price momentum 6M (Chan-Jegadeesh-Lakonishok)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "Rewizje prognoz analityków",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "PEAD / SUE",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "PEAD - Martineau 2022 (osłabienie efektu)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "Factor momentum",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje.json",
+  "czynnik": "Value and momentum across asset classes",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Momentum 52-week high",
+  "cytat": "The dominance of the 52-week high momentum criterion is also observed in the various international stock markets.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/html/1208.2775.pdf",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Odległość od 52T szczytu przy zakupach insiderów (mikrokapy)",
+  "cytat": "are followed by a first-day abnormal return that rises steeply with the stock’s distance below its 52-week high.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/html/2602.06198",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.48550/arxiv.2602.06198"
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Factor momentum",
+  "cytat": "We then ask if factor momentum is spanned by stock momentum.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2009.04824",
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.21314/jois.2021.16"
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Factor momentum w spanningu mean-variance",
+  "cytat": "highlight factor momentum, along with several stock momentum and return factors",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2501.19213",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Dryf po wynikach z uwzględnieniem horyzontu inwestorów",
+  "cytat": "Horizon composition meaningfully shapes earnings-announcement returns.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://arxiv.org/html/2512.00280",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Price momentum 12-1 (JT 1993)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Price momentum 6M",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Krótkoterminowy reversal 1M",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Industry momentum (MG 1999)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Industry momentum międzynarodowy",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Industry-adjusted stock momentum",
+  "cytat": "highlight factor momentum, along with several stock momentum and return factors",
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/abs/2501.19213",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "PEAD po SUE (Bernard-Thomas 1989)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Rewizje konsensusu EPS (CJL 1996)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Momentum zysków z EDGAR (XBRL)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Momentum 12-1 w uniwersum półprzewodnikowym (wewnętrzny)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Spread krzywej 10Y-3M",
+  "cytat": "calculated as the spread between 10-Year Treasury Constant Maturity (BC_10YEAR) and 3-Month Treasury",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/T10Y3M",
+  "stopien": "A*",
+  "dopasowanie": "manual_fred",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Spread krzywej 10Y-2Y",
+  "cytat": "calculated as the spread between 10-Year Treasury Constant Maturity (BC_10YEAR) and 2-Year Treasury Constant Maturity (BC_2YEAR)",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Reżim recesji NBER (USREC)",
+  "cytat": "A value of 1 is a recessionary period, while a value of 0 is an expansionary period.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/USREC",
+  "stopien": "A*",
+  "dopasowanie": "manual_fred",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Inflacja CPI r/r",
+  "cytat": "is a price index of a basket of goods and services paid by urban consumers",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+  "stopien": "A*",
+  "dopasowanie": "manual_fred",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Oczekiwana inflacja 10Y (breakeven)",
+  "cytat": "The breakeven inflation rate represents a measure of expected inflation derived from 10-Year Treasury",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/T10YIE",
+  "stopien": "A*",
+  "dopasowanie": "manual_fred",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Krzywa 10Y-3M (T10Y3M)",
+  "cytat": "Series is calculated as the spread between 10-Year Treasury Constant Maturity (BC_10YEAR) and 3-Month Treasury Constant Maturity (BC_3MONTH).",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/T10Y3M",
+  "stopien": "A*",
+  "dopasowanie": "manual_fred",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Krzywa 10Y-2Y (T10Y2Y)",
+  "cytat": "Series is calculated as the spread between 10-Year Treasury Constant Maturity (BC_10YEAR)",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "VIX (VIXCLS)",
+  "cytat": "VIX measures market expectation of near term volatility conveyed by stock index option prices.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/VIXCLS",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Spread high yield (BAMLH0A0HYM2)",
+  "cytat": "tracks the performance of US dollar denominated below investment grade rated corporate debt",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Spread IG (BAMLC0A0CM)",
+  "cytat": "This data represents the ICE BofA US Corporate Index value",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Breakeven 10Y (T10YIE)",
+  "cytat": "The breakeven inflation rate represents a measure of expected inflation derived from 10-Year Treasury Constant Maturity Securities",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/T10YIE",
+  "stopien": "A*",
+  "dopasowanie": "manual_fred",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Reżim recesji NBER (USREC)",
+  "cytat": "Our time series is composed of dummy variables that represent periods of expansion and recession.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/USREC",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "CPI r/r (CPIAUCSL)",
+  "cytat": "is a price index of a basket of goods and services paid by urban consumers.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+  "stopien": "A*",
+  "dopasowanie": "manual_fred",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Stopa bezrobocia (UNRATE)",
+  "cytat": "The unemployment rate represents the number of unemployed as a percentage of the labor force.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/UNRATE",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Wnioski o zasiłek (ICSA)",
+  "cytat": "An initial claim is a claim filed by an unemployed individual after a separation from an employer.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/ICSA",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "DGS10 (rentowność 10Y)",
+  "cytat": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/DGS10",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Stopa Fed Funds (FEDFUNDS)",
+  "cytat": "The federal funds rate is the interest rate at which depository institutions trade federal funds",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "DTB3 (3M bon)",
+  "cytat": "3-Month Treasury Bill Secondary Market Rate, Discount Basis (DTB3)",
+  "tag": "CYTOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/DTB3",
+  "stopien": "C",
+  "dopasowanie": "no_match",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "PMI ISM (NAPM)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://fred.stlouisfed.org/series/NAPM",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Efekt przedświąteczny (pre-holiday)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=pre-holiday%20effect%20stock%20returns&per-page=5",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Turn-of-the-month",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=turn-of-the-month%20effect%20stock%20returns&per-page=5",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Sell in May",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://api.openalex.org/works?search=sell%20in%20May%20seasonality%20stock%20market&per-page=5",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Anomalia dnia tygodnia",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://arxiv.org/search/?query=calendar+anomaly+stock+returns&searchtype=all",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Efekt grudnia/stycznia",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": null,
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Sezonowość miesięczna akcji (cross-section)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://stooq.com/q/d/?s=%5Espx&i=m",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Book-to-market (B/M)",
+  "cytat": "the cross-sectional variation in average stock returns associated with market β, size, leverage, book-to-market equity, and earnings-price ratios",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Earnings yield (E/P)",
+  "cytat": "book-to-market equity, earnings yield, and cash flow yield have significant explanatory power",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1994.tb04773.x"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Cash flow to price (CF/P)",
+  "cytat": "book-to-market equity, earnings yield, and cash flow yield have significant explanatory power",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1994.tb04773.x"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "EBITDA/EV (enterprise multiple)",
+  "cytat": "EM is (equity value + debt + preferred stock – cash) / (EBITDA). We document that EM is a strong determinant of stock returns.",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1017/s0022109011000445"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Sales-to-price",
+  "cytat": "more explanatory power for future stock returns. But some studies argue that sales to price ratio and debt to equity explain future stock returns better",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Dividend yield",
+  "cytat": "We investigate dividend yield predictability for stock returns and dividend growth",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/j.1467-9957.2011.02281.x"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Payout yield (netto)",
+  "cytat": "Examining the relationship between the firm’s net payout yield and the subsequent stock returns",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.2469/dig.v46.n8.5"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Dispersja prognoz analityków",
+  "cytat": "stocks with higher dispersion in analysts' earnings forecasts earn lower future returns than otherwise similar stocks",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/0022-1082.00490"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Gross profitability (GP/A)",
+  "cytat": "hedge effect is weaker for more profitable firms, giving rise to a gross profitability premium",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/jofi.13275"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "ROE",
+  "cytat": "analyze the influence of future expectations of the book-to-market ratio (B/M) and return on equity (ROE) in explaining the Brazilian capital market returns",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1108/rausp-04-2018-001"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "ROA",
+  "cytat": "relationship between profitability measures (Net Profit margin (NPM), Gross Profit Margin (GPM), Return on Assets (ROA)",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.25255/jss.2016.5.3.408.424"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Piotroski F-score",
+  "cytat": "Within the portfolio of high BM firms, the benefits to financial statement analysis are concentrated in small and medium-sized firms",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.2307/2672906"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Quality minus junk (QMJ)",
+  "cytat": "We define quality as characteristics that investors should be willing to pay a higher price for",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1007/s11142-018-9470-2"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Operating profitability (cash-based)",
+  "cytat": "The development of a cash-based operating profitability measure that excludes accruals sheds light on the accrual anomaly",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.2469/dig.v47.n2.7"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Accruals (niskie)",
+  "cytat": "the association between accruals and future returns documented by Sloan (1996)",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1177/0148558x0001500204"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Leverage (dług/aktywa)",
+  "cytat": "associated with market β, size, leverage, book-to-market equity, and earnings-price ratios",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Stabilność zysków (niska zmienność)",
+  "cytat": "links earnings volatility (EV) to future stock returns",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1145/3845872.3845892"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Beta (niska beta)",
+  "cytat": "A betting against beta (BAB) factor, which is long leveraged low-beta assets and short",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1016/j.jfineco.2013.10.005"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Betting against beta (BAB)",
+  "cytat": "A betting against beta (BAB) factor, which is long leveraged low-beta assets and short",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1016/j.jfineco.2013.10.005"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Idiosyncratic volatility",
+  "cytat": "This paper examines the cross-sectional relation between idiosyncratic volatility and expected stock returns",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1017/s002210900000274x"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Low volatility (total)",
+  "cytat": "confirm the presence of the low volatility anomaly, or the anomalous finding that low volatility stocks outperform high",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": "https://doi.org/10.1371/journal.pone.0188517"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Z-score Altmana",
+  "cytat": "using Z-Score bankruptcy prediction model as the proxy of distress risk",
+  "tag": "CYTOWANE",
+  "zrodlo_url": null,
+  "stopien": "A",
+  "dopasowanie": "full_abstract",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Zakupy insiderów w półprzewodnikach",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=CvuRXwveHxU",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Duży zakup dyrektora jako sygnał szczytu lub kupna",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=pZHqvNsIHYg",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Value: niski P/E (poniżej 10x)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=y67yocfRBO8",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Momentum cenowe 12-1",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=lxedliiwTKU",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Jakość (ROE, dług, stabilność zysków)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=lxedliiwTKU",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Momentum zysków / rewizje prognoz",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=28bSS5b1Clc",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Kupowanie na przecenie sektora (buy-the-dip)",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=yKW0KpKDhPE",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ },
+ {
+  "plik": "2026-12-15-wystapienia_yt_szeroko.json",
+  "czynnik": "Momentum sektora przed sezonem wyników",
+  "cytat": null,
+  "tag": "NIEZWERYFIKOWANE",
+  "zrodlo_url": "https://www.youtube.com/watch?v=28bSS5b1Clc",
+  "stopien": "C",
+  "dopasowanie": "brak_cytatu",
+  "doi": null
+ }
+]
