@@ -14,11 +14,11 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CACHE = ROOT / "data" / "cache" / date.today().isoformat()
+CACHE = ROOT / "data" / "cache" / os.environ.get("PIPELINE_DATA_DAY", "2026-12-15")
 META = CACHE / "sec_meta.json"
 UA = {"User-Agent": "apiii-research-client generic"}
 LISTED = {"NYSE", "Nasdaq", "NYSE American", "NYSEArca", "Cboe BZX"}

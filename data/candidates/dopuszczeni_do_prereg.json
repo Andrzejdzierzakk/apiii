@@ -1,0 +1,330 @@
+[
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Zakupy insiderów (kod P) vs odległość od 52T high",
+  "stopien": "A",
+  "zrodlo_typ": "T2",
+  "doi": "https://doi.org/10.48550/arxiv.2602.06198",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-insiderzy_flow_szeroko.json",
+  "czynnik": "Klasyfikator ML zakupów insiderów (AUC)",
+  "stopien": "A",
+  "zrodlo_typ": "T2",
+  "doi": "https://doi.org/10.48550/arxiv.2602.06198",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Accruals Sloan (TA/aktywa)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Beneish M-score",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1080/23311975.2025.2502542",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Restatements: liczba korekt (8-K Item 4.02)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Restatements: konsekwencje dla CEO",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1108/01409171011030417",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Asymetryczna trwałość accruals",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/abac.12072",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-jakosc_zyskow_szeroko.json",
+  "czynnik": "Accruals: DA vs non-DA w reakcji na ogłoszenia",
+  "stopien": "A",
+  "zrodlo_typ": "T2",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Betting Against Beta (niska beta)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1016/j.jfineco.2013.10.005",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Quality minus Junk (QMJ)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1007/s11142-018-9470-2",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-ksiazki_teoria_szeroko.json",
+  "czynnik": "Oczekiwany wzrost inwestycji (augmented q)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1093/rof/rfaa004",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Odległość od 52T szczytu przy zakupach insiderów (mikrokapy)",
+  "stopien": "A",
+  "zrodlo_typ": "T2",
+  "doi": "https://doi.org/10.48550/arxiv.2602.06198",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-momentum_rewizje_szeroko.json",
+  "czynnik": "Factor momentum",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.21314/jois.2021.16",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Spread krzywej 10Y-3M",
+  "stopien": "A*",
+  "zrodlo_typ": "T1-dane",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Reżim recesji NBER (USREC)",
+  "stopien": "A*",
+  "zrodlo_typ": "T1-dane",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Inflacja CPI r/r",
+  "stopien": "A*",
+  "zrodlo_typ": "T1-dane",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro.json",
+  "czynnik": "Oczekiwana inflacja 10Y (breakeven)",
+  "stopien": "A*",
+  "zrodlo_typ": "T1-dane",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Krzywa 10Y-3M (T10Y3M)",
+  "stopien": "A*",
+  "zrodlo_typ": "T1-dane",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "Breakeven 10Y (T10YIE)",
+  "stopien": "A*",
+  "zrodlo_typ": "T1-dane",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-sezonowosc_makro_szeroko.json",
+  "czynnik": "CPI r/r (CPIAUCSL)",
+  "stopien": "A*",
+  "zrodlo_typ": "T1-dane",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Book-to-market (B/M)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Earnings yield (E/P)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1994.tb04773.x",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Cash flow to price (CF/P)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1994.tb04773.x",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "EBITDA/EV (enterprise multiple)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1017/s0022109011000445",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Sales-to-price",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Dividend yield",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/j.1467-9957.2011.02281.x",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Payout yield (netto)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.2469/dig.v46.n8.5",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Dispersja prognoz analityków",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/0022-1082.00490",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Gross profitability (GP/A)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/jofi.13275",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "ROE",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1108/rausp-04-2018-001",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "ROA",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.25255/jss.2016.5.3.408.424",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Piotroski F-score",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.2307/2672906",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Quality minus junk (QMJ)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1007/s11142-018-9470-2",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Operating profitability (cash-based)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.2469/dig.v47.n2.7",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Accruals (niskie)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1177/0148558x0001500204",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Leverage (dług/aktywa)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Beta (niska beta)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1016/j.jfineco.2013.10.005",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Betting against beta (BAB)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1016/j.jfineco.2013.10.005",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Idiosyncratic volatility",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1017/s002210900000274x",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Low volatility (total)",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": "https://doi.org/10.1371/journal.pone.0188517",
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ },
+ {
+  "plik": "2026-12-15-wartosc_jakosc_szeroko.json",
+  "czynnik": "Z-score Altmana",
+  "stopien": "A",
+  "zrodlo_typ": "T1",
+  "doi": null,
+  "uwaga": "dowód na poziomie abstraktu; pełny tekst niesprawdzony"
+ }
+]

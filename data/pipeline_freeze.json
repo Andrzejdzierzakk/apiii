@@ -1,7 +1,7 @@
 {
- "wersja": "pipeline-v3",
+ "wersja": "pipeline-v4",
  "data": "2026-12-15",
- "git_head_przed_zamrozeniem": "2d15b09174dc13907492c6b4b45f73e6d59de57c",
+ "git_head_przed_zamrozeniem": "77b8c9e25dd3f5e03f2127fdea5eace963de34ba",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -16,6 +16,6 @@
   "scripts/boot.py": "3d92336ec0e5f766690425796879b038329400cf3d935289ce07c5369e759eb4",
   "scripts/prereg_gate.py": "3cc244b8f1f82eec3732c5f05bec09ba82401262bec1bfcccca38e9718b02a1c",
   "scripts/prereg.py": "4a78b5acee08c72035ba45414a1695d9856db7b747512a300f7582c03ca377ac",
-  "tests/test_pipeline.py": "450ff7a9e62ba9888e4fa5e7995292b397d3a750ffe526049ccd801e4f8dc0d3"
+  "tests/test_pipeline.py": "81dc489cc61bc1fdf62989fe98573380187cd210f60f2d127319df1cfa4c4aab"
  }
 }

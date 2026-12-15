@@ -109,9 +109,6 @@ class MDE(unittest.TestCase):
         self.assertGreater(mde.mde_pp(4.0, 50), mde.mde_pp(4.0, 200))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class ProgiT(unittest.TestCase):
     def test_znane_progi(self):
@@ -197,3 +194,7 @@ class BramkaPrereg(unittest.TestCase):
 
     def test_brak_pliku(self):
         self.assertEqual(prereg_gate.problemy("/tmp/nie_ma_takiego.json", {}, wymagaj_commitu=False), ["brak pliku prereg"])
+
+
+if __name__ == "__main__":
+    unittest.main()
