@@ -1,0 +1,128 @@
+[
+ {
+  "spread": 0.001,
+  "obrot": 0.5,
+  "horyzont": 1.0,
+  "koszt": 0.0105,
+  "wymagana_alfa_brutto": 0.016055555555555556
+ },
+ {
+  "spread": 0.001,
+  "obrot": 0.5,
+  "horyzont": 3.0,
+  "koszt": 0.0038333333333333336,
+  "wymagana_alfa_brutto": 0.009388888888888888
+ },
+ {
+  "spread": 0.001,
+  "obrot": 1.0,
+  "horyzont": 1.0,
+  "koszt": 0.011,
+  "wymagana_alfa_brutto": 0.016555555555555553
+ },
+ {
+  "spread": 0.001,
+  "obrot": 1.0,
+  "horyzont": 3.0,
+  "koszt": 0.004333333333333333,
+  "wymagana_alfa_brutto": 0.009888888888888888
+ },
+ {
+  "spread": 0.001,
+  "obrot": 1.5,
+  "horyzont": 1.0,
+  "koszt": 0.0115,
+  "wymagana_alfa_brutto": 0.017055555555555553
+ },
+ {
+  "spread": 0.001,
+  "obrot": 1.5,
+  "horyzont": 3.0,
+  "koszt": 0.004833333333333334,
+  "wymagana_alfa_brutto": 0.010388888888888888
+ },
+ {
+  "spread": 0.002,
+  "obrot": 0.5,
+  "horyzont": 1.0,
+  "koszt": 0.011,
+  "wymagana_alfa_brutto": 0.016555555555555553
+ },
+ {
+  "spread": 0.002,
+  "obrot": 0.5,
+  "horyzont": 3.0,
+  "koszt": 0.004333333333333333,
+  "wymagana_alfa_brutto": 0.009888888888888888
+ },
+ {
+  "spread": 0.002,
+  "obrot": 1.0,
+  "horyzont": 1.0,
+  "koszt": 0.012,
+  "wymagana_alfa_brutto": 0.017555555555555553
+ },
+ {
+  "spread": 0.002,
+  "obrot": 1.0,
+  "horyzont": 3.0,
+  "koszt": 0.005333333333333334,
+  "wymagana_alfa_brutto": 0.010888888888888889
+ },
+ {
+  "spread": 0.002,
+  "obrot": 1.5,
+  "horyzont": 1.0,
+  "koszt": 0.013000000000000001,
+  "wymagana_alfa_brutto": 0.018555555555555554
+ },
+ {
+  "spread": 0.002,
+  "obrot": 1.5,
+  "horyzont": 3.0,
+  "koszt": 0.006333333333333333,
+  "wymagana_alfa_brutto": 0.011888888888888888
+ },
+ {
+  "spread": 0.003,
+  "obrot": 0.5,
+  "horyzont": 1.0,
+  "koszt": 0.0115,
+  "wymagana_alfa_brutto": 0.017055555555555553
+ },
+ {
+  "spread": 0.003,
+  "obrot": 0.5,
+  "horyzont": 3.0,
+  "koszt": 0.004833333333333334,
+  "wymagana_alfa_brutto": 0.010388888888888888
+ },
+ {
+  "spread": 0.003,
+  "obrot": 1.0,
+  "horyzont": 1.0,
+  "koszt": 0.013000000000000001,
+  "wymagana_alfa_brutto": 0.018555555555555554
+ },
+ {
+  "spread": 0.003,
+  "obrot": 1.0,
+  "horyzont": 3.0,
+  "koszt": 0.006333333333333333,
+  "wymagana_alfa_brutto": 0.011888888888888888
+ },
+ {
+  "spread": 0.003,
+  "obrot": 1.5,
+  "horyzont": 1.0,
+  "koszt": 0.0145,
+  "wymagana_alfa_brutto": 0.020055555555555556
+ },
+ {
+  "spread": 0.003,
+  "obrot": 1.5,
+  "horyzont": 3.0,
+  "koszt": 0.007833333333333335,
+  "wymagana_alfa_brutto": 0.01338888888888889
+ }
+]
