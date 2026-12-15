@@ -1,0 +1,10 @@
+{
+ "czynnik": "momentum_kalibracja",
+ "definicja": "Kalibracja potoku: momentum 12-1 (adjclose(t-1)/adjclose(t-12)-1), rebalans miesięczny, kwintyle równe wagi, 584 spółki z cache Yahoo. Test: Q5-Q1; placebo (losowy sygnał, 300 prób) i wstrzyknięty efekt 0,25/0,5/1,0 pp/mies. do oszacowania mocy testu. Cel: sprawdzić, czy potok wykrywa znany czynnik i jaką ma moc.",
+ "kierunek": 1,
+ "zrodlo": "Jegadeesh-Titman 1993 (ZAŁOŻENIE, źródło pierwotne nieotwarte; cytat z abstraktu w data/candidates)",
+ "zapisano": "2026-12-15T10:59:35",
+ "git_head": "794e156d46e8db58db5ce62ca5c06a15f0ffceb2",
+ "kryterium": "Holm p<0.10 (dev 2016–2024, block bootstrap kwartalny) ORAZ ten sam znak po korekcie o betę ORAZ ten sam znak w holdoucie 2025+",
+ "proba_nr": 38
+}
