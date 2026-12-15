@@ -1,0 +1,53 @@
+{
+ "czynnik": "kompozyt-jkp-10-cech-v2",
+ "definicja": "Równoważony kompozyt 10 cech JKP (vw_cap, long-short, ZNAK jak w danych JKP = dodatni oczekiwany premia wg dokumentacji JKP [ZAŁOŻENIE]); region world_ex_us; okno 2005-01..2025-12 (BRAK holdoutu: 2016–2025 zużyte przez bramkę v2, wynik nie jest OOS); podokresy 2005-2014 i 2015-2025 (stabilność, nie holdout). Kontrola znaku: be_me i ret_12_1 (już w cache) muszą mieć średnią miesięczną > 0 w world_ex_us, inaczej test nieważny. Cechy (wszystkie, bez wyboru): o_score, z_score, kz_index, sale_gr1, sale_gr3, ebit_sale, niq_su, saleq_su, sale_me, ni_inc8q. Filtry: wyłącznie te wbudowane w JKP; dodatkowy filtr ceny >=5 USD niemożliwy na danych agregowanych [NIEZWERYFIKOWANE: czy JKP stosuje próg ceny]. Zastępuje #52 (wstrzymany przed danymi po red-team).",
+ "kierunek": 1,
+ "zrodlo": "Jensen, Kelly, Pedersen (2023) JF; dane JKP; kierunek znaków [ZAŁOŻENIE]",
+ "zapisano": "2026-12-15T21:24:56",
+ "git_head": "8749c846251cc3b29b859987488d5e9a635b3e34",
+ "kryterium": "Dowód: średnia miesięczna kompozytu > 0 ORAZ bootstrap blokowy po latach p < 0,05/53 (korekta Bonferroniego po 53 próbach) ORAZ ten sam znak w obu podokresach ORAZ kontrola znaku spełniona ORAZ placebo (losowe znaki 1000 losowań per cecha per miesiąc): p_placebo < 0,05. Wstępny kierunek: spełnione wszystko poza korektą (p < 0,05 bez korekty) — NIE dowód. Inaczej NIEROZSTRZYGAJĄCE. Wynik nie jest OOS.",
+ "mde_pp_mies": 0.16,
+ "parametry": {
+  "region": "world_ex_us",
+  "okno": [
+   "2005-01",
+   "2025-12"
+  ],
+  "podokresy": [
+   [
+    "2005-01",
+    "2014-12"
+   ],
+   [
+    "2015-01",
+    "2025-12"
+   ]
+  ],
+  "holdout": "brak",
+  "cechy": [
+   "o_score",
+   "z_score",
+   "kz_index",
+   "sale_gr1",
+   "sale_gr3",
+   "ebit_sale",
+   "niq_su",
+   "saleq_su",
+   "sale_me",
+   "ni_inc8q"
+  ],
+  "kontrola_znaku": [
+   "be_me",
+   "ret_12_1"
+  ],
+  "kompozyt": "srednia_rownowazona_10",
+  "placebo": "losowy_znak_per_cecha_per_miesiac_1000",
+  "seed": 20261215,
+  "blok_lat": 1,
+  "min_lat": 8,
+  "liczba_prob_korekta": 53,
+  "zbior": "JKP vw_cap monthly"
+ },
+ "pipeline": "pipeline-v18",
+ "proba_nr": 53
+}
