@@ -38,4 +38,21 @@ Proces ma dobre elementy (pre-rejestracja, Holm, holdout, weryfikacja cytatów, 
 6. Poszerzenie uniwersum, żeby podnieść moc (w toku: `scripts/fetch_universe_all.py`, `scripts/broad_test.py`).
 
 ## Uwagi do ustaleń agenta Haiku
-(dopisek po otrzymaniu raportu niezależnego audytora)
+
+Niezależny audyt agenta Haiku (38 punktów, wszystkie tagowane jako ustalenia agenta [NIEZWERYFIKOWANE]); poniżej to, co sprawdziłem sam w kodzie lub arytmetyce:
+
+**Potwierdzone [PRZETESTOWANE]**
+- Holm liczony z m=25 na uniwersum, nie na całej rodzinie: 0,0315×25=0,7875; przy m=72 wychodzi 1,0. Wniosek „0 z N” się nie zmienia, ale raportowane wartości Holm były błędne.
+- v3 wybierał NAJPÓŹNIEJ złożony kapitał (`reverse=True`), czyli wartości po późniejszych restatements (look-ahead). Naprawione w pipeline-v2 (najwcześniej złożony 10-K) + test jednostkowy.
+- Analiza zależała od `date.today()` (cache po dacie). Naprawione: data przypięta (`PIPELINE_DATA_DAY`, domyślnie 2026-12-15).
+- v2 nadal używa akcji z ramek XBRL (niespójne jednostki), więc porównanie v2 z v3 nie jest czyste; v2 wycofany z wniosków.
+- Testy nie czytają pliku prereg (poza wzmianką w docstringu `issuance_test.py`): egzekwowanie prereg nadal niepełne.
+- Statystyka decyzyjna: t roczny z progiem t_{df} (df=lat-1) i MDE w wynikach (nowe w pipeline-v2); wcześniej próg 2 niezależnie od df, fałszywe alarmy placebo 8% zamiast 5% dla t rocznego.
+
+**Poprawione w pipeline-v2:** przypięta data, kapitał punktowy w czasie, próg t(df) i MDE w `stats`, 3 nowe testy (17 łącznie).
+
+**Przyjęte do realizacji, jeszcze nie zrobione:** (1) bootstrap blokowy po latach jako statystyka decyzyjna; (2) test czyta parametry z prereg i zapisuje jego sha256; (3) kontrola dodatnia na znanym efekcie z danych (momentum ma znak przeciwny do literatury, przyczyna niewyjaśniona: przeżywalność lub błąd); (4) próg pokrycia danych (przerwać przy <90%); (5) holdout 2025–2026 wydzielony; (6) Holm po całej rodzinie z rejestru prób; (7) point-in-time SIC i uniwersum; (8) tier źródła z domeny `zrodlo_url`, nie z pracy znalezionej w OpenAlex; (9) status czynników w jednej tabeli.
+
+**Korekta moich wcześniejszych słów:** po naprawie splitów `issuance` ma t<1, ale przy mocy testu rzędu 20–60% dla realistycznych premii status to „nierozstrzygnięte”, a nie „odrzucone”. To samo dotyczy B/M.
+
+**Nie przyjęte bez dowodu:** tezy agenta dotyczące plików, których nie czytał (np. robust(), forward_log.py, power_analysis.txt, kod testu odreagowania) pozostają niesprawdzone.

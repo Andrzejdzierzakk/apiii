@@ -44,7 +44,7 @@ def bm_by_year(eq_rows, sh_rows, d):
         eqs = [x for x in eq_rows if "-12-" in x["end"][:7] + "-" and abs(d2ts(x["end"]) - d2ts(f"{y}-12-31")) <= 10 * 86400]
         if not eqs:
             continue
-        eqs.sort(key=lambda x: (str(x.get("form", "")).startswith("10-K"), x.get("filed", "")), reverse=True)
+        eqs.sort(key=lambda x: (not str(x.get("form", "")).startswith("10-K"), x.get("filed", "")))  # 10-K, najwcześniej złożony (punkt w czasie)
         e = eqs[0]["val"]
         # okładka 10-K: najwcześniejsza data end w (1 stycznia y+1, 30 kwietnia y+1]
         lo, hi = d2ts(f"{y+1}-01-01"), d2ts(f"{y+1}-04-30")

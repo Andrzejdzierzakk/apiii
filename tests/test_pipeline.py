@@ -111,3 +111,24 @@ class MDE(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProgiT(unittest.TestCase):
+    def test_znane_progi(self):
+        self.assertAlmostEqual(mde.t_crit_5pct(10), 2.228, places=3)
+        self.assertAlmostEqual(mde.t_crit_5pct(4), 2.776, places=3)
+        self.assertGreater(mde.t_crit_5pct(4), mde.t_crit_5pct(10))
+        self.assertAlmostEqual(mde.t_crit_5pct(500), 1.96)
+
+    def test_stats_ma_prog_i_mde(self):
+        s = v2.stats([[0.01, 0.02, 0.0, 0.03] * 3, [0.0, 0.01, 0.02, 0.01] * 3, [0.03, 0.0, 0.01, 0.02] * 3])
+        self.assertIn("prog_t_5pct", s)
+        self.assertIn("mde_pp_mies_80pct", s)
+        self.assertAlmostEqual(s["prog_t_5pct"], 4.303, places=3)  # df=2
+
+    def test_v3_wybiera_najwczesniej_zlozony_kapital(self):
+        eq_rows = [{"end": "2020-12-31", "val": 150.0, "form": "10-K", "filed": "2022-02-10"},   # późniejsza restatement
+                   {"end": "2020-12-31", "val": 100.0, "form": "10-K", "filed": "2021-02-10"}]
+        sh_rows = [{"end": "2021-02-10", "val": 10}]
+        d = {"mon": {(2021, 2): (20.0, 20.0)}, "splits": []}
+        self.assertAlmostEqual(v3.bm_by_year(eq_rows, sh_rows, d)[2020][0], 0.5)  # 100/200, nie 150/200

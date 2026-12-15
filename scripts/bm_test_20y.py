@@ -21,11 +21,12 @@ import math
 import time
 import urllib.error
 import urllib.request
+import os
 from datetime import date, datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DAY = date.today().isoformat()
+DAY = os.environ.get("PIPELINE_DATA_DAY", "2026-12-15")  # przypięta data danych (powtarzalność)
 CACHE = ROOT / "data" / "cache" / DAY
 PRICE_DIR = CACHE / "yahoo_monthly"
 SEC_DIR = CACHE / "sec_frames"
