@@ -1,0 +1,60 @@
+{
+ "czynnik": "kompozyt-jkp-10-cech-diag-v3",
+ "definicja": "DIAGNOSTYCZNY (nie dowód, bez reguły decyzyjnej): średnia równoważona 10 serii long-short JKP (vw_cap, znak jak w danych JKP [ZAŁOŻENIE: wg dokumentacji JKP, nie zweryfikowano]); region world_ex_us; okno 2005-01..2025-12; podokresy 2005-2014 i 2015-2025 (opis stabilności); kontrola znaku: be_me i ret_12_1 średnie miesięczne (raport, nie warunek). Cechy: o_score, z_score, kz_index, sale_gr1, sale_gr3, ebit_sale, niq_su, saleq_su, sale_me, ni_inc8q. Filtr ceny >=5 USD NIEZASTOSOWANY (dane agregowane JKP, ograniczenie jawne). Zastępuje #53 (cel zmieniony na diagnostyczny po decyzji użytkownika).",
+ "kierunek": 1,
+ "zrodlo": "Jensen, Kelly, Pedersen (2023) JF, dane JKP [ZAŁOŻENIE: kierunek znaków]",
+ "zapisano": "2026-12-15T21:35:52",
+ "git_head": "998a1dc8b88a463269beb3b059ecf888836cf152",
+ "kryterium": "Diagnostyka, brak progu sukcesu: raportujemy średnią miesięczną kompozytu, przedział ufności bootstrapa blokowego po latach (10000 losowań, seed 20261215, blok 1 rok), p z bootstrapa, rozkład placebo (1000 losowań: każda cecha i każdy miesiąc z losowym znakiem, statystyka = średnia miesięczna) i odsetek placebo |średnia| >= obserwowanej. Wynik NIE jest dowodem i NIE uzasadnia inwestycji.",
+ "mde_pp_mies": 0.16,
+ "parametry": {
+  "region": "world_ex_us",
+  "okno": [
+   "2005-01",
+   "2025-12"
+  ],
+  "podokresy": [
+   [
+    "2005-01",
+    "2014-12"
+   ],
+   [
+    "2015-01",
+    "2025-12"
+   ]
+  ],
+  "cechy": [
+   "o_score",
+   "z_score",
+   "kz_index",
+   "sale_gr1",
+   "sale_gr3",
+   "ebit_sale",
+   "niq_su",
+   "saleq_su",
+   "sale_me",
+   "ni_inc8q"
+  ],
+  "kontrola_znaku": [
+   "be_me",
+   "ret_12_1"
+  ],
+  "kompozyt": "srednia_rownowazona_10",
+  "bootstrap": {
+   "losowania": 10000,
+   "blok_lat": 1,
+   "seed": 20261215
+  },
+  "placebo": {
+   "losowania": 1000,
+   "losowy_znak": "per_cecha_per_miesiac",
+   "statystyka": "srednia_miesieczna"
+  },
+  "cel": "diagnostyczny",
+  "bez_progu_sukcesu": true,
+  "filtr_ceny": "nie_zastosowany",
+  "zbior": "JKP vw_cap monthly"
+ },
+ "pipeline": "pipeline-v18",
+ "proba_nr": 54
+}

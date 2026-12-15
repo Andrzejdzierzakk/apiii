@@ -118,6 +118,14 @@
    "prereg": "data/prereg/2026-12-15-kompozyt-jkp-10-cech-v2.json",
    "uwaga": "",
    "sha256": "d631f4beb947b0dce6d377dfa3dac045c2314b766c7aefb49c04bfc0cfd8f4af"
+  },
+  {
+   "id": 54,
+   "nazwa": "kompozyt-jkp-10-cech-diag-v3",
+   "data": "2026-12-15",
+   "prereg": "data/prereg/2026-12-15-kompozyt-jkp-10-cech-diag-v3.json",
+   "uwaga": "",
+   "sha256": "60a0500b452713c69e9dd9c3c384ee617a7be04a1a7ef95c62abdb800d22b918"
   }
  ],
  "kalibracje_nie_liczone": [
