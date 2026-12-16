@@ -17,14 +17,14 @@ Klucz: (cik, fy). Formowanie: czerwiec fy+1. Cena = zamknięcie czerwca fy+1 NOM
 | niq_su | 9 291 | SUE kwartalny, Q4 = FY − (Q1+Q2+Q3) |
 | saleq_su | 9 112 | jak wyżej dla przychodów |
 | ni_inc8q | 9 291 | liczba wzrostów NI r/r w 8 kwartałach |
-| **kz_index** | **0** | **NIE zbudowano**: ppe 42 126, ltd 18 109, dcur 3 893 dostępne; brak kapitału własnego (przybliżenie TA−TL [ZAŁOŻENIE]) |
+| **kz_index** | **0** | **NIE zbudowano**: ppe 42 126, ltd 18 109, dcur 3 893 dostępne; kapitał własny w cache (`StockholdersEquity_<y>`); otwarta decyzja o braku DebtCurrent |
 
 Ceny: 38 767 wierszy ma cenę czerwca (nominalną) i dolarowy wolumen `dolar_vol_m`; 28 491 ma ME > 0. Wartości z `data/features/pokrycie.json` po aktualizacji 16.12 [PRZETESTOWANE].
 Wiersze z ceną nominalną <5 USD: 30 593 z 38 767 (przy cenie skorygowanej o splity: 34 481); 4 292 wierszy zmienia stronę progu [PRZETESTOWANE].
 
 ## Ograniczenia (do uwzględnienia przed rejestracją)
 
-1. **kz_index nie jest policzony.** PP&E i dług zostały pobrane (16.12), ale brak kapitału własnego (StockholdersEquity nie pobrano) i wymagane są decyzje: brak DebtCurrent w 47 000+ wierszach (czy 0?). Specyfikacja z 10 cechami zmienia się na 9, jeśli kz wykluczony; musi być jawnie opisane w prereg.
+1. **kz_index nie jest policzony.** PP&E i dług zostały pobrane (16.12), kapitał własny jest w cache (`StockholdersEquity_<y>`, korekta 16.12); otwarta decyzja: brak DebtCurrent w 47 000+ wierszach (czy 0?). Specyfikacja z 10 cechami zmienia się na 9, jeśli kz wykluczony; musi być jawnie opisane w prereg.
 2. **Uniwersum = spółki z tickerem w `sec_meta.json` i notowaniem w Yahoo, obecnie.** To przeżywalność: spółki zdelistowane nie wchodzą. Obciążenie jest znane z poprzednich testów.
 3. **Filtr główny:** wolumen dołączony (`dolar_vol_m`), ale sam filtr (`scripts/filters.py`: cena ≥5 USD, 20. percentyl) nie jest zastosowany do wierszy CSV. Stosują go skrypty testów (`broad_test.py` itd.) przez `v2.split_factor_after` (patrz audyt: 30 czerwca różni się od `build_features_6`).
 4. **Skrajne wartości.** z_score ma 99. percentyl ~1,4 mln (małe mianowniki, np. TL bliskie zera). ebit_sale 1. percentyl −398. Test musi winsoryzować w przekroju (jak `broad_test.py`) i/lub wykluczać przy małym mianowniku.

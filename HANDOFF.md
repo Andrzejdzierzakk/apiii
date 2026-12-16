@@ -25,7 +25,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Do 9 różnic r/r potrzeba 13 kwartałów (okno 12 dawało zera; naprawione przez 4 lata historii).
 
 ## 4. Otwarte pytania / blokery
-- kz_index: PP&E i dług pobrane (16.12), ale brak kapitału własnego (StockholdersEquity nie pobrano; TA−TL to [ZAŁOŻENIE]) i DebtCurrent w 3 893 z 51 807 wierszy. Decyzja: dopobrać equity albo wykluczyć jawnie w prereg.
+- kz_index: PP&E i dług pobrane (16.12), kapitał własny JEST w cache (`StockholdersEquity_<y>.json`, 2005–2025; korekta 16.12: wcześniejszy wpis „brak equity” był błędny). Otwarte: DebtCurrent tylko w 3 893 z 51 807 wierszy (brak ≠ 0 bez decyzji). Decyzja: zbudować kz albo wykluczyć jawnie w prereg.
 - Filtr główny (`scripts/filters.py`: cena ≥5 USD, płynność ≥20. pct): wolumen dołączony (`dolar_vol_m`), filtr NIE zastosowany do wierszy CSV.
 - Rozjazd (audyt 16.12): `bm_test_v2.split_factor_after(…, fy, 6, 30)` liczy splity z 30 czerwca jako „późniejsze” (11 takich splitów w cache). `build_features_6` nie (poprawnie). Zamrożony kod: poprawka = zmiana potoku (testy + ponowne zamrożenie).
 - Przeżywalność: uniwersum = spółki z tickerem w Yahoo dziś. Opisać w prereg.
@@ -35,4 +35,4 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 ## 5. Pierwszy krok w nowej sesji
 1. `python3 -I scripts/pipeline_freeze.py --check` (musi być OK).
 2. Zapytać użytkownika, czy pobrać PP&E i dług oraz dołączyć wolumen do filtra. Użytkownik na razie: „nie teraz", czekać na potwierdzenie.
-3. Wolumen: ZROBIONE 16.12. Dalej: filtr główny na wierszach → kz_index (equity) albo jawne wykluczenie → prereg specyfikacji głównej (MDE z `scripts/mde.py`, kryterium, liczba cech) → red-team (skill `red-team`) → dopiero test.
+3. Wolumen: ZROBIONE 16.12. Dalej: filtr główny na wierszach → kz_index albo jawne wykluczenie → prereg specyfikacji głównej (MDE z `scripts/mde.py`, kryterium, liczba cech) → red-team (skill `red-team`) → dopiero test.
