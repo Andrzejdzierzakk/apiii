@@ -1,0 +1,288 @@
+{
+ "_meta": {
+  "prereg": {
+   "prereg": "data/prereg/2026-12-15-fm_gpa_broad_filtr_glowny.json",
+   "sha256": "3fa3c923c89bae3a59dc9396798577d4ad5d7d944e4e01d32102c5885240fa61",
+   "proba_nr": 49
+  },
+  "pipeline": "pipeline-v23",
+  "parametry": {
+   "test": "fm_gpa_broad",
+   "cecha": "GP/A: GrossProfit albo przychod-koszt, przez Assets (ramki XBRL)",
+   "filtr_glowny": {
+    "cena_nominalna_min_usd": 5.0,
+    "plynnosc_percentyl_min": 20,
+    "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+    "kolejnosc": "cena_potem_plynnosc"
+   },
+   "wykluczenia": "finanse_SIC_6000_6999",
+   "regresor": "ranga_przekroju_(-0.5,0.5]",
+   "zwroty": "adjclose_winsoryzowane_1_99_w_przekroju_miesiaca",
+   "nw_lag": 12,
+   "min_przekroj": 100,
+   "podokresy_rok_bilansu": [
+    "2008-2018",
+    "2019-2024"
+   ],
+   "formowanie": "wrzesien_t+1_trzymanie_12_pazdziernik_do_wrzesnia",
+   "straz": "GrossProfit_CY_2009_2024_wymagane",
+   "decyzja": "werdykt_fm_test"
+  }
+ },
+ "bez_filtra": {
+  "n_po_latach": {
+   "2008": 113,
+   "2009": 332,
+   "2010": 771,
+   "2011": 958,
+   "2012": 1000,
+   "2013": 1054,
+   "2014": 1113,
+   "2015": 1147,
+   "2016": 1278,
+   "2017": 1359,
+   "2018": 1369,
+   "2019": 1400,
+   "2020": 1559,
+   "2021": 1646,
+   "2022": 1755,
+   "2023": 1843,
+   "2024": 1939
+  },
+  "2008-2018": {
+   "srednia_mies_pp": 1.2744,
+   "t_NW": 3.77,
+   "se_NW_pp": 0.3376,
+   "MDE_pp_mies_80pct": 1.0363,
+   "miesiecy": 132,
+   "lat": 11,
+   "boot_p": 0.0,
+   "boot_ci95_pp": [
+    0.59,
+    2.0075
+   ],
+   "boot_rozstrzygajace": true
+  },
+  "2019-2024": {
+   "srednia_mies_pp": 0.7838,
+   "t_NW": 1.46,
+   "se_NW_pp": 0.5363,
+   "MDE_pp_mies_80pct": 1.8303,
+   "miesiecy": 72,
+   "lat": 6,
+   "boot_p": 0.1174,
+   "boot_ci95_pp": [
+    -0.184,
+    1.7156
+   ],
+   "boot_rozstrzygajace": false
+  },
+  "caly": {
+   "srednia_mies_pp": 1.1013,
+   "t_NW": 3.76,
+   "se_NW_pp": 0.2926,
+   "MDE_pp_mies_80pct": 0.8666,
+   "miesiecy": 204,
+   "lat": 17,
+   "boot_p": 0.0,
+   "boot_ci95_pp": [
+    0.5202,
+    1.6948
+   ],
+   "boot_rozstrzygajace": true
+  }
+ },
+ "filtr_glowny": {
+  "n_po_latach": {
+   "2009": 263,
+   "2010": 493,
+   "2011": 598,
+   "2012": 647,
+   "2013": 689,
+   "2014": 705,
+   "2015": 750,
+   "2016": 837,
+   "2017": 891,
+   "2018": 870,
+   "2019": 903,
+   "2020": 1077,
+   "2021": 956,
+   "2022": 989,
+   "2023": 1036,
+   "2024": 1104
+  },
+  "2008-2018": {
+   "srednia_mies_pp": 0.7734,
+   "t_NW": 2.06,
+   "se_NW_pp": 0.3761,
+   "MDE_pp_mies_80pct": 1.1672,
+   "miesiecy": 120,
+   "lat": 10,
+   "boot_p": 0.07,
+   "boot_ci95_pp": [
+    -0.0615,
+    1.6364
+   ],
+   "boot_rozstrzygajace": true
+  },
+  "2019-2024": {
+   "srednia_mies_pp": -0.353,
+   "t_NW": -0.71,
+   "se_NW_pp": 0.4976,
+   "MDE_pp_mies_80pct": 1.698,
+   "miesiecy": 72,
+   "lat": 6,
+   "boot_p": 0.1494,
+   "boot_ci95_pp": [
+    -0.7773,
+    0.1329
+   ],
+   "boot_rozstrzygajace": false
+  },
+  "caly": {
+   "srednia_mies_pp": 0.351,
+   "t_NW": 1.08,
+   "se_NW_pp": 0.3255,
+   "MDE_pp_mies_80pct": 0.9676,
+   "miesiecy": 192,
+   "lat": 16,
+   "boot_p": 0.2654,
+   "boot_ci95_pp": [
+    -0.2298,
+    0.9973
+   ],
+   "boot_rozstrzygajace": true
+  }
+ },
+ "werdykt_filtr_glowny": {
+  "werdykt": "NIEROZSTRZYGNIĘTE",
+  "warunki": {
+   "ten_sam_znak_zgodny_z_kierunkiem": false,
+   "t_NW_ponad_prog_klastrow": false,
+   "boot_p_ponizej_0.05": false,
+   "efekt_ponad_MDE_prereg": false
+  },
+  "prog_t_klastrow": 2.131,
+  "MDE_prereg_pp_mies": 0.6,
+  "MDE_zmierzone_pp_mies": 0.9676,
+  "moc_wystarczajaca": false,
+  "uwaga": "przeżywalność (brak spółek zdelistowanych) może zawyżać dodatni efekt; wynik nigdy nie jest potwierdzający bez forward-log"
+ },
+ "placebo": {
+  "prob": 100,
+  "srednia_pp": -0.0031,
+  "sd_pp": 0.1012,
+  "odsetek_t_NW_ponad_1.96": 0.13,
+  "odsetek_pelnej_reguly": 0.0
+ },
+ "przezywalnosc_scenariusze": [
+  {
+   "k": 1.5,
+   "f": 0.25,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.026
+  },
+  {
+   "k": 1.5,
+   "f": 0.25,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.087
+  },
+  {
+   "k": 1.5,
+   "f": 0.5,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.052
+  },
+  {
+   "k": 1.5,
+   "f": 0.5,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.175
+  },
+  {
+   "k": 1.5,
+   "f": 1.0,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.105
+  },
+  {
+   "k": 1.5,
+   "f": 1.0,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.35
+  },
+  {
+   "k": 2,
+   "f": 0.25,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.052
+  },
+  {
+   "k": 2,
+   "f": 0.25,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.175
+  },
+  {
+   "k": 2,
+   "f": 0.5,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.105
+  },
+  {
+   "k": 2,
+   "f": 0.5,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.35
+  },
+  {
+   "k": 2,
+   "f": 1.0,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.21
+  },
+  {
+   "k": 2,
+   "f": 1.0,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.699
+  },
+  {
+   "k": 3,
+   "f": 0.25,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.105
+  },
+  {
+   "k": 3,
+   "f": 0.25,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.35
+  },
+  {
+   "k": 3,
+   "f": 0.5,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.21
+  },
+  {
+   "k": 3,
+   "f": 0.5,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 0.699
+  },
+  {
+   "k": 3,
+   "f": 1.0,
+   "L": 0.3,
+   "zawyzenie_pp_mies": 0.419
+  },
+  {
+   "k": 3,
+   "f": 1.0,
+   "L": 1.0,
+   "zawyzenie_pp_mies": 1.398
+  }
+ ]
+}

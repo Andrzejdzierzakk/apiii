@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v19",
+ "wersja": "pipeline-v23",
  "data": "2026-12-16",
  "zgodne_z": {
   "pipeline-v8": {
@@ -56,9 +56,33 @@
      "5ee8e8d2f76529485f79047c106111f31a167d4231d72279e6b5db1f658bb436"
     ]
    }
+  },
+  "pipeline-v3": {
+   "powod": "regresja po poprawce split_factor_after (v19): zmiana kodu bez zmiany definicji testu, rdzeń bez zmian",
+   "od_wersji": "pipeline-v20",
+   "data": "2026-12-16",
+   "zmienione_pliki": {}
+  },
+  "pipeline-v6": {
+   "powod": "regresja po poprawce split_factor_after (v19): zmiana kodu bez zmiany definicji testu, rdzeń bez zmian",
+   "od_wersji": "pipeline-v21",
+   "data": "2026-12-16",
+   "zmienione_pliki": {}
+  },
+  "pipeline-v7": {
+   "powod": "regresja po poprawce split_factor_after (v19): zmiana kodu bez zmiany definicji testu, rdzeń bez zmian",
+   "od_wersji": "pipeline-v22",
+   "data": "2026-12-16",
+   "zmienione_pliki": {}
+  },
+  "pipeline-v16": {
+   "powod": "regresja po poprawce split_factor_after (v19): zmiana kodu bez zmiany definicji testu, rdzeń bez zmian",
+   "od_wersji": "pipeline-v23",
+   "data": "2026-12-16",
+   "zmienione_pliki": {}
   }
  },
- "git_head_przed_zamrozeniem": "834aaec4f8236a6d3564fe249d5c8cdf010ae28f",
+ "git_head_przed_zamrozeniem": "d86e88501a11c44373d44b3e7e764f1f996e7dc5",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
