@@ -1,0 +1,41 @@
+{
+ "czynnik": "kz_index_v2_D",
+ "definicja": "kz_index (Kaplan-Zingales, LPS 2001) z definicją długu D bez fallbacku: D = DebtCurrent (a gdy brak LongTermDebtCurrent) + LongTermDebtNoncurrent; składowe z PP&E roku poprzedniego, CF=NI+DA, Q=(TA+ME-CEQ)/TA, Div=|dywidendy| (PaymentsOfDividends), Cash; wiersze bez kompletnych składowych wykluczone. Formowanie czerwiec fy+1 (fy 2010-2022 -> formowanie czerwiec 2011-czerwiec 2023), trzymanie 12 mies., rebalans roczny; kwintyle po kz wśród spółek po FILTRZE GŁÓWNYM (cena nominalna >=5 USD, płynność >=20. pct), progi ex ante; zwroty miesięczne adjclose winsoryzowane 1/99 per miesiąc w przekroju; kz nie winsoryzowane (bez wpływu na kwintyle). Okno kończy się przed 2025 (holdout nietknięty). Kierunek -1: wysoki kz = niższe zwroty. Próba #56 unieważniona przed uruchomieniem (LongTermDebt fallback podwójnie liczy część bieżącą; 13 lat, nie 15; MDE liczone na 180 miesiącach).",
+ "kierunek": -1,
+ "zrodlo": "Lamont, Polk, Saa-Requejo (2001), https://personal.lse.ac.uk/polk/research/lps.pdf - kierunek: wysoki KZ = niższe średnie zwroty [CYTOWANE z podsumowania źródła]; współczynniki KZ [NIEZWERYFIKOWANE, do sprawdzenia w pełnym tekście]; dane: SEC XBRL cache 2026-12-15, Yahoo; definicja: reports/2026-12-16-kz-definicja-d.md",
+ "zapisano": "2026-12-16T13:04:17",
+ "git_head": "c24bfa9db889471618fb3ef275789cdfd3c88328",
+ "kryterium": "SUKCES tylko gdy jednocześnie: znak zgodny z kierunkiem (-1) w obu podokresach 2011-2016 i 2017-2023, |t_NW| ponad t(df) 5%, bootstrap blokami rocznymi p<0,05, |średnia roczna netto| >= MDE 0,78 pp/mies., boot.rozstrzygajace (>=8 lat). Inaczej NIEROZSTRZYGNIĘTE. 'Brak efektu' tylko z MDE (0,78 pp/mies. = mde_roczny(3,2/sqrt(12), 13) = 0,774 [ZAŁOŻENIE: sd spreadu rocznego z iid w obrębie roku; przy sd 3,2 MDE wynosi 2,68 - raport podaje oba]).",
+ "mde_pp_mies": 0.78,
+ "parametry": {
+  "test": "kz_index_v2_D",
+  "cecha": "kz_index",
+  "kierunek": -1,
+  "formowanie": "czerwiec fy+1",
+  "fy_zakres": [
+   2010,
+   2022
+  ],
+  "trzymanie_mies": 12,
+  "rebalans": "roczny",
+  "kwintyle": 5,
+  "winsoryzacja_zwrotow_mies": [
+   0.01,
+   0.99
+  ],
+  "winsoryzacja_kz": null,
+  "filtr_glowny": "FILTR_GLOWNY",
+  "podokresy": [
+   "2011-2016",
+   "2017-2023"
+  ],
+  "okno_konca": "2024-06",
+  "holdout_2025plus": "nietknięty",
+  "definicja_D": "DebtCurrent|LongTermDebtCurrent + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
+  "sd_zalozone_pp": 3.2,
+  "koszt_rt_pp": 0.2,
+  "mde_metoda": "roczna: mde_roczny(3.2/sqrt(12), 13)"
+ },
+ "pipeline": "pipeline-v23",
+ "proba_nr": 57
+}

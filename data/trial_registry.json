@@ -140,8 +140,16 @@
    "nazwa": "kz_index_nowa_D",
    "data": "2026-12-16",
    "prereg": "data/prereg/2026-12-16-kz_index_nowa_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA 16.12 przez #57 (kz_index_v2_D) przed uruchomieniem: LongTermDebt fallback, zakres lat, MDE; nie uruchomiona.",
    "sha256": "924ff25f4c6d1e75bae20f70ef01c9551dc0cd8f3c1c851dd8f50773a01916d0"
+  },
+  {
+   "id": 57,
+   "nazwa": "kz_index_v2_D",
+   "data": "2026-12-16",
+   "prereg": "data/prereg/2026-12-16-kz_index_v2_D.json",
+   "uwaga": "",
+   "sha256": "4f8c5a5b728e9d10564b222bf6e329d2c49cd6fb8959d0c277c84f59eaa36511"
   }
  ],
  "kalibracje_nie_liczone": [

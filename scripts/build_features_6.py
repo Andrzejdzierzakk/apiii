@@ -80,9 +80,9 @@ def roczne(fy):
     d["LTD"] = rama(f"LongTermDebt_CY{fy}Q4I.json") or {}
     d["DCUR"] = rama(f"DebtCurrent_CY{fy}Q4I.json") or {}
     d["CEQ"] = rama(f"StockholdersEquity_{fy}.json") or {}
-    # definicja długu (16.12, decyzja a): bieżący = DebtCurrent, a gdy brak LongTermDebtCurrent; długoterminowy = LongTermDebtNoncurrent, a gdy brak LongTermDebt
+    # definicja długu (decyzja a, 16.12): bieżący = DebtCurrent, a gdy brak LongTermDebtCurrent; długoterminowy = LongTermDebtNoncurrent
     d["DCUR_N"] = {**(rama(f"LongTermDebtCurrent_CY{fy}Q4I.json") or {}), **d["DCUR"]}
-    d["LTD_N"] = {**d["LTD"], **(rama(f"LongTermDebtNoncurrent_CY{fy}Q4I.json") or {})}
+    d["LTD_N"] = rama(f"LongTermDebtNoncurrent_CY{fy}Q4I.json") or {}  # 17.12 (red-team #56): bez fallbacku do LongTermDebt (suma zawiera część bieżącą)
     d["CASH"] = rama(f"CashAndCashEquivalentsAtCarryingValue_CY{fy}Q4I.json") or {}
     d["DIV"] = rama(f"PaymentsOfDividends_CY{fy}.json") or {}
     cache_rocz[fy] = d
