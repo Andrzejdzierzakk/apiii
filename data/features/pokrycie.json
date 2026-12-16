@@ -7,11 +7,11 @@
   "sale_me": 12114,
   "z_score": 6832,
   "o_score": 15993,
-  "kz_index": 211,
+  "kz_index": 1022,
   "niq_su": 9291,
   "saleq_su": 9112,
   "ni_inc8q": 9291,
   "wszystkie_ceny": 38767
  },
- "uwaga": "kz_index niezbudowany (PP&E/d\u0142ug do\u0142\u0105czone jako surowe kolumny ppe/ltd/dcur); cena_cze = nominalna (close x p\u00f3\u017aniejsze splity); dolar_vol_m = close x volume czerwca"
+ "uwaga": "kz_index zbudowany (211 wierszy: brak DebtCurrent wyklucza); cena_cze = nominalna (close x p\u00f3\u017aniejsze splity); dolar_vol_m = close x volume czerwca"
 }

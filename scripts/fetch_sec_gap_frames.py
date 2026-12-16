@@ -14,7 +14,8 @@ import fetch_universe_all as fu  # noqa: E402
 ROCZNE = ["DepreciationDepletionAndAmortization", "DepreciationAndAmortization", "PaymentsOfDividends"]  # przepływy
 INSTANT = ["AssetsCurrent", "LiabilitiesCurrent", "Liabilities", "RetainedEarningsAccumulatedDeficit",
            "CashAndCashEquivalentsAtCarryingValue",
-           "PropertyPlantAndEquipmentNet", "LongTermDebt", "DebtCurrent"]  # kz_index (Kaplan-Zingales): PP&E i dług
+           "PropertyPlantAndEquipmentNet", "LongTermDebt", "DebtCurrent",
+           "LongTermDebtCurrent", "LongTermDebtNoncurrent", "ShortTermBorrowings"]  # kz_index: PP&E i dług (16.12: tagi długu rozszerzone)
 KWARTALNE = ["Revenues", "NetIncomeLoss"]
 LATA = range(2009, 2026)
 

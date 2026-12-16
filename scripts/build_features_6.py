@@ -80,6 +80,9 @@ def roczne(fy):
     d["LTD"] = rama(f"LongTermDebt_CY{fy}Q4I.json") or {}
     d["DCUR"] = rama(f"DebtCurrent_CY{fy}Q4I.json") or {}
     d["CEQ"] = rama(f"StockholdersEquity_{fy}.json") or {}
+    # definicja długu (16.12, decyzja a): bieżący = DebtCurrent, a gdy brak LongTermDebtCurrent; długoterminowy = LongTermDebtNoncurrent, a gdy brak LongTermDebt
+    d["DCUR_N"] = {**(rama(f"LongTermDebtCurrent_CY{fy}Q4I.json") or {}), **d["DCUR"]}
+    d["LTD_N"] = {**d["LTD"], **(rama(f"LongTermDebtNoncurrent_CY{fy}Q4I.json") or {})}
     d["CASH"] = rama(f"CashAndCashEquivalentsAtCarryingValue_CY{fy}Q4I.json") or {}
     d["DIV"] = rama(f"PaymentsOfDividends_CY{fy}.json") or {}
     cache_rocz[fy] = d
@@ -235,8 +238,8 @@ def main():
                 row["o_score"] = -O
             else:
                 row["o_score"] = ""
-            kz = kaplan_zingales(NI, DA, R1["PPE"].get(cik), TA, me, R0["CEQ"].get(cik), R0["LTD"].get(cik),
-                                 R0["DCUR"].get(cik), R0["CASH"].get(cik), R0["DIV"].get(cik))
+            kz = kaplan_zingales(NI, DA, R1["PPE"].get(cik), TA, me, R0["CEQ"].get(cik), R0["LTD_N"].get(cik),
+                                 R0["DCUR_N"].get(cik), R0["CASH"].get(cik), R0["DIV"].get(cik))
             row["kz_index"] = "" if kz is None else kz
             # kwartalne SUE: indeks kwartału = 4*fy + q (Q4 fy = 4*fy+4)
             wk = kw.get(cik, {})
