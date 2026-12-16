@@ -1,0 +1,78 @@
+"""Testy budowy cech (build_features_6): cena nominalna i dolarowy wolumen przy splitach.
+Plik spoza zamrożonego rdzenia (nie w pipeline_freeze.FROZEN). Uruchomienie: python3 -I -m unittest discover -s tests -v
+"""
+import json
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import build_features_6 as bf  # noqa: E402
+
+
+def ts(y, m, d):
+    return int(datetime(y, m, d, 13, 30, tzinfo=timezone.utc).timestamp())
+
+
+def zapisz(katalog, ticker, bary, splity):
+    """bary: [(ts, close, volume)], splity: {ts: {date, numerator, denominator}} - format Yahoo chart."""
+    dane = {"chart": {"result": [{
+        "timestamp": [b[0] for b in bary],
+        "indicators": {"quote": [{"close": [b[1] for b in bary], "volume": [b[2] for b in bary]}]},
+        "events": {"splits": splity},
+    }]}}
+    (katalog / f"{ticker}.json").write_text(json.dumps(dane), encoding="utf-8")
+
+
+class CenaNominalna(unittest.TestCase):
+    def setUp(self):
+        self._yf = bf.YF
+        self._tmp = tempfile.TemporaryDirectory()
+        bf.YF = Path(self._tmp.name)
+
+    def tearDown(self):
+        bf.YF = self._yf
+        self._tmp.cleanup()
+
+    def test_split_pozniejszy_podnosi_cene_do_nominalnej(self):
+        # AAPL-podobny przypadek: czerwiec 2020 close skorygowany o split 4:1 z sierpnia 2020
+        zapisz(bf.YF, "TST", [(ts(2020, 6, 1), 91.2, 800_000_000)],
+               {str(ts(2020, 8, 31)): {"date": ts(2020, 8, 31), "numerator": 4.0, "denominator": 1.0}})
+        w = bf.ceny_czerwiec("TST", 2020)
+        self.assertAlmostEqual(w["cena_nom"], 364.8, places=6)
+        self.assertAlmostEqual(w["cena_adj"], 91.2, places=6)
+
+    def test_split_przed_czerwcem_nie_zmienia_ceny(self):
+        zapisz(bf.YF, "TST", [(ts(2020, 6, 1), 50.0, 1_000)],
+               {str(ts(2020, 3, 2)): {"date": ts(2020, 3, 2), "numerator": 2.0, "denominator": 1.0}})
+        self.assertAlmostEqual(bf.ceny_czerwiec("TST", 2020)["cena_nom"], 50.0, places=6)
+
+    def test_split_30_czerwca_jest_przed_zamknieciem(self):
+        # Split 30.06 przed zamknięciem czerwca: close jest już po podziale, nie wolno mnożyć (rozjazd z bm_test_v2 - patrz HANDOFF)
+        zapisz(bf.YF, "TST", [(ts(2014, 6, 1), 10.0, 500)],
+               {str(ts(2014, 6, 30)): {"date": ts(2014, 6, 30), "numerator": 2.0, "denominator": 1.0}})
+        self.assertAlmostEqual(bf.ceny_czerwiec("TST", 2014)["cena_nom"], 10.0, places=6)
+
+    def test_reverse_split_zmniejsza_cene(self):
+        zapisz(bf.YF, "TST", [(ts(2021, 6, 1), 2.0, 100)],
+               {str(ts(2021, 9, 1)): {"date": ts(2021, 9, 1), "numerator": 1.0, "denominator": 10.0}})
+        self.assertAlmostEqual(bf.ceny_czerwiec("TST", 2021)["cena_nom"], 0.2, places=6)
+
+    def test_dolarowy_wolumen_niezalezny_od_splitow(self):
+        # close x volume jest taki sam przed i po korekcie (split 4:1: cena x4, wolumen /4 w wartościach nominalnych)
+        zapisz(bf.YF, "TST", [(ts(2020, 6, 1), 91.2, 800_000_000)],
+               {str(ts(2020, 8, 31)): {"date": ts(2020, 8, 31), "numerator": 4.0, "denominator": 1.0}})
+        w = bf.ceny_czerwiec("TST", 2020)
+        self.assertAlmostEqual(w["dol_vol"], 91.2 * 800_000_000, places=0)
+
+    def test_brak_pliku_i_brak_czerwca(self):
+        self.assertIsNone(bf.ceny_czerwiec("NIEMA", 2020))
+        zapisz(bf.YF, "TST", [(ts(2020, 5, 1), 10.0, 1)], {})
+        self.assertIsNone(bf.ceny_czerwiec("TST", 2020))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -10,7 +10,9 @@ Definicje (przybliżenia JKP na danych XBRL; [ZAŁOŻENIE] wobec Compustat):
   sale_me   = S_fy / ME                         ME = cena(czerwiec fy+1) x akcje_fy
   z_score   = Altman Z (1.2 WC/TA + 1.4 RE/TA + 3.3 EBIT/TA + 0.6 ME/TL + 1.0 S/TA), wyższy = lepszy
   o_score   = -Ohlson O (wyższy = mniejsze ryzyko), O wg Ohlsona (1980)
-  kz_index  = NIE ZBUDOWANO: wymaga PP&E i długu (brak w cache) -> kolumna pusta, pokrycie 0
+  kz_index  = NIE ZBUDOWANO (kolumna pusta). Surowe dane są: ppe, ltd, dcur (XBRL Q4I); do zbudowania brak kapitału własnego
+              (przybliżenie TA-TL to [ZAŁOŻENIE]) i decyzji o braku DebtCurrent (pokrycie 3 893 z 51 807)
+  Cena i wolumen: cena_cze = NOMINALNA (close x iloczyn późniejszych splitów); dolar_vol_m = close x volume czerwca
   niq_su    = (NI_q - NI_{q-4}) / sd(NI_{q}-NI_{q-4}, 8 ost. kw.)  (SUE kwartalny, po kw. Q4 wyliczonym)
   saleq_su  = to samo dla przychodów
   ni_inc8q  = liczba wzrostów NI r/r w 8 ostatnich kwartałach
@@ -213,7 +215,7 @@ def main():
                 row["o_score"] = -O
             else:
                 row["o_score"] = ""
-            row["kz_index"] = ""  # nie zbudowano (brak PP&E i długu w cache)
+            row["kz_index"] = ""  # nie zbudowano: patrz nagłówek (ppe/ltd/dcur dostępne, brak kapitału własnego)
             # kwartalne SUE: indeks kwartału = 4*fy + q (Q4 fy = 4*fy+4)
             wk = kw.get(cik, {})
             idx = sorted(i for i in wk if i <= 4 * fy + 4)

@@ -19,7 +19,7 @@ Cache SEC frames (`data/cache/2026-12-15/sec_frames/`) zawiera roczne wartości:
 | sale_me | Revenues, akcje, cena | TAK (cena: yahoo_monthly_ev) |
 | o_score | TA, TL, WC, CL, CA, NI, FFO, flaga ujemnego kapitału | NIE (brak CA, CL, TL, D&A) |
 | z_score | WC, RE, EBIT, MVE, TL, Sales, TA | NIE (brak WC, RE, TL) |
-| kz_index | CF, dywidendy, gotówka, PPE, Q | NIE (brak dywidend, gotówki) |
+| kz_index | CF, dywidendy, gotówka, PPE, Q | NIE TEŻ ZBUDOWANY: dywidendy, gotówka i PP&E/dług są w cache (16.12); brak kapitału własnego i decyzja o DebtCurrent |
 | niq_su, saleq_su, ni_inc8q | dane KWARTALNE | NIE (cache tylko roczny) |
 
 **Wynik: 4 z 10 cech wykonalne z cache, 6 wymaga nowych pobrań.** Nowe pobrania: frames `data.sec.gov` dla AssetsCurrent, LiabilitiesCurrent, Liabilities, RetainedEarnings, DepreciationDepletionAndAmortization, PaymentsOfDividends, Cash oraz kwartalnych Revenues i NetIncomeLoss. Host `data.sec.gov` jest na liście dozwolonych. Pobrania mają iść do `data/cache/YYYY-MM-DD/`.
