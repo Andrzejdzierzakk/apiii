@@ -134,6 +134,14 @@
    "prereg": "data/prereg/2026-12-16-top10_pol_roku.json",
    "uwaga": "",
    "sha256": "80560e122e81bd2452a98589eb882edf757004be75b7cc5acc1651bb5aadaad2"
+  },
+  {
+   "id": 56,
+   "nazwa": "kz_index_nowa_D",
+   "data": "2026-12-16",
+   "prereg": "data/prereg/2026-12-16-kz_index_nowa_D.json",
+   "uwaga": "",
+   "sha256": "924ff25f4c6d1e75bae20f70ef01c9551dc0cd8f3c1c851dd8f50773a01916d0"
   }
  ],
  "kalibracje_nie_liczone": [

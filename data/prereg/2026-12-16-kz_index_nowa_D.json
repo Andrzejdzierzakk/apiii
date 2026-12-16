@@ -1,0 +1,39 @@
+{
+ "czynnik": "kz_index_nowa_D",
+ "definicja": "kz_index (Kaplan-Zingales, wersja Lamont-Polk-Saa-Requejo 2001) z definicją długu D = (DebtCurrent, a gdy brak LongTermDebtCurrent) + (LongTermDebtNoncurrent, a gdy brak LongTermDebt); składowe z PP&E roku poprzedniego, CF=NI+DA, Q=(TA+ME-CEQ)/TA, Div=|dywidendy|, Cash; wiersze bez kompletnych składowych wykluczone. Formowanie czerwiec fy+1 (fy 2008-2022 -> formowanie czerwiec 2009-czerwiec 2023), trzymanie 12 mies., rebalans roczny, kwintyle w przekroju po FILTRZE GŁÓWNYM (cena nominalna >=5 USD, płynność >=20. pct), winsoryzacja 1/99 w przekroju roku. Okno kończy się przed 2025 (holdout nietknięty). Kierunek -1: wysoki kz = niższe zwroty.",
+ "kierunek": -1,
+ "zrodlo": "Kaplan-Zingales (1997); Lamont, Polk, Saa-Requejo (2001) [NIEZWERYFIKOWANE: kierunek z pamięci, źródło do sprawdzenia]; dane: SEC XBRL cache 2026-12-15, Yahoo; definicja: reports/2026-12-16-kz-definicja-d.md",
+ "zapisano": "2026-12-16T12:45:15",
+ "git_head": "681f1a3977de14b5ee7a7192eb572c35c695e382",
+ "kryterium": "Test: spread Q5-Q1 (wysoki kz minus niski kz) średni miesięczny z NW(12) i bootstrapem blokowym po latach. SUKCES tylko gdy: znak zgodny z kierunkiem (-1) w obu podokresach 2009-2016 i 2017-2023, t_NW ponad próg klastrów, bootstrap p<0,05 i efekt >= MDE. Brak spełnienia = NIEROZSTRZYGNIĘTE (zawsze przy <30 efektywnych obserwacji lub MDE > spodziewany efekt 0,2-0,5 pp/mies. [ZAŁOŻENIE]); 'brak efektu' tylko z MDE.",
+ "mde_pp_mies": 0.67,
+ "parametry": {
+  "test": "kz_index_nowa_D",
+  "cecha": "kz_index",
+  "kierunek": -1,
+  "formowanie": "czerwiec fy+1",
+  "fy_zakres": [
+   2008,
+   2022
+  ],
+  "trzymanie_mies": 12,
+  "rebalans": "roczny",
+  "kwintyle": 5,
+  "winsoryzacja": [
+   0.01,
+   0.99
+  ],
+  "filtr_glowny": "FILTR_GLOWNY",
+  "podokresy": [
+   "2009-2016",
+   "2017-2023"
+  ],
+  "okno_konca": "2024-06",
+  "holdout_2025plus": "nietknięty",
+  "definicja_D": "DebtCurrent|LongTermDebtCurrent + LongTermDebtNoncurrent|LongTermDebt",
+  "sd_zalozone_pp": 3.2,
+  "koszt_rt_pp": 0.2
+ },
+ "pipeline": "pipeline-v23",
+ "proba_nr": 56
+}
