@@ -1,6 +1,6 @@
 {
- "wersja": "pipeline-v18",
- "data": "2026-12-15",
+ "wersja": "pipeline-v19",
+ "data": "2026-12-16",
  "zgodne_z": {
   "pipeline-v8": {
    "powod": "Awaria ZeroDivisionError (adjclose=0) w calibrate_momentum przed zapisem jakichkolwiek wyników testu bm_broad; zmiana to wyłącznie ochrona przed dzieleniem przez zero (calibrate_momentum, broad_test), bez zmiany definicji testu, filtra, parametrów ani kryterium prereg #46",
@@ -58,15 +58,15 @@
    }
   }
  },
- "git_head_przed_zamrozeniem": "b69990dcd8c866d981e8cda8258c2b3e1ba024f0",
+ "git_head_przed_zamrozeniem": "834aaec4f8236a6d3564fe249d5c8cdf010ae28f",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
-  "scripts/bm_test_v2.py": "d8561e00951aec0c9494a84747295f5afd8fd4edae9563d817bd61a8bc42d04b",
+  "scripts/bm_test_v2.py": "ea5e163a4eafb44c2bc935a73083634da2370ba60c9be59995861a04f901f697",
   "scripts/bm_test_v3.py": "177ebf6cd435ef2b4f63a570fad15b4cd8b6ada6acf322a1c03d7499df4b857b",
   "scripts/issuance_test.py": "b9c6797b0986fe525e52f85083f30e1a60c36546566ca27a5decd73bda208176",
   "scripts/audit_issuance.py": "33a429030433d03e074af1b9918f6cb6b585e3c3d2142f78b518bd97e8bc8d92",
-  "scripts/calibrate_momentum.py": "5170d102b7778910a21fc767983789b615728f78be4468b4679b117a9ad9494b",
+  "scripts/calibrate_momentum.py": "05ce005844c0e97f943f9ccf0318060e6485eb478e3d6fb97d678ff21a5528a6",
   "scripts/mde.py": "95d351c821ce38056214a8ce17c058c793b5f4e296919de9b4f66284a66b44c8",
   "scripts/verify_quotes.py": "1ef88308a358fd746a3e99cd10748b34ab651f71a5e044915cdefd4c6980a7d6",
   "scripts/trial_registry.py": "b0c93e629b253b6be303ea40a36a74c018a6f6650e98c4328875446c95d8de50",
@@ -77,7 +77,7 @@
   "scripts/filters.py": "cf70bc3699bc284b38962b314dd6e0eebb02dd96aca6a7ae9d197b97295ee240",
   "scripts/broad_test.py": "78b2f345d819d7dcdfac6b7ff090d6f52e0458a858ffc013863fcef85899a918",
   "scripts/fm_test.py": "09ce1301981884a64345bfa600d03e88c8ff6ce0f1037e062088ac84be17e7ac",
-  "scripts/momentum_all.py": "1bdefb797184a307a16f07ff04e4818424762ce8ba0a2a69b1863d255bebc310",
+  "scripts/momentum_all.py": "db0dc28a20fc4a46c589b50dd97833dd28576d74757eed6ef7fe4209f4babc0c",
   "scripts/gpa_test.py": "2b821edc45332bc2790f0ba2cdf94a7b1ca9985bc11c0e566f81501707ebfa6d",
   "scripts/kompozyt_test.py": "a22e43102cb56188d6a481a602c32ec44935ba9e0bb8e28750c1d03915fd1bdb",
   "tests/test_pipeline.py": "5ee8e8d2f76529485f79047c106111f31a167d4231d72279e6b5db1f658bb436"

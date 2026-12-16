@@ -13,7 +13,7 @@ Użycie: python3 -I scripts/bm_test_v2.py > /tmp/bm2.log 2>&1
 import json
 import math
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -55,10 +55,13 @@ def load_ev(ticker):
 
 
 def split_factor_after(splits, year, month=12, day=31):
-    cutoff = int(datetime(year, month, day, tzinfo=timezone.utc).timestamp())
+    """Iloczyn stosunków splitów, które nastąpiły PO KOŃCU dnia (year, month, day) (UTC).
+    Poprawka 16.12: wcześniej granicą był początek dnia, więc split z tego dnia (np. 30.06 przed zamknięciem)
+    był błędnie mnożony. Teraz: ts >= początek następnego dnia. Wywołania z miesięczną świecą podają ostatni dzień miesiąca."""
+    cutoff = int((datetime(year, month, day, tzinfo=timezone.utc) + timedelta(days=1)).timestamp())
     f = 1.0
     for ts, ratio in splits:
-        if ts > cutoff:
+        if ts >= cutoff:
             f *= ratio
     return f
 

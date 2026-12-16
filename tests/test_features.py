@@ -74,5 +74,30 @@ class CenaNominalna(unittest.TestCase):
         self.assertIsNone(bf.ceny_czerwiec("TST", 2020))
 
 
+class SplitFactorPoprawka(unittest.TestCase):
+    """Poprawka 16.12 w bm_test_v2.split_factor_after: splity PO KOŃCU dnia, nie od jego początku."""
+
+    def setUp(self):
+        import bm_test_v2 as v2
+        self.f = v2.split_factor_after
+
+    def test_split_30_czerwca_nie_liczony_dla_czerwca(self):
+        sp = [(ts(2014, 6, 30), 2.0)]
+        self.assertAlmostEqual(self.f(sp, 2014, 6, 30), 1.0)
+
+    def test_split_1_lipca_liczony_dla_czerwca(self):
+        sp = [(ts(2014, 7, 1), 2.0)]
+        self.assertAlmostEqual(self.f(sp, 2014, 6, 30), 2.0)
+
+    def test_split_29_dnia_nie_liczony_dla_konca_miesiaca(self):
+        # miesięczna świeca kończy się 30.06 - split 29.06 jest przed zamknięciem
+        sp = [(ts(2014, 6, 29), 3.0)]
+        self.assertAlmostEqual(self.f(sp, 2014, 6, 30), 1.0)
+
+    def test_domyslny_koniec_roku(self):
+        sp = [(ts(2015, 1, 2), 4.0), (ts(2014, 12, 31), 2.0)]
+        self.assertAlmostEqual(self.f(sp, 2014), 4.0)
+
+
 if __name__ == "__main__":
     unittest.main()

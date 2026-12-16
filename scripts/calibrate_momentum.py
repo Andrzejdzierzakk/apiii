@@ -7,6 +7,7 @@ Placebo: losowy sygnał (300 prób) -> rozkład t, odsetek |t|>2 (powinno być o
 Wstrzyknięty efekt: losowy sygnał + (top kwintyl +d/2, dolny -d/2) -> odsetek wykryć |t_roczny|>2 (moc).
 Użycie: python3 -I scripts/calibrate_momentum.py > /tmp/cal.log 2>&1
 """
+import calendar
 import json
 import math
 import sys
@@ -46,7 +47,7 @@ def build_cross_sections(filtr=True):
             b = mon.get(m.next_month(y, mo, -12))
             c0, c1 = mon.get((y, mo)), mon.get(m.next_month(y, mo, 1))
             if a and b and c0 and c1 and b[1] > 0 and c0[1] > 0:
-                px_nom = c0[0] * v2.split_factor_after(d["splits"], y, mo, 28)
+                px_nom = c0[0] * v2.split_factor_after(d["splits"], y, mo, calendar.monthrange(y, mo)[1])
                 dv = c0[0] * c0[2] if len(c0) > 2 else 0.0
                 cand.append((px_nom, dv, (a[1] / b[1] - 1, c1[1] / c0[1] - 1)))
         rows = filters.wybierz(cand) if filtr else [c[2] for c in cand]

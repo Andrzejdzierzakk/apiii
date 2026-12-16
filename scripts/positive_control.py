@@ -11,6 +11,7 @@ Kryteria interpretacji (z góry): H1 odrzucona, gdy wyrocznia +, −wyrocznia �
 H3: jeśli znak ujemny w szerokim uniwersum wszystkich sektorów z filtrem => podejrzenie przeżywalności/dane, nie sektor tech.
 Użycie: python3 -I scripts/positive_control.py > /tmp/pc.log 2>&1
 """
+import calendar
 import json
 import math
 import sys
@@ -69,7 +70,7 @@ def sections(data, filtr):
             if not (a and b and c0 and c1):
                 continue
             if filtr:
-                raw = c0[0] * v2.split_factor_after(d["splits"], ym[0], ym[1], 28)
+                raw = c0[0] * v2.split_factor_after(d["splits"], ym[0], ym[1], calendar.monthrange(ym[0], ym[1])[1])
                 if raw < 5.0:
                     continue
             mom.append(a[1] / b[1] - 1)
