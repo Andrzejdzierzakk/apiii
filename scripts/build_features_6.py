@@ -74,6 +74,9 @@ def roczne(fy):
     d["TL"] = rama(f"Liabilities_CY{fy}Q4I.json") or {}
     d["RE"] = rama(f"RetainedEarningsAccumulatedDeficit_CY{fy}Q4I.json") or {}
     d["SH"] = rama(f"CommonStockSharesOutstanding_{fy}.json") or {}
+    d["PPE"] = rama(f"PropertyPlantAndEquipmentNet_CY{fy}Q4I.json") or {}
+    d["LTD"] = rama(f"LongTermDebt_CY{fy}Q4I.json") or {}
+    d["DCUR"] = rama(f"DebtCurrent_CY{fy}Q4I.json") or {}
     cache_rocz[fy] = d
     return d
 
@@ -113,19 +116,31 @@ def kwart_serie(y):
     return ser
 
 
-def cena_czerwiec(ticker, rok):
-    """Zamknięcie miesiąca czerwca roku rok (nominalne, z Yahoo 'close'); None gdy brak."""
+def ceny_czerwiec(ticker, rok):
+    """Miesiąc formowania = czerwiec rok. Yahoo 'close' i 'volume' są skorygowane o WSZYSTKIE splity (także późniejsze),
+    więc: cena_nom = close x iloczyn stosunków splitów o dacie >= 1 lipca rok (cena jak notowana wtedy, do progu 5 USD);
+    dol_vol = close x volume (niezależny od splitów). cena_adj = surowe close. None gdy brak.
+    [ZAŁOŻENIE] split w trakcie czerwca nie jest rozdzielany (miesięczna świeca mieszana)."""
     f = YF / f"{ticker}.json"
     if not f.exists():
         return None
     try:
         r = json.load(open(f))["chart"]["result"][0]
+        q = r["indicators"]["quote"][0]
     except Exception:
         return None
-    for ts, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]):
+    odciecie = datetime(rok, 7, 1, tzinfo=timezone.utc).timestamp()
+    F = 1.0
+    for s in ((r.get("events") or {}).get("splits") or {}).values():
+        if (s.get("date") or 0) >= odciecie:
+            num, den = float(s.get("numerator") or 0), float(s.get("denominator") or 0)
+            if num > 0 and den > 0:
+                F *= num / den
+    for ts, c, v in zip(r["timestamp"], q["close"], q["volume"]):
         d = datetime.fromtimestamp(ts, tz=timezone.utc)
         if d.year == rok and d.month == 6 and c is not None:
-            return float(c)
+            return {"cena_nom": float(c) * F, "cena_adj": float(c),
+                    "dol_vol": float(c) * float(v) if v is not None else None}
     return None
 
 
@@ -154,7 +169,8 @@ def main():
             tick = (meta.get("tickers") or [None])[0]
             if not tick:
                 continue
-            p = cena_czerwiec(tick, fy + 1)
+            cz = ceny_czerwiec(tick, fy + 1)
+            p = cz["cena_nom"] if cz else None
             if p is not None:
                 licz["wszystkie_ceny"] += 1
             sh = R0["SH"].get(cik)
@@ -164,7 +180,9 @@ def main():
             S3 = R3["S"].get(cik)
             EBIT = R0["EBIT"].get(cik)
             TA = R0["TA"].get(cik)
-            row = {"cik": cik, "fy": fy, "ticker": tick, "cena_cze": p or "", "me": me or ""}
+            row = {"cik": cik, "fy": fy, "ticker": tick, "cena_cze": p or "", "cena_adj_cze": cz["cena_adj"] if cz else "",
+                   "dolar_vol_m": (cz["dol_vol"] if cz and cz["dol_vol"] is not None else ""), "me": me or "",
+                   "ppe": R0["PPE"].get(cik, ""), "ltd": R0["LTD"].get(cik, ""), "dcur": R0["DCUR"].get(cik, "")}
             row["sale_gr1"] = (S / Sp - 1) if (S and Sp and Sp > 0) else ""
             row["sale_gr3"] = (S / S3 - 1) if (S and S3 and S3 > 0) else ""
             row["ebit_sale"] = (EBIT / S) if (EBIT is not None and S and S > 0) else ""
@@ -224,15 +242,15 @@ def main():
                 if k in row and row[k] != "":
                     licz[k] += 1
             wiersze.append(row)
-    cols = ["cik", "fy", "ticker", "cena_cze", "me", "sale_gr1", "sale_gr3", "ebit_sale", "sale_me", "z_score", "o_score",
-            "kz_index", "niq_su", "saleq_su", "ni_inc8q"]
+    cols = ["cik", "fy", "ticker", "cena_cze", "cena_adj_cze", "dolar_vol_m", "ppe", "ltd", "dcur", "me", "sale_gr1", "sale_gr3",
+            "ebit_sale", "sale_me", "z_score", "o_score", "kz_index", "niq_su", "saleq_su", "ni_inc8q"]
     with open(OUT / "firm_year_features.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         for r in wiersze:
             w.writerow({k: r.get(k, "") for k in cols})
     pokr = {"wierszy_firma_rok": len(wiersze), "pokrycie_niepuste": licz,
-            "uwaga": "kz_index niezbudowany; ceny = Yahoo close czerwca (nominalne, bez korekty splitów po stronie skryptu)"}
+            "uwaga": "kz_index niezbudowany (PP&E/dług dołączone jako surowe kolumny ppe/ltd/dcur); cena_cze = nominalna (close x późniejsze splity); dolar_vol_m = close x volume czerwca"}
     json.dump(pokr, open(OUT / "pokrycie.json", "w"), indent=1)
     print(json.dumps(pokr, indent=1))
 
