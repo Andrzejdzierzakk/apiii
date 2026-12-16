@@ -10,7 +10,7 @@ Definicje (przybliżenia JKP na danych XBRL; [ZAŁOŻENIE] wobec Compustat):
   sale_me   = S_fy / ME                         ME = cena(czerwiec fy+1) x akcje_fy
   z_score   = Altman Z (1.2 WC/TA + 1.4 RE/TA + 3.3 EBIT/TA + 0.6 ME/TL + 1.0 S/TA), wyższy = lepszy
   o_score   = -Ohlson O (wyższy = mniejsze ryzyko), O wg Ohlsona (1980)
-  kz_index  = Kaplan-Zingales (kaplan_zingales), ZBUDOWANY 16.12; pokrycie 211 wierszy (wąskie gardło: DebtCurrent i LTD). Surowe: ppe, ltd, dcur (XBRL Q4I); kapitał własny jest w ramkach
+  kz_index  = Kaplan-Zingales (kaplan_zingales), ZBUDOWANY 16.12; pokrycie: patrz pokrycie.json (po #58: 3314 firmo-lat 2010-2022). Surowe: ppe, ltd, dcur (XBRL Q4I); kapitał własny jest w ramkach
               StockholdersEquity_<y>.json; decyzja 16.12: brak DebtCurrent = wiersz bez kz (nie 0); max 2 028 wierszy
   Cena i wolumen: cena_cze = NOMINALNA (close x iloczyn późniejszych splitów); dolar_vol_m = close x volume czerwca
   niq_su    = (NI_q - NI_{q-4}) / sd(NI_{q}-NI_{q-4}, 8 ost. kw.)  (SUE kwartalny, po kw. Q4 wyliczonym)
@@ -45,6 +45,14 @@ def rama(nazwa):
     for w in json.load(open(f))["data"]:
         out.setdefault(int(w["cik"]), float(w["val"]))
     return out
+
+
+def div_kz(R0, cik):
+    """#58: |dywidendy|. Brak ramki roku -> None (brak danej). Ramka istnieje, spółki w niej nie ma -> 0 (niepłacący)."""
+    if not R0["DIV_RAMKA"]:
+        return None
+    v = R0["DIV"].get(cik)
+    return 0.0 if v is None else abs(v)
 
 
 def przychody(fy, okres):
@@ -85,6 +93,7 @@ def roczne(fy):
     d["LTD_N"] = rama(f"LongTermDebtNoncurrent_CY{fy}Q4I.json") or {}  # 17.12 (red-team #56): bez fallbacku do LongTermDebt (suma zawiera część bieżącą)
     d["CASH"] = rama(f"CashAndCashEquivalentsAtCarryingValue_CY{fy}Q4I.json") or {}
     d["DIV"] = rama(f"PaymentsOfDividends_CY{fy}.json") or {}
+    d["DIV_RAMKA"] = (SEC / f"PaymentsOfDividends_CY{fy}.json").exists()  # #58: ramka istnieje -> spółka nieobecna = Div 0
     cache_rocz[fy] = d
     return d
 
@@ -239,7 +248,7 @@ def main():
             else:
                 row["o_score"] = ""
             kz = kaplan_zingales(NI, DA, R1["PPE"].get(cik), TA, me, R0["CEQ"].get(cik), R0["LTD_N"].get(cik),
-                                 R0["DCUR_N"].get(cik), R0["CASH"].get(cik), R0["DIV"].get(cik))
+                                 R0["DCUR_N"].get(cik), R0["CASH"].get(cik), div_kz(R0, cik))
             row["kz_index"] = "" if kz is None else kz
             # kwartalne SUE: indeks kwartału = 4*fy + q (Q4 fy = 4*fy+4)
             wk = kw.get(cik, {})
@@ -277,7 +286,7 @@ def main():
         for r in wiersze:
             w.writerow({k: r.get(k, "") for k in cols})
     pokr = {"wierszy_firma_rok": len(wiersze), "pokrycie_niepuste": licz,
-            "uwaga": "kz_index zbudowany (211 wierszy: brak DebtCurrent wyklucza); cena_cze = nominalna (close x późniejsze splity); dolar_vol_m = close x volume czerwca"}
+            "uwaga": "kz_index zbudowany (wiersze bez DebtCurrent/LTD/PP&E/CEQ/CASH/TA wykluczone; brak ramki dywidend roku = wykluczenie, ramka bez spółki = Div 0; 2010-2022: 3314 firmo-lat, #58); cena_cze = nominalna (close x późniejsze splity); dolar_vol_m = close x volume czerwca"}
     json.dump(pokr, open(OUT / "pokrycie.json", "w"), indent=1)
     print(json.dumps(pokr, indent=1))
 

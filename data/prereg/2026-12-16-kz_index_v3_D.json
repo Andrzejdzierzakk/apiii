@@ -1,0 +1,48 @@
+{
+ "czynnik": "kz_index_v3_D",
+ "definicja": "kz_index (Kaplan-Zingales, LPS 2001) z definicją długu D bez fallbacku (D = DebtCurrent, a gdy brak LongTermDebtCurrent, + LongTermDebtNoncurrent) i z dywidendami: brak ramki PaymentsOfDividends roku -> wiersz wykluczony; ramka roku istnieje a spółki w niej nie ma -> Div 0 (niepłacący). Składowe: PP&E roku poprzedniego, CF=NI+DA, Q=(TA+ME-CEQ)/TA, Cash. Formowanie czerwiec fy+1 (fy 2010-2022 -> formowanie 2011-2023), trzymanie 12 mies., rebalans roczny; kwintyle po kz wśród spółek po FILTRZE GŁÓWNYM, progi ex ante; zwroty adjclose winsoryzowane 1/99 per miesiąc w przekroju; kz nie winsoryzowane. Kill-switch przed statystyką: <8 lat lub >2 pominięte lata = brak wyniku. Ograniczenie PIT: ramki CY bez daty filed. Okno kończy się przed 2025. Kierunek -1.",
+ "kierunek": -1,
+ "zrodlo": "Lamont, Polk, Saa-Requejo (2001), https://personal.lse.ac.uk/polk/research/lps.pdf - kierunek: wysoki KZ = niższe średnie zwroty [CYTOWANE z podsumowania źródła]; współczynniki KZ [NIEZWERYFIKOWANE]; dane: SEC XBRL cache 2026-12-15, Yahoo; poprzednie próby #56 i #57 zastąpione (LongTermDebt fallback, brak dywidend jako wykluczenie)",
+ "zapisano": "2026-12-16T13:13:13",
+ "git_head": "20ad4b7803ecd5406e888a797dffe5fa53c6cbca",
+ "kryterium": "SUKCES tylko gdy jednocześnie: znak zgodny z kierunkiem (-1) w obu podokresach 2011-2016 i 2017-2023, |t_NW| ponad t(df) 5%, bootstrap blokami rocznymi p<0,05, |średnia roczna netto| >= MDE konserwatywne 2,68 pp/mies., boot.rozstrzygajace (>=8 lat). Inaczej NIEROZSTRZYGNIĘTE. 'Brak efektu' tylko z MDE konserwatywnego 2,68 pp/mies. (opcjonalnie 0,77 przy iid w roku [ZAŁOŻENIE]; raport podaje oba).",
+ "mde_pp_mies": 2.68,
+ "parametry": {
+  "test": "kz_index_v3_D",
+  "cecha": "kz_index",
+  "kierunek": -1,
+  "formowanie": "czerwiec fy+1",
+  "fy_zakres": [
+   2010,
+   2022
+  ],
+  "trzymanie_mies": 12,
+  "rebalans": "roczny",
+  "kwintyle": 5,
+  "winsoryzacja_zwrotow_mies": [
+   0.01,
+   0.99
+  ],
+  "winsoryzacja_kz": null,
+  "filtr_glowny": "FILTR_GLOWNY",
+  "podokresy": [
+   "2011-2016",
+   "2017-2023"
+  ],
+  "okno_konca": "2024-06",
+  "holdout_2025plus": "nietknięty",
+  "definicja_D": "DebtCurrent|LongTermDebtCurrent + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
+  "dywidendy": "brak ramki roku -> None (wiersz wykluczony); ramka istnieje, spółki nie ma -> 0",
+  "pit": "ograniczenie: ramki CY bez daty filed; okno fy+1 >= 4 mies. po końcu roku fiskalnego",
+  "sd_zalozone_pp": 3.2,
+  "koszt_rt_pp": 0.2,
+  "mde_metoda": "roczna: mde_roczny(3.2/sqrt(12), 13) opt.; mde_roczny(3.2, 13) konserw. (prog sukcesu)",
+  "kill_switch": {
+   "min_lat": 8,
+   "max_pominietych_lat": 2,
+   "min_na_kwintyl": 3
+  }
+ },
+ "pipeline": "pipeline-v23",
+ "proba_nr": 58
+}
