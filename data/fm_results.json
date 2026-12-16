@@ -5,7 +5,7 @@
    "sha256": "e8b7548df4418f658ceb287326d138564b90b5da94a3a89e25ae970c5abb9734",
    "proba_nr": 47
   },
-  "pipeline": "pipeline-v11",
+  "pipeline": "pipeline-v23",
   "parametry": {
    "test": "fm_bm_broad",
    "filtr_glowny": {
@@ -52,44 +52,44 @@
    "2024": 1817
   },
   "2008-2018": {
-   "srednia_mies_pp": -0.507,
-   "t_NW": -1.42,
-   "se_NW_pp": 0.357,
-   "MDE_pp_mies_80pct": 1.0002,
+   "srednia_mies_pp": -0.505,
+   "t_NW": -1.41,
+   "se_NW_pp": 0.3582,
+   "MDE_pp_mies_80pct": 1.1116,
    "miesiecy": 120,
    "lat": 10,
-   "boot_p": 0.0516,
+   "boot_p": 0.0532,
    "boot_ci95_pp": [
-    -1.0672,
-    0.0033
+    -1.0667,
+    0.0087
    ],
    "boot_rozstrzygajace": true
   },
   "2019-2024": {
-   "srednia_mies_pp": 1.2947,
-   "t_NW": 1.57,
-   "se_NW_pp": 0.8266,
-   "MDE_pp_mies_80pct": 2.3159,
+   "srednia_mies_pp": 1.3052,
+   "t_NW": 1.58,
+   "se_NW_pp": 0.826,
+   "MDE_pp_mies_80pct": 2.8189,
    "miesiecy": 72,
    "lat": 6,
-   "boot_p": 0.1764,
+   "boot_p": 0.1668,
    "boot_ci95_pp": [
-    -0.5113,
-    3.2276
+    -0.5032,
+    3.2375
    ],
    "boot_rozstrzygajace": false
   },
   "caly": {
-   "srednia_mies_pp": 0.1686,
-   "t_NW": 0.39,
-   "se_NW_pp": 0.4349,
-   "MDE_pp_mies_80pct": 1.2183,
+   "srednia_mies_pp": 0.1739,
+   "t_NW": 0.4,
+   "se_NW_pp": 0.4354,
+   "MDE_pp_mies_80pct": 1.2943,
    "miesiecy": 192,
    "lat": 16,
-   "boot_p": 0.7436,
+   "boot_p": 0.7372,
    "boot_ci95_pp": [
-    -0.6453,
-    1.1178
+    -0.6407,
+    1.1246
    ],
    "boot_rozstrzygajace": true
   }
@@ -117,7 +117,7 @@
    "srednia_mies_pp": -0.7008,
    "t_NW": -1.88,
    "se_NW_pp": 0.3733,
-   "MDE_pp_mies_80pct": 1.0458,
+   "MDE_pp_mies_80pct": 1.1586,
    "miesiecy": 120,
    "lat": 10,
    "boot_p": 0.0348,
@@ -131,7 +131,7 @@
    "srednia_mies_pp": 1.1867,
    "t_NW": 1.7,
    "se_NW_pp": 0.6969,
-   "MDE_pp_mies_80pct": 1.9525,
+   "MDE_pp_mies_80pct": 2.3783,
    "miesiecy": 72,
    "lat": 6,
    "boot_p": 0.1204,
@@ -145,7 +145,7 @@
    "srednia_mies_pp": 0.007,
    "t_NW": 0.02,
    "se_NW_pp": 0.4035,
-   "MDE_pp_mies_80pct": 1.1305,
+   "MDE_pp_mies_80pct": 1.1995,
    "miesiecy": 192,
    "lat": 16,
    "boot_p": 0.9862,
@@ -166,7 +166,8 @@
   },
   "prog_t_klastrow": 2.131,
   "MDE_prereg_pp_mies": 0.5,
-  "MDE_zmierzone_pp_mies": 1.1305,
+  "MDE_zmierzone_pp_mies": 1.1995,
+  "moc_wystarczajaca": false,
   "uwaga": "przeżywalność (brak spółek zdelistowanych) może zawyżać dodatni efekt; wynik nigdy nie jest potwierdzający bez forward-log"
  },
  "placebo": {

@@ -5,7 +5,7 @@
    "sha256": "3fa3c923c89bae3a59dc9396798577d4ad5d7d944e4e01d32102c5885240fa61",
    "proba_nr": 49
   },
-  "pipeline": "pipeline-v16",
+  "pipeline": "pipeline-v23",
   "parametry": {
    "test": "fm_gpa_broad",
    "cecha": "GP/A: GrossProfit albo przychod-koszt, przez Assets (ramki XBRL)",
@@ -98,7 +98,7 @@
    "2010": 493,
    "2011": 598,
    "2012": 647,
-   "2013": 688,
+   "2013": 689,
    "2014": 705,
    "2015": 750,
    "2016": 837,
@@ -112,16 +112,16 @@
    "2024": 1104
   },
   "2008-2018": {
-   "srednia_mies_pp": 0.768,
-   "t_NW": 2.05,
-   "se_NW_pp": 0.3752,
-   "MDE_pp_mies_80pct": 1.1645,
+   "srednia_mies_pp": 0.7734,
+   "t_NW": 2.06,
+   "se_NW_pp": 0.3761,
+   "MDE_pp_mies_80pct": 1.1672,
    "miesiecy": 120,
    "lat": 10,
-   "boot_p": 0.0704,
+   "boot_p": 0.07,
    "boot_ci95_pp": [
     -0.0615,
-    1.6256
+    1.6364
    ],
    "boot_rozstrzygajace": true
   },
@@ -140,16 +140,16 @@
    "boot_rozstrzygajace": false
   },
   "caly": {
-   "srednia_mies_pp": 0.3476,
-   "t_NW": 1.07,
-   "se_NW_pp": 0.3248,
-   "MDE_pp_mies_80pct": 0.9655,
+   "srednia_mies_pp": 0.351,
+   "t_NW": 1.08,
+   "se_NW_pp": 0.3255,
+   "MDE_pp_mies_80pct": 0.9676,
    "miesiecy": 192,
    "lat": 16,
-   "boot_p": 0.267,
+   "boot_p": 0.2654,
    "boot_ci95_pp": [
-    -0.2301,
-    0.99
+    -0.2298,
+    0.9973
    ],
    "boot_rozstrzygajace": true
   }
@@ -164,15 +164,15 @@
   },
   "prog_t_klastrow": 2.131,
   "MDE_prereg_pp_mies": 0.6,
-  "MDE_zmierzone_pp_mies": 0.9655,
+  "MDE_zmierzone_pp_mies": 0.9676,
   "moc_wystarczajaca": false,
   "uwaga": "przeżywalność (brak spółek zdelistowanych) może zawyżać dodatni efekt; wynik nigdy nie jest potwierdzający bez forward-log"
  },
  "placebo": {
   "prob": 100,
-  "srednia_pp": 0.0151,
-  "sd_pp": 0.0911,
-  "odsetek_t_NW_ponad_1.96": 0.07,
+  "srednia_pp": -0.0031,
+  "sd_pp": 0.1012,
+  "odsetek_t_NW_ponad_1.96": 0.13,
   "odsetek_pelnej_reguly": 0.0
  },
  "przezywalnosc_scenariusze": [

@@ -5,7 +5,7 @@
    "sha256": "8fd7e66bc8ef182d7c7651485a088d3364189c84ba78f6db2b556b886da2a005",
    "proba_nr": 48
   },
-  "pipeline": "pipeline-v14",
+  "pipeline": "pipeline-v23",
   "parametry": {
    "test": "momentum_all_us",
    "sygnal": "zwrot_t-12..t-1_pominiety_ostatni_miesiac",
@@ -30,39 +30,39 @@
  },
  "wyniki": {
   "2005-2012": {
-   "srednia_mies_pp": -0.4574,
-   "t_NW": -0.58,
-   "MDE_pp_mies_80pct": 2.1923,
+   "srednia_mies_pp": -0.458,
+   "t_NW": -0.59,
+   "MDE_pp_mies_80pct": 2.5729,
    "miesiecy": 84,
    "lat": 7,
-   "boot_p": 0.6644,
+   "boot_p": 0.664,
    "boot_rozstrzygajace": false
   },
   "2013-2019": {
-   "srednia_mies_pp": 0.4291,
-   "t_NW": 1.45,
-   "MDE_pp_mies_80pct": 0.8314,
+   "srednia_mies_pp": 0.4337,
+   "t_NW": 1.46,
+   "MDE_pp_mies_80pct": 0.9751,
    "miesiecy": 84,
    "lat": 7,
-   "boot_p": 0.2082,
+   "boot_p": 0.2014,
    "boot_rozstrzygajace": false
   },
   "2020-2026": {
-   "srednia_mies_pp": 0.5851,
-   "t_NW": 1.57,
-   "MDE_pp_mies_80pct": 1.0433,
+   "srednia_mies_pp": 0.6009,
+   "t_NW": 1.62,
+   "MDE_pp_mies_80pct": 1.2216,
    "miesiecy": 83,
    "lat": 7,
-   "boot_p": 0.0074,
+   "boot_p": 0.0066,
    "boot_rozstrzygajace": false
   },
   "caly": {
-   "srednia_mies_pp": 0.184,
-   "t_NW": 0.57,
-   "MDE_pp_mies_80pct": 0.906,
+   "srednia_mies_pp": 0.1906,
+   "t_NW": 0.59,
+   "MDE_pp_mies_80pct": 0.9472,
    "miesiecy": 251,
    "lat": 21,
-   "boot_p": 0.5188,
+   "boot_p": 0.508,
    "boot_rozstrzygajace": true
   }
  },
@@ -75,15 +75,16 @@
    "efekt_ponad_MDE": false
   },
   "prog_t_klastrow": 2.086,
-  "MDE_zmierzone_pp_mies": 0.906
+  "MDE_zmierzone_pp_mies": 0.9472,
+  "moc_wystarczajaca": false
  },
  "placebo": {
   "prob": 100,
-  "srednia_pp": 0.0022,
-  "odsetek_t_ponad_1.96": 0.07
+  "srednia_pp": -0.001,
+  "odsetek_t_ponad_1.96": 0.08
  },
  "moc_wykrycia_t_NW": {
-  "delta_0.25": 0.95,
-  "delta_0.50": 1.0
+  "nachylenie_rangi_0.25pp_spread_kwintyli_ok_0.20pp_LOSOWY_SYGNAL": 0.93,
+  "nachylenie_rangi_0.50pp_spread_kwintyli_ok_0.40pp_LOSOWY_SYGNAL": 1.0
  }
 }

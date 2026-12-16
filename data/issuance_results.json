@@ -5,7 +5,7 @@
    "sha256": "44d03552c7fbdbe70b2faf50393a9c70e2930b80af817572d459a6af2940592e",
    "proba_nr": 44
   },
-  "pipeline": "pipeline-v6",
+  "pipeline": "pipeline-v23",
   "parametry": {
    "test": "issuance",
    "filtr_glowny": {
