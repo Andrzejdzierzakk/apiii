@@ -1,0 +1,38 @@
+{
+ "formowanie": "2026-06-30",
+ "koniec": "2026-12 (ostatnia dostepna cena 14.12.2026)",
+ "uniwersum_po_filtrze": 1673,
+ "z_kompozytem": 1486,
+ "top10": [
+  "WOLF",
+  "EVC",
+  "REAL",
+  "RNG",
+  "TALO",
+  "CLYM",
+  "COKE",
+  "M",
+  "PBI",
+  "TCMD"
+ ],
+ "top10_bez_ceny_koniec": [],
+ "zwrot_top10_brutto_pct": -4.98,
+ "top10_brak_ceny_koniec_liczba": 0,
+ "zwrot_top10_wrazliwosc_bez_brakow_pct": -4.98,
+ "uniwersum_brak_ceny_koniec_liczba": 2,
+ "zwrot_top10_netto_pct": -5.18,
+ "zwrot_uniwersum_pct": -8.0,
+ "zwrot_smh_pct": -36.75,
+ "nie_robic_nic_pct": 0.0,
+ "miesiecy": 6,
+ "spread_sredni_pp_mies": 1.204,
+ "sd_spreadu_pp_mies": 3.217,
+ "t": 0.917,
+ "mde_pp_mies": 3.68,
+ "werdykt": "NIEROZSTRZYGNIĘTY (n<30 obserwacji miesięcznych; diagnostyka opisowa)",
+ "prereg": {
+  "sciezka": "data/prereg/2026-12-16-top10_pol_roku.json",
+  "sha256": "80560e122e81bd2452a98589eb882edf757004be75b7cc5acc1651bb5aadaad2",
+  "proba_nr": 55
+ }
+}
