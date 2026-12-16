@@ -24,7 +24,7 @@ Wiersze z ceną nominalną <5 USD: 30 593 z 38 767 (przy cenie skorygowanej o sp
 
 ## Ograniczenia (do uwzględnienia przed rejestracją)
 
-1. **kz_index nie jest policzony.** PP&E i dług zostały pobrane (16.12), kapitał własny jest w cache (`StockholdersEquity_<y>`, korekta 16.12); otwarta decyzja: brak DebtCurrent w 47 000+ wierszach (czy 0?). Specyfikacja z 10 cechami zmienia się na 9, jeśli kz wykluczony; musi być jawnie opisane w prereg.
+1. **kz_index nie jest policzony.** PP&E i dług zostały pobrane (16.12), kapitał własny jest w cache (`StockholdersEquity_<y>`, korekta 16.12); DECYZJA UŻYTKOWNIKA 16.12: brak DebtCurrent = wiersz wykluczony z kz_index (nie 0). Skutek: dane wejściowe kz w najwyżej 2 028 wierszach (54–156 spółek/rok przed filtrem) [PRZETESTOWANE]; kz praktycznie marginalny, specyfikacja główna opisywana jako 9 cech + kz pomocniczo. Specyfikacja z 10 cechami zmienia się na 9, jeśli kz wykluczony; musi być jawnie opisane w prereg.
 2. **Uniwersum = spółki z tickerem w `sec_meta.json` i notowaniem w Yahoo, obecnie.** To przeżywalność: spółki zdelistowane nie wchodzą. Obciążenie jest znane z poprzednich testów.
 3. **Filtr główny:** wolumen dołączony (`dolar_vol_m`), ale sam filtr (`scripts/filters.py`: cena ≥5 USD, 20. percentyl) nie jest zastosowany do wierszy CSV. Stosują go skrypty testów (`broad_test.py` itd.) przez `v2.split_factor_after` (patrz audyt: 30 czerwca różni się od `build_features_6`).
 4. **Skrajne wartości.** z_score ma 99. percentyl ~1,4 mln (małe mianowniki, np. TL bliskie zera). ebit_sale 1. percentyl −398. Test musi winsoryzować w przekroju (jak `broad_test.py`) i/lub wykluczać przy małym mianowniku.

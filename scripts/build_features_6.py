@@ -11,7 +11,7 @@ Definicje (przybliżenia JKP na danych XBRL; [ZAŁOŻENIE] wobec Compustat):
   z_score   = Altman Z (1.2 WC/TA + 1.4 RE/TA + 3.3 EBIT/TA + 0.6 ME/TL + 1.0 S/TA), wyższy = lepszy
   o_score   = -Ohlson O (wyższy = mniejsze ryzyko), O wg Ohlsona (1980)
   kz_index  = NIE ZBUDOWANO (kolumna pusta). Surowe dane są: ppe, ltd, dcur (XBRL Q4I); kapitał własny jest w ramkach
-              StockholdersEquity_<y>.json; do zbudowania brak decyzji o braku DebtCurrent (pokrycie 3 893 z 51 807)
+              StockholdersEquity_<y>.json; decyzja 16.12: brak DebtCurrent = wiersz bez kz (nie 0); max 2 028 wierszy
   Cena i wolumen: cena_cze = NOMINALNA (close x iloczyn późniejszych splitów); dolar_vol_m = close x volume czerwca
   niq_su    = (NI_q - NI_{q-4}) / sd(NI_{q}-NI_{q-4}, 8 ost. kw.)  (SUE kwartalny, po kw. Q4 wyliczonym)
   saleq_su  = to samo dla przychodów

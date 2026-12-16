@@ -39,7 +39,7 @@ Budżet: najwyżej 1 nowa próba w tym tygodniu, i tylko wtedy, gdy pomiar mocy 
 | Koszt 0,2 pp round trip | [ZAŁOŻENIE] | przy obrocie > 1 próg opłacalności rośnie | potwierdzenie stawek XTB (decyzja użytkownika) |
 | Kierunki cech z literatury JKP, nie z danych | zasada potoku | — | prereg |
 | sd spreadu w prereg #55 = 5 pp | [ZAŁOŻENIE]; realnie 3,2 pp | MDE zawyżone | dzień 2: sd z placebo zamiast zakładać |
-| Brak DebtCurrent = brak danej (nie 0) | do decyzji | traktowanie jako 0 zmienia dźwignię w ok. 92% wierszy | decyzja użytkownika (rekomendacja: wykluczyć wiersz z kz) |
+| Brak DebtCurrent = brak danej (nie 0) | ROZSTRZYGNIĘTE 16.12: wykluczenie | traktowanie jako 0 zmienia dźwignię w ok. 92% wierszy | decyzja użytkownika (rekomendacja: wykluczyć wiersz z kz) |
 
 ## 5. Czego nie robimy
 - Nie testujemy ponownie na okresie 2025+ (holdout zużyty). Kolejna próba na tym okresie to dopasowanie do danych.
@@ -52,7 +52,7 @@ Budżet: najwyżej 1 nowa próba w tym tygodniu, i tylko wtedy, gdy pomiar mocy 
 - Dzień 1: zmiana werdyktu po v19 → stop nowych prac do czasu ponownego audytu wyników z 14–15.12.
 
 ## 7. Decyzje do podjęcia przez użytkownika
-1. DebtCurrent: wykluczyć wiersz z kz_index (rekomendacja) czy przyjąć 0.
+1. ~~DebtCurrent~~ ROZSTRZYGNIĘTE 16.12: DECYZJA UŻYTKOWNIKA 16.12: brak DebtCurrent = wiersz wykluczony z kz_index (nie 0). Skutek: dane wejściowe kz w najwyżej 2 028 wierszach (54–156 spółek/rok przed filtrem) [PRZETESTOWANE]; kz praktycznie marginalny, specyfikacja główna opisywana jako 9 cech + kz pomocniczo.
 2. Progi kill-switch forward-logu z planu v2 (c): −10 pp po 12 mies., −15 pp w dowolnym momencie, IC ≤ 0 przez 24 mies.
 3. Stawki XTB (spread, prowizja) do modelu kosztów.
 4. Czy robić kontrolę point-in-time XBRL (wymaga pobrania pierwszych złożeń, ok. 50 CIK).

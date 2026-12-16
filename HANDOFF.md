@@ -25,7 +25,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/nifty-noether-zabnb5` (bez PR be
 - Do 9 różnic r/r potrzeba 13 kwartałów (okno 12 dawało zera; naprawione przez 4 lata historii).
 
 ## 4. Otwarte pytania / blokery
-- kz_index: PP&E i dług pobrane (16.12), kapitał własny JEST w cache (`StockholdersEquity_<y>.json`, 2005–2025; korekta 16.12: wcześniejszy wpis „brak equity” był błędny). Otwarte: DebtCurrent tylko w 3 893 z 51 807 wierszy (brak ≠ 0 bez decyzji). Decyzja: zbudować kz albo wykluczyć jawnie w prereg.
+- kz_index: PP&E i dług pobrane (16.12), kapitał własny JEST w cache (`StockholdersEquity_<y>.json`, 2005–2025; korekta 16.12: wcześniejszy wpis „brak equity” był błędny). Otwarte: DebtCurrent tylko w 3 893 z 51 807 wierszy (brak ≠ 0 bez decyzji). Decyzja: zbudować kz albo wykluczyć jawnie w prereg. DECYZJA UŻYTKOWNIKA 16.12: brak DebtCurrent = wiersz wykluczony z kz_index (nie 0). Skutek: dane wejściowe kz w najwyżej 2 028 wierszach (54–156 spółek/rok przed filtrem) [PRZETESTOWANE]; kz praktycznie marginalny, specyfikacja główna opisywana jako 9 cech + kz pomocniczo.
 - Filtr główny (`scripts/filters.py`: cena ≥5 USD, płynność ≥20. pct): wolumen dołączony (`dolar_vol_m`), filtr NIE zastosowany do wierszy CSV.
 - Rozjazd (audyt 16.12): `bm_test_v2.split_factor_after(…, fy, 6, 30)` liczy splity z 30 czerwca jako „późniejsze” (11 takich splitów w cache). `build_features_6` nie (poprawnie). Zamrożony kod: poprawka = zmiana potoku (testy + ponowne zamrożenie).
 - Przeżywalność: uniwersum = spółki z tickerem w Yahoo dziś. Opisać w prereg.
