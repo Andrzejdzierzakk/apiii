@@ -126,6 +126,14 @@
    "prereg": "data/prereg/2026-12-15-kompozyt-jkp-10-cech-diag-v3.json",
    "uwaga": "",
    "sha256": "60a0500b452713c69e9dd9c3c384ee617a7be04a1a7ef95c62abdb800d22b918"
+  },
+  {
+   "id": 55,
+   "nazwa": "top10_pol_roku",
+   "data": "2026-12-16",
+   "prereg": "data/prereg/2026-12-16-top10_pol_roku.json",
+   "uwaga": "",
+   "sha256": "80560e122e81bd2452a98589eb882edf757004be75b7cc5acc1651bb5aadaad2"
   }
  ],
  "kalibracje_nie_liczone": [

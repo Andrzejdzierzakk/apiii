@@ -1,0 +1,29 @@
+{
+ "czynnik": "top10_pol_roku",
+ "definicja": "Top 10 rankingu kompozytu kompozyt-v17 (składniki prereg #50: B/M+, GP/A+, wzrost aktywów-, emisja-, mom12-1+; min 3 składniki) wybrany 30.06.2026 po filtrze głównym (cena nominalna >=5 USD, płynność >=20. pct), trzymany równo ważony do ostatniej ceny 14.12.2026 (bez rebalansu). Benchmarki: uniwersum po filtrze tego samego dnia, SMH, nie robić nic. Holdout 2025+ (jednorazowo).",
+ "kierunek": 1,
+ "zrodlo": "Kompozyt: reports/2026-12-15-kompozyt-fundamentalny.md, scripts/kompozyt_test.py, scripts/koszyk_kompozyt.py (składniki); dane: cache 2026-12-15",
+ "zapisano": "2026-12-16T10:07:48",
+ "git_head": "aa26d93af5a46edffcddedd1e0b74b047b7e8914",
+ "kryterium": "DIAGNOSTYKA OPISOWA: werdykt zawsze NIEROZSTRZYGNIĘTY (n=6 miesięcy < 30 obserwacji). Raport: zwrot brutto i netto (0,2 pp round trip), spread top10-uniwersum, MDE. Brak wnioskowania o przewadze.",
+ "mde_pp_mies": 5.7,
+ "parametry": {
+  "test": "top10_pol_roku",
+  "formowanie": "2026-06-30",
+  "bilans": 2025,
+  "n_top": 10,
+  "trzymanie": "2026-07..2026-12",
+  "koniec_ceny": "2026-12-14",
+  "filtr": "FILTR_GLOWNY",
+  "benchmarki": [
+   "uniwersum_po_filtrze",
+   "SMH",
+   "nic"
+  ],
+  "koszt_rt_pp": 0.2,
+  "holdout_2025plus": true,
+  "sd_zalozone_pp": 5.0
+ },
+ "pipeline": "pipeline-v19",
+ "proba_nr": 55
+}
