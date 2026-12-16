@@ -87,14 +87,20 @@ def main():
 
     # zwroty łączne od czerwca do ostatniej świecy
     koniec = TRZYMANIE[-1]
+    # Brak ceny końcowej = -100% (red-team 16.12: pominięcie zawyżałoby wynik przy przeżywalności). Prereg tego nie
+    # precyzował: odchylenie odnotowane w wyniku, z wariantem bez brakujących jako wrażliwością.
     top_ret, top_miss = [], []
     for cik in top:
         r = zwrot_calosc(data[cik], (FY, FM), koniec)
         if r is None:
             top_miss.append(tick[cik])
+            top_ret.append((tick[cik], -1.0))
         else:
             top_ret.append((tick[cik], r))
-    uni_ret = [r for r in (zwrot_calosc(data[w[0]], (FY, FM), koniec) for w in wyb) if r is not None]
+    uni_all = [zwrot_calosc(data[w[0]], (FY, FM), koniec) for w in wyb]
+    uni_ret = [-1.0 if r is None else r for r in uni_all]
+    uni_brak = sum(1 for r in uni_all if r is None)
+    top_bez = [r for t_, r in top_ret if t_ not in top_miss]
     smh = v2.load_ev("SMH")
     smh_r = zwrot_calosc(smh, (FY, FM), koniec) if smh else None
 
@@ -118,6 +124,9 @@ def main():
         "uniwersum_po_filtrze": len(wyb), "z_kompozytem": int(len(kolej)),
         "top10": [t_ for t_, _ in top_ret], "top10_bez_ceny_koniec": top_miss,
         "zwrot_top10_brutto_pct": round(top_mean * 100, 2),
+        "top10_brak_ceny_koniec_liczba": len(top_miss),
+        "zwrot_top10_wrazliwosc_bez_brakow_pct": round(float(np.mean(top_bez)) * 100, 2) if top_bez else None,
+        "uniwersum_brak_ceny_koniec_liczba": uni_brak,
         "zwrot_top10_netto_pct": round((top_mean - KOSZT_RT_PP / 100) * 100, 2),
         "zwrot_uniwersum_pct": round(uni_mean * 100, 2),
         "zwrot_smh_pct": None if smh_r is None else round(smh_r * 100, 2),
