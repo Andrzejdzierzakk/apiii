@@ -1,30 +1,31 @@
 #!/usr/bin/env python3
-"""Test kz_index (Kaplan-Zingales) z definicją długu D bez fallbacku (próba #57; #56 unieważniona przed uruchomieniem).
+"""Test kz_index (Kaplan-Zingales) z punktem czasowym (PIT) z SEC companyfacts, próba #59 (kz_index_v4_D).
 
-Pre-rejestracja: data/prereg/2026-12-16-kz_index_v2_D.json. Bramka: scripts/prereg_gate.py (PARAMS muszą być
+Pre-rejestracja: data/prereg/2026-12-16-kz_index_v4_D.json. Bramka: scripts/prereg_gate.py (PARAMS muszą być
 identyczne z prereg). Uruchomienie (DOPIERO po red-team i zatwierdzeniu użytkownika):
   python3 -I scripts/kz_test.py
 
+Dane: kz z data/features/kz_pit.csv (scripts/build_kz_pit.py; wartości zgłoszone do 30.06 roku formowania).
+Filtr główny i ceny z data/features/firm_year_features.csv.
+
 Konstrukcja (zgodna z prereg):
 - Formowanie czerwiec roku Y (= fy+1), fy 2010..2022 -> Y 2011..2023. Trzymanie 12 mies. (lipiec Y .. czerwiec Y+1),
-  rebalans roczny; okna nie nakładają się: 13 lat = 156 miesięcy spreadu.
-- Filtr główny (filters.wybierz) stosowany NAJPIERW do spółek z ceną w czerwcu Y; progi kwintyli kz liczone po wszystkich
-  przefiltrowanych spółkach z kz_index (ex ante). Q5 = najwyższe kz, Q1 = najniższe.
-- Zwroty = adjclose (jedna seria Yahoo), miesięczne. Spółka bez pełnych 12 miesięcy zwrotów nie wchodzi do średnich
-  (uwaga: to survivorship-owe; uniwersum jest notowane dziś). Winsoryzacja zwrotów 1/99 PER MIESIĄC w przekroju
-  spółek z pełnymi zwrotami (przed średnimi kwintylu). Winsoryzacji kz nie ma (nie zmienia członkostwa w kwintylach).
-- Spread miesięczny = średnia Q5 − średnia Q1 (pp). Koszt 0,2 pp rocznie = 0,2/12 pp miesięcznie [ZAŁOŻENIE].
-- Statystyka decyzyjna: średnia z rocznych średnich spreadu netto. Bootstrap po latach (boot.boot_mean, blok 1 rok),
-  t Newey-West (lag 12) na szeregu miesięcznym, próg t = t(df) z mde.t_crit_5pct, df = lata − 1.
-- Podokresy wg roku FORMOWANIA: 2011–2016 i 2017–2023.
-- Holdout 2025+ nieużyty: ostatni miesiąc trzymania to czerwiec 2024 (asercja poniżej).
-- Lata z za małym kwintylem (< 3 pełnych spółek) są pomijane i zapisywane w wyniku.
+  rebalans roczny; 13 lat = 156 miesięcy.
+- Filtr główny (filters.wybierz) przed kwintylami; progi kz ex ante po przefiltrowanych spółkach z kz.
+  Q5 = najwyższe kz, Q1 = najniższe.
+- Zwroty adjclose miesięczne. Spółka bez pełnych 12 miesięcy zwrotów nie wchodzi do średnich (survivorship).
+  Winsoryzacja zwrotów 1/99 per miesiąc w przekroju spółek z pełnymi zwrotami.
+- Spread = średnia Q5 − średnia Q1 (pp). Zysk strategii z kierunku: KIERUNEK * spread (kierunek −1: long Q1, short Q5).
+- Zysk netto miesięczny = KIERUNEK * spread − koszt (0,2 pp rocznie / 12) [ZAŁOŻENIE].
+- Statystyka decyzyjna: średnia z rocznych średnich zysku netto. Bootstrap po latach (boot.boot_mean, blok 1 rok),
+  t Newey-West (lag 12) na szeregu miesięcznym, próg t = t(df), df = lata − 1.
+  Holm: p_holm = min(1, m * p_bootstrap), m = liczba prób w rejestrze (trial_registry.count()).
+  Robust: średnia zysku po usunięciu najlepszego roku > 0 oraz po usunięciu dwóch najlepszych lat > 0.
+- Podokresy wg roku FORMOWANIA: 2011–2016 i 2017–2023 (zysk dodatni w obu).
+- Holdout 2025+ nieużyty: ostatni miesiąc trzymania to czerwiec 2024 (asercja).
+- Kill-switch przed statystyką: < 8 lat lub > 2 pominięte lata -> brak wyniku (exit 2).
 
-Werdykt wg prereg: SUKCES tylko gdy jednocześnie: znak zgodny z kierunkiem (-1) w obu podokresach, |t_NW| > próg,
-bootstrap p < 0,05, |średnia netto roczna| >= MDE konserwatywne (2,68 pp/mies.) i boot.rozstrzygajace (>= 8 lat).
-Kill-switch (przed statystyką): < 8 lat lub > 2 pominięte lata -> brak wyniku, exit 2.
-Brak dywidend: ramka roku istnieje, spółki nie ma -> Div 0 (build_features_6.div_kz).
-W pozostałych przypadkach NIEROZSTRZYGNIĘTE.
+Werdykt: SUKCES tylko gdy wszystkie warunki z `warunki` są spełnione. Inaczej NIEROZSTRZYGNIĘTE.
 """
 import csv
 import json
@@ -40,39 +41,37 @@ import filters  # noqa: E402
 import fm_test as fm  # noqa: E402  (nw: Newey-West)
 import mde as mdemod  # noqa: E402
 import prereg_gate  # noqa: E402
+import trial_registry  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CSV = ROOT / "data" / "features" / "firm_year_features.csv"
-PREREG = ROOT / "data" / "prereg" / "2026-12-16-kz_index_v3_D.json"
+KZ_CSV = ROOT / "data" / "features" / "kz_pit.csv"
+PREREG = ROOT / "data" / "prereg" / "2026-12-16-kz_index_v4_D.json"
 
 # Dokładnie jak w pre-rejestracji (prereg_gate porównuje słowniki).
-PARAMS = {"test": "kz_index_v3_D", "cecha": "kz_index", "kierunek": -1, "formowanie": "czerwiec fy+1",
+PARAMS = {"test": "kz_index_v4_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
           "fy_zakres": [2010, 2022], "trzymanie_mies": 12, "rebalans": "roczny", "kwintyle": 5,
           "winsoryzacja_zwrotow_mies": [0.01, 0.99], "winsoryzacja_kz": None, "filtr_glowny": "FILTR_GLOWNY",
           "podokresy": ["2011-2016", "2017-2023"], "okno_konca": "2024-06", "holdout_2025plus": "nietknięty",
-          "definicja_D": "DebtCurrent|LongTermDebtCurrent + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
-          "dywidendy": "brak ramki roku -> None (wiersz wykluczony); ramka istnieje, spółki nie ma -> 0",
-          "pit": "ograniczenie: ramki CY bez daty filed; okno fy+1 >= 4 mies. po końcu roku fiskalnego",
+          "pit": "companyfacts: wartości z filed <= 30.06 roku formowania; przepływy okres 350-380 dni, koniec w roku fy",
+          "definicja_D": "DebtCurrent (a gdy brak LongTermDebtCurrent) + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
+          "dywidendy": "brak wszystkich tagów dywidend w companyfacts -> 0; tag jest, brak zgłoszenia PIT -> wykluczona",
+          "akcje": "CommonStockSharesOutstanding lub dei:EntityCommonStockSharesOutstanding, koniec <= cutoff, zgłoszone <= cutoff",
+          "koszt_zysku": "zysk = kierunek*spread - koszt (kierunek wchodzi przed kosztem)",
+          "holm": "p_holm = min(1, m*p_boot), m = liczba prób w rejestrze",
+          "robust": "srednia bez najlepszego roku > 0 oraz bez 2 najlepszych lat > 0",
           "sd_zalozone_pp": 3.2, "koszt_rt_pp": 0.2,
-          "mde_metoda": "roczna: mde_roczny(3.2/sqrt(12), 13) opt.; mde_roczny(3.2, 13) konserw. (prog sukcesu)",
+          "mde_metoda": "roczna: mde_roczny(3.2, 13) konserwatywne (prog sukcesu); mde_roczny(3.2/sqrt(12), 13) opcja",
           "kill_switch": {"min_lat": 8, "max_pominietych_lat": 2, "min_na_kwintyl": 3}}
 
 KIERUNEK = -1
-MDE_PP_OPT = round(mdemod.mde_roczny(3.2 / 12 ** 0.5, 13), 2)  # iid w obrębie roku [ZAŁOŻENIE]: 0,77
-MDE_PP_KONSERW = round(mdemod.mde_roczny(3.2, 13), 2)  # bez uśredniania w roku: 2,68; próg sukcesu
-MAX_POMINIETYCH = 2
+MDE_PP_OPT = round(mdemod.mde_roczny(3.2 / 12 ** 0.5, 13), 2)  # iid w obrębie roku [ZAŁOŻENIE]
+MDE_PP_KONSERW = round(mdemod.mde_roczny(3.2, 13), 2)           # próg sukcesu
 KOSZT_ROCZNY_PP = 0.2    # [ZAŁOŻENIE] koszt spreadu rocznie
 MIN_NA_KWINTYL = 3
+MAX_POMINIETYCH = 2
 PODOKRESY = {"2011-2016": (2011, 2016), "2017-2023": (2017, 2023)}
 OSTATNI_MIESIAC = (2024, 6)
-
-
-def lata_formowania(mies):
-    return sorted({Y for Y, _ in mies})
-
-
-def mdemod_min_lat():
-    return bootmod.MIN_LAT
 
 
 def trzymanie(Y):
@@ -90,12 +89,21 @@ def zwrot_miesiaca(mon, ym):
 
 
 def wczytaj_wiersze():
-    with open(CSV, encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+    kz = {}
+    for r in csv.DictReader(open(KZ_CSV, encoding="utf-8")):
+        if r["kz_pit"] != "":
+            kz[(int(r["cik"]), int(r["fy"]))] = r["kz_pit"]
+    wiersze = []
+    for r in csv.DictReader(open(CSV, encoding="utf-8")):
+        if not r["cik"] or not r["fy"]:
+            continue
+        r["kz_index_pit"] = kz.get((int(r["cik"]), int(r["fy"])), "")
+        wiersze.append(r)
+    return wiersze
 
 
 def przekroj_roku(Y, wiersze, cache):
-    """Lista (kz_index, mon, ticker) przefiltrowanych spółek z kz_index dla formowania czerwiec Y."""
+    """Lista (kz_pit, mon, ticker) przefiltrowanych spółek z kz_pit dla formowania czerwiec Y."""
     cand = []
     for r in wiersze:
         if int(r["fy"]) + 1 != Y or r["cena_cze"] == "" or r["dolar_vol_m"] == "":
@@ -104,25 +112,25 @@ def przekroj_roku(Y, wiersze, cache):
     przefiltrowane = filters.wybierz(cand)
     out = []
     for r in przefiltrowane:
-        if r["kz_index"] == "" or not r["ticker"]:
+        if r["kz_index_pit"] == "" or not r["ticker"]:
             continue
         if r["ticker"] not in cache:
             cache[r["ticker"]] = v2.load_ev(r["ticker"])
         mon = cache[r["ticker"]]["mon"] if cache[r["ticker"]] else None
         if mon is None:
             continue
-        out.append((float(r["kz_index"]), mon, r["ticker"]))
+        out.append((float(r["kz_index_pit"]), mon, r["ticker"]))
     return out
 
 
 def spread_roku(Y, wiersze, cache):
-    """Miesięczne spready (pp, brutto) dla lat trzymania formowania Y; (None, powód) gdy rok pominięty."""
+    """Miesięczne spready Q5−Q1 (pp, brutto, przed kierunkiem) dla lat trzymania formowania Y; (None, powód) gdy pominięty."""
     dane = przekroj_roku(Y, wiersze, cache)
     if len(dane) < 2 * MIN_NA_KWINTYL:
         return None, f"za mało spółek z kz po filtrze: {len(dane)}"
     kz_all = np.array([d[0] for d in dane])
-    cuts = np.quantile(kz_all, [0.2, 0.4, 0.6, 0.8])  # progi ex ante po wszystkich przefiltrowanych
-    grupa_all = np.digitize(kz_all, cuts) + 1          # 1..5, 5 = najwyższe kz
+    cuts = np.quantile(kz_all, [0.2, 0.4, 0.6, 0.8])
+    grupa_all = np.digitize(kz_all, cuts) + 1
     miesiace = trzymanie(Y)
     rety, grupy = [], []
     for g, (_, mon, _) in zip(grupa_all, dane):
@@ -137,7 +145,7 @@ def spread_roku(Y, wiersze, cache):
     grupy = np.array(grupy)
     lo = np.percentile(R, 1, axis=0)
     hi = np.percentile(R, 99, axis=0)
-    Rw = np.clip(R, lo, hi)                             # winsoryzacja 1/99 per miesiąc w przekroju
+    Rw = np.clip(R, lo, hi)
     q1, q5 = Rw[grupy == 1], Rw[grupy == 5]
     if len(q1) < MIN_NA_KWINTYL or len(q5) < MIN_NA_KWINTYL:
         return None, f"za mało pełnych spółek w kwintylu: Q1={len(q1)} Q5={len(q5)}"
@@ -149,7 +157,7 @@ def main():
     brama = prereg_gate.require(PREREG, PARAMS)  # sys.exit przy niezgodności prereg/parametrów/potoku
     wiersze = wczytaj_wiersze()
     cache = {}
-    miesieczne = []   # (Y, spread_brutto_pp) w kolejności chronologicznej
+    zysk = []   # (Y, zysk_brutto_pp) = KIERUNEK * spread
     pominiete = {}
     for Y in range(2011, 2024):
         sp, info = spread_roku(Y, wiersze, cache)
@@ -157,19 +165,20 @@ def main():
             pominiete[Y] = info
             continue
         for x in sp:
-            miesieczne.append((Y, x))
-    assert miesieczne, "brak danych"
-    if len(lata_formowania(miesieczne)) < mdemod_min_lat() or len(pominiete) > MAX_POMINIETYCH:
-        print("KILL-SWITCH: za mało lat lub za dużo pominiętych:", pominiete)
-        sys.exit(2)
-    ostatni = max(trzymanie(Y)[-1] for Y in {Y for Y, _ in miesieczne})
+            zysk.append((Y, KIERUNEK * x))
+    assert zysk, "brak danych"
+    ostatni = max(trzymanie(Y)[-1] for Y in {Y for Y, _ in zysk})
     assert ostatni <= OSTATNI_MIESIAC, f"holdout naruszony: {ostatni}"
 
+    lata = sorted({Y for Y, _ in zysk})
+    if len(lata) < bootmod.MIN_LAT or len(pominiete) > MAX_POMINIETYCH:
+        print("KILL-SWITCH: za mało lat lub za dużo pominiętych:", pominiete)
+        sys.exit(2)
+
     koszt_mies = KOSZT_ROCZNY_PP / 12
-    netto = np.array([x - koszt_mies for _, x in miesieczne])
-    lata = sorted({Y for Y, _ in miesieczne})
-    rocznie = {Y: float(np.mean([x - koszt_mies for YY, x in miesieczne if YY == Y])) for Y in lata}
-    brutto_rocznie = {Y: float(np.mean([x for YY, x in miesieczne if YY == Y])) for Y in lata}
+    netto = np.array([x - koszt_mies for _, x in zysk])            # zysk netto miesięczny (kierunek przed kosztem)
+    rocznie = {Y: float(np.mean([x - koszt_mies for YY, x in zysk if YY == Y])) for Y in lata}
+    brutto_rocznie = {Y: float(np.mean([x for YY, x in zysk if YY == Y])) for Y in lata}
     yearly = [rocznie[Y] for Y in lata]
     srednia_roczna = float(np.mean(yearly))
 
@@ -179,38 +188,52 @@ def main():
     df = len(yearly) - 1
     prog_t = mdemod.t_crit_5pct(df)
 
+    m_proby = trial_registry.count()
+    p_holm = min(1.0, m_proby * boot["p_boot"]) if boot is not None else 1.0
+
+    usuniete_najlepszy = sorted(yearly)[:-1]
+    najlepsze_dwa = sorted(lata, key=lambda Y: rocznie[Y])[:-2]
+    sr_bez_najlepszego = float(np.mean(usuniete_najlepszy)) if usuniete_najlepszy else float("nan")
+    sr_bez_dwoch = float(np.mean([rocznie[Y] for Y in lata if Y not in sorted(lata, key=lambda Y: rocznie[Y])[-2:]])) \
+        if len(lata) > 2 else float("nan")
+
     podokresy = {}
     for nazwa, (a, b) in PODOKRESY.items():
         ly = [rocznie[Y] for Y in lata if a <= Y <= b]
         podokresy[nazwa] = {"lat": len(ly), "srednia_roczna_netto_pp_mies": round(float(np.mean(ly)), 4) if ly else None,
-                            "zgodny_znak": bool(ly) and float(np.mean(ly)) * KIERUNEK > 0}
+                            "dodatni_zysk": bool(ly) and float(np.mean(ly)) > 0}
 
     warunki = {
-        "znak_zgodny_w_obu_podokresach": all(p["zgodny_znak"] for p in podokresy.values()),
-        "t_NW_ponad_prog": abs(t_nw) > prog_t,
+        "zysk_dodatni_w_obu_podokresach": all(p["dodatni_zysk"] for p in podokresy.values()),
+        "t_NW_ponad_prog": t_nw > prog_t,
         "boot_p_ponizej_0.05": boot is not None and boot["p_boot"] < 0.05,
-        "efekt_ponad_MDE_konserw": abs(srednia_roczna) >= MDE_PP_KONSERW,
-        "min_lat_rozstrzygajace_boot": boot is not None and boot["rozstrzygajace"],
+        "holm_p_ponizej_0.05": p_holm < 0.05,
+        "efekt_ponad_MDE_konserw": srednia_roczna >= MDE_PP_KONSERW,
+        "robust_bez_najlepszego_roku_dodatni": sr_bez_najlepszego > 0,
+        "robust_bez_dwoch_najlepszych_lat_dodatni": sr_bez_dwoch > 0,
+        "boot_rozstrzygajace": boot is not None and boot["rozstrzygajace"],
     }
     sukces = all(warunki.values())
     werdykt = "SUKCES (wg prereg)" if sukces else "NIEROZSTRZYGNIĘTE"
 
     wynik = {
         "_meta": {"prereg": brama["prereg"], "sha256": brama["sha256"], "proba_nr": brama["proba_nr"],
-                  "pipeline": brama.get("pipeline"), "parametry": PARAMS},
+                  "pipeline": brama.get("pipeline"), "parametry": PARAMS, "liczba_prob_holm": m_proby},
         "lata_formowania": lata, "pominiete_lata": pominiete,
         "miesiecy": len(netto), "lat": len(lata),
         "srednia_roczna_netto_pp_mies": round(srednia_roczna, 4),
         "srednia_roczna_brutto_pp_mies": round(float(np.mean(list(brutto_rocznie.values()))), 4),
         "nw_t_netto": round(t_nw, 3), "nw_prog_t": round(prog_t, 3), "df": df,
-        "bootstrap": boot, "podokresy": podokresy, "warunki": warunki,
-        "MDE_pp_mies_opt": MDE_PP_OPT, "MDE_pp_mies_konserw": MDE_PP_KONSERW, "werdykt": werdykt,
+        "bootstrap": boot, "p_holm": round(p_holm, 4),
+        "robust": {"bez_najlepszego_roku": round(sr_bez_najlepszego, 4), "bez_dwoch_najlepszych_lat": round(sr_bez_dwoch, 4)},
+        "podokresy": podokresy, "warunki": warunki,
+        "MDE_pp_mies_konserw": MDE_PP_KONSERW, "MDE_pp_mies_opt": MDE_PP_OPT, "werdykt": werdykt,
     }
     out = prereg_gate.sciezka_wyniku(PREREG)
     out.write_text(json.dumps(wynik, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)),
                    encoding="utf-8")
-    print(json.dumps({k: wynik[k] for k in ["lat", "srednia_roczna_netto_pp_mies", "srednia_roczna_brutto_pp_mies",
-                                            "nw_t_netto", "nw_prog_t", "bootstrap", "podokresy", "warunki", "werdykt"]},
+    print(json.dumps({k: wynik[k] for k in ["lat", "srednia_roczna_netto_pp_mies", "nw_t_netto", "nw_prog_t", "p_holm",
+                                            "bootstrap", "robust", "podokresy", "warunki", "werdykt"]},
                      ensure_ascii=False, indent=1, default=str))
     print("zapisano:", out.relative_to(ROOT))
 
