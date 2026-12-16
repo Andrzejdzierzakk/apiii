@@ -10,7 +10,7 @@ Definicje (przybliżenia JKP na danych XBRL; [ZAŁOŻENIE] wobec Compustat):
   sale_me   = S_fy / ME                         ME = cena(czerwiec fy+1) x akcje_fy
   z_score   = Altman Z (1.2 WC/TA + 1.4 RE/TA + 3.3 EBIT/TA + 0.6 ME/TL + 1.0 S/TA), wyższy = lepszy
   o_score   = -Ohlson O (wyższy = mniejsze ryzyko), O wg Ohlsona (1980)
-  kz_index  = NIE ZBUDOWANO (kolumna pusta). Surowe dane są: ppe, ltd, dcur (XBRL Q4I); kapitał własny jest w ramkach
+  kz_index  = Kaplan-Zingales (kaplan_zingales), ZBUDOWANY 16.12; pokrycie 211 wierszy (wąskie gardło: DebtCurrent i LTD). Surowe: ppe, ltd, dcur (XBRL Q4I); kapitał własny jest w ramkach
               StockholdersEquity_<y>.json; decyzja 16.12: brak DebtCurrent = wiersz bez kz (nie 0); max 2 028 wierszy
   Cena i wolumen: cena_cze = NOMINALNA (close x iloczyn późniejszych splitów); dolar_vol_m = close x volume czerwca
   niq_su    = (NI_q - NI_{q-4}) / sd(NI_{q}-NI_{q-4}, 8 ost. kw.)  (SUE kwartalny, po kw. Q4 wyliczonym)
@@ -79,6 +79,9 @@ def roczne(fy):
     d["PPE"] = rama(f"PropertyPlantAndEquipmentNet_CY{fy}Q4I.json") or {}
     d["LTD"] = rama(f"LongTermDebt_CY{fy}Q4I.json") or {}
     d["DCUR"] = rama(f"DebtCurrent_CY{fy}Q4I.json") or {}
+    d["CEQ"] = rama(f"StockholdersEquity_{fy}.json") or {}
+    d["CASH"] = rama(f"CashAndCashEquivalentsAtCarryingValue_CY{fy}Q4I.json") or {}
+    d["DIV"] = rama(f"PaymentsOfDividends_CY{fy}.json") or {}
     cache_rocz[fy] = d
     return d
 
@@ -146,6 +149,23 @@ def ceny_czerwiec(ticker, rok):
     return None
 
 
+def kaplan_zingales(ni, da, ppe_lag, ta, me, ceq, ltd, dcur, cash, div):
+    """Kaplan-Zingales (1997), wersja Lamont-Polk-Saa-Requejo (2001). [ZAŁOŻENIE] wobec JKP: kierunek i mianownik PP&E z roku poprzedniego.
+    KZ = -1,002*CF/PPE_lag + 0,283*Q + 3,139*Lev - 39,368*Div/PPE_lag - 1,315*Cash/PPE_lag
+    CF = NI + DA; Q = (TA + ME - CEQ)/TA; Lev = D/(D + CEQ), D = LTD + DCUR; Div = |wypłacone dywidendy|.
+    Brak któregokolwiek składnika albo PPE_lag <= 0 albo TA <= 0 -> None (wiersz bez kz_index).
+    """
+    if None in (ni, da, ppe_lag, ta, me, ceq, ltd, dcur, cash, div) or ppe_lag <= 0 or ta <= 0:
+        return None
+    dl = ltd + dcur
+    if dl + ceq <= 0:
+        return None
+    cf = (ni + da) / ppe_lag
+    q = (ta + me - ceq) / ta
+    lev = dl / (dl + ceq)
+    return -1.002 * cf + 0.283 * q + 3.139 * lev - 39.368 * (abs(div) / ppe_lag) - 1.315 * (cash / ppe_lag)
+
+
 def su(xs):
     """SUE: ostatnia różnica / odch. std 8 ostatnich różnic r/r."""
     if len(xs) < 9:
@@ -157,7 +177,7 @@ def su(xs):
 
 def main():
     wiersze = []
-    licz = {k: 0 for k in ["sale_gr1", "sale_gr3", "ebit_sale", "sale_me", "z_score", "o_score", "niq_su", "saleq_su", "ni_inc8q", "wszystkie_ceny"]}
+    licz = {k: 0 for k in ["sale_gr1", "sale_gr3", "ebit_sale", "sale_me", "z_score", "o_score", "kz_index", "niq_su", "saleq_su", "ni_inc8q", "wszystkie_ceny"]}
     for fy in LATA:
         R0, R1, R2, R3 = roczne(fy), roczne(fy - 1), roczne(fy - 2), roczne(fy - 3)
         # kwartały: do grudnia fy (serie z fy i fy-1 dla lagów r/r)
@@ -215,7 +235,9 @@ def main():
                 row["o_score"] = -O
             else:
                 row["o_score"] = ""
-            row["kz_index"] = ""  # nie zbudowano: patrz nagłówek (ppe/ltd/dcur i equity dostępne, decyzja o DebtCurrent)
+            kz = kaplan_zingales(NI, DA, R1["PPE"].get(cik), TA, me, R0["CEQ"].get(cik), R0["LTD"].get(cik),
+                                 R0["DCUR"].get(cik), R0["CASH"].get(cik), R0["DIV"].get(cik))
+            row["kz_index"] = "" if kz is None else kz
             # kwartalne SUE: indeks kwartału = 4*fy + q (Q4 fy = 4*fy+4)
             wk = kw.get(cik, {})
             idx = sorted(i for i in wk if i <= 4 * fy + 4)
@@ -252,7 +274,7 @@ def main():
         for r in wiersze:
             w.writerow({k: r.get(k, "") for k in cols})
     pokr = {"wierszy_firma_rok": len(wiersze), "pokrycie_niepuste": licz,
-            "uwaga": "kz_index niezbudowany (PP&E/dług dołączone jako surowe kolumny ppe/ltd/dcur); cena_cze = nominalna (close x późniejsze splity); dolar_vol_m = close x volume czerwca"}
+            "uwaga": "kz_index zbudowany (211 wierszy: brak DebtCurrent wyklucza); cena_cze = nominalna (close x późniejsze splity); dolar_vol_m = close x volume czerwca"}
     json.dump(pokr, open(OUT / "pokrycie.json", "w"), indent=1)
     print(json.dumps(pokr, indent=1))
 

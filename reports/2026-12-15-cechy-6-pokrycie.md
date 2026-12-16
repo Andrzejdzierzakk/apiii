@@ -17,7 +17,7 @@ Klucz: (cik, fy). Formowanie: czerwiec fy+1. Cena = zamknięcie czerwca fy+1 NOM
 | niq_su | 9 291 | SUE kwartalny, Q4 = FY − (Q1+Q2+Q3) |
 | saleq_su | 9 112 | jak wyżej dla przychodów |
 | ni_inc8q | 9 291 | liczba wzrostów NI r/r w 8 kwartałach |
-| **kz_index** | **0** | **NIE zbudowano**: ppe 42 126, ltd 18 109, dcur 3 893 dostępne; kapitał własny w cache (`StockholdersEquity_<y>`); otwarta decyzja o braku DebtCurrent |
+| **kz_index** | **211** | **ZBUDOWANY 16.12** (Kaplan-Zingales); brak DebtCurrent wyklucza wiersz (decyzja użytkownika); wąskie gardło: DebtCurrent w 6 828 z 105 886 firma-rok w cache [PRZETESTOWANE] |
 
 Ceny: 38 767 wierszy ma cenę czerwca (nominalną) i dolarowy wolumen `dolar_vol_m`; 28 491 ma ME > 0. Wartości z `data/features/pokrycie.json` po aktualizacji 16.12 [PRZETESTOWANE].
 Wiersze z ceną nominalną <5 USD: 30 593 z 38 767 (przy cenie skorygowanej o splity: 34 481); 4 292 wierszy zmienia stronę progu [PRZETESTOWANE].

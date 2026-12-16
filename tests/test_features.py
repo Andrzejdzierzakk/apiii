@@ -99,5 +99,29 @@ class SplitFactorPoprawka(unittest.TestCase):
         self.assertAlmostEqual(self.f(sp, 2014), 4.0)
 
 
+class KaplanZingales(unittest.TestCase):
+    """kz_index: wzór Lamont-Polk-Saa-Requejo; wartość oczekiwana liczona ręcznie w teście (nie przez funkcję)."""
+
+    def setUp(self):
+        self.kz = bf.kaplan_zingales
+
+    def test_znana_wartosc(self):
+        # CF=(10+5)/100=0,15; Q=(1000+500-400)/1000=1,1; Lev=250/650; Div=2/100; Cash=30/100
+        oczek = -1.002 * 0.15 + 0.283 * 1.1 + 3.139 * (250 / 650) - 39.368 * 0.02 - 1.315 * 0.30
+        wynik = self.kz(10, 5, 100, 1000, 500, 400, 200, 50, 30, -2)  # dywidenda ujemna w XBRL: bierzemy modu
+        self.assertAlmostEqual(wynik, oczek, places=9)
+
+    def test_brak_skladnika_daje_none(self):
+        self.assertIsNone(self.kz(10, 5, 100, 1000, 500, 400, 200, None, 30, 2))
+        self.assertIsNone(self.kz(10, None, 100, 1000, 500, 400, 200, 50, 30, 2))
+
+    def test_zerowy_ppe_i_ta(self):
+        self.assertIsNone(self.kz(10, 5, 0, 1000, 500, 400, 200, 50, 30, 2))
+        self.assertIsNone(self.kz(10, 5, 100, 0, 500, 400, 200, 50, 30, 2))
+
+    def test_zadluzenie_zerowe_i_kapital_ujemny(self):
+        self.assertIsNone(self.kz(10, 5, 100, 1000, 500, -300, 0, 0, 30, 2))
+
+
 if __name__ == "__main__":
     unittest.main()
