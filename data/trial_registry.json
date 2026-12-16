@@ -35,7 +35,7 @@
    "nazwa": "bm_v3_pit",
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-bm_v3_pit.json",
-   "uwaga": ""
+   "uwaga": "UNIEWAŻNIONA 16.12: parametry skryptu bm_test_v3 różnią się od pre-rejestracji (bramka prereg_gate odrzuca); wyniki nieważne, nie do wniosków. Liczona w N (korekta na wielokrotne testy)."
   },
   {
    "id": 43,
@@ -56,7 +56,7 @@
    "nazwa": "bm_broad_filtr_glowny",
    "data": "2026-12-15",
    "prereg": "data/prereg/2026-12-15-bm_broad_filtr_glowny.json",
-   "uwaga": "NIEURUCHOMIONA: zastąpiona próbą #46 po red-team (zmiana kodu = nowa wersja potoku). Liczona w N dla ostrożności."
+   "uwaga": "UNIEWAŻNIONA 16.12: parametry skryptu broad_test różnią się od pre-rejestracji (bramka odrzuca); próba NIEURUCHOMIONA po red-team (zastąpiona #46). Liczona w N. Wcześniej: zastąpiona próbą #46 po red-team (zmiana kodu = nowa wersja potoku)."
   },
   {
    "id": 46,
