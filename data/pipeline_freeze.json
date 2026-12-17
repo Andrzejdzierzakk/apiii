@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v27",
+ "wersja": "pipeline-v29",
  "data": "2026-12-17",
  "zgodne_z": {
   "pipeline-v8": {
@@ -82,10 +82,10 @@
    "zmienione_pliki": {}
   }
  },
- "git_head_przed_zamrozeniem": "3a8001a16b757f45192949a484284e18ff1cca0f",
+ "git_head_przed_zamrozeniem": "5a4b14f8d223094931942521d4d97317a6882ade",
  "testy": "OK",
  "pliki": {
-  "scripts/kz_test.py": "04f5bdba8fd71a4243f5468f98255263b0bad10f5f2586c5c47625eaa1947ed5",
+  "scripts/kz_test.py": "aaca51f95a6d3c3f164382070bb4176b252e8048fce9d2063c90e1543c50951c",
   "scripts/build_features_6.py": "6692c54ec9e6019deb280e9eb5efe00a60eb03ddc8a9f8485d31a1d1d9624e55",
   "scripts/build_kz_pit.py": "edb6bf546afd3186004c2a9f9f1d07e073aa6864ac31b84946e9679fd2e39384",
   "scripts/fetch_companyfacts.py": "6c945846d593b8c0aa0b808ebf4dd7fa92eb2f9fa1df96b56e1bf6de3638d196",
