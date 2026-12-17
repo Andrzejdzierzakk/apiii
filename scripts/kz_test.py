@@ -46,11 +46,11 @@ import trial_registry  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 CSV = ROOT / "data" / "features" / "firm_year_features.csv"
 KZ_CSV = ROOT / "data" / "features" / "kz_pit.csv"
-PREREG = ROOT / "data" / "prereg" / "2026-12-17-kz_index_v5_D.json"
+PREREG = ROOT / "data" / "prereg" / "2026-12-17-kz_index_v6_D.json"
 SEC_META = ROOT / "data" / "cache" / "2026-12-15" / "sec_meta.json"
 
 # Dokładnie jak w pre-rejestracji (prereg_gate porównuje słowniki).
-PARAMS = {"test": "kz_index_v5_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
+PARAMS = {"test": "kz_index_v6_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
           "fy_zakres": [2010, 2022], "trzymanie_mies": 12, "rebalans": "roczny", "kwintyle": 5,
           "winsoryzacja_zwrotow_mies": [0.01, 0.99], "winsoryzacja_kz": None, "filtr_glowny": "FILTR_GLOWNY",
           "podokresy": ["2011-2016", "2017-2023"], "okno_konca": "2024-06", "holdout_2025plus": "nietknięty",
@@ -64,7 +64,8 @@ PARAMS = {"test": "kz_index_v5_D", "cecha": "kz_index_pit", "kierunek": -1, "for
           "sd_zalozone_pp": 3.2, "koszt_rt_pp": 0.2,
           "mde_metoda": "roczna: mde_roczny(3.2, 13) konserwatywne (prog sukcesu); mde_roczny(3.2/sqrt(12), 13) opcja",
           "kill_switch": {"min_lat": 8, "max_pominietych_lat": 2, "min_na_kwintyl": 3},
-          "wykluczenie_sic": [6000, 6999], "dlug_brak_tagow": "0 gdy spółka nie ma żadnego tagu długu [ZAŁOŻENIE]",
+          "wykluczenie_sic": [6000, 6999], "dlug_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT długu)",
+          "dywidendy_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT dywidend; bez zer)", "me_akcje": "akcje PIT x splity (zgłoszenie, 1 lipca) przed ceną nominalną czerwca",
           "fye": "koniec roku fy lub (fy+1 i miesiąc <= 2)", "bootstrap": "centrowany pod H0 (boot.py, pipeline-v24)"}
 
 KIERUNEK = -1

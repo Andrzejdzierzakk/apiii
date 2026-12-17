@@ -88,28 +88,45 @@ def stan(cik, tag, fy, cutoff):
     return max(rs, key=lambda r: (r["end"], r["filed"]))["val"]
 
 
-def akcje(cik, cutoff):
+def akcje(cik, cutoff, ticker, fy):
+    """Akcje PIT skorygowane o splity między zgłoszeniem a 30.06 fy+1 (#61): splity z datą > dzień zgłoszenia i < 1 lipca.
+    Spójne z ceną nominalną czerwca (ceny_czerwiec mnoży tylko splity od 1 lipca)."""
     for tag in ("CommonStockSharesOutstanding", "EntityCommonStockSharesOutstanding"):
         rs = rek(cik, tag, cutoff)
         if rs:
             rs = [r for r in rs if r.get("end") and r["end"] <= cutoff]
             if rs:
-                return max(rs, key=lambda r: (r["end"], r["filed"]))["val"]
+                best = max(rs, key=lambda r: (r["end"], r["filed"]))
+                return best["val"] * split_akcji(ticker, best["filed"], fy + 1)
     return None
 
 
-def bez_tagow(cik, tagi):
-    d = facts(cik)
-    return d is not None and all(not d.get("facts", {}).get(t) for t in tagi)
+def split_akcji(ticker, filed, rok):
+    """Iloczyn stosunków splitów Yahoo o dacie w (filed, 1 lipca rok]; 1.0 gdy brak danych."""
+    if not ticker:
+        return 1.0
+    f = b6.YF / f"{ticker}.json"
+    if not f.exists():
+        return 1.0
+    try:
+        r = json.loads(f.read_text(encoding="utf-8"))["chart"]["result"][0]
+    except Exception:
+        return 1.0
+    from datetime import datetime, timezone
+    t0 = datetime.fromisoformat(filed).replace(tzinfo=timezone.utc).timestamp() + 86400
+    t1 = datetime(rok, 7, 1, tzinfo=timezone.utc).timestamp()
+    F = 1.0
+    for sp in ((r.get("events") or {}).get("splits") or {}).values():
+        d = float(sp.get("date") or 0)
+        if t0 <= d < t1:
+            num, den = float(sp.get("numerator") or 0), float(sp.get("denominator") or 0)
+            if num > 0 and den > 0:
+                F *= num / den
+    return F
 
 
 def dywidendy(cik, fy, cutoff):
-    d = facts(cik)
-    if d is None:
-        return None
-    brak_tagow = bez_tagow(cik, TAG_DIV)
-    if brak_tagow:
-        return 0.0
+    """#61: brak zgłoszenia dywidend PIT -> None (wiersz wykluczony); zera nie wpisujemy."""
     for t in TAG_DIV:
         v = przeplyw(cik, [t], fy, cutoff)
         if v is not None:
@@ -141,13 +158,9 @@ def wiersz(cik, ticker, fy):
     dcur = stan(cik, "DebtCurrent", fy, cutoff)
     if dcur is None:
         dcur = stan(cik, "LongTermDebtCurrent", fy, cutoff)
-    # [ZAŁOŻENIE #60] spółka bez ŻADNEGO tagu długu w companyfacts -> dług 0 (jak dywidendy); tag jest, brak PIT -> wykluczona
-    if bez_tagow(cik, TAG_DLUGU):
-        ltdn = 0.0 if ltdn is None else ltdn
-        dcur = 0.0 if dcur is None else dcur
     cash = stan(cik, "CashAndCashEquivalentsAtCarryingValue", fy, cutoff)
     div = dywidendy(cik, fy, cutoff)
-    sh = akcje(cik, cutoff)
+    sh = akcje(cik, cutoff, ticker, fy)
     cz = b6.ceny_czerwiec(ticker, fy + 1) if ticker else None
     p = cz["cena_nom"] if cz else None
     me = p * sh if (p and sh) else None
