@@ -1,0 +1,124 @@
+{
+ "_meta": {
+  "prereg": "/home/user/apiii/data/prereg/2026-12-17-kz_index_v9_D.json",
+  "sha256": "fbf294b972026d72bad6c6528715e899280da264acbf99720c2349ba6f861e76",
+  "proba_nr": 64,
+  "pipeline": null,
+  "parametry": {
+   "test": "kz_index_v9_D",
+   "cecha": "kz_index_pit",
+   "kierunek": -1,
+   "formowanie": "czerwiec fy+1",
+   "fy_zakres": [
+    2010,
+    2022
+   ],
+   "trzymanie_mies": 12,
+   "rebalans": "roczny",
+   "kwintyle": 5,
+   "winsoryzacja_zwrotow_mies": [
+    0.01,
+    0.99
+   ],
+   "winsoryzacja_kz": null,
+   "filtr_glowny": "FILTR_GLOWNY",
+   "podokresy": [
+    "2011-2016",
+    "2017-2023"
+   ],
+   "okno_konca": "2024-06",
+   "holdout_2025plus": "nietknięty",
+   "pit": "companyfacts: wartości z filed <= 30.06 roku formowania; przepływy okres 350-380 dni, koniec w roku fy",
+   "definicja_D": "DebtCurrent (a gdy brak LongTermDebtCurrent) + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
+   "akcje": "CommonStockSharesOutstanding lub dei:EntityCommonStockSharesOutstanding, koniec <= cutoff, zgłoszone <= cutoff",
+   "koszt_zysku": "zysk = kierunek*spread - koszt (kierunek wchodzi przed kosztem)",
+   "holm": "p_holm = min(1, m*p_boot), m = 64 (stała: wszystkie próby do #64 włącznie)",
+   "robust": "srednia bez najlepszego roku > 0 oraz bez 2 najlepszych lat > 0",
+   "sd_zalozone_pp": 3.2,
+   "koszt_rt_pp": 0.2,
+   "mde_metoda": "roczna: mde_roczny(3.2, 11) konserwatywne (prog sukcesu, najmniejsza dopuszczalna liczba lat); mde_roczny(3.2/sqrt(12), 11) opcja",
+   "kill_switch": {
+    "min_lat": 11,
+    "max_pominietych_lat": 2,
+    "min_na_kwintyl": 3
+   },
+   "ograniczenie_selekcji": "wykluczenie braków długu/dywidend PIT nie jest losowe; wynik dotyczy podzbioru spółek z pełnymi danymi",
+   "wykluczenie_sic": [
+    6000,
+    6999
+   ],
+   "sic_pusty": "nie wykluczona (nieznany SIC; liczba raportowana)",
+   "uniwersum": "spółki notowane dziś (survivorship); wykluczone spółki bez 12 pełnych miesięcy zwrotów",
+   "dlug_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT długu)",
+   "dywidendy_brak_tagow": "brak wszystkich 5 tagów dywidend w companyfacts -> 0 [ZAŁOŻENIE: niepłacąca]; tag jest, brak zgłoszenia PIT -> wiersz wykluczony",
+   "me_akcje": "akcje PIT x splity (zgłoszenie, 1 lipca) przed ceną nominalną czerwca",
+   "fye": "koniec roku fy lub (fy+1 i miesiąc <= 2)",
+   "bootstrap": "centrowany pod H0 (boot.py, pipeline-v24)"
+  },
+  "liczba_prob_holm": 64
+ },
+ "lata_formowania": [
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023
+ ],
+ "pominiete_lata": {},
+ "miesiecy": 156,
+ "lat": 13,
+ "srednia_roczna_netto_pp_mies": 0.0716,
+ "srednia_roczna_brutto_pp_mies": 0.0882,
+ "nw_t_netto": 0.331,
+ "nw_prog_t": 2.179,
+ "df": 12,
+ "bootstrap": {
+  "srednia": 0.07157338595022347,
+  "p_boot": 0.7232,
+  "ci95": [
+   -0.29295645746946086,
+   0.4546211024545434
+  ],
+  "lat": 13,
+  "blok_lat": 1,
+  "rozstrzygajace": true
+ },
+ "p_holm": 1.0,
+ "robust": {
+  "bez_najlepszego_roku": -0.05,
+  "bez_dwoch_najlepszych_lat": -0.1408
+ },
+ "podokresy": {
+  "2011-2016": {
+   "lat": 6,
+   "srednia_roczna_netto_pp_mies": 0.1032,
+   "dodatni_zysk": true
+  },
+  "2017-2023": {
+   "lat": 7,
+   "srednia_roczna_netto_pp_mies": 0.0445,
+   "dodatni_zysk": true
+  }
+ },
+ "warunki": {
+  "zysk_dodatni_w_obu_podokresach": true,
+  "t_NW_ponad_prog": false,
+  "boot_p_ponizej_0.05": false,
+  "holm_p_ponizej_0.05": false,
+  "efekt_ponad_MDE_konserw": false,
+  "robust_bez_najlepszego_roku_dodatni": false,
+  "robust_bez_dwoch_najlepszych_lat_dodatni": false,
+  "boot_rozstrzygajace": true
+ },
+ "MDE_pp_mies_konserw": 2.96,
+ "MDE_pp_mies_opt": 0.85,
+ "werdykt": "NIEROZSTRZYGNIĘTE"
+}
