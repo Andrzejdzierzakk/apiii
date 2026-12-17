@@ -27,6 +27,7 @@ TAGI = {
         "PaymentsOfDividendsCommonStock", "Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
         "SalesRevenueNet", "OperatingIncomeLoss", "Liabilities", "LiabilitiesCurrent", "AssetsCurrent",
         "RetainedEarningsAccumulatedDeficit", "ShortTermBorrowings", "CommonStockSharesOutstanding",
+        "DividendsCommonStockCash", "DividendsCommonStock", "PaymentsOfOrdinaryDividends",
     ],
     "dei": ["EntityCommonStockSharesOutstanding"],
 }

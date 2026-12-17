@@ -27,7 +27,9 @@ CSV_IN = ROOT / "data" / "features" / "firm_year_features.csv"
 CF = ROOT / "data" / "cache" / "2026-12-16" / "companyfacts"
 CSV_OUT = ROOT / "data" / "features" / "kz_pit.csv"
 FORMY_ROCZNE = ("10-K", "20-F", "40-F")
-TAG_DIV = ["PaymentsOfDividends", "PaymentsOfDividendsCommonStock"]
+TAG_DIV = ["PaymentsOfDividends", "PaymentsOfDividendsCommonStock", "DividendsCommonStockCash",
+           "DividendsCommonStock", "PaymentsOfOrdinaryDividends"]
+TAG_DLUGU = ["DebtCurrent", "LongTermDebtCurrent", "LongTermDebtNoncurrent", "LongTermDebt", "ShortTermBorrowings"]
 TAG_DA = ["DepreciationDepletionAndAmortization", "DepreciationAndAmortization",
           "DepreciationAmortizationAndAccretionNet"]
 
@@ -52,6 +54,12 @@ def rek(cik, tag, cutoff):
     return [r for r in lista if r.get("filed") and r["filed"] <= cutoff and r.get("jedn") in ("USD", "shares")]
 
 
+def fy_ok(end, fy):
+    """Koniec okresu należy do roku fy; FYE w styczniu/lutym roku fy+1 liczy się jako fy (17.12, red-team #59)."""
+    y, m = int(end[:4]), int(end[5:7])
+    return y == fy or (y == fy + 1 and m <= 2)
+
+
 def _dni(r):
     return (date.fromisoformat(r["end"]) - date.fromisoformat(r["start"])).days
 
@@ -62,7 +70,7 @@ def przeplyw(cik, tagi, fy, cutoff):
         if rs is None or not rs:
             continue
         rs = [r for r in rs if r.get("start") and r.get("end") and 350 <= _dni(r) <= 380
-              and r.get("form", "").startswith(FORMY_ROCZNE) and r["end"][:4] == str(fy)]
+              and r.get("form", "").startswith(FORMY_ROCZNE) and fy_ok(r["end"], fy)]
         if rs:
             best = max(rs, key=lambda r: (r["end"], r["filed"]))
             return best["val"]
@@ -74,7 +82,7 @@ def stan(cik, tag, fy, cutoff):
     if not rs:
         return None
     rs = [r for r in rs if not r.get("start") and r.get("end") and r.get("form", "").startswith(FORMY_ROCZNE)
-          and r["end"][:4] == str(fy)]
+          and fy_ok(r["end"], fy)]
     if not rs:
         return None
     return max(rs, key=lambda r: (r["end"], r["filed"]))["val"]
@@ -90,11 +98,16 @@ def akcje(cik, cutoff):
     return None
 
 
+def bez_tagow(cik, tagi):
+    d = facts(cik)
+    return d is not None and all(not d.get("facts", {}).get(t) for t in tagi)
+
+
 def dywidendy(cik, fy, cutoff):
     d = facts(cik)
     if d is None:
         return None
-    brak_tagow = all(not d.get("facts", {}).get(t) for t in TAG_DIV)
+    brak_tagow = bez_tagow(cik, TAG_DIV)
     if brak_tagow:
         return 0.0
     for t in TAG_DIV:
@@ -128,6 +141,10 @@ def wiersz(cik, ticker, fy):
     dcur = stan(cik, "DebtCurrent", fy, cutoff)
     if dcur is None:
         dcur = stan(cik, "LongTermDebtCurrent", fy, cutoff)
+    # [ZAŁOŻENIE #60] spółka bez ŻADNEGO tagu długu w companyfacts -> dług 0 (jak dywidendy); tag jest, brak PIT -> wykluczona
+    if bez_tagow(cik, TAG_DLUGU):
+        ltdn = 0.0 if ltdn is None else ltdn
+        dcur = 0.0 if dcur is None else dcur
     cash = stan(cik, "CashAndCashEquivalentsAtCarryingValue", fy, cutoff)
     div = dywidendy(cik, fy, cutoff)
     sh = akcje(cik, cutoff)

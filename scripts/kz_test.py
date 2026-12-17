@@ -46,10 +46,11 @@ import trial_registry  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 CSV = ROOT / "data" / "features" / "firm_year_features.csv"
 KZ_CSV = ROOT / "data" / "features" / "kz_pit.csv"
-PREREG = ROOT / "data" / "prereg" / "2026-12-16-kz_index_v4_D.json"
+PREREG = ROOT / "data" / "prereg" / "2026-12-17-kz_index_v5_D.json"
+SEC_META = ROOT / "data" / "cache" / "2026-12-15" / "sec_meta.json"
 
 # Dokładnie jak w pre-rejestracji (prereg_gate porównuje słowniki).
-PARAMS = {"test": "kz_index_v4_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
+PARAMS = {"test": "kz_index_v5_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
           "fy_zakres": [2010, 2022], "trzymanie_mies": 12, "rebalans": "roczny", "kwintyle": 5,
           "winsoryzacja_zwrotow_mies": [0.01, 0.99], "winsoryzacja_kz": None, "filtr_glowny": "FILTR_GLOWNY",
           "podokresy": ["2011-2016", "2017-2023"], "okno_konca": "2024-06", "holdout_2025plus": "nietknięty",
@@ -62,7 +63,9 @@ PARAMS = {"test": "kz_index_v4_D", "cecha": "kz_index_pit", "kierunek": -1, "for
           "robust": "srednia bez najlepszego roku > 0 oraz bez 2 najlepszych lat > 0",
           "sd_zalozone_pp": 3.2, "koszt_rt_pp": 0.2,
           "mde_metoda": "roczna: mde_roczny(3.2, 13) konserwatywne (prog sukcesu); mde_roczny(3.2/sqrt(12), 13) opcja",
-          "kill_switch": {"min_lat": 8, "max_pominietych_lat": 2, "min_na_kwintyl": 3}}
+          "kill_switch": {"min_lat": 8, "max_pominietych_lat": 2, "min_na_kwintyl": 3},
+          "wykluczenie_sic": [6000, 6999], "dlug_brak_tagow": "0 gdy spółka nie ma żadnego tagu długu [ZAŁOŻENIE]",
+          "fye": "koniec roku fy lub (fy+1 i miesiąc <= 2)", "bootstrap": "centrowany pod H0 (boot.py, pipeline-v24)"}
 
 KIERUNEK = -1
 MDE_PP_OPT = round(mdemod.mde_roczny(3.2 / 12 ** 0.5, 13), 2)  # iid w obrębie roku [ZAŁOŻENIE]
@@ -102,11 +105,26 @@ def wczytaj_wiersze():
     return wiersze
 
 
+SIC_LOW, SIC_HIGH = PARAMS["wykluczenie_sic"]
+_META = None
+
+
+def finanse(cik):
+    """True gdy SIC spółki w 6000-6999 (sec_meta); brak SIC -> False (liczba braków raportowana)."""
+    global _META
+    if _META is None:
+        _META = json.loads(SEC_META.read_text(encoding="utf-8"))
+    sic = _META.get(str(int(cik)), {}).get("sic")
+    return sic is not None and SIC_LOW <= int(sic) <= SIC_HIGH
+
+
 def przekroj_roku(Y, wiersze, cache):
-    """Lista (kz_pit, mon, ticker) przefiltrowanych spółek z kz_pit dla formowania czerwiec Y."""
+    """Lista (kz_pit, mon, ticker) przefiltrowanych spółek z kz_pit dla formowania czerwiec Y (bez finansów)."""
     cand = []
     for r in wiersze:
         if int(r["fy"]) + 1 != Y or r["cena_cze"] == "" or r["dolar_vol_m"] == "":
+            continue
+        if finanse(r["cik"]):
             continue
         cand.append((float(r["cena_cze"]), float(r["dolar_vol_m"]), r))
     przefiltrowane = filters.wybierz(cand)

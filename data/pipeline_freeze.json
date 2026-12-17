@@ -1,6 +1,6 @@
 {
- "wersja": "pipeline-v23",
- "data": "2026-12-16",
+ "wersja": "pipeline-v24",
+ "data": "2026-12-17",
  "zgodne_z": {
   "pipeline-v8": {
    "powod": "Awaria ZeroDivisionError (adjclose=0) w calibrate_momentum przed zapisem jakichkolwiek wyników testu bm_broad; zmiana to wyłącznie ochrona przed dzieleniem przez zero (calibrate_momentum, broad_test), bez zmiany definicji testu, filtra, parametrów ani kryterium prereg #46",
@@ -82,7 +82,7 @@
    "zmienione_pliki": {}
   }
  },
- "git_head_przed_zamrozeniem": "d86e88501a11c44373d44b3e7e764f1f996e7dc5",
+ "git_head_przed_zamrozeniem": "46b01ae417334ddaed238e078461c64402dba97f",
  "testy": "OK",
  "pliki": {
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
@@ -94,7 +94,7 @@
   "scripts/mde.py": "95d351c821ce38056214a8ce17c058c793b5f4e296919de9b4f66284a66b44c8",
   "scripts/verify_quotes.py": "1ef88308a358fd746a3e99cd10748b34ab651f71a5e044915cdefd4c6980a7d6",
   "scripts/trial_registry.py": "b0c93e629b253b6be303ea40a36a74c018a6f6650e98c4328875446c95d8de50",
-  "scripts/boot.py": "3e51ceaa02f323a7db4d903974ea73b5a5349bdf78c6ac826aed8c7fdd229ee4",
+  "scripts/boot.py": "590863b2a8c14a9e109ec10679f58ebeb3dca57235d58b6219eedbd2079efffd",
   "scripts/prereg_gate.py": "b0858bbc4a46a74b5ce4ca4fd25448af67b084fbab5420f26bc05a3caa7f476a",
   "scripts/prereg.py": "ccf71614e9d3f7569ee25255970a4c9a5a42fbeabce0c542a1dedefec94621c1",
   "scripts/deflate.py": "7b6a45dd116f1197007550e6e999b0a45bc205ba15c996056de155a62f0e1aef",
