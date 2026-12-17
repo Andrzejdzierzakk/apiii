@@ -148,7 +148,7 @@
    "nazwa": "kz_index_v2_D",
    "data": "2026-12-16",
    "prereg": "data/prereg/2026-12-16-kz_index_v2_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA przed uruchomieniem (wątek kz, 17.12); nie uruchomiona.",
    "sha256": "4f8c5a5b728e9d10564b222bf6e329d2c49cd6fb8959d0c277c84f59eaa36511"
   },
   {
@@ -156,7 +156,7 @@
    "nazwa": "kz_index_v3_D",
    "data": "2026-12-16",
    "prereg": "data/prereg/2026-12-16-kz_index_v3_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA przed uruchomieniem (wątek kz, 17.12); nie uruchomiona.",
    "sha256": "92389b37e5293c4b04556c6243b87aa7611086a30d10ed675db8171b4534ca50"
   },
   {
@@ -164,7 +164,7 @@
    "nazwa": "kz_index_v4_D",
    "data": "2026-12-16",
    "prereg": "data/prereg/2026-12-16-kz_index_v4_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA przed uruchomieniem (wątek kz, 17.12); nie uruchomiona.",
    "sha256": "54043b39b91eaf93f3e005dae513934181abf98f247938a1d76b343214ea7d07"
   },
   {
@@ -172,7 +172,7 @@
    "nazwa": "kz_index_v5_D",
    "data": "2026-12-17",
    "prereg": "data/prereg/2026-12-17-kz_index_v5_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA przed uruchomieniem (wątek kz, 17.12); nie uruchomiona.",
    "sha256": "5a09024d2acddfc0c979269b451d2fa8c392369f29e262c299e4f6f2ffaf9582"
   },
   {
@@ -180,7 +180,7 @@
    "nazwa": "kz_index_v6_D",
    "data": "2026-12-17",
    "prereg": "data/prereg/2026-12-17-kz_index_v6_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA przed uruchomieniem (wątek kz, 17.12); nie uruchomiona.",
    "sha256": "582d7f81673fe1f30f4e66ea6932b5bb3a4b28ed70e2b3004d9cc9592984b115"
   },
   {
@@ -188,7 +188,7 @@
    "nazwa": "kz_index_v7_D",
    "data": "2026-12-17",
    "prereg": "data/prereg/2026-12-17-kz_index_v7_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA przed uruchomieniem (wątek kz, 17.12); nie uruchomiona.",
    "sha256": "422eb11b6cd0bf1c46be9b3f97bf321bbdd89ae09eea9ed6162a6ce3ce7a9ad3"
   },
   {
@@ -196,7 +196,7 @@
    "nazwa": "kz_index_v8_D",
    "data": "2026-12-17",
    "prereg": "data/prereg/2026-12-17-kz_index_v8_D.json",
-   "uwaga": "",
+   "uwaga": "ZASTĄPIONA przed uruchomieniem (wątek kz, 17.12); nie uruchomiona.",
    "sha256": "0197be4fae16db6a42e6b722772fb61ed8bb8662d82ca3c33072d949529a421c"
   },
   {
@@ -204,7 +204,7 @@
    "nazwa": "kz_index_v9_D",
    "data": "2026-12-17",
    "prereg": "data/prereg/2026-12-17-kz_index_v9_D.json",
-   "uwaga": "",
+   "uwaga": "URUCHOMIONA 17.12: NIEROZSTRZYGNIĘTE (+0,07 pp/mies., t 0,33, p_boot 0,72); reports/2026-12-17-czynnik-kz-v9.md; wątek kz zamknięty.",
    "sha256": "fbf294b972026d72bad6c6528715e899280da264acbf99720c2349ba6f861e76"
   }
  ],
