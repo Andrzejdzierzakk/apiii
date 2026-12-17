@@ -15,7 +15,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/kind-maxwell-8nrvq0` (bez PR bez
 - Pliki w zamrożeniu obejmują teraz kz_test, build_kz_pit, fetch_companyfacts, build_features_6.
 
 ## 3. Ślepe zaułki
-- Własne dane SEC dla czynników o małym priorze: kosztowne (9 preregów kz), wynik nieroziwązujący (MDE 2,96 vs efekt 0,2–0,5).
+- Własne dane SEC dla czynników o małym priorze: kosztowne (9 preregów kz), wynik nierozstrzygający (MDE 2,96 vs efekt 0,2–0,5).
 - Ramki CY SEC nie mają daty `filed`; PIT wymaga `companyfacts`.
 - `scripts/titanic_test.py` WSTRZYMANY (błąd przeżycia). JKP: URL tylko z `%5B…%5D`.
 - SEC Form 4: 403 bez kontaktu w UA (użytkownik NIE zatwierdził danych osobistych). Hosty IR zablokowane (DNS).
