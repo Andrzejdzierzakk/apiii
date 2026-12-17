@@ -1,0 +1,61 @@
+{
+ "czynnik": "kz_index_v7_D",
+ "definicja": "kz_index (Kaplan-Zingales, LPS 2001) z PIT z SEC companyfacts (zgłoszenia filed <= 30.06 roku formowania; przepływy okres 350-380 dni; koniec roku fy lub fy+1 przy FYE sty-lut; akcje najnowsze <= cutoff, skorygowane o splity między zgłoszeniem a 1 lipca; ME = cena nominalna czerwca x akcje). Dług D = DebtCurrent (a gdy brak LongTermDebtCurrent) + LongTermDebtNoncurrent, bez fallbacku. Brak zgłoszenia długu lub dywidend PIT = wiersz wykluczony (bez zer; selekcja nielosowa, wynik dotyczy podzbioru). Finanse SIC 6000-6999 wykluczone. Formowanie czerwiec fy+1 (fy 2010-2022 -> 2011-2023), trzymanie 12 mies., rebalans roczny; kwintyle po FILTRZE GŁÓWNYM, progi ex ante; zwroty miesięczne adjclose winsoryzowane 1/99 per miesiąc. Zysk = kierunek*spread - koszt 0,2 pp/rok [ZAŁOŻENIE]. Bootstrap centrowany pod H0. Holm m = 62 (stała). Kill-switch: min 11 lat, max 2 pominięte. MDE konserwatywne 2,96 pp/mies. (11 lat). Holdout nietknięty. Kierunek -1. Dane kz_pit.csv sha256 prefiks 9ea1636819979f18.",
+ "kierunek": -1,
+ "zrodlo": "Lamont, Polk, Saa-Requejo (2001), https://personal.lse.ac.uk/polk/research/lps.pdf - kierunek wysoki KZ = niższe zwroty [CYTOWANE z podsumowania źródła]; współczynniki [NIEZWERYFIKOWANE]; SEC companyfacts 16-17.12, Yahoo; zastępuje #56-#61 (sprzeczny literał dywidend, Holm z count(), MDE dla 13 lat, build_features_6 poza zamrożeniem)",
+ "zapisano": "2026-12-17T15:12:04",
+ "git_head": "3a8001a16b757f45192949a484284e18ff1cca0f",
+ "kryterium": "SUKCES tylko gdy wszystkie warunki spełnione: zysk netto dodatni w obu podokresach 2011-2016 i 2017-2023; t_NW > t(df) 5%; bootstrap centrowany p<0,05; Holm p_holm = 62*p_boot < 0,05; średni roczny zysk >= MDE konserwatywne 2,96 pp/mies.; robust (bez najlepszego roku; bez 2 najlepszych lat) dodatni; >=11 lat. Inaczej NIEROZSTRZYGNIĘTE. 'Brak efektu' tylko z MDE 2,96 (opcja 0,85 przy iid w roku [ZAŁOŻENIE]).",
+ "mde_pp_mies": 2.96,
+ "parametry": {
+  "test": "kz_index_v7_D",
+  "cecha": "kz_index_pit",
+  "kierunek": -1,
+  "formowanie": "czerwiec fy+1",
+  "fy_zakres": [
+   2010,
+   2022
+  ],
+  "trzymanie_mies": 12,
+  "rebalans": "roczny",
+  "kwintyle": 5,
+  "winsoryzacja_zwrotow_mies": [
+   0.01,
+   0.99
+  ],
+  "winsoryzacja_kz": null,
+  "filtr_glowny": "FILTR_GLOWNY",
+  "podokresy": [
+   "2011-2016",
+   "2017-2023"
+  ],
+  "okno_konca": "2024-06",
+  "holdout_2025plus": "nietknięty",
+  "pit": "companyfacts: wartości z filed <= 30.06 roku formowania; przepływy okres 350-380 dni, koniec w roku fy",
+  "definicja_D": "DebtCurrent (a gdy brak LongTermDebtCurrent) + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
+  "akcje": "CommonStockSharesOutstanding lub dei:EntityCommonStockSharesOutstanding, koniec <= cutoff, zgłoszone <= cutoff",
+  "koszt_zysku": "zysk = kierunek*spread - koszt (kierunek wchodzi przed kosztem)",
+  "holm": "p_holm = min(1, m*p_boot), m = 62 (stała: wszystkie próby do #62 włącznie)",
+  "robust": "srednia bez najlepszego roku > 0 oraz bez 2 najlepszych lat > 0",
+  "sd_zalozone_pp": 3.2,
+  "koszt_rt_pp": 0.2,
+  "mde_metoda": "roczna: mde_roczny(3.2, 11) konserwatywne (prog sukcesu, najmniejsza dopuszczalna liczba lat); mde_roczny(3.2/sqrt(12), 11) opcja",
+  "kill_switch": {
+   "min_lat": 11,
+   "max_pominietych_lat": 2,
+   "min_na_kwintyl": 3
+  },
+  "ograniczenie_selekcji": "wykluczenie braków długu/dywidend PIT nie jest losowe; wynik dotyczy podzbioru spółek z pełnymi danymi",
+  "wykluczenie_sic": [
+   6000,
+   6999
+  ],
+  "dlug_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT długu)",
+  "dywidendy_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT dywidend; bez zer)",
+  "me_akcje": "akcje PIT x splity (zgłoszenie, 1 lipca) przed ceną nominalną czerwca",
+  "fye": "koniec roku fy lub (fy+1 i miesiąc <= 2)",
+  "bootstrap": "centrowany pod H0 (boot.py, pipeline-v24)"
+ },
+ "pipeline": "pipeline-v27",
+ "proba_nr": 62
+}

@@ -46,31 +46,33 @@ import trial_registry  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 CSV = ROOT / "data" / "features" / "firm_year_features.csv"
 KZ_CSV = ROOT / "data" / "features" / "kz_pit.csv"
-PREREG = ROOT / "data" / "prereg" / "2026-12-17-kz_index_v6_D.json"
+PREREG = ROOT / "data" / "prereg" / "2026-12-17-kz_index_v7_D.json"
 SEC_META = ROOT / "data" / "cache" / "2026-12-15" / "sec_meta.json"
 
 # Dokładnie jak w pre-rejestracji (prereg_gate porównuje słowniki).
-PARAMS = {"test": "kz_index_v6_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
+PARAMS = {"test": "kz_index_v7_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
           "fy_zakres": [2010, 2022], "trzymanie_mies": 12, "rebalans": "roczny", "kwintyle": 5,
           "winsoryzacja_zwrotow_mies": [0.01, 0.99], "winsoryzacja_kz": None, "filtr_glowny": "FILTR_GLOWNY",
           "podokresy": ["2011-2016", "2017-2023"], "okno_konca": "2024-06", "holdout_2025plus": "nietknięty",
           "pit": "companyfacts: wartości z filed <= 30.06 roku formowania; przepływy okres 350-380 dni, koniec w roku fy",
           "definicja_D": "DebtCurrent (a gdy brak LongTermDebtCurrent) + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
-          "dywidendy": "brak wszystkich tagów dywidend w companyfacts -> 0; tag jest, brak zgłoszenia PIT -> wykluczona",
           "akcje": "CommonStockSharesOutstanding lub dei:EntityCommonStockSharesOutstanding, koniec <= cutoff, zgłoszone <= cutoff",
           "koszt_zysku": "zysk = kierunek*spread - koszt (kierunek wchodzi przed kosztem)",
-          "holm": "p_holm = min(1, m*p_boot), m = liczba prób w rejestrze",
+          "holm": "p_holm = min(1, m*p_boot), m = 62 (stała: wszystkie próby do #62 włącznie)",
           "robust": "srednia bez najlepszego roku > 0 oraz bez 2 najlepszych lat > 0",
           "sd_zalozone_pp": 3.2, "koszt_rt_pp": 0.2,
-          "mde_metoda": "roczna: mde_roczny(3.2, 13) konserwatywne (prog sukcesu); mde_roczny(3.2/sqrt(12), 13) opcja",
-          "kill_switch": {"min_lat": 8, "max_pominietych_lat": 2, "min_na_kwintyl": 3},
+          "mde_metoda": "roczna: mde_roczny(3.2, 11) konserwatywne (prog sukcesu, najmniejsza dopuszczalna liczba lat); mde_roczny(3.2/sqrt(12), 11) opcja",
+          "kill_switch": {"min_lat": 11, "max_pominietych_lat": 2, "min_na_kwintyl": 3},
+          "ograniczenie_selekcji": "wykluczenie braków długu/dywidend PIT nie jest losowe; wynik dotyczy podzbioru spółek z pełnymi danymi",
           "wykluczenie_sic": [6000, 6999], "dlug_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT długu)",
           "dywidendy_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT dywidend; bez zer)", "me_akcje": "akcje PIT x splity (zgłoszenie, 1 lipca) przed ceną nominalną czerwca",
           "fye": "koniec roku fy lub (fy+1 i miesiąc <= 2)", "bootstrap": "centrowany pod H0 (boot.py, pipeline-v24)"}
 
 KIERUNEK = -1
-MDE_PP_OPT = round(mdemod.mde_roczny(3.2 / 12 ** 0.5, 13), 2)  # iid w obrębie roku [ZAŁOŻENIE]
-MDE_PP_KONSERW = round(mdemod.mde_roczny(3.2, 13), 2)           # próg sukcesu
+MDE_PP_OPT = round(mdemod.mde_roczny(3.2 / 12 ** 0.5, 11), 2)  # iid w obrębie roku [ZAŁOŻENIE]; 11 lat = minimum
+MDE_PP_KONSERW = round(mdemod.mde_roczny(3.2, 11), 2)           # próg sukcesu (najmniejsza dopuszczalna liczba lat)
+HOLM_M = 62                                                     # stała rodzina prób (nie count() w chwili uruchomienia)
+MIN_LAT_KZ = 11
 KOSZT_ROCZNY_PP = 0.2    # [ZAŁOŻENIE] koszt spreadu rocznie
 MIN_NA_KWINTYL = 3
 MAX_POMINIETYCH = 2
@@ -190,7 +192,7 @@ def main():
     assert ostatni <= OSTATNI_MIESIAC, f"holdout naruszony: {ostatni}"
 
     lata = sorted({Y for Y, _ in zysk})
-    if len(lata) < bootmod.MIN_LAT or len(pominiete) > MAX_POMINIETYCH:
+    if len(lata) < MIN_LAT_KZ or len(pominiete) > MAX_POMINIETYCH:
         print("KILL-SWITCH: za mało lat lub za dużo pominiętych:", pominiete)
         sys.exit(2)
 
@@ -207,7 +209,7 @@ def main():
     df = len(yearly) - 1
     prog_t = mdemod.t_crit_5pct(df)
 
-    m_proby = trial_registry.count()
+    m_proby = HOLM_M
     p_holm = min(1.0, m_proby * boot["p_boot"]) if boot is not None else 1.0
 
     usuniete_najlepszy = sorted(yearly)[:-1]

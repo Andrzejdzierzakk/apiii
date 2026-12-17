@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "pipeline_freeze.json"
 RDZEN = {"scripts/filters.py", "scripts/boot.py", "scripts/mde.py", "scripts/prereg_gate.py", "scripts/prereg.py",
          "scripts/trial_registry.py", "scripts/pipeline_freeze.py"}
-FROZEN = ["scripts/kz_test.py", "scripts/build_kz_pit.py", "scripts/fetch_companyfacts.py", "scripts/bm_test_20y.py", "scripts/bm_test_v2.py", "scripts/bm_test_v3.py", "scripts/issuance_test.py",
+FROZEN = ["scripts/kz_test.py", "scripts/build_features_6.py", "scripts/build_kz_pit.py", "scripts/fetch_companyfacts.py", "scripts/bm_test_20y.py", "scripts/bm_test_v2.py", "scripts/bm_test_v3.py", "scripts/issuance_test.py",
           "scripts/audit_issuance.py", "scripts/calibrate_momentum.py", "scripts/mde.py", "scripts/verify_quotes.py",
           "scripts/trial_registry.py", "scripts/boot.py", "scripts/prereg_gate.py", "scripts/prereg.py", "scripts/deflate.py", "scripts/filters.py", "scripts/broad_test.py", "scripts/fm_test.py", "scripts/momentum_all.py", "scripts/gpa_test.py", "scripts/kompozyt_test.py", "tests/test_pipeline.py"]
 
