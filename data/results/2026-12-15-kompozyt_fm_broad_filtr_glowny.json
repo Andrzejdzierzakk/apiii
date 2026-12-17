@@ -5,7 +5,7 @@
    "sha256": "30842f31894992d4223457e4e8974f2b7be587017de5f475b1ce4a94d2503e88",
    "proba_nr": 50
   },
-  "pipeline": "pipeline-v23",
+  "pipeline": "pipeline-v30",
   "parametry": {
    "test": "kompozyt_fm_broad",
    "skladniki": {
@@ -102,7 +102,7 @@
     "miesiecy": 120,
     "lat": 10,
     "n_efektywne_Kisha": 107.0,
-    "boot_p": 0.0444,
+    "boot_p": 0.0229,
     "boot_ci95_pp": [
      0.0221,
      1.1688
@@ -117,7 +117,7 @@
     "miesiecy": 72,
     "lat": 6,
     "n_efektywne_Kisha": 70.3,
-    "boot_p": 0.0034,
+    "boot_p": 0.0018,
     "boot_ci95_pp": [
      0.8669,
      3.9394
@@ -132,7 +132,7 @@
     "miesiecy": 192,
     "lat": 16,
     "n_efektywne_Kisha": 157.3,
-    "boot_p": 0.0004,
+    "boot_p": 0.0003,
     "boot_ci95_pp": [
      0.6228,
      2.6887
@@ -148,7 +148,7 @@
     "MDE_pp_mies_80pct": 0.7075,
     "miesiecy": 120,
     "lat": 10,
-    "boot_p": 0.0138,
+    "boot_p": 0.0078,
     "boot_ci95_pp": [
      0.1436,
      1.0516
@@ -162,7 +162,7 @@
     "MDE_pp_mies_80pct": 2.6027,
     "miesiecy": 72,
     "lat": 6,
-    "boot_p": 0.0034,
+    "boot_p": 0.0032,
     "boot_ci95_pp": [
      0.7488,
      3.833
@@ -176,7 +176,7 @@
     "MDE_pp_mies_80pct": 1.1778,
     "miesiecy": 192,
     "lat": 16,
-    "boot_p": 0.0,
+    "boot_p": 0.0014,
     "boot_ci95_pp": [
      0.5254,
      2.0646
@@ -231,7 +231,7 @@
     "miesiecy": 120,
     "lat": 10,
     "n_efektywne_Kisha": 107.0,
-    "boot_p": 0.5684,
+    "boot_p": 0.5168,
     "boot_ci95_pp": [
      -0.6776,
      0.2451
@@ -246,7 +246,7 @@
     "miesiecy": 72,
     "lat": 6,
     "n_efektywne_Kisha": 70.3,
-    "boot_p": 0.1454,
+    "boot_p": 0.1601,
     "boot_ci95_pp": [
      -0.16,
      2.2657
@@ -261,7 +261,7 @@
     "miesiecy": 192,
     "lat": 16,
     "n_efektywne_Kisha": 157.3,
-    "boot_p": 0.3112,
+    "boot_p": 0.2945,
     "boot_ci95_pp": [
      -0.2522,
      1.2964
@@ -277,7 +277,7 @@
     "MDE_pp_mies_80pct": 0.6492,
     "miesiecy": 120,
     "lat": 10,
-    "boot_p": 0.791,
+    "boot_p": 0.7379,
     "boot_ci95_pp": [
      -0.496,
      0.271
@@ -291,7 +291,7 @@
     "MDE_pp_mies_80pct": 2.2861,
     "miesiecy": 72,
     "lat": 6,
-    "boot_p": 0.1322,
+    "boot_p": 0.1517,
     "boot_ci95_pp": [
      -0.1374,
      2.193
@@ -305,7 +305,7 @@
     "MDE_pp_mies_80pct": 0.9259,
     "miesiecy": 192,
     "lat": 16,
-    "boot_p": 0.3248,
+    "boot_p": 0.3234,
     "boot_ci95_pp": [
      -0.2146,
      0.8953
@@ -343,7 +343,7 @@
     "MDE_pp_mies_80pct": 1.1677,
     "miesiecy": 120,
     "lat": 10,
-    "boot_p": 0.0262,
+    "boot_p": 0.0369,
     "boot_ci95_pp": [
      -1.5845,
      -0.0854
@@ -357,7 +357,7 @@
     "MDE_pp_mies_80pct": 2.4129,
     "miesiecy": 72,
     "lat": 6,
-    "boot_p": 0.1154,
+    "boot_p": 0.1283,
     "boot_ci95_pp": [
      -0.2379,
      2.3253
@@ -371,7 +371,7 @@
     "MDE_pp_mies_80pct": 1.1324,
     "miesiecy": 192,
     "lat": 16,
-    "boot_p": 0.7214,
+    "boot_p": 0.734,
     "boot_ci95_pp": [
      -0.9315,
      0.6673
@@ -387,7 +387,7 @@
     "MDE_pp_mies_80pct": 1.1864,
     "miesiecy": 120,
     "lat": 10,
-    "boot_p": 0.107,
+    "boot_p": 0.1143,
     "boot_ci95_pp": [
      -0.1267,
      1.4872
@@ -401,7 +401,7 @@
     "MDE_pp_mies_80pct": 1.6983,
     "miesiecy": 72,
     "lat": 6,
-    "boot_p": 0.1992,
+    "boot_p": 0.1903,
     "boot_ci95_pp": [
      -0.7479,
      0.1811
@@ -415,7 +415,7 @@
     "MDE_pp_mies_80pct": 0.9544,
     "miesiecy": 192,
     "lat": 16,
-    "boot_p": 0.3184,
+    "boot_p": 0.3156,
     "boot_ci95_pp": [
      -0.2517,
      0.9014
@@ -431,7 +431,7 @@
     "MDE_pp_mies_80pct": 0.8371,
     "miesiecy": 120,
     "lat": 10,
-    "boot_p": 0.1944,
+    "boot_p": 0.2166,
     "boot_ci95_pp": [
      -0.1185,
      0.9213
@@ -445,7 +445,7 @@
     "MDE_pp_mies_80pct": 2.5783,
     "miesiecy": 72,
     "lat": 6,
-    "boot_p": 0.3074,
+    "boot_p": 0.3019,
     "boot_ci95_pp": [
      -2.375,
      0.4058
@@ -459,7 +459,7 @@
     "MDE_pp_mies_80pct": 1.0651,
     "miesiecy": 192,
     "lat": 16,
-    "boot_p": 0.8676,
+    "boot_p": 0.8163,
     "boot_ci95_pp": [
      -0.7987,
      0.5388
@@ -475,7 +475,7 @@
     "MDE_pp_mies_80pct": 0.6544,
     "miesiecy": 108,
     "lat": 9,
-    "boot_p": 0.862,
+    "boot_p": 0.8522,
     "boot_ci95_pp": [
      -0.5221,
      0.6405
@@ -489,7 +489,7 @@
     "MDE_pp_mies_80pct": 2.342,
     "miesiecy": 72,
     "lat": 6,
-    "boot_p": 0.1732,
+    "boot_p": 0.1803,
     "boot_ci95_pp": [
      -2.1798,
      0.3242
@@ -503,7 +503,7 @@
     "MDE_pp_mies_80pct": 0.9791,
     "miesiecy": 180,
     "lat": 15,
-    "boot_p": 0.3564,
+    "boot_p": 0.3557,
     "boot_ci95_pp": [
      -1.0181,
      0.3078
@@ -519,7 +519,7 @@
     "MDE_pp_mies_80pct": 0.6976,
     "miesiecy": 120,
     "lat": 10,
-    "boot_p": 0.316,
+    "boot_p": 0.3209,
     "boot_ci95_pp": [
      -0.2183,
      0.7101
@@ -533,7 +533,7 @@
     "MDE_pp_mies_80pct": 1.7721,
     "miesiecy": 72,
     "lat": 6,
-    "boot_p": 0.6144,
+    "boot_p": 0.6403,
     "boot_ci95_pp": [
      -0.8758,
      1.1935
@@ -547,7 +547,7 @@
     "MDE_pp_mies_80pct": 0.6768,
     "miesiecy": 192,
     "lat": 16,
-    "boot_p": 0.3194,
+    "boot_p": 0.3257,
     "boot_ci95_pp": [
      -0.2655,
      0.7232

@@ -5,7 +5,7 @@
    "sha256": "3fa3c923c89bae3a59dc9396798577d4ad5d7d944e4e01d32102c5885240fa61",
    "proba_nr": 49
   },
-  "pipeline": "pipeline-v23",
+  "pipeline": "pipeline-v30",
   "parametry": {
    "test": "fm_gpa_broad",
    "cecha": "GP/A: GrossProfit albo przychod-koszt, przez Assets (ramki XBRL)",
@@ -56,7 +56,7 @@
    "MDE_pp_mies_80pct": 1.0363,
    "miesiecy": 132,
    "lat": 11,
-   "boot_p": 0.0,
+   "boot_p": 0.0004,
    "boot_ci95_pp": [
     0.59,
     2.0075
@@ -70,7 +70,7 @@
    "MDE_pp_mies_80pct": 1.8303,
    "miesiecy": 72,
    "lat": 6,
-   "boot_p": 0.1174,
+   "boot_p": 0.1096,
    "boot_ci95_pp": [
     -0.184,
     1.7156
@@ -84,7 +84,7 @@
    "MDE_pp_mies_80pct": 0.8666,
    "miesiecy": 204,
    "lat": 17,
-   "boot_p": 0.0,
+   "boot_p": 0.0001,
    "boot_ci95_pp": [
     0.5202,
     1.6948
@@ -118,7 +118,7 @@
    "MDE_pp_mies_80pct": 1.1672,
    "miesiecy": 120,
    "lat": 10,
-   "boot_p": 0.07,
+   "boot_p": 0.0783,
    "boot_ci95_pp": [
     -0.0615,
     1.6364
@@ -132,7 +132,7 @@
    "MDE_pp_mies_80pct": 1.698,
    "miesiecy": 72,
    "lat": 6,
-   "boot_p": 0.1494,
+   "boot_p": 0.1318,
    "boot_ci95_pp": [
     -0.7773,
     0.1329
@@ -146,7 +146,7 @@
    "MDE_pp_mies_80pct": 0.9676,
    "miesiecy": 192,
    "lat": 16,
-   "boot_p": 0.2654,
+   "boot_p": 0.269,
    "boot_ci95_pp": [
     -0.2298,
     0.9973

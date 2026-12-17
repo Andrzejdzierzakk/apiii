@@ -13,6 +13,8 @@
 - Zamrożony potok (od 15.12.2026): przed testem `python3 -I scripts/pipeline_freeze.py --check`; prereg wymaga jawnego kryterium i MDE (`scripts/mde.py`); „brak efektu" wolno raportować tylko z MDE. Zmiana plików potoku = testy (`tests/`) + ponowne zamrożenie. Audyt: `reports/2026-12-15-audyt-metodyki.md`, kontrola dodatnia: `reports/2026-12-15-kontrola-dodatnia.md`. Specyfikacja GŁÓWNA testu musi mieć filtr ceny nominalnej ≥5 USD i płynności; warianty bez filtra tylko diagnostycznie (wartości skrajne zwrotów psują średnie kwintyli).
 - Historia, lista „Wyrzucone”, uzasadnienia: `reports/2026-12-14-stan-modelu.md`, `HANDOFF.md`.
 
+- Bramka mocy (od 17.12.2026): przed budową danych i prereg uruchom `python3 -I scripts/power_gate.py` (--lat/--sd-rok albo --mies/--sd, --efekt). Kod 3 (MDE > efekt) = NIE testować. Max 2 nowe próby/mies.; koniec szukania czynników, jeśli JKP nie da kandydata t>3 w dwóch okresach. Plan: `reports/2026-12-17-plan-nowa-droga.md`.
+
 ## Token Guard (Web Bash & Context)
 - `pip install` zawsze z `-q`.
 - Skrypty/testy/curl: pełny wynik do osobnego logu (np. `/tmp/run.log`), w czacie tylko `tail -n 25` lub podsumowanie błędów. Zakaz drukowania surowego HTML/JSON.

@@ -5,7 +5,7 @@
    "sha256": "e8b7548df4418f658ceb287326d138564b90b5da94a3a89e25ae970c5abb9734",
    "proba_nr": 47
   },
-  "pipeline": "pipeline-v23",
+  "pipeline": "pipeline-v30",
   "parametry": {
    "test": "fm_bm_broad",
    "filtr_glowny": {
@@ -58,7 +58,7 @@
    "MDE_pp_mies_80pct": 1.1116,
    "miesiecy": 120,
    "lat": 10,
-   "boot_p": 0.0532,
+   "boot_p": 0.0666,
    "boot_ci95_pp": [
     -1.0667,
     0.0087
@@ -72,7 +72,7 @@
    "MDE_pp_mies_80pct": 2.8189,
    "miesiecy": 72,
    "lat": 6,
-   "boot_p": 0.1668,
+   "boot_p": 0.1764,
    "boot_ci95_pp": [
     -0.5032,
     3.2375
@@ -86,7 +86,7 @@
    "MDE_pp_mies_80pct": 1.2943,
    "miesiecy": 192,
    "lat": 16,
-   "boot_p": 0.7372,
+   "boot_p": 0.6956,
    "boot_ci95_pp": [
     -0.6407,
     1.1246
@@ -120,7 +120,7 @@
    "MDE_pp_mies_80pct": 1.1586,
    "miesiecy": 120,
    "lat": 10,
-   "boot_p": 0.0348,
+   "boot_p": 0.0417,
    "boot_ci95_pp": [
     -1.3972,
     -0.0363
@@ -134,7 +134,7 @@
    "MDE_pp_mies_80pct": 2.3783,
    "miesiecy": 72,
    "lat": 6,
-   "boot_p": 0.1204,
+   "boot_p": 0.1266,
    "boot_ci95_pp": [
     -0.2379,
     2.7228
@@ -148,7 +148,7 @@
    "MDE_pp_mies_80pct": 1.1995,
    "miesiecy": 192,
    "lat": 16,
-   "boot_p": 0.9862,
+   "boot_p": 0.986,
    "boot_ci95_pp": [
     -0.7993,
     0.8693

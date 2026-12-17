@@ -1,0 +1,573 @@
+{
+ "_meta": {
+  "prereg": {
+   "prereg": "data/prereg/2026-12-15-kompozyt_fm_broad_filtr_glowny.json",
+   "sha256": "30842f31894992d4223457e4e8974f2b7be587017de5f475b1ce4a94d2503e88",
+   "proba_nr": 50
+  },
+  "pipeline": "pipeline-v30",
+  "parametry": {
+   "test": "kompozyt_fm_broad",
+   "skladniki": {
+    "bm": 1,
+    "gpa": 1,
+    "ag": -1,
+    "iss": -1,
+    "mom": 1
+   },
+   "min_skladnikow": 3,
+   "waga": "rowna_rang",
+   "filtr_glowny": {
+    "cena_nominalna_min_usd": 5.0,
+    "plynnosc_percentyl_min": 20,
+    "plynnosc": "dolarowy_wolumen_miesiaca_formowania",
+    "kolejnosc": "cena_potem_plynnosc"
+   },
+   "wykluczenia": "finanse_SIC_6000_6999",
+   "formowanie": "wrzesien_t+1_trzymanie_12",
+   "nw_lag": 12,
+   "min_przekroj": 100,
+   "podokresy_rok_bilansu": [
+    "2008-2018",
+    "2019-2024"
+   ],
+   "zwroty": "adjclose_winsoryzowane_1_99",
+   "prior": {
+    "zrodlo": "data/french_check.json (średnie pełne okresy: HML 0,30; RMW 0,24; CMA 0,25; MOM 0,61 %/mies.)",
+    "srednia_pelnych": 0.35,
+    "warianty": {
+     "bez_dyskonta": {
+      "mu": 0.35,
+      "sd": 0.3
+     },
+     "dyskonto_50pct": {
+      "mu": 0.175,
+      "sd": 0.3
+     }
+    }
+   },
+   "wagi_czasowe": {
+    "ostatnie_5_lat": 1.0,
+    "5_do_10_lat": 0.6,
+    "starsze": 0.3,
+    "odniesienie": "2026-09",
+    "uwaga": "wagi ustalone z góry [ZAŁOŻENIE], wg wskazania, że nowsze dane są cenniejsze"
+   },
+   "decyzja": "werdykt_fm_test_na_statystyce_wazonej"
+  }
+ },
+ "bez_filtra": {
+  "n_po_latach": {
+   "2009": 187,
+   "2010": 501,
+   "2011": 1096,
+   "2012": 1239,
+   "2013": 1279,
+   "2014": 1365,
+   "2015": 1444,
+   "2016": 1517,
+   "2017": 1610,
+   "2018": 1687,
+   "2019": 1782,
+   "2020": 1888,
+   "2021": 2158,
+   "2022": 2301,
+   "2023": 2413,
+   "2024": 2529
+  },
+  "srednia_liczba_skladnikow_po_latach": {
+   "2009": 3.48,
+   "2010": 3.89,
+   "2011": 3.92,
+   "2012": 4.34,
+   "2013": 4.37,
+   "2014": 4.35,
+   "2015": 4.31,
+   "2016": 4.32,
+   "2017": 4.3,
+   "2018": 4.28,
+   "2019": 4.21,
+   "2020": 4.22,
+   "2021": 4.19,
+   "2022": 4.18,
+   "2023": 4.15,
+   "2024": 4.15
+  },
+  "wazone": {
+   "2008-2018": {
+    "srednia_mies_pp": 0.6675,
+    "t_NW": 2.52,
+    "se_NW_pp": 0.2653,
+    "MDE_pp_mies_80pct": 0.8233,
+    "miesiecy": 120,
+    "lat": 10,
+    "n_efektywne_Kisha": 107.0,
+    "boot_p": 0.0229,
+    "boot_ci95_pp": [
+     0.0221,
+     1.1688
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": 2.4623,
+    "t_NW": 3.26,
+    "se_NW_pp": 0.7557,
+    "MDE_pp_mies_80pct": 2.5788,
+    "miesiecy": 72,
+    "lat": 6,
+    "n_efektywne_Kisha": 70.3,
+    "boot_p": 0.0018,
+    "boot_ci95_pp": [
+     0.8669,
+     3.9394
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": 1.6931,
+    "t_NW": 3.24,
+    "se_NW_pp": 0.5223,
+    "MDE_pp_mies_80pct": 1.5526,
+    "miesiecy": 192,
+    "lat": 16,
+    "n_efektywne_Kisha": 157.3,
+    "boot_p": 0.0003,
+    "boot_ci95_pp": [
+     0.6228,
+     2.6887
+    ],
+    "boot_rozstrzygajace": true
+   }
+  },
+  "rowne_wagi": {
+   "2008-2018": {
+    "srednia_mies_pp": 0.6246,
+    "t_NW": 2.74,
+    "se_NW_pp": 0.2279,
+    "MDE_pp_mies_80pct": 0.7075,
+    "miesiecy": 120,
+    "lat": 10,
+    "boot_p": 0.0078,
+    "boot_ci95_pp": [
+     0.1436,
+     1.0516
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": 2.2937,
+    "t_NW": 3.01,
+    "se_NW_pp": 0.7627,
+    "MDE_pp_mies_80pct": 2.6027,
+    "miesiecy": 72,
+    "lat": 6,
+    "boot_p": 0.0032,
+    "boot_ci95_pp": [
+     0.7488,
+     3.833
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": 1.2505,
+    "t_NW": 3.16,
+    "se_NW_pp": 0.3962,
+    "MDE_pp_mies_80pct": 1.1778,
+    "miesiecy": 192,
+    "lat": 16,
+    "boot_p": 0.0014,
+    "boot_ci95_pp": [
+     0.5254,
+     2.0646
+    ],
+    "boot_rozstrzygajace": true
+   }
+  }
+ },
+ "filtr_glowny": {
+  "n_po_latach": {
+   "2009": 175,
+   "2010": 474,
+   "2011": 713,
+   "2012": 803,
+   "2013": 830,
+   "2014": 855,
+   "2015": 926,
+   "2016": 975,
+   "2017": 1024,
+   "2018": 1047,
+   "2019": 1119,
+   "2020": 1285,
+   "2021": 1238,
+   "2022": 1267,
+   "2023": 1332,
+   "2024": 1428
+  },
+  "srednia_liczba_skladnikow_po_latach": {
+   "2009": 3.5,
+   "2010": 3.91,
+   "2011": 4.16,
+   "2012": 4.37,
+   "2013": 4.4,
+   "2014": 4.41,
+   "2015": 4.32,
+   "2016": 4.34,
+   "2017": 4.34,
+   "2018": 4.31,
+   "2019": 4.26,
+   "2020": 4.24,
+   "2021": 4.27,
+   "2022": 4.26,
+   "2023": 4.21,
+   "2024": 4.24
+  },
+  "wazone": {
+   "2008-2018": {
+    "srednia_mies_pp": -0.1671,
+    "t_NW": -0.69,
+    "se_NW_pp": 0.241,
+    "MDE_pp_mies_80pct": 0.7478,
+    "miesiecy": 120,
+    "lat": 10,
+    "n_efektywne_Kisha": 107.0,
+    "boot_p": 0.5168,
+    "boot_ci95_pp": [
+     -0.6776,
+     0.2451
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": 0.8947,
+    "t_NW": 1.27,
+    "se_NW_pp": 0.7051,
+    "MDE_pp_mies_80pct": 2.4061,
+    "miesiecy": 72,
+    "lat": 6,
+    "n_efektywne_Kisha": 70.3,
+    "boot_p": 0.1601,
+    "boot_ci95_pp": [
+     -0.16,
+     2.2657
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": 0.4397,
+    "t_NW": 0.99,
+    "se_NW_pp": 0.446,
+    "MDE_pp_mies_80pct": 1.3257,
+    "miesiecy": 192,
+    "lat": 16,
+    "n_efektywne_Kisha": 157.3,
+    "boot_p": 0.2945,
+    "boot_ci95_pp": [
+     -0.2522,
+     1.2964
+    ],
+    "boot_rozstrzygajace": true
+   }
+  },
+  "rowne_wagi": {
+   "2008-2018": {
+    "srednia_mies_pp": -0.0669,
+    "t_NW": -0.32,
+    "se_NW_pp": 0.2092,
+    "MDE_pp_mies_80pct": 0.6492,
+    "miesiecy": 120,
+    "lat": 10,
+    "boot_p": 0.7379,
+    "boot_ci95_pp": [
+     -0.496,
+     0.271
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": 0.8529,
+    "t_NW": 1.27,
+    "se_NW_pp": 0.6699,
+    "MDE_pp_mies_80pct": 2.2861,
+    "miesiecy": 72,
+    "lat": 6,
+    "boot_p": 0.1517,
+    "boot_ci95_pp": [
+     -0.1374,
+     2.193
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": 0.278,
+    "t_NW": 0.89,
+    "se_NW_pp": 0.3115,
+    "MDE_pp_mies_80pct": 0.9259,
+    "miesiecy": 192,
+    "lat": 16,
+    "boot_p": 0.3234,
+    "boot_ci95_pp": [
+     -0.2146,
+     0.8953
+    ],
+    "boot_rozstrzygajace": true
+   }
+  }
+ },
+ "werdykt_filtr_glowny": {
+  "werdykt": "NIEROZSTRZYGNIĘTE",
+  "warunki": {
+   "ten_sam_znak_zgodny_z_kierunkiem": false,
+   "t_NW_ponad_prog_klastrow": false,
+   "boot_p_ponizej_0.05": false,
+   "efekt_ponad_MDE_prereg": false
+  },
+  "prog_t_klastrow": 2.131,
+  "MDE_prereg_pp_mies": 0.8,
+  "MDE_zmierzone_pp_mies": 1.3257,
+  "moc_wystarczajaca": false,
+  "uwaga": "przeżywalność (brak spółek zdelistowanych) może zawyżać dodatni efekt; wynik nigdy nie jest potwierdzający bez forward-log"
+ },
+ "placebo": {
+  "prob": 100,
+  "srednia_pp": 0.0045,
+  "sd_pp": 0.0963,
+  "odsetek_pelnej_reguly": 0.0
+ },
+ "skladniki_opisowo": {
+  "bm": {
+   "2008-2018": {
+    "srednia_mies_pp": -0.7974,
+    "t_NW": -2.12,
+    "se_NW_pp": 0.3762,
+    "MDE_pp_mies_80pct": 1.1677,
+    "miesiecy": 120,
+    "lat": 10,
+    "boot_p": 0.0369,
+    "boot_ci95_pp": [
+     -1.5845,
+     -0.0854
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": 0.9734,
+    "t_NW": 1.38,
+    "se_NW_pp": 0.7071,
+    "MDE_pp_mies_80pct": 2.4129,
+    "miesiecy": 72,
+    "lat": 6,
+    "boot_p": 0.1283,
+    "boot_ci95_pp": [
+     -0.2379,
+     2.3253
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": -0.1333,
+    "t_NW": -0.35,
+    "se_NW_pp": 0.3809,
+    "MDE_pp_mies_80pct": 1.1324,
+    "miesiecy": 192,
+    "lat": 16,
+    "boot_p": 0.734,
+    "boot_ci95_pp": [
+     -0.9315,
+     0.6673
+    ],
+    "boot_rozstrzygajace": true
+   }
+  },
+  "gpa": {
+   "2008-2018": {
+    "srednia_mies_pp": 0.6592,
+    "t_NW": 1.72,
+    "se_NW_pp": 0.3822,
+    "MDE_pp_mies_80pct": 1.1864,
+    "miesiecy": 120,
+    "lat": 10,
+    "boot_p": 0.1143,
+    "boot_ci95_pp": [
+     -0.1267,
+     1.4872
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": -0.3093,
+    "t_NW": -0.62,
+    "se_NW_pp": 0.4976,
+    "MDE_pp_mies_80pct": 1.6983,
+    "miesiecy": 72,
+    "lat": 6,
+    "boot_p": 0.1903,
+    "boot_ci95_pp": [
+     -0.7479,
+     0.1811
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": 0.296,
+    "t_NW": 0.92,
+    "se_NW_pp": 0.3211,
+    "MDE_pp_mies_80pct": 0.9544,
+    "miesiecy": 192,
+    "lat": 16,
+    "boot_p": 0.3156,
+    "boot_ci95_pp": [
+     -0.2517,
+     0.9014
+    ],
+    "boot_rozstrzygajace": true
+   }
+  },
+  "ag": {
+   "2008-2018": {
+    "srednia_mies_pp": 0.3318,
+    "t_NW": 1.23,
+    "se_NW_pp": 0.2697,
+    "MDE_pp_mies_80pct": 0.8371,
+    "miesiecy": 120,
+    "lat": 10,
+    "boot_p": 0.2166,
+    "boot_ci95_pp": [
+     -0.1185,
+     0.9213
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": -0.7628,
+    "t_NW": -1.01,
+    "se_NW_pp": 0.7555,
+    "MDE_pp_mies_80pct": 2.5783,
+    "miesiecy": 72,
+    "lat": 6,
+    "boot_p": 0.3019,
+    "boot_ci95_pp": [
+     -2.375,
+     0.4058
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": -0.0786,
+    "t_NW": -0.22,
+    "se_NW_pp": 0.3583,
+    "MDE_pp_mies_80pct": 1.0651,
+    "miesiecy": 192,
+    "lat": 16,
+    "boot_p": 0.8163,
+    "boot_ci95_pp": [
+     -0.7987,
+     0.5388
+    ],
+    "boot_rozstrzygajace": true
+   }
+  },
+  "iss": {
+   "2008-2018": {
+    "srednia_mies_pp": 0.0553,
+    "t_NW": 0.27,
+    "se_NW_pp": 0.2079,
+    "MDE_pp_mies_80pct": 0.6544,
+    "miesiecy": 108,
+    "lat": 9,
+    "boot_p": 0.8522,
+    "boot_ci95_pp": [
+     -0.5221,
+     0.6405
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": -0.8656,
+    "t_NW": -1.26,
+    "se_NW_pp": 0.6863,
+    "MDE_pp_mies_80pct": 2.342,
+    "miesiecy": 72,
+    "lat": 6,
+    "boot_p": 0.1803,
+    "boot_ci95_pp": [
+     -2.1798,
+     0.3242
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": -0.3131,
+    "t_NW": -0.96,
+    "se_NW_pp": 0.3278,
+    "MDE_pp_mies_80pct": 0.9791,
+    "miesiecy": 180,
+    "lat": 15,
+    "boot_p": 0.3557,
+    "boot_ci95_pp": [
+     -1.0181,
+     0.3078
+    ],
+    "boot_rozstrzygajace": true
+   }
+  },
+  "mom": {
+   "2008-2018": {
+    "srednia_mies_pp": 0.2361,
+    "t_NW": 1.05,
+    "se_NW_pp": 0.2248,
+    "MDE_pp_mies_80pct": 0.6976,
+    "miesiecy": 120,
+    "lat": 10,
+    "boot_p": 0.3209,
+    "boot_ci95_pp": [
+     -0.2183,
+     0.7101
+    ],
+    "boot_rozstrzygajace": true
+   },
+   "2019-2024": {
+    "srednia_mies_pp": 0.249,
+    "t_NW": 0.48,
+    "se_NW_pp": 0.5193,
+    "MDE_pp_mies_80pct": 1.7721,
+    "miesiecy": 72,
+    "lat": 6,
+    "boot_p": 0.6403,
+    "boot_ci95_pp": [
+     -0.8758,
+     1.1935
+    ],
+    "boot_rozstrzygajace": false
+   },
+   "caly": {
+    "srednia_mies_pp": 0.2409,
+    "t_NW": 1.06,
+    "se_NW_pp": 0.2277,
+    "MDE_pp_mies_80pct": 0.6768,
+    "miesiecy": 192,
+    "lat": 16,
+    "boot_p": 0.3257,
+    "boot_ci95_pp": [
+     -0.2655,
+     0.7232
+    ],
+    "boot_rozstrzygajace": true
+   }
+  }
+ },
+ "bayes": {
+  "bez_dyskonta": {
+   "srednia_pp": 0.3779,
+   "sd_pp": 0.2489
+  },
+  "dyskonto_50pct": {
+   "srednia_pp": 0.2575,
+   "sd_pp": 0.2489
+  },
+  "wejscie": {
+   "estymata_pp": 0.4397,
+   "se_NW_pp": 0.446
+  }
+ }
+}

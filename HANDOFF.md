@@ -28,3 +28,9 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/kind-maxwell-8nrvq0` (bez PR bez
 ## 5. Pierwszy krok w nowej sesji
 1. `python3 -I scripts/pipeline_freeze.py --check` (OK).
 2. Zapytać o decyzje z sekcji 4. Żadnego nowego testu bez bramki mocy (`scripts/mde.py`).
+
+
+## Aktualizacja 17.12 (wieczór)
+- Regresja po v24: `reports/2026-12-17-regresja-po-v24.md` (0 zmian werdyktów).
+- Dodano `scripts/power_gate.py` + test; reguła w CLAUDE.md. Usunięto 9 skryptów (`docs/usuniete.md`).
+- Rotacja podatkowa przeliczona (`data/tax_rotation.json`): top bez flag = LRCX, AMAT, ASM, ASML, 000660.KS (XTB_EUR), GOOGL (XTB_PLN) → strata 10 683 PLN vs cel 10 526 [PRZETESTOWANE, NBP 17.12; termin/kurs PIT-8C NIEZWERYFIKOWANE]. Brak nowej próby czynnika uzasadnionej.

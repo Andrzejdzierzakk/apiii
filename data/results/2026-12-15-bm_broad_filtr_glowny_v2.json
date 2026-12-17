@@ -5,7 +5,7 @@
    "sha256": "8574835333bdd150b0a63a3edd7c2fa94202df161fb6df17c895195426f69dbb",
    "proba_nr": 46
   },
-  "pipeline": "pipeline-v23",
+  "pipeline": "pipeline-v30",
   "parametry": {
    "test": "bm_broad",
    "filtr_glowny": {
@@ -56,7 +56,7 @@
     "miesiecy": 120,
     "lat": 10,
     "srednia_mies_pp": -16.247,
-    "boot_p": 0.0522,
+    "boot_p": 0.1087,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
      -48.141,
@@ -72,7 +72,7 @@
     "miesiecy": 120,
     "lat": 10,
     "srednia_mies_pp": -3.29,
-    "boot_p": 0.2182,
+    "boot_p": 0.2292,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
      -9.796,
@@ -90,7 +90,7 @@
     "miesiecy": 72,
     "lat": 6,
     "srednia_mies_pp": 3.308,
-    "boot_p": 0.0324,
+    "boot_p": 0.0854,
     "boot_rozstrzygajace": false,
     "boot_ci95_pp_mies": [
      0.148,
@@ -106,7 +106,7 @@
     "miesiecy": 72,
     "lat": 6,
     "srednia_mies_pp": 2.526,
-    "boot_p": 0.0204,
+    "boot_p": 0.0746,
     "boot_rozstrzygajace": false,
     "boot_ci95_pp_mies": [
      0.14,
@@ -124,7 +124,7 @@
     "miesiecy": 192,
     "lat": 16,
     "srednia_mies_pp": -8.914,
-    "boot_p": 0.617,
+    "boot_p": 0.5377,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
      -29.754,
@@ -140,7 +140,7 @@
     "miesiecy": 192,
     "lat": 16,
     "srednia_mies_pp": -1.109,
-    "boot_p": 0.7238,
+    "boot_p": 0.6022,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
      -5.889,
@@ -194,7 +194,7 @@
     "miesiecy": 120,
     "lat": 10,
     "srednia_mies_pp": -0.245,
-    "boot_p": 0.1528,
+    "boot_p": 0.1586,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
      -0.585,
@@ -212,7 +212,7 @@
     "miesiecy": 72,
     "lat": 6,
     "srednia_mies_pp": 1.073,
-    "boot_p": 0.0864,
+    "boot_p": 0.0973,
     "boot_rozstrzygajace": false,
     "boot_ci95_pp_mies": [
      -0.141,
@@ -228,7 +228,7 @@
     "miesiecy": 72,
     "lat": 6,
     "srednia_mies_pp": 0.618,
-    "boot_p": 0.0792,
+    "boot_p": 0.0974,
     "boot_rozstrzygajace": false,
     "boot_ci95_pp_mies": [
      -0.042,
@@ -246,7 +246,7 @@
     "miesiecy": 192,
     "lat": 16,
     "srednia_mies_pp": 0.069,
-    "boot_p": 0.8708,
+    "boot_p": 0.8498,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
      -0.617,
@@ -262,7 +262,7 @@
     "miesiecy": 192,
     "lat": 16,
     "srednia_mies_pp": 0.078,
-    "boot_p": 0.723,
+    "boot_p": 0.6982,
     "boot_rozstrzygajace": true,
     "boot_ci95_pp_mies": [
      -0.303,

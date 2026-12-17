@@ -26,3 +26,10 @@
 - Ceny startowe brakuje dla kilku tickerów (DSGR, TECH, OGN, PSNL, DV, HZO): „possibly delisted". Nie traktować jako błąd danych bez sprawdzenia.
 - `filters.wybierz` zwraca ładunki przekazane w kandydatach (nie pary). Wcześniej błąd indeksowania.
 - Płynność liczona przed progiem kapitalizacji daje inne uniwersum niż odwrotnie: zapisywać kolejność w preregu.
+
+## 2026-12-17 — pułapki PIT i bootstrap
+- Ramki CY SEC (`frames`) nie mają daty `filed` i trzymają tylko najnowsze zgłoszenie → PIT niemożliwy; używać `companyfacts` (`scripts/fetch_companyfacts.py`, cache 1,2 GB poza gitem).
+- Bootstrap niecentrowany (`2*min(P(b<=0),P(b>=0))`) zawyżał istotność; od pipeline-v24 centrowany pod H0.
+- Brakujący tag XBRL ≠ 0: zero tylko jako jawne [ZAŁOŻENIE]; tag bez PIT = wykluczona.
+- Pusty SIC: `int('')` wywala `finanse()`; pusty = nie wykluczona.
+- Test z MDE >> oczekiwany efekt (13 lat: 2,68 pp vs 0,2–0,5) nie ma sensu → `power_gate.py`.

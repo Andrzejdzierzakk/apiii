@@ -5,7 +5,7 @@
    "sha256": "8fd7e66bc8ef182d7c7651485a088d3364189c84ba78f6db2b556b886da2a005",
    "proba_nr": 48
   },
-  "pipeline": "pipeline-v23",
+  "pipeline": "pipeline-v30",
   "parametry": {
    "test": "momentum_all_us",
    "sygnal": "zwrot_t-12..t-1_pominiety_ostatni_miesiac",
@@ -35,7 +35,7 @@
    "MDE_pp_mies_80pct": 2.5729,
    "miesiecy": 84,
    "lat": 7,
-   "boot_p": 0.664,
+   "boot_p": 0.5957,
    "boot_rozstrzygajace": false
   },
   "2013-2019": {
@@ -44,7 +44,7 @@
    "MDE_pp_mies_80pct": 0.9751,
    "miesiecy": 84,
    "lat": 7,
-   "boot_p": 0.2014,
+   "boot_p": 0.1827,
    "boot_rozstrzygajace": false
   },
   "2020-2026": {
@@ -53,7 +53,7 @@
    "MDE_pp_mies_80pct": 1.2216,
    "miesiecy": 83,
    "lat": 7,
-   "boot_p": 0.0066,
+   "boot_p": 0.0069,
    "boot_rozstrzygajace": false
   },
   "caly": {
@@ -62,7 +62,7 @@
    "MDE_pp_mies_80pct": 0.9472,
    "miesiecy": 251,
    "lat": 21,
-   "boot_p": 0.508,
+   "boot_p": 0.5614,
    "boot_rozstrzygajace": true
   }
  },
