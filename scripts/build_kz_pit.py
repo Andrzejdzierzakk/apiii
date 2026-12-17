@@ -125,12 +125,21 @@ def split_akcji(ticker, filed, rok):
     return F
 
 
+def bez_tagow(cik, tagi):
+    """True gdy companyfacts spółki nie ma żadnego z podanych tagów (także gdy brak pliku: False)."""
+    d = facts(cik)
+    return d is not None and all(not d.get("facts", {}).get(t) for t in tagi)
+
+
 def dywidendy(cik, fy, cutoff):
-    """#61: brak zgłoszenia dywidend PIT -> None (wiersz wykluczony); zera nie wpisujemy."""
+    """#64: zgłoszenie dywidend PIT -> |wartość|; spółka bez ŻADNEGO z 5 tagów dywidend -> 0 [ZAŁOŻENIE: niepłacąca];
+    tag jest, ale brak zgłoszenia PIT dla fy -> None (wiersz wykluczony)."""
     for t in TAG_DIV:
         v = przeplyw(cik, [t], fy, cutoff)
         if v is not None:
             return abs(v)
+    if bez_tagow(cik, TAG_DIV):
+        return 0.0
     return None
 
 

@@ -198,6 +198,14 @@
    "prereg": "data/prereg/2026-12-17-kz_index_v8_D.json",
    "uwaga": "",
    "sha256": "0197be4fae16db6a42e6b722772fb61ed8bb8662d82ca3c33072d949529a421c"
+  },
+  {
+   "id": 64,
+   "nazwa": "kz_index_v9_D",
+   "data": "2026-12-17",
+   "prereg": "data/prereg/2026-12-17-kz_index_v9_D.json",
+   "uwaga": "",
+   "sha256": "fbf294b972026d72bad6c6528715e899280da264acbf99720c2349ba6f861e76"
   }
  ],
  "kalibracje_nie_liczone": [

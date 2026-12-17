@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Test kz_index (Kaplan-Zingales) z punktem czasowym (PIT) z SEC companyfacts, próba #59 (kz_index_v4_D).
+"""Test kz_index (Kaplan-Zingales) z punktem czasowym (PIT) z SEC companyfacts, próba #64 (kz_index_v9_D).
 
-Pre-rejestracja: data/prereg/2026-12-16-kz_index_v4_D.json. Bramka: scripts/prereg_gate.py (PARAMS muszą być
+Pre-rejestracja: data/prereg/2026-12-17-kz_index_v9_D.json. Bramka: scripts/prereg_gate.py (PARAMS muszą być
 identyczne z prereg). Uruchomienie (DOPIERO po red-team i zatwierdzeniu użytkownika):
   python3 -I scripts/kz_test.py
 
@@ -23,7 +23,7 @@ Konstrukcja (zgodna z prereg):
   Robust: średnia zysku po usunięciu najlepszego roku > 0 oraz po usunięciu dwóch najlepszych lat > 0.
 - Podokresy wg roku FORMOWANIA: 2011–2016 i 2017–2023 (zysk dodatni w obu).
 - Holdout 2025+ nieużyty: ostatni miesiąc trzymania to czerwiec 2024 (asercja).
-- Kill-switch przed statystyką: < 8 lat lub > 2 pominięte lata -> brak wyniku (exit 2).
+- Kill-switch przed statystyką: < 11 lat lub > 2 pominięte lata -> brak wyniku (exit 2).
 
 Werdykt: SUKCES tylko gdy wszystkie warunki z `warunki` są spełnione. Inaczej NIEROZSTRZYGNIĘTE.
 """
@@ -46,11 +46,11 @@ import trial_registry  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 CSV = ROOT / "data" / "features" / "firm_year_features.csv"
 KZ_CSV = ROOT / "data" / "features" / "kz_pit.csv"
-PREREG = ROOT / "data" / "prereg" / "2026-12-17-kz_index_v8_D.json"
+PREREG = ROOT / "data" / "prereg" / "2026-12-17-kz_index_v9_D.json"
 SEC_META = ROOT / "data" / "cache" / "2026-12-15" / "sec_meta.json"
 
 # Dokładnie jak w pre-rejestracji (prereg_gate porównuje słowniki).
-PARAMS = {"test": "kz_index_v8_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
+PARAMS = {"test": "kz_index_v9_D", "cecha": "kz_index_pit", "kierunek": -1, "formowanie": "czerwiec fy+1",
           "fy_zakres": [2010, 2022], "trzymanie_mies": 12, "rebalans": "roczny", "kwintyle": 5,
           "winsoryzacja_zwrotow_mies": [0.01, 0.99], "winsoryzacja_kz": None, "filtr_glowny": "FILTR_GLOWNY",
           "podokresy": ["2011-2016", "2017-2023"], "okno_konca": "2024-06", "holdout_2025plus": "nietknięty",
@@ -58,7 +58,7 @@ PARAMS = {"test": "kz_index_v8_D", "cecha": "kz_index_pit", "kierunek": -1, "for
           "definicja_D": "DebtCurrent (a gdy brak LongTermDebtCurrent) + LongTermDebtNoncurrent (bez fallbacku do LongTermDebt)",
           "akcje": "CommonStockSharesOutstanding lub dei:EntityCommonStockSharesOutstanding, koniec <= cutoff, zgłoszone <= cutoff",
           "koszt_zysku": "zysk = kierunek*spread - koszt (kierunek wchodzi przed kosztem)",
-          "holm": "p_holm = min(1, m*p_boot), m = 62 (stała: wszystkie próby do #62 włącznie)",
+          "holm": "p_holm = min(1, m*p_boot), m = 64 (stała: wszystkie próby do #64 włącznie)",
           "robust": "srednia bez najlepszego roku > 0 oraz bez 2 najlepszych lat > 0",
           "sd_zalozone_pp": 3.2, "koszt_rt_pp": 0.2,
           "mde_metoda": "roczna: mde_roczny(3.2, 11) konserwatywne (prog sukcesu, najmniejsza dopuszczalna liczba lat); mde_roczny(3.2/sqrt(12), 11) opcja",
@@ -66,13 +66,13 @@ PARAMS = {"test": "kz_index_v8_D", "cecha": "kz_index_pit", "kierunek": -1, "for
           "ograniczenie_selekcji": "wykluczenie braków długu/dywidend PIT nie jest losowe; wynik dotyczy podzbioru spółek z pełnymi danymi",
           "wykluczenie_sic": [6000, 6999], "sic_pusty": "nie wykluczona (nieznany SIC; liczba raportowana)",
           "uniwersum": "spółki notowane dziś (survivorship); wykluczone spółki bez 12 pełnych miesięcy zwrotów", "dlug_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT długu)",
-          "dywidendy_brak_tagow": "wiersz wykluczony (brak zgłoszenia PIT dywidend; bez zer)", "me_akcje": "akcje PIT x splity (zgłoszenie, 1 lipca) przed ceną nominalną czerwca",
+          "dywidendy_brak_tagow": "brak wszystkich 5 tagów dywidend w companyfacts -> 0 [ZAŁOŻENIE: niepłacąca]; tag jest, brak zgłoszenia PIT -> wiersz wykluczony", "me_akcje": "akcje PIT x splity (zgłoszenie, 1 lipca) przed ceną nominalną czerwca",
           "fye": "koniec roku fy lub (fy+1 i miesiąc <= 2)", "bootstrap": "centrowany pod H0 (boot.py, pipeline-v24)"}
 
 KIERUNEK = -1
 MDE_PP_OPT = round(mdemod.mde_roczny(3.2 / 12 ** 0.5, 11), 2)  # iid w obrębie roku [ZAŁOŻENIE]; 11 lat = minimum
 MDE_PP_KONSERW = round(mdemod.mde_roczny(3.2, 11), 2)           # próg sukcesu (najmniejsza dopuszczalna liczba lat)
-HOLM_M = 62                                                     # stała rodzina prób (nie count() w chwili uruchomienia)
+HOLM_M = 64                                                     # stała rodzina prób (nie count() w chwili uruchomienia)
 MIN_LAT_KZ = 11
 KOSZT_ROCZNY_PP = 0.2    # [ZAŁOŻENIE] koszt spreadu rocznie
 MIN_NA_KWINTYL = 3

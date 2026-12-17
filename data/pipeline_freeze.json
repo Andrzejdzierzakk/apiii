@@ -1,5 +1,5 @@
 {
- "wersja": "pipeline-v29",
+ "wersja": "pipeline-v30",
  "data": "2026-12-17",
  "zgodne_z": {
   "pipeline-v8": {
@@ -82,12 +82,12 @@
    "zmienione_pliki": {}
   }
  },
- "git_head_przed_zamrozeniem": "5a4b14f8d223094931942521d4d97317a6882ade",
+ "git_head_przed_zamrozeniem": "c715b391489f95b918bec9cf339fbf23623dd219",
  "testy": "OK",
  "pliki": {
-  "scripts/kz_test.py": "aaca51f95a6d3c3f164382070bb4176b252e8048fce9d2063c90e1543c50951c",
+  "scripts/kz_test.py": "c1594e62908bd18f51390c0d7c3bb50215b1cf5ba45d3a92eed8c436edce36f0",
   "scripts/build_features_6.py": "6692c54ec9e6019deb280e9eb5efe00a60eb03ddc8a9f8485d31a1d1d9624e55",
-  "scripts/build_kz_pit.py": "edb6bf546afd3186004c2a9f9f1d07e073aa6864ac31b84946e9679fd2e39384",
+  "scripts/build_kz_pit.py": "b6089c271ab2534b2ea334e42f2a37096dbb7fb499ffd1e566550a317bde2b88",
   "scripts/fetch_companyfacts.py": "6c945846d593b8c0aa0b808ebf4dd7fa92eb2f9fa1df96b56e1bf6de3638d196",
   "scripts/bm_test_20y.py": "dfda4ddd37312ebd2a5cf40a61504932f6589730aea5af27ee91feab08c1a4e4",
   "scripts/bm_test_v2.py": "ea5e163a4eafb44c2bc935a73083634da2370ba60c9be59995861a04f901f697",
