@@ -30,80 +30,61 @@
    "pln": 8065.33
   },
   {
-   "linia": "MU|XTB_USD|USD",
-   "wartosc": 3427.03,
-   "waluta": "USD",
-   "pln": 14251.99
+   "linia": "000660.KS|XTB_EUR|EUR",
+   "wartosc": 1810.99,
+   "waluta": "EUR",
+   "pln": 8059.63
   },
   {
-   "linia": "NVDA|XTB_PLN|EUR",
-   "wartosc": 4534.17,
+   "linia": "GOOGL|XTB_PLN|USD",
+   "wartosc": 14766.42,
    "waluta": "PLN",
-   "pln": 4534.17
-  },
-  {
-   "linia": "NVDA|XTB_PLN|USD",
-   "wartosc": 22928.65,
-   "waluta": "PLN",
-   "pln": 22928.65
+   "pln": 14766.42
   }
  ],
- "suma_pln": 70492.87,
+ "suma_pln": 51604.11,
  "strata_pln": 10526,
  "plan_rotacji": [
   {
    "konto": "XTB_EUR",
    "waluta": "EUR",
-   "wplyw": 6466.4,
-   "rdzen_ETF": 3879.84,
+   "wplyw": 8277.39,
+   "rdzen_ETF": 0.0,
    "przechylenie_na_spolke": {
-    "NXPI": 857.88,
-    "TXN": 857.88,
-    "PENG": 857.88
+    "NXPI": 2745.33,
+    "TXN": 2745.33,
+    "PENG": 2745.33
    },
-   "koszt_fx": 12.93,
-   "wplyw_pln": 28778.07
-  },
-  {
-   "konto": "XTB_USD",
-   "waluta": "USD",
-   "wplyw": 3427.03,
-   "rdzen_ETF": 2056.22,
-   "przechylenie_na_spolke": {
-    "NXPI": 456.94,
-    "TXN": 456.94,
-    "PENG": 456.94
-   },
-   "koszt_fx": 0.0,
-   "wplyw_pln": 14251.99
+   "koszt_fx": 41.39,
+   "wplyw_pln": 36837.7
   },
   {
    "konto": "XTB_PLN",
    "waluta": "PLN",
-   "wplyw": 27462.82,
-   "rdzen_ETF": 16477.69,
+   "wplyw": 14766.42,
+   "rdzen_ETF": 0.0,
    "przechylenie_na_spolke": {
-    "NXPI": 3643.4,
-    "TXN": 3643.4,
-    "PENG": 3643.4
+    "NXPI": 4897.53,
+    "TXN": 4897.53,
+    "PENG": 4897.53
    },
-   "koszt_fx": 54.93,
-   "wplyw_pln": 27462.82
+   "koszt_fx": 73.83,
+   "wplyw_pln": 14766.42
   }
  ],
  "slot_7000_usd": {
   "konto": "XTB_USD",
   "waluta": "USD",
   "wplyw": 7000.0,
-  "rdzen_ETF": 4200.0,
+  "rdzen_ETF": 0.0,
   "przechylenie_na_spolke": {
-   "NXPI": 933.33,
-   "TXN": 933.33,
-   "PENG": 933.33
+   "NXPI": 2333.33,
+   "TXN": 2333.33,
+   "PENG": 2333.33
   }
  },
  "zalozenia": {
-  "rdzen": 0.6,
+  "rdzen": 0.0,
   "przechylenie": [
    "NXPI",
    "TXN",

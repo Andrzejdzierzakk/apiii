@@ -11,16 +11,19 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-RDZEN, TILT = 0.60, ["NXPI", "TXN", "PENG"]
+import argparse
+TILT = ["NXPI", "TXN", "PENG"]
+B_SKLAD = ["LRCX|XTB_EUR|EUR", "AMAT|XTB_EUR|EUR", "ASM|XTB_EUR|EUR", "ASML|XTB_EUR|EUR", "000660.KS|XTB_EUR|EUR", "GOOGL|XTB_PLN|USD"]
 FX = 0.005
 
 
-def main():
+def main(rdzen=0.60, sklad=None):
+    RDZEN = rdzen
     cfg = yaml.safe_load((ROOT / "config/portfolio.yaml").read_text())
     tr = json.loads((ROOT / "data/tax_rotation.json").read_text())
     kurs = {"PLN": 1.0, "USD": tr["kursy_nbp"]["usd"][1], "EUR": tr["kursy_nbp"]["eur"][1]}
     komb = tr["top_kombinacje"][0]
-    ids = komb["sklad"]
+    ids = sklad or komb["sklad"]
     linie, wplywy = [], {}
     for p in cfg["pozycje"]:
         lid = f"{p['ticker']}|{p['konto']}|{p['waluta_notowania']}"
@@ -52,4 +55,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--rdzen", type=float, default=0.0)
+    ap.add_argument("--wariant", choices=["A", "B"], default="B")
+    a = ap.parse_args()
+    main(rdzen=a.rdzen, sklad=B_SKLAD if a.wariant == "B" else None)
