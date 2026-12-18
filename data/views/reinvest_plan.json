@@ -7,69 +7,88 @@
  "linie_zamykane": [
   {
    "linia": "LRCX|XTB_EUR|EUR",
-   "wartosc": 1353.22,
+   "wartosc": 1499.1,
    "waluta": "EUR",
-   "pln": 6022.37
+   "pln": 6671.59
   },
   {
    "linia": "AMAT|XTB_EUR|EUR",
-   "wartosc": 1485.83,
+   "wartosc": 1581.82,
    "waluta": "EUR",
-   "pln": 6612.54
+   "pln": 7039.73
   },
   {
    "linia": "ASM|XTB_EUR|EUR",
-   "wartosc": 1595.53,
+   "wartosc": 1573.21,
    "waluta": "EUR",
-   "pln": 7100.75
+   "pln": 7001.41
   },
   {
    "linia": "ASML|XTB_EUR|EUR",
-   "wartosc": 1803.4,
+   "wartosc": 1812.27,
    "waluta": "EUR",
-   "pln": 8025.85
+   "pln": 8065.33
   },
   {
-   "linia": "000660.KS|XTB_EUR|EUR",
-   "wartosc": 1810.99,
-   "waluta": "EUR",
-   "pln": 8059.63
+   "linia": "MU|XTB_USD|USD",
+   "wartosc": 3427.03,
+   "waluta": "USD",
+   "pln": 14251.99
   },
   {
-   "linia": "GOOGL|XTB_PLN|USD",
-   "wartosc": 13873.54,
+   "linia": "NVDA|XTB_PLN|EUR",
+   "wartosc": 4534.17,
    "waluta": "PLN",
-   "pln": 13873.54
+   "pln": 4534.17
+  },
+  {
+   "linia": "NVDA|XTB_PLN|USD",
+   "wartosc": 22928.65,
+   "waluta": "PLN",
+   "pln": 22928.65
   }
  ],
- "suma_pln": 49694.68,
- "strata_pln": 10683,
+ "suma_pln": 70492.87,
+ "strata_pln": 10526,
  "plan_rotacji": [
   {
    "konto": "XTB_EUR",
    "waluta": "EUR",
-   "wplyw": 8048.97,
-   "rdzen_ETF": 4829.38,
+   "wplyw": 6466.4,
+   "rdzen_ETF": 3879.84,
    "przechylenie_na_spolke": {
-    "NXPI": 1067.83,
-    "TXN": 1067.83,
-    "PENG": 1067.83
+    "NXPI": 857.88,
+    "TXN": 857.88,
+    "PENG": 857.88
    },
-   "koszt_fx": 16.1,
-   "wplyw_pln": 35821.14
+   "koszt_fx": 12.93,
+   "wplyw_pln": 28778.07
+  },
+  {
+   "konto": "XTB_USD",
+   "waluta": "USD",
+   "wplyw": 3427.03,
+   "rdzen_ETF": 2056.22,
+   "przechylenie_na_spolke": {
+    "NXPI": 456.94,
+    "TXN": 456.94,
+    "PENG": 456.94
+   },
+   "koszt_fx": 0.0,
+   "wplyw_pln": 14251.99
   },
   {
    "konto": "XTB_PLN",
    "waluta": "PLN",
-   "wplyw": 13873.54,
-   "rdzen_ETF": 8324.12,
+   "wplyw": 27462.82,
+   "rdzen_ETF": 16477.69,
    "przechylenie_na_spolke": {
-    "NXPI": 1840.56,
-    "TXN": 1840.56,
-    "PENG": 1840.56
+    "NXPI": 3643.4,
+    "TXN": 3643.4,
+    "PENG": 3643.4
    },
-   "koszt_fx": 27.75,
-   "wplyw_pln": 13873.54
+   "koszt_fx": 54.93,
+   "wplyw_pln": 27462.82
   }
  ],
  "slot_7000_usd": {

@@ -1,0 +1,247 @@
+{
+ "data": "2026-12-18",
+ "nbp": {
+  "tabela": "245/A/NBP/2026",
+  "data": "2026-12-17",
+  "USD": 4.1587,
+  "EUR": 4.4504
+ },
+ "zmiany": [
+  {
+   "linia": "AMZN|BOS_IKE_USD|USD",
+   "sym": "AMZN",
+   "cena": 259.43,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 2019.12,
+   "nowa": 2075.44,
+   "zysk_stary": 16.61,
+   "zysk_nowy": 72.93
+  },
+  {
+   "linia": "AVGO|BOS_IKE_USD|USD",
+   "sym": "AVGO",
+   "cena": 389.05,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 1403.2,
+   "nowa": 1556.2,
+   "zysk_stary": 58.64,
+   "zysk_nowy": 211.64
+  },
+  {
+   "linia": "TSM|BOS_IKE_USD|USD",
+   "sym": "TSM",
+   "cena": 357.07,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 992.91,
+   "nowa": 1071.21,
+   "zysk_stary": -291.64,
+   "zysk_nowy": -213.34
+  },
+  {
+   "linia": "V|BOS_IKE_USD|USD",
+   "sym": "V",
+   "cena": 423.64,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 2147.0,
+   "nowa": 2118.2,
+   "zysk_stary": 329.24,
+   "zysk_nowy": 300.44
+  },
+  {
+   "linia": "WDC|BOS_IKE_USD|USD",
+   "sym": "WDC",
+   "cena": 380.03,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 607.78,
+   "nowa": 760.06,
+   "zysk_stary": -139.68,
+   "zysk_nowy": 12.6
+  },
+  {
+   "linia": "LRCX|XTB_EUR|EUR",
+   "sym": "LRCX",
+   "cena": 199.65,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 1353.22,
+   "nowa": 1499.1,
+   "zysk_stary": -646.69,
+   "zysk_nowy": -500.81
+  },
+  {
+   "linia": "AMAT|XTB_EUR|EUR",
+   "sym": "AMAT",
+   "cena": 326.57,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 1485.83,
+   "nowa": 1581.82,
+   "zysk_stary": -514.76,
+   "zysk_nowy": -418.77
+  },
+  {
+   "linia": "ASM|XTB_EUR|EUR",
+   "sym": "ASM.AS",
+   "cena": 606.2,
+   "wal": "EUR",
+   "data": "2026-12-17",
+   "stara": 1595.53,
+   "nowa": 1573.21,
+   "zysk_stary": -401.74,
+   "zysk_nowy": -424.06
+  },
+  {
+   "linia": "ASML|XTB_EUR|EUR",
+   "sym": "ASML.AS",
+   "cena": 1226.0,
+   "wal": "EUR",
+   "data": "2026-12-17",
+   "stara": 1803.4,
+   "nowa": 1812.27,
+   "zysk_stary": -396.46,
+   "zysk_nowy": -387.59
+  },
+  {
+   "linia": "MU|XTB_USD|USD",
+   "sym": "MU",
+   "cena": 859.81,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 3015.14,
+   "nowa": 3427.03,
+   "zysk_stary": -479.4,
+   "zysk_nowy": -67.51
+  },
+  {
+   "linia": "GOOGL|XTB_PLN|USD",
+   "sym": "GOOGL",
+   "cena": 279.92,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 13873.54,
+   "nowa": 14766.42,
+   "zysk_stary": -1121.71,
+   "zysk_nowy": -228.83
+  },
+  {
+   "linia": "TSM|XTB_PLN|USD",
+   "sym": "TSM",
+   "cena": 357.07,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 22771.16,
+   "nowa": 24772.63,
+   "zysk_stary": 618.74,
+   "zysk_nowy": 2620.21
+  },
+  {
+   "linia": "AVGO|XTB_PLN|USD",
+   "sym": "AVGO",
+   "cena": 389.05,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 6346.69,
+   "nowa": 7086.59,
+   "zysk_stary": 1350.08,
+   "zysk_nowy": 2089.98
+  },
+  {
+   "linia": "NVDA|XTB_PLN|EUR",
+   "sym": "NVDA",
+   "cena": 137.77,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 4169.11,
+   "nowa": 4534.17,
+   "zysk_stary": -831.46,
+   "zysk_nowy": -466.4
+  },
+  {
+   "linia": "NVDA|XTB_PLN|USD",
+   "sym": "NVDA",
+   "cena": 137.77,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 21069.47,
+   "nowa": 22928.65,
+   "zysk_stary": -3933.45,
+   "zysk_nowy": -2074.27
+  },
+  {
+   "linia": "ASM|XTB_PLN|EUR",
+   "sym": "ASM.AS",
+   "cena": 606.2,
+   "wal": "EUR",
+   "data": "2026-12-17",
+   "stara": 27666.89,
+   "nowa": 27305.03,
+   "zysk_stary": -346.37,
+   "zysk_nowy": -708.23
+  },
+  {
+   "linia": "LLY|XTB_PLN|USD",
+   "sym": "LLY",
+   "cena": 1325.0,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 22712.56,
+   "nowa": 22041.11,
+   "zysk_stary": 13130.12,
+   "zysk_nowy": 12458.67
+  },
+  {
+   "linia": "UNH|XTB_PLN|USD",
+   "sym": "UNH",
+   "cena": 349.16,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 7259.9,
+   "nowa": 7468.48,
+   "zysk_stary": 2187.76,
+   "zysk_nowy": 2396.34
+  }
+ ],
+ "flagi": [
+  {
+   "linia": "000660.KS|XTB_EUR|EUR",
+   "sym": "000660.KS",
+   "cena": 1225000.0,
+   "wal": "KRW",
+   "data": "2026-12-18",
+   "stara": 1810.99,
+   "nowa": 12982.84,
+   "zysk_stary": -188.87,
+   "zysk_nowy": 10982.98,
+   "powod": "zmiana 7.17x > 30%, bez zmian"
+  },
+  {
+   "linia": "TSM|XTB_PLN|USD",
+   "sym": "TSM",
+   "cena": 357.07,
+   "wal": "USD",
+   "data": "2026-12-17",
+   "stara": 22771.16,
+   "nowa": 24772.63,
+   "zysk_stary": 618.74,
+   "zysk_nowy": 2620.21,
+   "powod": "partie mieszane: partie_stratne_pln bez zmian (weryfikacja ręczna w XTB)"
+  },
+  {
+   "linia": "ASM|XTB_PLN|EUR",
+   "sym": "ASM.AS",
+   "cena": 606.2,
+   "wal": "EUR",
+   "data": "2026-12-17",
+   "stara": 27666.89,
+   "nowa": 27305.03,
+   "zysk_stary": -346.37,
+   "zysk_nowy": -708.23,
+   "powod": "partie mieszane: partie_stratne_pln bez zmian (weryfikacja ręczna w XTB)"
+  }
+ ]
+}
