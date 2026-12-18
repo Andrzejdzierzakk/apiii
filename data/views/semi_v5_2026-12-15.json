@@ -1,0 +1,496 @@
+{
+ "sesja": "2026-12-15",
+ "model": "v5-cap1B",
+ "n_rankingu": 841,
+ "spolki": [
+  {
+   "ticker": "LRCX",
+   "nazwa": "LAM RESEARCH CORP",
+   "poz": 2,
+   "percentyl": 99.9,
+   "kwintyl": 5,
+   "w_portfelu": true,
+   "p_pobicia_sredniej_6m": 0.51
+  },
+  {
+   "ticker": "AMAT",
+   "nazwa": "APPLIED MATERIALS INC /DE",
+   "poz": 79,
+   "percentyl": 90.7,
+   "kwintyl": 5,
+   "w_portfelu": true,
+   "p_pobicia_sredniej_6m": 0.51
+  },
+  {
+   "ticker": "NXPI",
+   "nazwa": "NXP Semiconductors N.V.",
+   "poz": 87,
+   "percentyl": 89.8,
+   "kwintyl": 5,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.51
+  },
+  {
+   "ticker": "NVDA",
+   "nazwa": "NVIDIA CORP",
+   "poz": 100,
+   "percentyl": 88.2,
+   "kwintyl": 5,
+   "w_portfelu": true,
+   "p_pobicia_sredniej_6m": 0.51
+  },
+  {
+   "ticker": "TXN",
+   "nazwa": "TEXAS INSTRUMENTS INC",
+   "poz": 102,
+   "percentyl": 88.0,
+   "kwintyl": 5,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.51
+  },
+  {
+   "ticker": "PENG",
+   "nazwa": "Penguin Solutions, Inc.",
+   "poz": 138,
+   "percentyl": 83.7,
+   "kwintyl": 5,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.51
+  },
+  {
+   "ticker": "VLTO",
+   "nazwa": "Veralto Corp",
+   "poz": 161,
+   "percentyl": 81.0,
+   "kwintyl": 5,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.51
+  },
+  {
+   "ticker": "CRUS",
+   "nazwa": "CIRRUS LOGIC, INC.",
+   "poz": 187,
+   "percentyl": 77.9,
+   "kwintyl": 4,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "SWKS",
+   "nazwa": "SKYWORKS SOLUTIONS, INC.",
+   "poz": 206,
+   "percentyl": 75.6,
+   "kwintyl": 4,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "TER",
+   "nazwa": "TERADYNE, INC",
+   "poz": 209,
+   "percentyl": 75.3,
+   "kwintyl": 4,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "ALNT",
+   "nazwa": "ALLIENT INC",
+   "poz": 240,
+   "percentyl": 71.6,
+   "kwintyl": 4,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "AMZN",
+   "nazwa": "",
+   "poz": 243,
+   "percentyl": 71.2,
+   "kwintyl": 4,
+   "w_portfelu": true,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "ITRI",
+   "nazwa": "ITRON, INC.",
+   "poz": 245,
+   "percentyl": 71.0,
+   "kwintyl": 4,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "ENPH",
+   "nazwa": "Enphase Energy, Inc.",
+   "poz": 278,
+   "percentyl": 67.1,
+   "kwintyl": 4,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "MU",
+   "nazwa": "MICRON TECHNOLOGY INC",
+   "poz": 287,
+   "percentyl": 66.0,
+   "kwintyl": 4,
+   "w_portfelu": true,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "MRVL",
+   "nazwa": "Marvell Technology, Inc.",
+   "poz": 300,
+   "percentyl": 64.4,
+   "kwintyl": 4,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.505
+  },
+  {
+   "ticker": "MPWR",
+   "nazwa": "MONOLITHIC POWER SYSTEMS, INC.",
+   "poz": 340,
+   "percentyl": 59.7,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "RMBS",
+   "nazwa": "RAMBUS INC",
+   "poz": 372,
+   "percentyl": 55.9,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "PLAB",
+   "nazwa": "PHOTRONICS INC",
+   "poz": 382,
+   "percentyl": 54.7,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "FSLR",
+   "nazwa": "FIRST SOLAR, INC.",
+   "poz": 387,
+   "percentyl": 54.1,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "ARM",
+   "nazwa": "ARM HOLDINGS PLC /UK",
+   "poz": 400,
+   "percentyl": 52.6,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "ON",
+   "nazwa": "ON SEMICONDUCTOR CORP",
+   "poz": 401,
+   "percentyl": 52.4,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "DIOD",
+   "nazwa": "DIODES INC /DEL/",
+   "poz": 414,
+   "percentyl": 50.9,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "CRDO",
+   "nazwa": "Credo Technology Group Holding Ltd",
+   "poz": 416,
+   "percentyl": 50.7,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "POWI",
+   "nazwa": "POWER INTEGRATIONS INC",
+   "poz": 475,
+   "percentyl": 43.6,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "AMD",
+   "nazwa": "ADVANCED MICRO DEVICES INC",
+   "poz": 481,
+   "percentyl": 42.9,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "AMKR",
+   "nazwa": "AMKOR TECHNOLOGY, INC.",
+   "poz": 482,
+   "percentyl": 42.8,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "ADI",
+   "nazwa": "ANALOG DEVICES INC",
+   "poz": 503,
+   "percentyl": 40.3,
+   "kwintyl": 3,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.5
+  },
+  {
+   "ticker": "OSIS",
+   "nazwa": "OSI SYSTEMS INC",
+   "poz": 507,
+   "percentyl": 39.8,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "MCHP",
+   "nazwa": "MICROCHIP TECHNOLOGY INC",
+   "poz": 511,
+   "percentyl": 39.4,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "KLIC",
+   "nazwa": "KULICKE & SOFFA INDUSTRIES INC",
+   "poz": 521,
+   "percentyl": 38.2,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "ALAB",
+   "nazwa": "Astera Labs, Inc.",
+   "poz": 538,
+   "percentyl": 36.1,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "VIAV",
+   "nazwa": "VIAVI SOLUTIONS INC.",
+   "poz": 547,
+   "percentyl": 35.1,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "FORM",
+   "nazwa": "FORMFACTOR INC",
+   "poz": 555,
+   "percentyl": 34.1,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "VECO",
+   "nazwa": "VEECO INSTRUMENTS INC",
+   "poz": 558,
+   "percentyl": 33.8,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "ALGM",
+   "nazwa": "ALLEGRO MICROSYSTEMS, INC.",
+   "poz": 601,
+   "percentyl": 28.7,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "SYNA",
+   "nazwa": "SYNAPTICS Inc",
+   "poz": 606,
+   "percentyl": 28.1,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "COHU",
+   "nazwa": "COHU INC",
+   "poz": 612,
+   "percentyl": 27.3,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "LSCC",
+   "nazwa": "LATTICE SEMICONDUCTOR CORP",
+   "poz": 634,
+   "percentyl": 24.7,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "MTSI",
+   "nazwa": "MACOM Technology Solutions Holdings, Inc.",
+   "poz": 642,
+   "percentyl": 23.8,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "INTC",
+   "nazwa": "INTEL CORP",
+   "poz": 643,
+   "percentyl": 23.7,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "SLAB",
+   "nazwa": "SILICON LABORATORIES INC.",
+   "poz": 647,
+   "percentyl": 23.2,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "SMTC",
+   "nazwa": "SEMTECH CORP",
+   "poz": 659,
+   "percentyl": 21.8,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "ICHR",
+   "nazwa": "ICHOR HOLDINGS, LTD.",
+   "poz": 660,
+   "percentyl": 21.6,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "AXTI",
+   "nazwa": "AXT INC",
+   "poz": 663,
+   "percentyl": 21.3,
+   "kwintyl": 2,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.495
+  },
+  {
+   "ticker": "SEDG",
+   "nazwa": "SOLAREDGE TECHNOLOGIES, INC.",
+   "poz": 675,
+   "percentyl": 19.9,
+   "kwintyl": 1,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.49
+  },
+  {
+   "ticker": "UCTT",
+   "nazwa": "Ultra Clean Holdings, Inc.",
+   "poz": 683,
+   "percentyl": 18.9,
+   "kwintyl": 1,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.49
+  },
+  {
+   "ticker": "MXL",
+   "nazwa": "MAXLINEAR, INC",
+   "poz": 690,
+   "percentyl": 18.1,
+   "kwintyl": 1,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.49
+  },
+  {
+   "ticker": "SITM",
+   "nazwa": "SITIME Corp",
+   "poz": 695,
+   "percentyl": 17.5,
+   "kwintyl": 1,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.49
+  },
+  {
+   "ticker": "AAOI",
+   "nazwa": "APPLIED OPTOELECTRONICS, INC.",
+   "poz": 744,
+   "percentyl": 11.7,
+   "kwintyl": 1,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.49
+  },
+  {
+   "ticker": "LASR",
+   "nazwa": "NLIGHT, INC.",
+   "poz": 778,
+   "percentyl": 7.6,
+   "kwintyl": 1,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.49
+  },
+  {
+   "ticker": "AMBA",
+   "nazwa": "AMBARELLA INC",
+   "poz": 779,
+   "percentyl": 7.5,
+   "kwintyl": 1,
+   "w_portfelu": false,
+   "p_pobicia_sredniej_6m": 0.49
+  }
+ ],
+ "portfel_poza_rankingiem": [
+  "000660.KS",
+  "ASM",
+  "ASML",
+  "AVGO",
+  "GOOGL",
+  "LLY",
+  "TSM",
+  "UNH",
+  "V",
+  "WDC"
+ ],
+ "zalozenia": {
+  "alfa_rok": 0.015,
+  "sigma_6m": 0.3,
+  "sic": [
+   "3559",
+   "3674",
+   "3825"
+  ]
+ }
+}
