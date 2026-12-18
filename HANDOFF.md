@@ -35,3 +35,9 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/kind-maxwell-8nrvq0` (bez PR bez
 ## 5. Pierwszy krok
 1. `python3 -I scripts/pipeline_freeze.py --check`.
 2. Zapytać o rotację podatkową (termin XTB przed końcem 2026) i o JKP; bez bramki mocy nic nie testować.
+
+## 18.12.2026 — OSINT portfela i ocena końcowa
+- `reports/2026-12-18-osint-portfel.md`: H5/OSINT dla 15 pozycji (12 subagentów haiku), metryki z `scripts/portfolio_final.py` → `data/views/portfolio_final.json`.
+- Weto H5: NVDA (śledztwo rady, wycofanie ICFR) = TAK; ASM, ASML, SK Hynix, V = nie wiem; reszta false.
+- Do sprawdzenia przez użytkownika: wartość linii SK Hynix w XTB (config ≈7× niższy niż kurs KRX); FIFO ASM/TSM w XTB_PLN.
+- Decyzja otwarta: wariant ruchów (nie robić nic / sub-konta / zmniejszenie NVDA+ASM / pełny cel podatkowy). `dozwolone_do_sprzedazy` nadal puste.

@@ -1,0 +1,63 @@
+{
+ "suma_pln": 213520,
+ "n_spolek": 15,
+ "wagi_pct": {
+  "ASM": 16.1,
+  "TSM": 13.7,
+  "NVDA": 12.9,
+  "LLY": 10.3,
+  "GOOGL": 6.9,
+  "MU": 6.7,
+  "AVGO": 6.3,
+  "V": 4.1,
+  "AMZN": 4.0,
+  "ASML": 3.8,
+  "000660.KS": 3.8,
+  "UNH": 3.5,
+  "AMAT": 3.3,
+  "LRCX": 3.1,
+  "WDC": 1.5
+ },
+ "semi_pct": 71.1,
+ "semi_plus_hyperscalery_pct": 82.1,
+ "top3_pct": 42.6,
+ "HHI": 0.095,
+ "efektywna_liczba_pozycji": 10.6,
+ "waluty_pct": {
+  "USD": 67.8,
+  "EUR": 32.2
+ },
+ "konta_pct": {
+  "BOS_IKE_USD": 14.8,
+  "XTB_EUR": 17.3,
+  "XTB_USD": 6.7,
+  "XTB_PLN": 61.3
+ },
+ "beta_SMH": 0.46,
+ "beta_SPY": 0.97,
+ "korelacja_SMH": 0.71,
+ "zmiennosc_roczna_pct": 23.3,
+ "zmiennosc_SMH_pct": 36.1,
+ "maxDD_stale_wagi_pct": -29.5,
+ "miesiecy": 60,
+ "okres": [
+  [
+   2021,
+   12
+  ],
+  [
+   2026,
+   11
+  ]
+ ],
+ "scenariusze_6m_pct": {
+  "SMH -30%": -13.8,
+  "SMH -20%": -9.2,
+  "SMH -10%": -4.6,
+  "SMH +10%": 4.6,
+  "SMH +20%": 9.2,
+  "SMH +30%": 13.8
+ },
+ "niezrealizowany_zysk_pln": 8860,
+ "belka_od_zyskow_xtb_pln": 3717
+}
