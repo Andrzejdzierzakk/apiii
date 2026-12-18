@@ -15,6 +15,8 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/kind-maxwell-8nrvq0` (bez PR bez
 - Rotacja podatkowa (`data/tax_rotation.json`, NBP 17.12): LRCX, AMAT, ASM, ASML, 000660.KS (XTB_EUR) + GOOGL (XTB_PLN) = strata 10 683 PLN vs cel 10 526, bez flag [PRZETESTOWANE]; kolejne kombinacje z NVDA mają flagę GAAR. Termin rozrachunku i kurs PIT-8C [NIEZWERYFIKOWANE].
 - Forward-log: 1. wpis 2026-12-11 → rozliczenie 2027-03-11.
 
+- 18.12: widok semi v5 (`reports/2026-12-18-semi-kandydaci-i-odrzucone.md`), stopy bazowe i strategia ≥55% (`reports/2026-12-18-strategia-55.md`): SMH 68% okien 6-mies. na plus, pojedyncza spółka 54%, bije SMH 40% [PRZETESTOWANE].
+
 ## 3. Ślepe zaułki
 - Własne dane SEC dla czynników o małym priorze: kosztowne, MDE 2,96 vs efekt 0,2–0,5.
 - Ramki CY SEC bez daty `filed`; PIT tylko z `companyfacts`.
