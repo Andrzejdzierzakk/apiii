@@ -11,7 +11,7 @@ Tagi: [PRZETESTOWANE] policzone w repo, [CYTOWANE] z pliku projektu, [ZAŁOŻENI
 - wyłącznie spółki indywidualne (bez ETF), możliwość zamknięcia słabszych linii na rzecz mocniejszych;
 - szacowana szansa na duży upside rzędu 55% jako cel orientacyjny; odrzucenie słabych spółek;
 - od 14.12.2026 brak limitów koncentracji (15% na spółkę, próg AI/semi) — parametry w `config/portfolio.yaml`;
-- brak „pewności": wynik ma być ocenią z prawdopodobieństwami i z jawnymi ograniczeniami.
+- brak „pewności": wynik ma być oceną z prawdopodobieństwami i z jawnymi ograniczeniami.
 
 **Co jest, a co nie jest celem:**
 - Jest: wiarygodna, sprawdzalna ocena pozycji i opcji (z „nie robić nic" w rankingu), niższe ryzyko błędu danych, mniejszy podatek.
@@ -29,7 +29,7 @@ Tagi: [PRZETESTOWANE] policzone w repo, [CYTOWANE] z pliku projektu, [ZAŁOŻENI
 | Rotacja podatkowa to odroczenie podatku, nie trwała oszczędność (trwała tylko, gdy podatek nigdy nie wróci) | [CYTOWANE: `reports/2026-12-18-optymalizacja-ruchow.md`] |
 | v5 (ranking jakości) nie przeszedł bramki JKP (reguła B) | [CYTOWANE: `reports/2026-12-15-bramka-jkp-v2.md`] |
 
-**Wniosek:** pierwotne sformułowanie celu („znaleźć najlepszą spółkę") nie ma wystarczającego poparcia statystycznego. Projekt przeszedł z szukania jednej spółki do **dyscypliny decyzyjnej**: uczciwe punkty odniesienia, odsiew ryzyk, optymalizacja podatku i jawne prawdopodobieństwa. Szansa rzędu 55% jest osiągalna jako **stopa bazowa sektora/koszyka** (66–68% okien na plus), nie jako przewaga wynikająca z wyboru spółki [PRZETESTOWANE/ZAŁOŻENIE].
+**Wniosek:** pierwotne sformułowanie celu („znaleźć najlepszą spółkę") nie ma wystarczającego poparcia statystycznego. Projekt przeszedł z szukania jednej spółki do **dyscypliny decyzyjnej**: uczciwe punkty odniesienia, odsiew ryzyk, optymalizacja podatku i jawne prawdopodobieństwa. Szansa rzędu 55% na wzrost w 6 miesięcy jest osiągalna jako **stopa bazowa sektora/koszyka** (66–68% okien na plus), nie jako przewaga wynikająca z wyboru spółki. Szansa na duży upside (np. >+20%) nie została osobno oszacowana [PRZETESTOWANE dla wzrostu; ZAŁOŻENIE dla interpretacji celu].
 
 ## 3. Jak dążymy do celu — warstwy
 
