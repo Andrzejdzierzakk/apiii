@@ -35,3 +35,20 @@ Skrypt: `scripts/holdings_review.py` → `data/views/holdings_review.json`. Wyce
 - **KLAC: nie wiem → formalnie NIE przechodzi.** Brak negatywnych zdarzeń w znalezionych źródłach; treść 8-K z 06.11.2026 (poz. 5.07 głosowanie akcjonariuszy, 8.01) niezweryfikowana; insiderzy: sprzedaże 10b5-1, brak zakupów [NIEZWERYFIKOWANE]; rewizje EPS: nie wiem.
 - PENG: brak weta (H5 z 18.12, wcześniejszy subagent).
 - Kandydaci AI po H5: PENG (przechodzi), KLAC (do weryfikacji 8-K), SMCI (odrzucona).
+
+## Kwoty, opcja 1 (`scripts/plan_ai.py` → `data/views/plan_ai.json`) [PRZETESTOWANE arytmetyka; ceny zamknięcia 17.12]
+Źródła: rotacja B (XTB_EUR 8 277,39 EUR; XTB_PLN GOOGL 14 766,42 PLN), V na IKE (2 112,06 USD netto), slot 7 000 USD (XTB_USD). Po FX 0,5% na XTB.
+Ceny: PENG 43,29; KLAC 151,30 [NIEZWERYFIKOWANE: możliwy split, sprawdzić w XTB]; NVDA 137,77 USD.
+
+Wariant z KLAC (po 1/3):
+| Konto | PENG | KLAC | NVDA |
+|---|---|---|---|
+| XTB_EUR | 2 745,33 EUR | 2 745,33 EUR | 2 745,33 EUR |
+| XTB_PLN | 4 897,53 PLN | 4 897,53 PLN | 4 897,53 PLN |
+| XTB_USD | 2 333,33 USD | 2 333,33 USD | 2 333,33 USD |
+| IKE (całe akcje) | 18 szt. | 4 szt. | 5 szt. (reszta 32,77 USD) |
+| Razem | ok. 30 060 PLN | ok. 29 336 PLN | ok. 29 684 PLN |
+
+Wariant bez KLAC (po 1/2): XTB_EUR po 4 118,00 EUR; XTB_PLN po 7 346,29 PLN; XTB_USD po 3 500 USD; IKE PENG 26 szt., NVDA 7 szt.; razem PENG ok. 44 909 PLN, NVDA ok. 44 239 PLN.
+
+Ryzyka: NVDA łącznie ok. 57 tys. PLN (z istniejącymi liniami); PENG to mniejsza spółka (wyższa zmienność). Rozrachunek rotacji w 2026: termin [NIEZWERYFIKOWANE: kalendarz XTB].

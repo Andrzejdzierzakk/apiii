@@ -1,0 +1,170 @@
+{
+ "z_KLAC": {
+  "cele": [
+   "PENG",
+   "KLAC",
+   "NVDA"
+  ],
+  "ceny_usd_17_12": {
+   "PENG": 43.29,
+   "KLAC": 151.3,
+   "NVDA": 137.77
+  },
+  "xtb": [
+   {
+    "konto": "XTB_EUR",
+    "zrodlo_waluta": "EUR",
+    "spolka": "PENG",
+    "kwota": 2745.33,
+    "usd": 2937.9,
+    "akcji_ok": 67.866
+   },
+   {
+    "konto": "XTB_EUR",
+    "zrodlo_waluta": "EUR",
+    "spolka": "KLAC",
+    "kwota": 2745.33,
+    "usd": 2937.9,
+    "akcji_ok": 19.418
+   },
+   {
+    "konto": "XTB_EUR",
+    "zrodlo_waluta": "EUR",
+    "spolka": "NVDA",
+    "kwota": 2745.33,
+    "usd": 2937.9,
+    "akcji_ok": 21.325
+   },
+   {
+    "konto": "XTB_PLN",
+    "zrodlo_waluta": "PLN",
+    "spolka": "PENG",
+    "kwota": 4897.53,
+    "usd": 1177.66,
+    "akcji_ok": 27.204
+   },
+   {
+    "konto": "XTB_PLN",
+    "zrodlo_waluta": "PLN",
+    "spolka": "KLAC",
+    "kwota": 4897.53,
+    "usd": 1177.66,
+    "akcji_ok": 7.784
+   },
+   {
+    "konto": "XTB_PLN",
+    "zrodlo_waluta": "PLN",
+    "spolka": "NVDA",
+    "kwota": 4897.53,
+    "usd": 1177.66,
+    "akcji_ok": 8.548
+   },
+   {
+    "konto": "XTB_USD",
+    "zrodlo_waluta": "USD",
+    "spolka": "PENG",
+    "kwota": 2333.33,
+    "usd": 2333.33,
+    "akcji_ok": 53.9
+   },
+   {
+    "konto": "XTB_USD",
+    "zrodlo_waluta": "USD",
+    "spolka": "KLAC",
+    "kwota": 2333.33,
+    "usd": 2333.33,
+    "akcji_ok": 15.422
+   },
+   {
+    "konto": "XTB_USD",
+    "zrodlo_waluta": "USD",
+    "spolka": "NVDA",
+    "kwota": 2333.33,
+    "usd": 2333.33,
+    "akcji_ok": 16.936
+   }
+  ],
+  "ike_v_netto_usd": 2112.06,
+  "ike_akcje": {
+   "KLAC": 4,
+   "NVDA": 5,
+   "PENG": 18
+  },
+  "ike_gotowka_reszta_usd": 32.77,
+  "suma_na_spolke_pln": {
+   "PENG": 30060,
+   "KLAC": 29336,
+   "NVDA": 29684
+  }
+ },
+ "bez_KLAC": {
+  "cele": [
+   "PENG",
+   "NVDA"
+  ],
+  "ceny_usd_17_12": {
+   "PENG": 43.29,
+   "NVDA": 137.77
+  },
+  "xtb": [
+   {
+    "konto": "XTB_EUR",
+    "zrodlo_waluta": "EUR",
+    "spolka": "PENG",
+    "kwota": 4118.0,
+    "usd": 4406.85,
+    "akcji_ok": 101.798
+   },
+   {
+    "konto": "XTB_EUR",
+    "zrodlo_waluta": "EUR",
+    "spolka": "NVDA",
+    "kwota": 4118.0,
+    "usd": 4406.85,
+    "akcji_ok": 31.987
+   },
+   {
+    "konto": "XTB_PLN",
+    "zrodlo_waluta": "PLN",
+    "spolka": "PENG",
+    "kwota": 7346.29,
+    "usd": 1766.49,
+    "akcji_ok": 40.806
+   },
+   {
+    "konto": "XTB_PLN",
+    "zrodlo_waluta": "PLN",
+    "spolka": "NVDA",
+    "kwota": 7346.29,
+    "usd": 1766.49,
+    "akcji_ok": 12.822
+   },
+   {
+    "konto": "XTB_USD",
+    "zrodlo_waluta": "USD",
+    "spolka": "PENG",
+    "kwota": 3500.0,
+    "usd": 3500.0,
+    "akcji_ok": 80.85
+   },
+   {
+    "konto": "XTB_USD",
+    "zrodlo_waluta": "USD",
+    "spolka": "NVDA",
+    "kwota": 3500.0,
+    "usd": 3500.0,
+    "akcji_ok": 25.405
+   }
+  ],
+  "ike_v_netto_usd": 2112.06,
+  "ike_akcje": {
+   "NVDA": 7,
+   "PENG": 26
+  },
+  "ike_gotowka_reszta_usd": 16.07,
+  "suma_na_spolke_pln": {
+   "PENG": 44909,
+   "NVDA": 44239
+  }
+ }
+}
