@@ -52,3 +52,10 @@ Wariant z KLAC (po 1/3):
 Wariant bez KLAC (po 1/2): XTB_EUR po 4 118,00 EUR; XTB_PLN po 7 346,29 PLN; XTB_USD po 3 500 USD; IKE PENG 26 szt., NVDA 7 szt.; razem PENG ok. 44 909 PLN, NVDA ok. 44 239 PLN.
 
 Ryzyka: NVDA łącznie ok. 57 tys. PLN (z istniejącymi liniami); PENG to mniejsza spółka (wyższa zmienność). Rozrachunek rotacji w 2026: termin [NIEZWERYFIKOWANE: kalendarz XTB].
+
+## KLAC — sprawdzenie (18.12)
+- **Cena 151,30 USD nie jest błędem splitu.** Yahoo: split 10:1 był 12.06.2026, a ostatnie zamknięcie 17.12 to 151,30 [PRZETESTOWANE, dane Yahoo]. Kwoty w planie są poprawne.
+- **8-K z 06.11.2026 nie zweryfikowany.** SEC blokuje zapytania bez identyfikacji (generyczny User-Agent): HTTP 403-podobna strona „undeclared automated tool”. Nie podałem danych kontaktowych bez zgody użytkownika [zasada prywatności].
+- **Wyszukiwarka:** ten sam 8-K dotyczy zgromadzenia akcjonariuszy 2026 (trzy propozycje, dziewięciu kandydatów do rady). Data w wyniku to ok. 4 listopada, nie 6 [NIEZWERYFIKOWANE]. Wyniki głosowań są w tabelach bez nagłówków, więc nie da się ich odczytać wiarygodnie [NIEZWERYFIKOWANE].
+- **Status H5 KLAC:** nadal „nie wiem”, bo nie ma treści 8-K z negatywnym zdarzeniem ani jego braku. Formalnie NIE przechodzi, dopóki ktoś nie przeczyta filingu.
+- Wpływ na plan: wariant z KLAC zostaje z ceną 151,30 USD, ale bez zakupu do czasu zamknięcia weryfikacji H5.
