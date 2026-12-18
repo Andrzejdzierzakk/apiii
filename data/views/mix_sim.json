@@ -1,0 +1,56 @@
+{
+ "spolek": 113,
+ "miesiecy": 263,
+ "okres": [
+  [
+   2005,
+   2
+  ],
+  [
+   2026,
+   12
+  ]
+ ],
+ "miksy": {
+  "A_tylko_ETF": {
+   "CAGR_pct": 16.9,
+   "zmiennosc_roczna_pct": 25.9,
+   "max_DD_pct": -57.1,
+   "najgorsze_6m_pct": -49.1,
+   "P_6m_wzrost": 0.709,
+   "P_6m_bije_ETF": 0.0,
+   "wartosc_1000_USD_koniec": 30637.0,
+   "okna_6m": 258
+  },
+  "B_70_spolek_30_ETF": {
+   "CAGR_pct": 18.09,
+   "zmiennosc_roczna_pct": 27.68,
+   "max_DD_pct": -60.0,
+   "najgorsze_6m_pct": -55.4,
+   "P_6m_wzrost": 0.709,
+   "P_6m_bije_ETF": 0.523,
+   "wartosc_1000_USD_koniec": 38274.0,
+   "okna_6m": 258
+  },
+  "B2_60_spolek_40_ETF": {
+   "CAGR_pct": 18.0,
+   "zmiennosc_roczna_pct": 27.18,
+   "max_DD_pct": -59.5,
+   "najgorsze_6m_pct": -54.5,
+   "P_6m_wzrost": 0.721,
+   "P_6m_bije_ETF": 0.527,
+   "wartosc_1000_USD_koniec": 37620.0,
+   "okna_6m": 258
+  },
+  "C_tylko_spolki": {
+   "CAGR_pct": 18.22,
+   "zmiennosc_roczna_pct": 29.62,
+   "max_DD_pct": -61.5,
+   "najgorsze_6m_pct": -57.9,
+   "P_6m_wzrost": 0.686,
+   "P_6m_bije_ETF": 0.523,
+   "wartosc_1000_USD_koniec": 39153.0,
+   "okna_6m": 258
+  }
+ }
+}
