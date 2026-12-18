@@ -33,3 +33,8 @@
 - Brakujący tag XBRL ≠ 0: zero tylko jako jawne [ZAŁOŻENIE]; tag bez PIT = wykluczona.
 - Pusty SIC: `int('')` wywala `finanse()`; pusty = nie wykluczona.
 - Test z MDE >> oczekiwany efekt (13 lat: 2,68 pp vs 0,2–0,5) nie ma sensu → `power_gate.py`.
+
+## 2026-12-18 — luki w przeglądzie pozycji i źródła
+- `www.sec.gov/Archives` blokuje generyczny User-Agent („undeclared automated tool”), ale `data.sec.gov` (companyfacts, submissions) działa z `apiii-research-client generic`. Pozycje 8-K (items) z `submissions` wystarczają do weta H5 bez czytania dokumentu.
+- Yahoo `ws/fundamentals-timeseries` (typy `annual*`) działa bez crumb dla spółek zagranicznych (ASM.AS, 000660.KS, 2330.TW, ASML.AS); pierwsza próba `query1` bywa 429 → ponowić po kilku sekundach.
+- Uniwersum v5 = tech z USA + ramki CY2025: pomija spółki zagraniczne, nie-tech i rok obrotowy ≠ kalendarzowy. `holdings_v5_ext.py` liczy te same składniki dla dowolnej pozycji; margines błędu ok. 5–15 pkt percentyla względem silnika.

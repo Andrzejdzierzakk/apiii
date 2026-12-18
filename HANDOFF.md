@@ -17,6 +17,8 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/kind-maxwell-8nrvq0` (bez PR bez
 
 - 18.12: widok semi v5 (`reports/2026-12-18-semi-kandydaci-i-odrzucone.md`), stopy bazowe i strategia ≥55% (`reports/2026-12-18-strategia-55.md`): SMH 68% okien 6-mies. na plus, pojedyncza spółka 54%, bije SMH 40% [PRZETESTOWANE].
 
+- 18.12: przegląd pozycji bez luk (`reports/2026-12-18-przeglad-pozycji.md`, `scripts/holdings_v5_ext.py`); KLAC bez weta (rejestr SEC); kwoty opcja 1: `scripts/plan_ai.py`. Najsłabsze w silniku: AVGO, AMZN, GOOGL.
+
 ## 3. Ślepe zaułki
 - Własne dane SEC dla czynników o małym priorze: kosztowne, MDE 2,96 vs efekt 0,2–0,5.
 - Ramki CY SEC bez daty `filed`; PIT tylko z `companyfacts`.

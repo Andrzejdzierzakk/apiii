@@ -161,6 +161,7 @@ def main(sesja="2026-12-15", prog_mcap="0", nazwa="v5-fund-resff3"):
     (m.ROOT / "data" / f"ranking_{nazwa}_{sesja}.json").write_text(json.dumps({"sesja": sesja, "n": len(kolej), "top25": det[:25], "dol10": det[-10:],
         "uwaga": "Ranking v5 bez testu; składniki qmj pominięty; resff3 przybliżony. Nie rekomendacja transakcji."}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("top 12:", [r["ticker"] for r in det[:12]])
+    return {"wart": wart, "ciki": ciki, "tick": tick, "x": x, "kolej": kolej}
 
 
 if __name__ == "__main__":
