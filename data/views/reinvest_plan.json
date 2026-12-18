@@ -1,0 +1,95 @@
+{
+ "kursy": {
+  "PLN": 1.0,
+  "USD": 4.1587,
+  "EUR": 4.4504
+ },
+ "linie_zamykane": [
+  {
+   "linia": "LRCX|XTB_EUR|EUR",
+   "wartosc": 1353.22,
+   "waluta": "EUR",
+   "pln": 6022.37
+  },
+  {
+   "linia": "AMAT|XTB_EUR|EUR",
+   "wartosc": 1485.83,
+   "waluta": "EUR",
+   "pln": 6612.54
+  },
+  {
+   "linia": "ASM|XTB_EUR|EUR",
+   "wartosc": 1595.53,
+   "waluta": "EUR",
+   "pln": 7100.75
+  },
+  {
+   "linia": "ASML|XTB_EUR|EUR",
+   "wartosc": 1803.4,
+   "waluta": "EUR",
+   "pln": 8025.85
+  },
+  {
+   "linia": "000660.KS|XTB_EUR|EUR",
+   "wartosc": 1810.99,
+   "waluta": "EUR",
+   "pln": 8059.63
+  },
+  {
+   "linia": "GOOGL|XTB_PLN|USD",
+   "wartosc": 13873.54,
+   "waluta": "PLN",
+   "pln": 13873.54
+  }
+ ],
+ "suma_pln": 49694.68,
+ "strata_pln": 10683,
+ "plan_rotacji": [
+  {
+   "konto": "XTB_EUR",
+   "waluta": "EUR",
+   "wplyw": 8048.97,
+   "rdzen_ETF": 4829.38,
+   "przechylenie_na_spolke": {
+    "NXPI": 1067.83,
+    "TXN": 1067.83,
+    "PENG": 1067.83
+   },
+   "koszt_fx": 16.1,
+   "wplyw_pln": 35821.14
+  },
+  {
+   "konto": "XTB_PLN",
+   "waluta": "PLN",
+   "wplyw": 13873.54,
+   "rdzen_ETF": 8324.12,
+   "przechylenie_na_spolke": {
+    "NXPI": 1840.56,
+    "TXN": 1840.56,
+    "PENG": 1840.56
+   },
+   "koszt_fx": 27.75,
+   "wplyw_pln": 13873.54
+  }
+ ],
+ "slot_7000_usd": {
+  "konto": "XTB_USD",
+  "waluta": "USD",
+  "wplyw": 7000.0,
+  "rdzen_ETF": 4200.0,
+  "przechylenie_na_spolke": {
+   "NXPI": 933.33,
+   "TXN": 933.33,
+   "PENG": 933.33
+  }
+ },
+ "zalozenia": {
+  "rdzen": 0.6,
+  "przechylenie": [
+   "NXPI",
+   "TXN",
+   "PENG"
+  ],
+  "fx": 0.005
+ }
+}
