@@ -19,6 +19,8 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/kind-maxwell-8nrvq0` (bez PR bez
 
 - 18.12: przegląd pozycji bez luk (`reports/2026-12-18-przeglad-pozycji.md`, `scripts/holdings_v5_ext.py`); KLAC bez weta (rejestr SEC); kwoty opcja 1: `scripts/plan_ai.py`. Najsłabsze w silniku: AVGO, AMZN, GOOGL.
 
+- 18.12: OSINT AVGO/AMZN/GOOGL (`reports/2026-12-18-osint-avgo-amzn-googl.md`): brak weta; v5 AVGO po 10-K FY2026 = 64 pct (było 49). Optymalizacja ruchów: `reports/2026-12-18-optymalizacja-ruchow.md` — rotacja = odroczenie podatku, przewaga ruchów 60–240 PLN (A: 1 599 PLN przy trwałej oszczędności).
+
 ## 3. Ślepe zaułki
 - Własne dane SEC dla czynników o małym priorze: kosztowne, MDE 2,96 vs efekt 0,2–0,5.
 - Ramki CY SEC bez daty `filed`; PIT tylko z `companyfacts`.
