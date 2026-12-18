@@ -38,3 +38,4 @@
 - `www.sec.gov/Archives` blokuje generyczny User-Agent („undeclared automated tool”), ale `data.sec.gov` (companyfacts, submissions) działa z `apiii-research-client generic`. Pozycje 8-K (items) z `submissions` wystarczają do weta H5 bez czytania dokumentu.
 - Yahoo `ws/fundamentals-timeseries` (typy `annual*`) działa bez crumb dla spółek zagranicznych (ASM.AS, 000660.KS, 2330.TW, ASML.AS); pierwsza próba `query1` bywa 429 → ponowić po kilku sekundach.
 - Uniwersum v5 = tech z USA + ramki CY2025: pomija spółki zagraniczne, nie-tech i rok obrotowy ≠ kalendarzowy. `holdings_v5_ext.py` liczy te same składniki dla dowolnej pozycji; margines błędu ok. 5–15 pkt percentyla względem silnika.
+- 2026-12-18 korekta: rotacja podatkowa (zbicie Belki stratą z zamiennikiem tańszym) = ODROCZENIE podatku (niższa cena nabycia), nie trwała oszczędność; wartość = czas × stopa lub kompensata przyszłymi stratami. `optimize_moves.py` liczy scenariusze g=1 (górna granica) i odroczenie.

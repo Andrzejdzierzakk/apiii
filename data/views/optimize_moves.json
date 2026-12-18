@@ -1,0 +1,348 @@
+{
+ "score": {
+  "000660.KS": 97.6,
+  "AMAT": 93.3,
+  "AMZN": 50.7,
+  "ASM": 65.8,
+  "ASML": 94.2,
+  "AVGO": 48.9,
+  "GOOGL": 57.3,
+  "LLY": 82.3,
+  "LRCX": 91.0,
+  "MU": 71.3,
+  "NVDA": 72.4,
+  "TSM": 74.2,
+  "UNH": 75.3,
+  "V": 89.4,
+  "WDC": 93.1,
+  "NXPI": 89.7,
+  "TXN": 88.9,
+  "KLAC": 90.5,
+  "PENG": 72.4
+ },
+ "scenariusze": {
+  "A trwała oszczędność (g=1), wyjście kosztuje | K=0,000188": {
+   "delta_pln": 1599,
+   "oszczednosc_belki": 2000,
+   "alfa": 203,
+   "koszty": 604,
+   "netto_strata_xtb": -10526,
+   "zamkniecia": [
+    "AMAT|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD",
+    "NVDA|XTB_PLN|EUR",
+    "NVDA|XTB_PLN|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 28778,
+     "cele": [
+      "000660.KS",
+      "WDC",
+      "KLAC"
+     ],
+     "sred_zam": 86.3,
+     "sred_cele": 93.7
+    },
+    {
+     "konto": "XTB_PLN",
+     "wartosc": 27463,
+     "cele": [
+      "000660.KS",
+      "WDC",
+      "KLAC"
+     ],
+     "sred_zam": 72.4,
+     "sred_cele": 93.7
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "KLAC",
+      "NXPI"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 91.1
+    }
+   ]
+  },
+  "A trwała oszczędność (g=1), wyjście kosztuje | K=0": {
+   "delta_pln": 1431,
+   "oszczednosc_belki": 1677,
+   "alfa": 0,
+   "koszty": 246,
+   "netto_strata_xtb": -8826,
+   "zamkniecia": [
+    "000660.KS|XTB_EUR|EUR",
+    "AMAT|XTB_EUR|EUR",
+    "ASML|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 36838,
+     "cele": [
+      "NVDA",
+      "WDC",
+      "V"
+     ],
+     "sred_zam": 88.8,
+     "sred_cele": 85.0
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "V",
+      "UNH"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 85.9
+    }
+   ]
+  },
+  "B odroczenie 1 rok, 5% (g=0,05), wyjście kosztuje | K=0,000188": {
+   "delta_pln": 138,
+   "oszczednosc_belki": 42,
+   "alfa": 97,
+   "koszty": 0,
+   "netto_strata_xtb": -4397,
+   "zamkniecia": [
+    "ASM|XTB_EUR|EUR",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 13673,
+     "cele": [
+      "000660.KS",
+      "ASML",
+      "AMAT"
+     ],
+     "sred_zam": 78.1,
+     "sred_cele": 95.0
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "KLAC",
+      "NXPI"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 91.1
+    }
+   ]
+  },
+  "B odroczenie 1 rok, 5% (g=0,05), wyjście kosztuje | K=0": {
+   "delta_pln": 59,
+   "oszczednosc_belki": 59,
+   "alfa": 0,
+   "koszty": 0,
+   "netto_strata_xtb": -6260,
+   "zamkniecia": [
+    "AMAT|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 20713,
+     "cele": [
+      "NVDA",
+      "ASML",
+      "000660.KS"
+     ],
+     "sred_zam": 83.3,
+     "sred_cele": 88.1
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "V",
+      "UNH"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 85.9
+    }
+   ]
+  },
+  "C odroczenie 3 lata (g=0,14), wyjście kosztuje | K=0,000188": {
+   "delta_pln": 238,
+   "oszczednosc_belki": 167,
+   "alfa": 72,
+   "koszty": 0,
+   "netto_strata_xtb": -6260,
+   "zamkniecia": [
+    "AMAT|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 20713,
+     "cele": [
+      "000660.KS",
+      "ASML",
+      "NVDA"
+     ],
+     "sred_zam": 83.3,
+     "sred_cele": 88.1
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "KLAC",
+      "NXPI"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 91.1
+    }
+   ]
+  },
+  "C odroczenie 3 lata (g=0,14), wyjście kosztuje | K=0": {
+   "delta_pln": 167,
+   "oszczednosc_belki": 167,
+   "alfa": 0,
+   "koszty": 0,
+   "netto_strata_xtb": -6260,
+   "zamkniecia": [
+    "AMAT|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 20713,
+     "cele": [
+      "NVDA",
+      "ASML",
+      "000660.KS"
+     ],
+     "sred_zam": 83.3,
+     "sred_cele": 88.1
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "V",
+      "UNH"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 85.9
+    }
+   ]
+  },
+  "D odroczenie 1 rok, bez kosztu wyjścia (trzymanie długie) | K=0,000188": {
+   "delta_pln": 179,
+   "oszczednosc_belki": 42,
+   "alfa": 225,
+   "koszty": 88,
+   "netto_strata_xtb": -4397,
+   "zamkniecia": [
+    "AMZN|BOS_IKE_USD|USD",
+    "ASM|XTB_EUR|EUR",
+    "AVGO|BOS_IKE_USD|USD",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "BOS_IKE_USD",
+     "wartosc": 15103,
+     "cele": [
+      "000660.KS",
+      "ASML",
+      "AMAT"
+     ],
+     "sred_zam": 49.9,
+     "sred_cele": 95.0
+    },
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 13673,
+     "cele": [
+      "000660.KS",
+      "ASML",
+      "AMAT"
+     ],
+     "sred_zam": 78.1,
+     "sred_cele": 95.0
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "KLAC",
+      "NXPI"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 91.1
+    }
+   ]
+  },
+  "D odroczenie 1 rok, bez kosztu wyjścia (trzymanie długie) | K=0": {
+   "delta_pln": 59,
+   "oszczednosc_belki": 59,
+   "alfa": 0,
+   "koszty": 0,
+   "netto_strata_xtb": -6260,
+   "zamkniecia": [
+    "AMAT|XTB_EUR|EUR",
+    "ASM|XTB_EUR|EUR",
+    "LRCX|XTB_EUR|EUR",
+    "MU|XTB_USD|USD"
+   ],
+   "alokacja": [
+    {
+     "konto": "XTB_EUR",
+     "wartosc": 20713,
+     "cele": [
+      "NVDA",
+      "ASML",
+      "000660.KS"
+     ],
+     "sred_zam": 83.3,
+     "sred_cele": 88.1
+    },
+    {
+     "konto": "XTB_USD",
+     "wartosc": 14252,
+     "cele": [
+      "WDC",
+      "V",
+      "UNH"
+     ],
+     "sred_zam": 71.3,
+     "sred_cele": 85.9
+    }
+   ]
+  }
+ }
+}
