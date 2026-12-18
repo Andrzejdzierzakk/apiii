@@ -22,7 +22,7 @@ Repo `Andrzejdzierzakk/apiii`, gałąź `claude/kind-maxwell-8nrvq0` (bez PR bez
 - SEC Form 4: 403 bez kontaktu w UA (dane osobiste NIE zatwierdzone). Hosty IR zablokowane (DNS).
 
 ## 4. Otwarte
-- Rotacja podatkowa: decyzja użytkownika; `dozwolone_do_sprzedazy` w `portfolio_risk.py` PUSTA.
+- Rotacja podatkowa WZNOWIONA 18.12 (zgoda użytkownika); wynik bez zmian vs 17.12; wykonanie transakcji po stronie użytkownika; `dozwolone_do_sprzedazy` nadal PUSTA.
 - JKP (`data/cache/2026-12-15/jkp`, 86 plików): kandydat tylko po `power_gate.py` (600 mies., MDE 0,366 pp) i z mechanizmem; koniec szukania, jeśli brak t>3 w dwóch okresach.
 - Żadna nowa próba czynnika nie jest obecnie uzasadniona.
 
